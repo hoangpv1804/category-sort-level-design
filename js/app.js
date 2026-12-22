@@ -2,6 +2,7 @@ import {
   DEFAULT_COLORS,
   uid,
   createDefaultCategories,
+  hydrateCategoryPreviews,
   createSampleLevel01,
   createBlankLevel,
   exportLevelToJson,
@@ -17,7 +18,7 @@ import {
 } from './validator.js';
 import { PlaytestSession } from './playtest.js';
 
-const STORAGE_KEY = 'category_sort_editor_state_v1';
+const STORAGE_KEY = 'category_sort_editor_state_v2';
 const MAX_HISTORY = 40;
 
 // Application State
@@ -57,6 +58,7 @@ const els = {
   btnAddCategory: document.getElementById('btnAddCategory'),
   toolModeControl: document.getElementById('toolModeControl'),
   activeBrushCard: document.getElementById('activeBrushCard'),
+  categorySearchInput: document.getElementById('categorySearchInput'),
   categoryList: document.getElementById('categoryList'),
 
   inputMoveLimit: document.getElementById('inputMoveLimit'),
@@ -207,7 +209,7 @@ function loadState() {
     if (raw) {
       const parsed = JSON.parse(raw);
       if (Array.isArray(parsed.categories) && Array.isArray(parsed.levels) && parsed.levels.length) {
-        state.categories = parsed.categories;
+        state.categories = hydrateCategoryPreviews(parsed.categories);
         state.levels = parsed.levels;
         state.activeLevelId = parsed.activeLevelId || parsed.levels[0].id;
         state.jsonFormat = parsed.jsonFormat || 'embedded';
@@ -285,7 +287,7 @@ function renderCategories() {
     const preview = brushCat.spritePreviews?.[state.brush.spriteIndex];
     const spriteName = brushCat.itemSprites[state.brush.spriteIndex] || `#${state.brush.spriteIndex}`;
     els.activeBrushCard.innerHTML = `
-      <div class="brush-swatch" style="background:${brushCat.color}">
+      <div class="brush-swatch ${preview ? 'has-img' : ''}" style="--cat-color:${brushCat.color};${preview ? '' : `background:${brushCat.color}`}">
         ${preview ? `<img src="${preview}" alt="" />` : `#${state.brush.spriteIndex}`}
       </div>
       <div class="brush-meta">
@@ -296,8 +298,12 @@ function renderCategories() {
   }
 
   // Category list
+  const query = (els.categorySearchInput?.value || '').trim().toLowerCase();
   els.categoryList.innerHTML = '';
-  state.categories.forEach((cat) => {
+  const visibleCats = query
+    ? state.categories.filter((c) => c.displayName.toLowerCase().includes(query))
+    : state.categories;
+  visibleCats.forEach((cat) => {
     const isSelectedCat = cat.id === state.brush.categoryId;
     const card = document.createElement('div');
     card.className = `category-card ${isSelectedCat ? 'selected' : ''}`;
@@ -372,13 +378,17 @@ function renderBoxQueue() {
           `<option value="${c.id}" ${c.id === box.categoryId ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
       )
       .join('');
+    const catIcon = cat?.spritePreviews?.[0];
 
     card.innerHTML = `
       <div class="box-card-top">
         <span class="box-index">${isVisible ? `● Visible #${idx + 1}` : `Queued #${idx + 1}`}</span>
         <button class="icon-btn btn-del-box" title="Remove box">✕</button>
       </div>
-      <select class="select-input box-cat-select">${catOptions}</select>
+      <div class="box-cat-row">
+        ${catIcon ? `<img class="box-cat-icon" src="${catIcon}" alt="" />` : ''}
+        <select class="select-input box-cat-select">${catOptions}</select>
+      </div>
       <div class="box-cap-row">
         <span class="box-cap-label">Capacity</span>
         <div class="stepper">
@@ -523,7 +533,7 @@ function renderCabinetGrid() {
         cell.style.setProperty('--cat-color', cat?.color || '#6366f1');
         cell.innerHTML = `
           ${slot.items.length > 1 ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : ''}
-          <div class="slot-item-visual">
+          <div class="slot-item-visual ${preview ? 'has-img' : ''}">
             ${preview ? `<img src="${preview}" alt="" />` : `#${top.spriteIndex}`}
           </div>
           <div class="slot-item-name">${escapeHtml(cat?.displayName || 'Unknown')}</div>
@@ -682,10 +692,14 @@ function renderSlotInspector() {
       .join('');
 
     const maxIdx = Math.max(0, (cat?.itemSprites.length || 1) - 1);
+    const preview = cat?.spritePreviews?.[item.spriteIndex];
 
     row.innerHTML = `
       <div class="stack-item-top">
-        <span>${layerIdx === 0 ? 'Front (Layer 0)' : `Back (Layer ${layerIdx})`}</span>
+        <span class="stack-item-label">
+          <span class="stack-item-thumb">${preview ? `<img src="${preview}" alt="" />` : `#${item.spriteIndex}`}</span>
+          ${layerIdx === 0 ? 'Front (Layer 0)' : `Back (Layer ${layerIdx})`}
+        </span>
         <div class="btn-group">
           <button class="icon-btn btn-up" title="Move toward front" ${layerIdx === 0 ? 'disabled' : ''}>↑</button>
           <button class="icon-btn btn-dn" title="Move toward back" ${layerIdx === slot.items.length - 1 ? 'disabled' : ''}>↓</button>
@@ -715,6 +729,7 @@ function renderSlotInspector() {
       item.spriteIndex = Math.max(0, Number(e.target.value) || 0);
       saveState();
       renderCabinetGrid();
+      renderSlotInspector();
       renderValidation();
     });
     row.querySelector('.btn-up').addEventListener('click', () => {
@@ -1038,6 +1053,7 @@ function bindEvents() {
   els.toolModeControl.querySelectorAll('.seg-btn').forEach((btn) => {
     btn.addEventListener('click', () => setToolMode(btn.dataset.mode));
   });
+  els.categorySearchInput?.addEventListener('input', () => renderCategories());
 
   // Level parameters
   els.inputMoveLimit.addEventListener('change', (e) => {

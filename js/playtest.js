@@ -123,13 +123,14 @@ export class PlaytestSession {
     } else {
       visible.forEach((b) => {
         const cat = this.catMap.get(b.categoryId);
+        const catIcon = cat?.spritePreviews?.[0];
         const pct = Math.round((b.filled / b.capacity) * 100);
         const div = document.createElement('div');
         div.className = 'pt-box';
         div.style.setProperty('--cat-color', cat?.color || '#6366f1');
         div.innerHTML = `
           <div class="pt-box-title">
-            <span>${escapeHtml(cat?.displayName || 'Unknown')}</span>
+            <span class="pt-box-name">${catIcon ? `<img class="pt-box-icon" src="${catIcon}" alt="" />` : ''}${escapeHtml(cat?.displayName || 'Unknown')}</span>
             <span>${b.filled}/${b.capacity}</span>
           </div>
           <div class="pt-progress"><div class="pt-progress-fill" style="width:${pct}%"></div></div>
@@ -170,7 +171,7 @@ export class PlaytestSession {
           btn.style.setProperty('--cat-color', cat?.color || '#6366f1');
           btn.innerHTML = `
             ${slot.items.length > 1 ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : ''}
-            <div class="slot-item-visual">
+            <div class="slot-item-visual ${preview ? 'has-img' : ''}">
               ${preview ? `<img src="${preview}" alt="" />` : `#${top.spriteIndex}`}
             </div>
             <div class="slot-item-name">${escapeHtml(cat?.displayName || '?')}</div>
