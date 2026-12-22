@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Category Sort — Level Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">◈</span>
+          <div>
+            <h1 class="brand-title">Category Sort</h1>
+            <span class="brand-subtitle">Level Editor</span>
+          </div>
+        </div>
+
+        <div class="divider-v"></div>
+
+        <div class="level-switcher">
+          <select id="levelSelect" class="select-input" title="Switch level"></select>
+          <input id="levelNameInput" class="text-input level-name-input" type="text" placeholder="Level_01" title="Level Name" />
+          <button id="btnNewLevel" class="btn btn-ghost btn-sm" title="Create new level">+ New</button>
+          <button id="btnDuplicateLevel" class="btn btn-ghost btn-sm" title="Duplicate current level">Duplicate</button>
+          <button id="btnDeleteLevel" class="btn btn-ghost btn-sm btn-danger-hover" title="Delete current level">Delete</button>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="btn-group">
+          <button id="btnUndo" class="btn btn-ghost btn-sm" title="Undo (Ctrl+Z)">↶ Undo</button>
+          <button id="btnRedo" class="btn btn-ghost btn-sm" title="Redo (Ctrl+Y)">↷ Redo</button>
+        </div>
+
+        <div class="divider-v"></div>
+
+        <button id="btnPlaytest" class="btn btn-accent btn-sm" title="Test playing this level">▶ Playtest</button>
+
+        <div class="btn-group">
+          <button id="btnImportFile" class="btn btn-secondary btn-sm" title="Import .json or Unity .asset">↑ Import</button>
+          <button id="btnJsonPreview" class="btn btn-secondary btn-sm" title="View JSON & C# structs">{ } JSON</button>
+          <button id="btnExportJson" class="btn btn-primary btn-sm" title="Download level JSON">↓ Export JSON</button>
+        </div>
+        <input id="fileImportInput" type="file" accept=".json,.asset,.yaml,.yml" multiple hidden />
+      </div>
+    </header>
+
+    <!-- Main 3-Column Studio Workspace -->
+    <main class="workspace">
+      <!-- Left Sidebar: Categories & Brush Palette -->
+      <aside class="sidebar sidebar-left">
+        <div class="panel-header">
+          <h2>Categories (SO Structs)</h2>
+          <button id="btnAddCategory" class="btn btn-primary btn-xs">+ Category</button>
+        </div>
+
+        <div class="tool-mode-bar">
+          <span class="field-label">Click Mode</span>
+          <div class="segmented-control" id="toolModeControl">
+            <button data-mode="paint" class="seg-btn active" title="Replace or set top item in slot">Paint</button>
+            <button data-mode="stack" class="seg-btn" title="Push item onto slot stack">Stack</button>
+            <button data-mode="inspect" class="seg-btn" title="Select slot to inspect layers">Inspect</button>
+          </div>
+        </div>
+
+        <div class="active-brush-card" id="activeBrushCard"></div>
+
+        <div class="category-list" id="categoryList"></div>
+      </aside>
+
+      <!-- Center Canvas: Level Settings, Box Queue, Cabinet Grid -->
+      <section class="canvas-area">
+        <!-- Level Parameters Strip -->
+        <div class="params-bar">
+          <div class="param-field">
+            <label for="inputMoveLimit">Move Limit</label>
+            <input id="inputMoveLimit" type="number" min="1" max="999" class="num-input" />
+          </div>
+          <div class="param-field">
+            <label for="inputColumns">Columns</label>
+            <input id="inputColumns" type="number" min="1" max="8" class="num-input" />
+          </div>
+          <div class="param-field">
+            <label for="inputVisibleBoxes">Visible Boxes</label>
+            <input id="inputVisibleBoxes" type="number" min="1" max="12" class="num-input" />
+          </div>
+
+          <div class="params-spacer"></div>
+
+          <div class="params-actions">
+            <button id="btnAddCabinet" class="btn btn-secondary btn-sm">+ Cabinet</button>
+            <button id="btnGenerateLevel" class="btn btn-ghost btn-sm" title="Auto-fill balanced random items">✦ Auto-Fill</button>
+            <button id="btnShuffleBoard" class="btn btn-ghost btn-sm" title="Shuffle existing items across slots">⇄ Shuffle</button>
+            <button id="btnClearBoard" class="btn btn-ghost btn-sm btn-danger-hover" title="Clear all items from cabinets">✕ Clear</button>
+          </div>
+        </div>
+
+        <!-- Box Queue Strip -->
+        <div class="section-card box-queue-section">
+          <div class="section-header">
+            <div class="section-title-row">
+              <h3>Box Queue</h3>
+              <span class="badge badge-muted" id="boxQueueSummary">0 boxes</span>
+            </div>
+            <div class="section-actions">
+              <button id="btnAutoSyncBoxes" class="btn btn-ghost btn-xs" title="Sync box capacities to match placed items">⟳ Sync with Items</button>
+              <button id="btnAddBox" class="btn btn-secondary btn-xs">+ Add Box</button>
+            </div>
+          </div>
+          <div class="box-queue-track" id="boxQueueTrack"></div>
+        </div>
+
+        <!-- Cabinet Grid -->
+        <div class="section-card cabinets-section">
+          <div class="section-header">
+            <div class="section-title-row">
+              <h3>Cabinets</h3>
+              <span class="badge badge-muted" id="cabinetSummary">0 cabinets · 0 items</span>
+            </div>
+            <div class="hint-text">Left-click slot: apply brush · Right-click slot: pop top item · Drag items to move</div>
+          </div>
+          <div class="cabinet-grid" id="cabinetGrid"></div>
+        </div>
+      </section>
+
+      <!-- Right Sidebar: Slot Inspector & Validator -->
+      <aside class="sidebar sidebar-right">
+        <!-- Slot Stack Inspector -->
+        <div class="inspector-section">
+          <div class="panel-header">
+            <h2>Slot Inspector</h2>
+            <span class="badge badge-muted" id="inspectorSlotLabel">None selected</span>
+          </div>
+          <div class="inspector-body" id="slotInspectorBody">
+            <p class="empty-hint">Click any slot (or switch to Inspect mode) to view and edit stacked item layers.</p>
+          </div>
+        </div>
+
+        <div class="divider-h"></div>
+
+        <!-- Live Validation & Balance -->
+        <div class="validator-section">
+          <div class="panel-header">
+            <h2>Validation &amp; Balance</h2>
+            <span id="validationBadge" class="badge badge-ok">Valid</span>
+          </div>
+          <div id="balanceTable" class="balance-table"></div>
+          <div id="validationList" class="validation-list"></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Category Editor Modal -->
+  <div class="modal-backdrop hidden" id="categoryModal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3 id="categoryModalTitle">Edit Category</h3>
+        <button class="icon-btn" data-close-modal="categoryModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="form-group flex-1">
+            <label for="catDisplayName">displayName</label>
+            <input id="catDisplayName" type="text" class="text-input" placeholder="e.g. Baby" />
+          </div>
+          <div class="form-group">
+            <label for="catColor">Editor Color</label>
+            <input id="catColor" type="color" class="color-input" value="#6366f1" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label>itemSprites <span class="muted">(indexed 0..N-1)</span></label>
+            <div class="btn-group">
+              <button id="btnAddSprite" class="btn btn-secondary btn-xs">+ Add Sprite</button>
+              <button id="btnUploadSprites" class="btn btn-ghost btn-xs" title="Upload PNG/WebP previews">↑ Upload Images</button>
+              <input id="spriteImageInput" type="file" accept="image/*" multiple hidden />
+            </div>
+          </div>
+          <div id="spriteEditorList" class="sprite-editor-list"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="btnDeleteCategoryModal" class="btn btn-danger btn-sm">Delete Category</button>
+        <div class="params-spacer"></div>
+        <button class="btn btn-ghost btn-sm" data-close-modal="categoryModal">Cancel</button>
+        <button id="btnSaveCategory" class="btn btn-primary btn-sm">Save Category</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JSON & C# Preview Modal -->
+  <div class="modal-backdrop hidden" id="jsonModal">
+    <div class="modal modal-lg">
+      <div class="modal-header">
+        <h3>JSON Export &amp; Unity C# Structs</h3>
+        <button class="icon-btn" data-close-modal="jsonModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="json-toolbar">
+          <div class="segmented-control" id="jsonTabControl">
+            <button data-tab="json" class="seg-btn active">Level JSON</button>
+            <button data-tab="csharp" class="seg-btn">Unity C# Structs</button>
+          </div>
+          <div class="json-options" id="jsonFormatOptions">
+            <label class="inline-label" for="jsonFormatSelect">Category Format:</label>
+            <select id="jsonFormatSelect" class="select-input select-sm">
+              <option value="embedded">Embedded Category Struct (1:1 SO mirror)</option>
+              <option value="normalized">Normalized (categories[] + displayName ref)</option>
+            </select>
+          </div>
+        </div>
+        <pre class="code-preview" id="jsonPreviewCode"></pre>
+      </div>
+      <div class="modal-footer">
+        <button id="btnCopyCode" class="btn btn-secondary btn-sm">Copy to Clipboard</button>
+        <button id="btnDownloadJsonModal" class="btn btn-primary btn-sm">↓ Download .json</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Playtest Modal -->
+  <div class="modal-backdrop hidden" id="playtestModal">
+    <div class="modal modal-lg">
+      <div class="modal-header">
+        <div class="playtest-header-info">
+          <h3>Interactive Playtest</h3>
+          <span id="playtestStatusBadge" class="badge badge-accent">Playing</span>
+        </div>
+        <button class="icon-btn" data-close-modal="playtestModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body playtest-body">
+        <div class="playtest-hud">
+          <div class="hud-stat">
+            <span class="hud-label">Moves Left</span>
+            <strong id="playtestMoves">20</strong>
+          </div>
+          <div class="hud-stat">
+            <span class="hud-label">Items Remaining</span>
+            <strong id="playtestRemaining">12</strong>
+          </div>
+          <div class="hud-stat">
+            <span class="hud-label">Boxes Completed</span>
+            <strong id="playtestCompleted">0 / 3</strong>
+          </div>
+          <div class="params-spacer"></div>
+          <button id="btnRestartPlaytest" class="btn btn-secondary btn-sm">↻ Restart</button>
+        </div>
+
+        <div class="playtest-boxes" id="playtestBoxes"></div>
+        <div class="playtest-message" id="playtestMessage">Click any front item in a cabinet to sort it into a matching visible box.</div>
+        <div class="playtest-cabinets" id="playtestCabinets"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
