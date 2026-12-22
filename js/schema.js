@@ -448,6 +448,7 @@ export function importLevelFromJson(rawJson, existingCategories) {
     }))
   };
 
+  hydrateCategoryPreviews(categories);
   return { level, categories };
 }
 
@@ -498,6 +499,7 @@ export function parseUnityAsset(text, existingCategories) {
       spritePreviews: {}
     };
     categories.push(newCat);
+    hydrateCategoryPreviews(categories);
     return { type: 'category', category: newCat, categories };
   }
 
@@ -589,6 +591,7 @@ export function parseUnityAsset(text, existingCategories) {
       boxQueue
     };
 
+    hydrateCategoryPreviews(categories);
     return { type: 'level', level, categories };
   }
 
