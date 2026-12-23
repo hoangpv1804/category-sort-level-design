@@ -1,9 +1,13 @@
 import {
+  CABINET_KIND,
+  DISPENSER_SLOT,
   DEFAULT_COLORS,
   uid,
   createDefaultCategories,
+  createDefaultLevels,
+  getBuiltinLevelsUpdatedAt,
   hydrateCategoryPreviews,
-  createSampleLevel01,
+  normalizeLevel,
   createBlankLevel,
   exportLevelToJson,
   importLevelFromJson,
@@ -16,9 +20,9 @@ import {
   shuffleBoardItems,
   autoFillBalancedLevel
 } from './validator.js';
-import { PlaytestSession } from './playtest.js';
+import { PlaytestSession } from './playtest.js?v=3';
 
-const STORAGE_KEY = 'category_sort_editor_state_v2';
+const STORAGE_KEY = 'category_sort_editor_state_v3';
 const MAX_HISTORY = 40;
 
 // Application State
@@ -27,7 +31,7 @@ let state = {
   levels: [],
   activeLevelId: null,
   brush: { categoryId: null, spriteIndex: 0 },
-  toolMode: 'paint', // paint | stack | inspect
+  toolMode: 'inspect', // paint | stack | inspect
   selectedSlot: null, // { cabIdx, slotIdx }
   jsonFormat: 'embedded', // embedded | normalized
   jsonTab: 'json' // json | csharp
@@ -35,9 +39,12 @@ let state = {
 
 let undoStack = [];
 let redoStack = [];
+let workingLevel = null;
 let editingCategoryId = null;
 let editingCategoryDraft = null;
 let dragPayload = null;
+let paletteDragPayload = null;
+let boxDragIdx = null;
 let playtestSession = null;
 
 // DOM References
@@ -47,6 +54,8 @@ const els = {
   btnNewLevel: document.getElementById('btnNewLevel'),
   btnDuplicateLevel: document.getElementById('btnDuplicateLevel'),
   btnDeleteLevel: document.getElementById('btnDeleteLevel'),
+  btnSaveLevel: document.getElementById('btnSaveLevel'),
+  btnDiscardLevel: document.getElementById('btnDiscardLevel'),
   btnUndo: document.getElementById('btnUndo'),
   btnRedo: document.getElementById('btnRedo'),
   btnPlaytest: document.getElementById('btnPlaytest'),
@@ -64,6 +73,7 @@ const els = {
   inputMoveLimit: document.getElementById('inputMoveLimit'),
   inputColumns: document.getElementById('inputColumns'),
   inputVisibleBoxes: document.getElementById('inputVisibleBoxes'),
+  inputFallingRows: document.getElementById('inputFallingRows'),
   btnAddCabinet: document.getElementById('btnAddCabinet'),
   btnGenerateLevel: document.getElementById('btnGenerateLevel'),
   btnShuffleBoard: document.getElementById('btnShuffleBoard'),
@@ -112,6 +122,7 @@ const els = {
   playtestCompleted: document.getElementById('playtestCompleted'),
   btnRestartPlaytest: document.getElementById('btnRestartPlaytest'),
   playtestBoxes: document.getElementById('playtestBoxes'),
+  playtestBuffer: document.getElementById('playtestBuffer'),
   playtestMessage: document.getElementById('playtestMessage'),
   playtestCabinets: document.getElementById('playtestCabinets'),
 
@@ -119,8 +130,74 @@ const els = {
 };
 
 // Helpers
-function getActiveLevel() {
+function getSavedActiveLevel() {
   return state.levels.find((l) => l.id === state.activeLevelId) || state.levels[0];
+}
+
+function getActiveLevel() {
+  if (!workingLevel) {
+    workingLevel = cloneData(getSavedActiveLevel());
+  }
+  return workingLevel;
+}
+
+function isLevelDirty() {
+  const saved = getSavedActiveLevel();
+  if (!workingLevel || !saved) return false;
+  return JSON.stringify(workingLevel) !== JSON.stringify(saved);
+}
+
+function loadWorkingLevelFromSaved() {
+  workingLevel = cloneData(getSavedActiveLevel());
+  undoStack = [];
+  redoStack = [];
+}
+
+function confirmDiscardIfDirty() {
+  if (!isLevelDirty()) return true;
+  const saved = getSavedActiveLevel();
+  return confirm(`You have unsaved changes in "${saved?.levelName || 'this level'}". Discard them?`);
+}
+
+function updateSaveButtons() {
+  const dirty = isLevelDirty();
+  if (els.btnSaveLevel) {
+    els.btnSaveLevel.disabled = !dirty;
+    els.btnSaveLevel.classList.toggle('is-dirty', dirty);
+    els.btnSaveLevel.textContent = dirty ? '● Save' : '✓ Saved';
+  }
+  if (els.btnDiscardLevel) {
+    els.btnDiscardLevel.disabled = !dirty;
+  }
+  const saved = getSavedActiveLevel();
+  const opt = saved && els.levelSelect?.querySelector(`option[value="${saved.id}"]`);
+  if (opt) {
+    opt.textContent = dirty ? `● ${saved.levelName}` : saved.levelName;
+  }
+}
+
+function commitWorkingLevel() {
+  if (!workingLevel) return;
+  const idx = state.levels.findIndex((l) => l.id === state.activeLevelId);
+  const committed = cloneData(workingLevel);
+  if (idx !== -1) {
+    state.levels[idx] = committed;
+  } else {
+    state.levels.push(committed);
+    state.activeLevelId = committed.id;
+  }
+  persistSavedState();
+  renderTopbar();
+  updateSaveButtons();
+  toast(`Saved "${committed.levelName}"`, 'ok');
+}
+
+function discardWorkingLevel() {
+  if (!isLevelDirty()) return;
+  loadWorkingLevelFromSaved();
+  state.selectedSlot = null;
+  renderAll();
+  toast('Discarded unsaved changes');
 }
 
 function getCategory(id) {
@@ -132,13 +209,7 @@ function cloneData(obj) {
 }
 
 function pushHistory() {
-  undoStack.push(
-    cloneData({
-      categories: state.categories,
-      levels: state.levels,
-      activeLevelId: state.activeLevelId
-    })
-  );
+  undoStack.push(cloneData(getActiveLevel()));
   if (undoStack.length > MAX_HISTORY) undoStack.shift();
   redoStack = [];
   updateHistoryButtons();
@@ -146,38 +217,18 @@ function pushHistory() {
 
 function undo() {
   if (!undoStack.length) return;
-  redoStack.push(
-    cloneData({
-      categories: state.categories,
-      levels: state.levels,
-      activeLevelId: state.activeLevelId
-    })
-  );
-  const prev = undoStack.pop();
-  state.categories = prev.categories;
-  state.levels = prev.levels;
-  state.activeLevelId = prev.activeLevelId;
+  redoStack.push(cloneData(getActiveLevel()));
+  workingLevel = undoStack.pop();
   state.selectedSlot = null;
-  saveState();
   renderAll();
   toast('Undid last action');
 }
 
 function redo() {
   if (!redoStack.length) return;
-  undoStack.push(
-    cloneData({
-      categories: state.categories,
-      levels: state.levels,
-      activeLevelId: state.activeLevelId
-    })
-  );
-  const next = redoStack.pop();
-  state.categories = next.categories;
-  state.levels = next.levels;
-  state.activeLevelId = next.activeLevelId;
+  undoStack.push(cloneData(getActiveLevel()));
+  workingLevel = redoStack.pop();
   state.selectedSlot = null;
-  saveState();
   renderAll();
   toast('Redid action');
 }
@@ -187,7 +238,7 @@ function updateHistoryButtons() {
   els.btnRedo.disabled = redoStack.length === 0;
 }
 
-function saveState() {
+function persistSavedState() {
   try {
     localStorage.setItem(
       STORAGE_KEY,
@@ -195,7 +246,8 @@ function saveState() {
         categories: state.categories,
         levels: state.levels,
         activeLevelId: state.activeLevelId,
-        jsonFormat: state.jsonFormat
+        jsonFormat: state.jsonFormat,
+        builtinUpdatedAt: getBuiltinLevelsUpdatedAt()
       })
     );
   } catch (e) {
@@ -203,16 +255,41 @@ function saveState() {
   }
 }
 
+// Draft edit hook: does NOT apply edits to state.levels until Save is clicked
+function saveState() {
+  updateSaveButtons();
+}
+
 function loadState() {
+  const latestBuiltinAt = getBuiltinLevelsUpdatedAt();
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed.categories) && Array.isArray(parsed.levels) && parsed.levels.length) {
+      const builtinChanged = latestBuiltinAt && parsed.builtinUpdatedAt !== latestBuiltinAt;
+      if (
+        !builtinChanged &&
+        Array.isArray(parsed.categories) &&
+        Array.isArray(parsed.levels) &&
+        parsed.levels.length
+      ) {
         state.categories = hydrateCategoryPreviews(parsed.categories);
-        state.levels = parsed.levels;
-        state.activeLevelId = parsed.activeLevelId || parsed.levels[0].id;
+        state.levels = parsed.levels.map(normalizeLevel);
+        state.activeLevelId = parsed.activeLevelId || state.levels[0].id;
         state.jsonFormat = parsed.jsonFormat || 'embedded';
+        loadWorkingLevelFromSaved();
+        return;
+      }
+      if (builtinChanged && parsed.activeLevelId) {
+        state.categories = Array.isArray(parsed.categories)
+          ? hydrateCategoryPreviews(parsed.categories)
+          : createDefaultCategories();
+        state.levels = createDefaultLevels();
+        const stillExists = state.levels.some((l) => l.id === parsed.activeLevelId);
+        state.activeLevelId = stillExists ? parsed.activeLevelId : state.levels[0].id;
+        state.jsonFormat = parsed.jsonFormat || 'embedded';
+        loadWorkingLevelFromSaved();
+        persistSavedState();
         return;
       }
     }
@@ -220,9 +297,9 @@ function loadState() {
     console.warn('Resetting state due to load error:', e);
   }
   state.categories = createDefaultCategories();
-  const sample = createSampleLevel01();
-  state.levels = [sample];
-  state.activeLevelId = sample.id;
+  state.levels = createDefaultLevels();
+  state.activeLevelId = state.levels[0].id;
+  loadWorkingLevelFromSaved();
 }
 
 function toast(msg, type = 'info') {
@@ -268,14 +345,18 @@ function renderAll() {
 
 function renderTopbar() {
   const level = getActiveLevel();
+  const dirty = isLevelDirty();
   els.levelSelect.innerHTML = state.levels
     .map(
       (l) =>
-        `<option value="${l.id}" ${l.id === level.id ? 'selected' : ''}>${escapeHtml(l.levelName)}</option>`
+        `<option value="${l.id}" ${l.id === level.id ? 'selected' : ''}>${
+          l.id === level.id && dirty ? '● ' : ''
+        }${escapeHtml(l.levelName)}</option>`
     )
     .join('');
   els.levelNameInput.value = level.levelName;
   els.btnDeleteLevel.disabled = state.levels.length <= 1;
+  updateSaveButtons();
 }
 
 function renderCategories() {
@@ -329,15 +410,27 @@ function renderCategories() {
       const chip = document.createElement('button');
       const isActive = isSelectedCat && state.brush.spriteIndex === idx;
       chip.className = `sprite-chip ${isActive ? 'active' : ''}`;
-      chip.title = `${cat.displayName} [${idx}] (${spriteName})`;
+      chip.title = `${cat.displayName} [${idx}] (${spriteName}) — Click to select or drag into a cabinet slot`;
+      chip.draggable = true;
       const preview = cat.spritePreviews?.[idx];
       chip.innerHTML = preview ? `<img src="${preview}" alt="" />` : `${idx}`;
       chip.addEventListener('click', () => {
         state.brush = { categoryId: cat.id, spriteIndex: idx };
-        if (state.toolMode === 'inspect') {
-          setToolMode('paint');
-        }
         renderCategories();
+      });
+      chip.addEventListener('dragstart', (e) => {
+        paletteDragPayload = { categoryId: cat.id, spriteIndex: idx };
+        state.brush = { categoryId: cat.id, spriteIndex: idx };
+        chip.classList.add('dragging-chip');
+        els.cabinetGrid.classList.add('is-dragging-palette');
+        e.dataTransfer.effectAllowed = 'copy';
+        e.dataTransfer.setData('text/plain', `palette:${cat.id}:${idx}`);
+      });
+      chip.addEventListener('dragend', () => {
+        paletteDragPayload = null;
+        chip.classList.remove('dragging-chip');
+        els.cabinetGrid.classList.remove('is-dragging-palette');
+        els.cabinetGrid.querySelectorAll('.drag-over').forEach((el) => el.classList.remove('drag-over'));
       });
       grid.appendChild(chip);
     });
@@ -352,6 +445,9 @@ function renderParams() {
   els.inputMoveLimit.value = level.moveLimit;
   els.inputColumns.value = level.columns;
   els.inputVisibleBoxes.value = level.visibleBoxCount;
+  if (els.inputFallingRows) {
+    els.inputFallingRows.value = level.visibleRowsWhenFalling || 0;
+  }
 }
 
 function renderBoxQueue() {
@@ -371,6 +467,8 @@ function renderBoxQueue() {
     const card = document.createElement('div');
     card.className = `box-card ${isVisible ? 'visible-box' : 'queued-box'}`;
     card.style.setProperty('--cat-color', cat?.color || '#6366f1');
+    card.draggable = true;
+    card.title = 'Drag onto another box to swap positions';
 
     const catOptions = state.categories
       .map(
@@ -455,14 +553,60 @@ function renderBoxQueue() {
       renderBoxQueue();
     });
 
+    // Drag to swap two boxes in the queue
+    card.addEventListener('dragstart', (e) => {
+      if (e.target.closest('select, button, input')) {
+        e.preventDefault();
+        return;
+      }
+      boxDragIdx = idx;
+      card.classList.add('dragging');
+      e.dataTransfer.effectAllowed = 'move';
+      e.dataTransfer.setData('text/plain', String(idx));
+    });
+    card.addEventListener('dragend', () => {
+      boxDragIdx = null;
+      card.classList.remove('dragging');
+      els.boxQueueTrack.querySelectorAll('.box-card.drag-over').forEach((el) => el.classList.remove('drag-over'));
+    });
+    card.addEventListener('dragover', (e) => {
+      if (boxDragIdx === null || boxDragIdx === idx) return;
+      e.preventDefault();
+      e.dataTransfer.dropEffect = 'move';
+      card.classList.add('drag-over');
+    });
+    card.addEventListener('dragleave', (e) => {
+      if (!card.contains(e.relatedTarget)) {
+        card.classList.remove('drag-over');
+      }
+    });
+    card.addEventListener('drop', (e) => {
+      e.preventDefault();
+      card.classList.remove('drag-over');
+      if (boxDragIdx === null || boxDragIdx === idx) return;
+      const fromIdx = boxDragIdx;
+      boxDragIdx = null;
+      pushHistory();
+      [level.boxQueue[fromIdx], level.boxQueue[idx]] = [level.boxQueue[idx], level.boxQueue[fromIdx]];
+      saveState();
+      renderBoxQueue();
+      renderValidation();
+    });
+
     els.boxQueueTrack.appendChild(card);
   });
 }
 
 function renderCabinetGrid() {
   const level = getActiveLevel();
+  const locks = Array.isArray(level.cabinetLocks) ? level.cabinetLocks : [];
   const totalItems = level.cabinets.reduce(
-    (sum, c) => sum + c.slots.reduce((s2, sl) => s2 + sl.items.length, 0),
+    (sum, c) =>
+      sum +
+      c.slots.reduce(
+        (s2, sl) => s2 + sl.items.filter((it) => it.categoryId != null).length,
+        0
+      ),
     0
   );
   els.cabinetSummary.textContent = `${level.cabinets.length} cabinets · ${totalItems} items`;
@@ -470,13 +614,49 @@ function renderCabinetGrid() {
 
   els.cabinetGrid.innerHTML = '';
   level.cabinets.forEach((cab, ci) => {
+    const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
+    const lockIdx = locks.findIndex((l) => l.cabinet === ci);
+    const lock = lockIdx !== -1 ? locks[lockIdx] : null;
+    const isByCategory = lock && lock.categoryId != null;
     const card = document.createElement('div');
-    card.className = 'cabinet-card';
+    card.className = `cabinet-card ${isDispenser ? 'cabinet-dispenser' : ''} ${lock ? 'cabinet-locked' : ''}`;
+
+    let lockControlsHtml = `
+      <div class="cab-lock-controls ${lock ? 'is-locked' : ''}">
+        <button type="button" class="icon-btn btn-cab-lock" title="${lock ? 'Unlock cabinet' : 'Lock cabinet'}">${lock ? '🔒' : '🔓'}</button>
+    `;
+    if (lock) {
+      if (isByCategory) {
+        const lockCatOptions = state.categories
+          .map(
+            (c) =>
+              `<option value="${c.id}" ${c.id === lock.categoryId ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
+          )
+          .join('');
+        lockControlsHtml += `
+          <select class="select-input cab-lock-cat" title="Unlock when category box completes">${lockCatOptions}</select>
+          <button type="button" class="icon-btn btn-cab-lock-mode" title="Switch to unlock by step count">#</button>
+        `;
+      } else {
+        lockControlsHtml += `
+          <input type="number" min="1" max="99" value="${Math.max(1, lock.count || 1)}" class="num-input cab-lock-count" title="Steps to unlock" />
+          <button type="button" class="icon-btn btn-cab-lock-mode" title="Switch to unlock by category">🏷</button>
+        `;
+      }
+    }
+    lockControlsHtml += '</div>';
 
     const header = document.createElement('div');
     header.className = 'cabinet-header';
     header.innerHTML = `
-      <span class="cabinet-title">Cabinet #${ci + 1}</span>
+      <div class="cabinet-title-group">
+        <span class="cabinet-title">Cabinet #${ci + 1}</span>
+        <select class="select-input cabinet-kind-select" title="Cabinet kind">
+          <option value="0" ${!isDispenser ? 'selected' : ''}>Shelf</option>
+          <option value="1" ${isDispenser ? 'selected' : ''}>Dispenser</option>
+        </select>
+        ${lockControlsHtml}
+      </div>
       <div class="cabinet-actions">
         <button class="icon-btn btn-slot-remove" title="Remove last slot" ${cab.slots.length <= 1 ? 'disabled' : ''}>−S</button>
         <button class="icon-btn btn-slot-add" title="Add slot">+S</button>
@@ -484,11 +664,73 @@ function renderCabinetGrid() {
         <button class="icon-btn btn-cab-del" title="Delete cabinet">✕</button>
       </div>
     `;
+    header.querySelector('.btn-cab-lock').addEventListener('click', () => {
+      pushHistory();
+      if (!Array.isArray(level.cabinetLocks)) level.cabinetLocks = [];
+      if (lock) {
+        level.cabinetLocks = level.cabinetLocks.filter((l) => l.cabinet !== ci);
+      } else {
+        level.cabinetLocks.push({ cabinet: ci, count: 3, categoryId: null });
+      }
+      saveState();
+      renderCabinetGrid();
+      renderValidation();
+    });
+    const lockCountInput = header.querySelector('.cab-lock-count');
+    if (lockCountInput) {
+      lockCountInput.addEventListener('change', (e) => {
+        pushHistory();
+        lock.count = Math.max(1, Number(e.target.value) || 1);
+        lock.categoryId = null;
+        saveState();
+        renderValidation();
+      });
+    }
+    const lockCatSelect = header.querySelector('.cab-lock-cat');
+    if (lockCatSelect) {
+      lockCatSelect.addEventListener('change', (e) => {
+        pushHistory();
+        lock.categoryId = e.target.value;
+        lock.count = 0;
+        saveState();
+        renderValidation();
+      });
+    }
+    const lockModeBtn = header.querySelector('.btn-cab-lock-mode');
+    if (lockModeBtn) {
+      lockModeBtn.addEventListener('click', () => {
+        pushHistory();
+        if (lock.categoryId != null) {
+          lock.categoryId = null;
+          lock.count = Math.max(1, lock.count || 3);
+        } else {
+          lock.categoryId = state.brush.categoryId || state.categories[0]?.id || null;
+          lock.count = 0;
+        }
+        saveState();
+        renderCabinetGrid();
+        renderValidation();
+      });
+    }
+    header.querySelector('.cabinet-kind-select').addEventListener('change', (e) => {
+      pushHistory();
+      cab.kind = Number(e.target.value) === CABINET_KIND.DISPENSER
+        ? CABINET_KIND.DISPENSER
+        : CABINET_KIND.SHELF;
+      if (cab.kind === CABINET_KIND.DISPENSER) {
+        cab.slots.forEach((slot, si) => {
+          if (si !== DISPENSER_SLOT) slot.items = [];
+        });
+      }
+      saveState();
+      renderAll();
+    });
     header.querySelector('.btn-slot-add').addEventListener('click', () => {
       pushHistory();
       cab.slots.push({ items: [] });
       saveState();
       renderCabinetGrid();
+      renderValidation();
     });
     header.querySelector('.btn-slot-remove').addEventListener('click', () => {
       if (cab.slots.length <= 1) return;
@@ -500,12 +742,22 @@ function renderCabinetGrid() {
     header.querySelector('.btn-cab-dup').addEventListener('click', () => {
       pushHistory();
       level.cabinets.splice(ci + 1, 0, cloneData(cab));
+      if (Array.isArray(level.cabinetLocks)) {
+        level.cabinetLocks.forEach((l) => {
+          if (l.cabinet > ci) l.cabinet++;
+        });
+      }
       saveState();
       renderAll();
     });
     header.querySelector('.btn-cab-del').addEventListener('click', () => {
       pushHistory();
       level.cabinets.splice(ci, 1);
+      if (Array.isArray(level.cabinetLocks)) {
+        level.cabinetLocks = level.cabinetLocks
+          .filter((l) => l.cabinet !== ci)
+          .map((l) => (l.cabinet > ci ? { ...l, cabinet: l.cabinet - 1 } : l));
+      }
       state.selectedSlot = null;
       saveState();
       renderAll();
@@ -516,33 +768,285 @@ function renderCabinetGrid() {
     slotsEl.className = 'cabinet-slots';
 
     cab.slots.forEach((slot, si) => {
+      const inactiveDispenserSlot = isDispenser && si !== DISPENSER_SLOT;
       const cell = document.createElement('div');
       const isSelected =
         state.selectedSlot &&
         state.selectedSlot.cabIdx === ci &&
         state.selectedSlot.slotIdx === si;
-      cell.className = `slot-cell ${isSelected ? 'selected' : ''}`;
-      cell.draggable = slot.items.length > 0;
+      cell.className = `slot-cell ${isSelected ? 'selected' : ''} ${inactiveDispenserSlot ? 'slot-inactive' : ''}`;
+      const top = slot.items[0];
+      const hasFrontItem = !inactiveDispenserSlot && top && top.categoryId != null;
+      cell.draggable = hasFrontItem;
 
-      if (slot.items.length === 0) {
-        cell.innerHTML = '<span class="slot-empty-label">Empty</span>';
+      if (inactiveDispenserSlot) {
+        cell.innerHTML = '<span class="slot-empty-label">—</span>';
       } else {
-        const top = slot.items[0];
-        const cat = getCategory(top.categoryId);
-        const preview = cat?.spritePreviews?.[top.spriteIndex];
-        cell.style.setProperty('--cat-color', cat?.color || '#6366f1');
-        cell.innerHTML = `
-          ${slot.items.length > 1 ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : ''}
-          <div class="slot-item-visual ${preview ? 'has-img' : ''}">
-            ${preview ? `<img src="${preview}" alt="" />` : `#${top.spriteIndex}`}
-          </div>
-          <div class="slot-item-name">${escapeHtml(cat?.displayName || 'Unknown')}</div>
-          <div class="slot-item-idx">idx ${top.spriteIndex}</div>
-        `;
+        const backItems = slot.items.slice(1);
+        const queueColumnHtml = backItems.length
+          ? `<div class="slot-queue-column" title="${backItems.length} item(s) queued behind">${backItems
+              .map((bi, bIdx) => {
+                const layerNum = bIdx + 1;
+                if (bi.categoryId == null) {
+                  return `
+                    <div class="slot-queue-row is-empty" data-layer-idx="${layerNum}" draggable="true" title="Layer ${layerNum}: Empty Spacer (drag to swap in cabinet or right-click to remove)">
+                      <span class="slot-queue-layer">L${layerNum}</span>
+                      <span class="slot-queue-thumb">∅</span>
+                      <span class="slot-queue-name">Empty</span>
+                    </div>
+                  `;
+                }
+                const bCat = getCategory(bi.categoryId);
+                const bPrev = bCat?.spritePreviews?.[bi.spriteIndex];
+                return `
+                  <div class="slot-queue-row" data-layer-idx="${layerNum}" draggable="true" style="--chip-color:${bCat?.color || '#64748b'}" title="Layer ${layerNum}: ${escapeHtml(bCat?.displayName || '?')} #${bi.spriteIndex} (drag to swap in cabinet or right-click to remove)">
+                    <span class="slot-queue-layer">L${layerNum}</span>
+                    <span class="slot-queue-thumb">${bPrev ? `<img src="${bPrev}" alt="" />` : `#${bi.spriteIndex}`}</span>
+                    <span class="slot-queue-name">${escapeHtml(bCat?.displayName || '?')}</span>
+                  </div>
+                `;
+              })
+              .join('')}</div>`
+          : '';
+
+        const quickAddHtml = '<button type="button" class="slot-quick-add" title="Queue current brush item behind this slot">+</button>';
+        const queueDropHtml = slot.items.length > 0
+          ? '<div class="slot-queue-dropzone">↓ Drag here to queue</div>'
+          : '';
+
+        if (!hasFrontItem) {
+          const layerBadge = slot.items.length > 0 ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : '';
+          cell.innerHTML = `${quickAddHtml}${layerBadge}<span class="slot-empty-label">Empty</span>${queueColumnHtml}${queueDropHtml}`;
+        } else {
+          const cat = getCategory(top.categoryId);
+          const preview = cat?.spritePreviews?.[top.spriteIndex];
+          const hasBack = backItems.length > 0;
+          cell.style.setProperty('--cat-color', cat?.color || '#6366f1');
+          cell.innerHTML = `
+            ${quickAddHtml}
+            ${hasBack ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : ''}
+            <div class="slot-item-visual ${preview ? 'has-img' : ''} ${hasBack ? 'is-queue-top' : ''}">
+              ${preview ? `<img src="${preview}" alt="" />` : `#${top.spriteIndex}`}
+            </div>
+            <div class="slot-item-name">${escapeHtml(cat?.displayName || 'Unknown')}</div>
+            <div class="slot-item-idx">idx ${top.spriteIndex}</div>
+            ${queueColumnHtml}
+            ${queueDropHtml}
+          `;
+        }
+
+        // Interactions & drag-and-drop for queued back items (Layer 1+)
+        cell.querySelectorAll('.slot-queue-row').forEach((qRow) => {
+          const layerIdx = Number(qRow.dataset.layerIdx);
+
+          qRow.addEventListener('click', (e) => {
+            e.stopPropagation();
+            state.selectedSlot = { cabIdx: ci, slotIdx: si };
+            if (state.toolMode === 'paint') {
+              if (!state.brush.categoryId) {
+                toast('Create a category first!', 'err');
+                return;
+              }
+              pushHistory();
+              slot.items[layerIdx] = {
+                categoryId: state.brush.categoryId,
+                spriteIndex: state.brush.spriteIndex
+              };
+              saveState();
+              renderCabinetGrid();
+              renderSlotInspector();
+              renderValidation();
+              return;
+            }
+            if (state.toolMode === 'stack') {
+              if (!state.brush.categoryId) {
+                toast('Create a category first!', 'err');
+                return;
+              }
+              pushHistory();
+              slot.items.splice(layerIdx + 1, 0, {
+                categoryId: state.brush.categoryId,
+                spriteIndex: state.brush.spriteIndex
+              });
+              saveState();
+              renderCabinetGrid();
+              renderSlotInspector();
+              renderValidation();
+              return;
+            }
+            renderCabinetGrid();
+            renderSlotInspector();
+          });
+
+          qRow.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            pushHistory();
+            slot.items.splice(layerIdx, 1);
+            state.selectedSlot = { cabIdx: ci, slotIdx: si };
+            saveState();
+            renderCabinetGrid();
+            renderSlotInspector();
+            renderValidation();
+          });
+
+          qRow.addEventListener('dragstart', (e) => {
+            e.stopPropagation();
+            dragPayload = { cabIdx: ci, slotIdx: si, layerIdx };
+            qRow.classList.add('dragging-item');
+            card.classList.add('is-dragging-cabinet');
+            e.dataTransfer.effectAllowed = 'move';
+            e.dataTransfer.setData('text/plain', `${ci}:${si}:${layerIdx}`);
+          });
+
+          qRow.addEventListener('dragend', (e) => {
+            e.stopPropagation();
+            dragPayload = null;
+            qRow.classList.remove('dragging-item');
+            card.classList.remove('is-dragging-cabinet');
+            els.cabinetGrid.querySelectorAll('.drag-over').forEach((el) => el.classList.remove('drag-over'));
+          });
+
+          qRow.addEventListener('dragover', (e) => {
+            const canAcceptPalette = paletteDragPayload != null;
+            const canAcceptSameCab =
+              dragPayload != null &&
+              dragPayload.cabIdx === ci &&
+              !(dragPayload.slotIdx === si && dragPayload.layerIdx === layerIdx);
+            if (!canAcceptPalette && !canAcceptSameCab) return;
+            e.preventDefault();
+            e.stopPropagation();
+            e.dataTransfer.dropEffect = canAcceptPalette ? 'copy' : 'move';
+            qRow.classList.add('drag-over');
+            cell.classList.remove('drag-over');
+          });
+
+          qRow.addEventListener('dragleave', () => {
+            qRow.classList.remove('drag-over');
+          });
+
+          qRow.addEventListener('drop', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            qRow.classList.remove('drag-over');
+            card.classList.remove('is-dragging-cabinet');
+            els.cabinetGrid.classList.remove('is-dragging-palette');
+
+            if (paletteDragPayload) {
+              const { categoryId, spriteIndex } = paletteDragPayload;
+              paletteDragPayload = null;
+              pushHistory();
+              slot.items[layerIdx] = { categoryId, spriteIndex };
+              state.selectedSlot = { cabIdx: ci, slotIdx: si };
+              saveState();
+              renderCabinetGrid();
+              renderSlotInspector();
+              renderValidation();
+              return;
+            }
+
+            if (!dragPayload || dragPayload.cabIdx !== ci) return;
+            const { cabIdx: fromC, slotIdx: fromS, layerIdx: fromL } = dragPayload;
+            dragPayload = null;
+            if (fromS === si && fromL === layerIdx) return;
+
+            const fromSlot = level.cabinets[fromC]?.slots[fromS];
+            if (!fromSlot || !fromSlot.items[fromL] || !slot.items[layerIdx]) return;
+
+            pushHistory();
+            const tmp = fromSlot.items[fromL];
+            fromSlot.items[fromL] = slot.items[layerIdx];
+            slot.items[layerIdx] = tmp;
+            state.selectedSlot = { cabIdx: ci, slotIdx: si };
+            saveState();
+            renderCabinetGrid();
+            renderSlotInspector();
+            renderValidation();
+          });
+        });
+
+        const queueDropzone = cell.querySelector('.slot-queue-dropzone');
+        if (queueDropzone) {
+          queueDropzone.addEventListener('dragover', (e) => {
+            const canAcceptPalette = paletteDragPayload != null;
+            const canAcceptSameCab =
+              dragPayload != null &&
+              dragPayload.cabIdx === ci &&
+              !(dragPayload.slotIdx === si && dragPayload.layerIdx === 0);
+            if (!canAcceptPalette && !canAcceptSameCab) return;
+            e.preventDefault();
+            e.stopPropagation();
+            e.dataTransfer.dropEffect = canAcceptPalette ? 'copy' : 'move';
+            queueDropzone.classList.add('drag-over');
+            cell.classList.remove('drag-over');
+          });
+          queueDropzone.addEventListener('dragleave', () => {
+            queueDropzone.classList.remove('drag-over');
+          });
+          queueDropzone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            queueDropzone.classList.remove('drag-over');
+            card.classList.remove('is-dragging-cabinet');
+            els.cabinetGrid.classList.remove('is-dragging-palette');
+
+            if (paletteDragPayload) {
+              const { categoryId, spriteIndex } = paletteDragPayload;
+              paletteDragPayload = null;
+              pushHistory();
+              slot.items.push({ categoryId, spriteIndex });
+              state.selectedSlot = { cabIdx: ci, slotIdx: si };
+              saveState();
+              renderCabinetGrid();
+              renderSlotInspector();
+              renderValidation();
+              return;
+            }
+
+            if (!dragPayload || dragPayload.cabIdx !== ci) return;
+            const { cabIdx: fromC, slotIdx: fromS, layerIdx: fromL } = dragPayload;
+            dragPayload = null;
+            if (fromS === si && fromL === slot.items.length - 1) return;
+
+            const fromSlot = level.cabinets[fromC]?.slots[fromS];
+            if (!fromSlot || !fromSlot.items[fromL]) return;
+
+            pushHistory();
+            const [moved] = fromSlot.items.splice(fromL, 1);
+            slot.items.push(moved);
+            state.selectedSlot = { cabIdx: ci, slotIdx: si };
+            saveState();
+            renderCabinetGrid();
+            renderSlotInspector();
+            renderValidation();
+          });
+        }
+
+        const quickAddBtn = cell.querySelector('.slot-quick-add');
+        if (quickAddBtn) {
+          quickAddBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (!state.brush.categoryId) {
+              toast('Create a category first!', 'err');
+              return;
+            }
+            pushHistory();
+            slot.items.push({
+              categoryId: state.brush.categoryId,
+              spriteIndex: state.brush.spriteIndex
+            });
+            state.selectedSlot = { cabIdx: ci, slotIdx: si };
+            saveState();
+            renderCabinetGrid();
+            renderSlotInspector();
+            renderValidation();
+          });
+        }
       }
 
       // Click handler
       cell.addEventListener('click', () => {
+        if (inactiveDispenserSlot) return;
         state.selectedSlot = { cabIdx: ci, slotIdx: si };
         if (state.toolMode === 'inspect') {
           renderCabinetGrid();
@@ -576,7 +1080,7 @@ function renderCabinetGrid() {
       // Right-click to pop top item
       cell.addEventListener('contextmenu', (e) => {
         e.preventDefault();
-        if (slot.items.length === 0) return;
+        if (inactiveDispenserSlot || slot.items.length === 0) return;
         pushHistory();
         slot.items.shift();
         saveState();
@@ -585,33 +1089,90 @@ function renderCabinetGrid() {
         renderValidation();
       });
 
-      // Drag and drop between slots
+      // Drag and drop between slots (swap & queue ONLY within the same cabinet)
       cell.addEventListener('dragstart', (e) => {
-        if (slot.items.length === 0) return;
-        dragPayload = { cabIdx: ci, slotIdx: si };
+        if (!hasFrontItem) return;
+        dragPayload = { cabIdx: ci, slotIdx: si, layerIdx: 0 };
+        cell.classList.add('dragging-source');
+        card.classList.add('is-dragging-cabinet');
         e.dataTransfer.effectAllowed = 'move';
+        e.dataTransfer.setData('text/plain', `${ci}:${si}:0`);
+      });
+      cell.addEventListener('dragend', () => {
+        dragPayload = null;
+        cell.classList.remove('dragging-source');
+        card.classList.remove('is-dragging-cabinet');
+        els.cabinetGrid.querySelectorAll('.drag-over').forEach((el) => el.classList.remove('drag-over'));
       });
       cell.addEventListener('dragover', (e) => {
+        if (inactiveDispenserSlot) return;
+        const canAcceptPalette = paletteDragPayload != null;
+        const canAcceptSameCab =
+          dragPayload != null &&
+          dragPayload.cabIdx === ci &&
+          !(dragPayload.slotIdx === si && dragPayload.layerIdx === 0);
+        if (!canAcceptPalette && !canAcceptSameCab) return;
         e.preventDefault();
+        e.dataTransfer.dropEffect = canAcceptPalette ? 'copy' : 'move';
         cell.classList.add('drag-over');
       });
-      cell.addEventListener('dragleave', () => {
-        cell.classList.remove('drag-over');
+      cell.addEventListener('dragleave', (e) => {
+        if (!cell.contains(e.relatedTarget)) {
+          cell.classList.remove('drag-over');
+        }
       });
       cell.addEventListener('drop', (e) => {
         e.preventDefault();
         cell.classList.remove('drag-over');
+        card.classList.remove('is-dragging-cabinet');
+        els.cabinetGrid.classList.remove('is-dragging-palette');
+        if (inactiveDispenserSlot) return;
+
+        if (paletteDragPayload) {
+          const { categoryId, spriteIndex } = paletteDragPayload;
+          paletteDragPayload = null;
+          pushHistory();
+          const newItem = { categoryId, spriteIndex };
+          if (slot.items.length === 0) {
+            slot.items.push(newItem);
+          } else {
+            slot.items[0] = newItem;
+          }
+          state.selectedSlot = { cabIdx: ci, slotIdx: si };
+          saveState();
+          renderCabinetGrid();
+          renderSlotInspector();
+          renderValidation();
+          return;
+        }
+
         if (!dragPayload) return;
-        const { cabIdx: fromC, slotIdx: fromS } = dragPayload;
+        const { cabIdx: fromC, slotIdx: fromS, layerIdx: fromL } = dragPayload;
         dragPayload = null;
-        if (fromC === ci && fromS === si) return;
+        // Only allow swapping within the same cabinet
+        if (fromC !== ci) return;
+        if (fromS === si && fromL === 0) return;
 
         const fromSlot = level.cabinets[fromC]?.slots[fromS];
         if (!fromSlot || fromSlot.items.length === 0) return;
 
         pushHistory();
-        const moved = fromSlot.items.shift();
-        slot.items.unshift(moved);
+        if (fromL === 0) {
+          // Front-to-slot drop in same cabinet: swap entire slot queues
+          const tempItems = fromSlot.items;
+          fromSlot.items = slot.items;
+          slot.items = tempItems;
+        } else {
+          // Queued item dropped onto front slot in same cabinet: swap with Layer 0 (or move to front if empty)
+          if (slot.items.length === 0) {
+            const [moved] = fromSlot.items.splice(fromL, 1);
+            slot.items.push(moved);
+          } else {
+            const tmp = fromSlot.items[fromL];
+            fromSlot.items[fromL] = slot.items[0];
+            slot.items[0] = tmp;
+          }
+        }
         state.selectedSlot = { cabIdx: ci, slotIdx: si };
         saveState();
         renderCabinetGrid();
@@ -645,8 +1206,9 @@ function renderSlotInspector() {
   addBtnRow.style.display = 'flex';
   addBtnRow.style.gap = '6px';
   addBtnRow.innerHTML = `
-    <button class="btn btn-secondary btn-xs flex-1" id="btnPushLayer">+ Push Brush Layer</button>
-    <button class="btn btn-ghost btn-xs btn-danger-hover" id="btnClearSlot" ${slot.items.length === 0 ? 'disabled' : ''}>Clear Slot</button>
+    <button class="btn btn-secondary btn-xs flex-1" id="btnPushLayer">+ Brush</button>
+    <button class="btn btn-ghost btn-xs" id="btnPushSpacer" title="Push empty back-layer spacer">+ Empty</button>
+    <button class="btn btn-ghost btn-xs btn-danger-hover" id="btnClearSlot" ${slot.items.length === 0 ? 'disabled' : ''}>Clear</button>
   `;
   addBtnRow.querySelector('#btnPushLayer').addEventListener('click', () => {
     if (!state.brush.categoryId) return;
@@ -655,6 +1217,14 @@ function renderSlotInspector() {
       categoryId: state.brush.categoryId,
       spriteIndex: state.brush.spriteIndex
     });
+    saveState();
+    renderCabinetGrid();
+    renderSlotInspector();
+    renderValidation();
+  });
+  addBtnRow.querySelector('#btnPushSpacer').addEventListener('click', () => {
+    pushHistory();
+    slot.items.push({ categoryId: null, spriteIndex: 0 });
     saveState();
     renderCabinetGrid();
     renderSlotInspector();
@@ -679,17 +1249,20 @@ function renderSlotInspector() {
   }
 
   slot.items.forEach((item, layerIdx) => {
-    const cat = getCategory(item.categoryId);
+    const isEmptySpacer = item.categoryId == null;
+    const cat = isEmptySpacer ? null : getCategory(item.categoryId);
     const row = document.createElement('div');
-    row.className = 'stack-item-row';
-    row.style.setProperty('--cat-color', cat?.color || '#6366f1');
+    row.className = `stack-item-row ${isEmptySpacer ? 'empty-spacer' : ''}`;
+    row.style.setProperty('--cat-color', cat?.color || '#64748b');
 
-    const catOptions = state.categories
-      .map(
-        (c) =>
-          `<option value="${c.id}" ${c.id === item.categoryId ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
-      )
-      .join('');
+    const catOptions =
+      `<option value="" ${isEmptySpacer ? 'selected' : ''}>— Empty Spacer (null) —</option>` +
+      state.categories
+        .map(
+          (c) =>
+            `<option value="${c.id}" ${c.id === item.categoryId ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
+        )
+        .join('');
 
     const maxIdx = Math.max(0, (cat?.itemSprites.length || 1) - 1);
     const preview = cat?.spritePreviews?.[item.spriteIndex];
@@ -697,7 +1270,7 @@ function renderSlotInspector() {
     row.innerHTML = `
       <div class="stack-item-top">
         <span class="stack-item-label">
-          <span class="stack-item-thumb">${preview ? `<img src="${preview}" alt="" />` : `#${item.spriteIndex}`}</span>
+          <span class="stack-item-thumb">${isEmptySpacer ? '∅' : (preview ? `<img src="${preview}" alt="" />` : `#${item.spriteIndex}`)}</span>
           ${layerIdx === 0 ? 'Front (Layer 0)' : `Back (Layer ${layerIdx})`}
         </span>
         <div class="btn-group">
@@ -708,16 +1281,22 @@ function renderSlotInspector() {
       </div>
       <div class="stack-item-controls">
         <select class="select-input select-sm layer-cat">${catOptions}</select>
-        <input type="number" min="0" max="${maxIdx}" value="${item.spriteIndex}" class="num-input layer-idx" style="width:100%" title="spriteIndex" />
+        <input type="number" min="0" max="${maxIdx}" value="${item.spriteIndex}" class="num-input layer-idx" style="width:100%" title="spriteIndex" ${isEmptySpacer ? 'disabled' : ''} />
       </div>
     `;
 
     row.querySelector('.layer-cat').addEventListener('change', (e) => {
       pushHistory();
-      item.categoryId = e.target.value;
-      const newCat = getCategory(item.categoryId);
-      if (newCat && item.spriteIndex >= newCat.itemSprites.length) {
+      const val = e.target.value;
+      if (!val) {
+        item.categoryId = null;
         item.spriteIndex = 0;
+      } else {
+        item.categoryId = val;
+        const newCat = getCategory(item.categoryId);
+        if (newCat && item.spriteIndex >= newCat.itemSprites.length) {
+          item.spriteIndex = 0;
+        }
       }
       saveState();
       renderCabinetGrid();
@@ -888,15 +1467,18 @@ function resizeImageToDataUrl(file, maxSize = 96) {
   });
 }
 
-// JSON & C# Modal
+// JSON & C# Modal (uses saved level)
 function openJsonModal() {
+  if (isLevelDirty()) {
+    toast('Showing last saved level — click Save to apply current edits.', 'info');
+  }
   els.jsonFormatSelect.value = state.jsonFormat;
   renderJsonModalContent();
   els.jsonModal.classList.remove('hidden');
 }
 
 function renderJsonModalContent() {
-  const level = getActiveLevel();
+  const level = getSavedActiveLevel();
   els.jsonTabControl.querySelectorAll('.seg-btn').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.tab === state.jsonTab);
   });
@@ -911,7 +1493,10 @@ function renderJsonModalContent() {
 }
 
 function downloadActiveLevelJson() {
-  const level = getActiveLevel();
+  if (isLevelDirty()) {
+    toast('Exporting last saved level — click Save first to include new edits.', 'info');
+  }
+  const level = getSavedActiveLevel();
   const obj = exportLevelToJson(level, state.categories, state.jsonFormat);
   const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
@@ -926,7 +1511,7 @@ function downloadActiveLevelJson() {
 // Import (.json or Unity .asset)
 async function handleFileImport(files) {
   if (!files || !files.length) return;
-  pushHistory();
+  if (!confirmDiscardIfDirty()) return;
   let importedLevels = 0;
   let importedCats = 0;
 
@@ -956,7 +1541,8 @@ async function handleFileImport(files) {
   }
 
   state.selectedSlot = null;
-  saveState();
+  if (importedLevels) loadWorkingLevelFromSaved();
+  persistSavedState();
   renderAll();
 
   if (importedLevels || importedCats) {
@@ -981,60 +1567,74 @@ function bindEvents() {
     });
   });
 
+  // Save / Discard
+  els.btnSaveLevel?.addEventListener('click', commitWorkingLevel);
+  els.btnDiscardLevel?.addEventListener('click', discardWorkingLevel);
+
   // Level switcher
   els.levelSelect.addEventListener('change', (e) => {
+    if (!confirmDiscardIfDirty()) {
+      els.levelSelect.value = state.activeLevelId;
+      return;
+    }
     state.activeLevelId = e.target.value;
     state.selectedSlot = null;
-    saveState();
+    loadWorkingLevelFromSaved();
+    persistSavedState();
     renderAll();
   });
   els.levelNameInput.addEventListener('input', (e) => {
     const level = getActiveLevel();
     level.levelName = e.target.value;
     saveState();
-    const opt = els.levelSelect.querySelector(`option[value="${level.id}"]`);
-    if (opt) opt.textContent = level.levelName;
   });
   els.btnNewLevel.addEventListener('click', () => {
-    pushHistory();
+    if (!confirmDiscardIfDirty()) return;
     const nextIdx = String(state.levels.length + 1).padStart(2, '0');
     const lvl = createBlankLevel(`Level_${nextIdx}`, state.categories);
     state.levels.push(lvl);
     state.activeLevelId = lvl.id;
     state.selectedSlot = null;
-    saveState();
+    loadWorkingLevelFromSaved();
+    persistSavedState();
     renderAll();
     toast(`Created ${lvl.levelName}`, 'ok');
   });
   els.btnDuplicateLevel.addEventListener('click', () => {
-    pushHistory();
-    const copy = cloneData(getActiveLevel());
+    if (!confirmDiscardIfDirty()) return;
+    const copy = cloneData(getSavedActiveLevel());
     copy.id = uid('lvl');
     copy.levelName = `${copy.levelName}_Copy`;
     state.levels.push(copy);
     state.activeLevelId = copy.id;
     state.selectedSlot = null;
-    saveState();
+    loadWorkingLevelFromSaved();
+    persistSavedState();
     renderAll();
     toast(`Duplicated as ${copy.levelName}`, 'ok');
   });
   els.btnDeleteLevel.addEventListener('click', () => {
     if (state.levels.length <= 1) return;
-    const level = getActiveLevel();
+    const level = getSavedActiveLevel();
     if (!confirm(`Delete "${level.levelName}"?`)) return;
-    pushHistory();
     state.levels = state.levels.filter((l) => l.id !== level.id);
     state.activeLevelId = state.levels[0].id;
     state.selectedSlot = null;
-    saveState();
+    loadWorkingLevelFromSaved();
+    persistSavedState();
     renderAll();
     toast(`Deleted ${level.levelName}`);
   });
 
-  // Undo / Redo
+  // Undo / Redo / Save shortcut
   els.btnUndo.addEventListener('click', undo);
   els.btnRedo.addEventListener('click', redo);
   window.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+      e.preventDefault();
+      if (isLevelDirty()) commitWorkingLevel();
+      return;
+    }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !e.shiftKey) {
       if (document.activeElement.tagName === 'INPUT') return;
       e.preventDefault();
@@ -1075,15 +1675,23 @@ function bindEvents() {
     renderBoxQueue();
     renderValidation();
   });
+  els.inputFallingRows?.addEventListener('change', (e) => {
+    pushHistory();
+    getActiveLevel().visibleRowsWhenFalling = Math.max(0, Number(e.target.value) || 0);
+    saveState();
+    renderValidation();
+  });
 
   // Board actions
   els.btnAddCabinet.addEventListener('click', () => {
     pushHistory();
     getActiveLevel().cabinets.push({
+      kind: CABINET_KIND.SHELF,
       slots: [{ items: [] }, { items: [] }, { items: [] }]
     });
     saveState();
     renderCabinetGrid();
+    renderValidation();
   });
   els.btnGenerateLevel.addEventListener('click', () => {
     pushHistory();
@@ -1175,25 +1783,28 @@ function bindEvents() {
       state.brush = { categoryId: editingCategoryDraft.id, spriteIndex: 0 };
     }
     els.categoryModal.classList.add('hidden');
-    saveState();
+    persistSavedState();
     renderAll();
     toast(`Saved category "${name}"`, 'ok');
   });
   els.btnDeleteCategoryModal.addEventListener('click', () => {
     if (!editingCategoryId || state.categories.length <= 1) return;
-    pushHistory();
     state.categories = state.categories.filter((c) => c.id !== editingCategoryId);
-    // Clean references across levels
-    state.levels.forEach((lvl) => {
+    // Clean references across saved levels & working draft
+    const targets = workingLevel ? [...state.levels, workingLevel] : state.levels;
+    targets.forEach((lvl) => {
       lvl.cabinets.forEach((cab) =>
         cab.slots.forEach((slot) => {
           slot.items = slot.items.filter((it) => it.categoryId !== editingCategoryId);
         })
       );
       lvl.boxQueue = lvl.boxQueue.filter((b) => b.categoryId !== editingCategoryId);
+      if (Array.isArray(lvl.cabinetLocks)) {
+        lvl.cabinetLocks = lvl.cabinetLocks.filter((l) => l.categoryId !== editingCategoryId);
+      }
     });
     els.categoryModal.classList.add('hidden');
-    saveState();
+    persistSavedState();
     renderAll();
     toast('Deleted category');
   });
@@ -1210,7 +1821,7 @@ function bindEvents() {
   });
   els.jsonFormatSelect.addEventListener('change', (e) => {
     state.jsonFormat = e.target.value;
-    saveState();
+    persistSavedState();
     renderJsonModalContent();
   });
   els.btnCopyCode.addEventListener('click', async () => {
@@ -1229,14 +1840,18 @@ function bindEvents() {
     els.fileImportInput.value = '';
   });
 
-  // Playtest
+  // Playtest (uses saved level)
   els.btnPlaytest.addEventListener('click', () => {
-    playtestSession = new PlaytestSession(getActiveLevel(), state.categories, {
+    if (isLevelDirty()) {
+      toast('Playtesting last saved level — click Save to apply current edits.', 'info');
+    }
+    playtestSession = new PlaytestSession(getSavedActiveLevel(), state.categories, {
       movesEl: els.playtestMoves,
       remainingEl: els.playtestRemaining,
       completedEl: els.playtestCompleted,
       statusBadge: els.playtestStatusBadge,
       boxesEl: els.playtestBoxes,
+      bufferEl: els.playtestBuffer,
       messageEl: els.playtestMessage,
       cabinetsEl: els.playtestCabinets
     });

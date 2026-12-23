@@ -1,0 +1,584 @@
+{
+  "levelName": "Level_06",
+  "moveLimit": 53,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Dogs",
+      "itemSprites": [
+        "dog_1",
+        "dog_2",
+        "dog_3",
+        "dog_4",
+        "dog_5",
+        "dog_6"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "flower1",
+        "flower2",
+        "flower3",
+        "flower4",
+        "flower5",
+        "flower6"
+      ]
+    },
+    {
+      "displayName": "Baby",
+      "itemSprites": [
+        "baby1",
+        "baby2",
+        "baby3",
+        "baby4",
+        "baby5",
+        "baby6"
+      ]
+    },
+    {
+      "displayName": "Royalty",
+      "itemSprites": [
+        "royalty_1",
+        "royalty_2",
+        "royalty_3",
+        "royalty_4",
+        "royalty_5"
+      ]
+    },
+    {
+      "displayName": "Baby Item",
+      "itemSprites": [
+        "beby_items1",
+        "beby_item2",
+        "beby_item3",
+        "beby_item4",
+        "beby_item5",
+        "beby_item6"
+      ]
+    },
+    {
+      "displayName": "Book",
+      "itemSprites": [
+        "book1",
+        "book2",
+        "book3",
+        "book4",
+        "book5",
+        "book6"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "vegetable_1",
+        "vegetable_2",
+        "vegetable_3",
+        "vegetable_4"
+      ]
+    },
+    {
+      "displayName": "Cupcakes",
+      "itemSprites": [
+        "cupcake_1",
+        "cupcake_2",
+        "cupcake_3",
+        "cupcake_4",
+        "cupcake_5",
+        "cupcake_6",
+        "cupcake_7"
+      ]
+    },
+    {
+      "displayName": "Blue Aliens",
+      "itemSprites": [
+        "alien1",
+        "alien2",
+        "alien3",
+        "alien4",
+        "alien5"
+      ]
+    },
+    {
+      "displayName": "Yellow Hair",
+      "itemSprites": [
+        "yellowhair_1",
+        "yellowhair_2",
+        "yellowhair_3",
+        "yellowhair_4",
+        "yellowhair_5"
+      ]
+    },
+    {
+      "displayName": "Hot Drink",
+      "itemSprites": [
+        "hot_drink_1",
+        "hot_drink_2",
+        "hot_drink_3",
+        "hot_drink_4"
+      ]
+    },
+    {
+      "displayName": "Laboratory",
+      "itemSprites": [
+        "laboratory_1",
+        "laboratory_2",
+        "laboratory_3",
+        "laboratory_4",
+        "laboratory_5",
+        "laboratory_6"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Baby Item",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Item",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Baby Item",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Baby Item",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Baby",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Cupcakes",
+      "capacity": 4
+    },
+    {
+      "category": "Royalty",
+      "capacity": 4
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 4
+    },
+    {
+      "category": "Laboratory",
+      "capacity": 4
+    },
+    {
+      "category": "Yellow Hair",
+      "capacity": 4
+    },
+    {
+      "category": "Flower",
+      "capacity": 3
+    },
+    {
+      "category": "Baby Item",
+      "capacity": 4
+    },
+    {
+      "category": "Dogs",
+      "capacity": 3
+    },
+    {
+      "category": "Baby",
+      "capacity": 3
+    },
+    {
+      "category": "Book",
+      "capacity": 3
+    },
+    {
+      "category": "Blue Aliens",
+      "capacity": 4
+    },
+    {
+      "category": "Hot Drink",
+      "capacity": 4
+    }
+  ],
+  "cabinetLocks": []
+}

@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=14" />
 </head>
 <body>
   <div class="app-shell">
@@ -34,6 +34,13 @@
       </div>
 
       <div class="topbar-right">
+        <div class="btn-group">
+          <button id="btnDiscardLevel" class="btn btn-ghost btn-sm" title="Discard unsaved edits" disabled>Discard</button>
+          <button id="btnSaveLevel" class="btn btn-save btn-sm" title="Save edits to level (Ctrl+S)" disabled>✓ Saved</button>
+        </div>
+
+        <div class="divider-v"></div>
+
         <div class="btn-group">
           <button id="btnUndo" class="btn btn-ghost btn-sm" title="Undo (Ctrl+Z)">↶ Undo</button>
           <button id="btnRedo" class="btn btn-ghost btn-sm" title="Redo (Ctrl+Y)">↷ Redo</button>
@@ -64,9 +71,9 @@
         <div class="tool-mode-bar">
           <span class="field-label">Click Mode</span>
           <div class="segmented-control" id="toolModeControl">
-            <button data-mode="paint" class="seg-btn active" title="Replace or set top item in slot">Paint</button>
+            <button data-mode="paint" class="seg-btn" title="Replace or set top item in slot">Paint</button>
             <button data-mode="stack" class="seg-btn" title="Push item onto slot stack">Stack</button>
-            <button data-mode="inspect" class="seg-btn" title="Select slot to inspect layers">Inspect</button>
+            <button data-mode="inspect" class="seg-btn active" title="Select slot to inspect layers">Inspect</button>
           </div>
         </div>
 
@@ -92,6 +99,10 @@
           <div class="param-field">
             <label for="inputVisibleBoxes">Visible Boxes</label>
             <input id="inputVisibleBoxes" type="number" min="1" max="12" class="num-input" />
+          </div>
+          <div class="param-field">
+            <label for="inputFallingRows" title="visibleRowsWhenFalling (0 = static cabinets)">Falling Rows</label>
+            <input id="inputFallingRows" type="number" min="0" max="20" class="num-input" />
           </div>
 
           <div class="params-spacer"></div>
@@ -126,22 +137,22 @@
               <h3>Cabinets</h3>
               <span class="badge badge-muted" id="cabinetSummary">0 cabinets · 0 items</span>
             </div>
-            <div class="hint-text">Left-click slot: apply brush · Right-click slot: pop top item · Drag items to move</div>
+            <div class="hint-text">Click slot: apply brush &amp; inspect queue · Hover <strong>+</strong>: queue item behind · Right-click: pop front · Drag: move</div>
           </div>
           <div class="cabinet-grid" id="cabinetGrid"></div>
         </div>
       </section>
 
-      <!-- Right Sidebar: Slot Inspector & Validator -->
+      <!-- Right Sidebar: Slot Queue & Validator -->
       <aside class="sidebar sidebar-right">
-        <!-- Slot Stack Inspector -->
+        <!-- Slot Queue (Front -> Back) -->
         <div class="inspector-section">
           <div class="panel-header">
-            <h2>Slot Inspector</h2>
+            <h2>Slot Queue (Front → Back)</h2>
             <span class="badge badge-muted" id="inspectorSlotLabel">None selected</span>
           </div>
           <div class="inspector-body" id="slotInspectorBody">
-            <p class="empty-hint">Click any slot (or switch to Inspect mode) to view and edit stacked item layers.</p>
+            <p class="empty-hint">Click any slot to view and edit all items queued behind that position (Layer 0 = Front, Layer 1+ = Back).</p>
           </div>
         </div>
 
@@ -259,7 +270,11 @@
         </div>
 
         <div class="playtest-boxes" id="playtestBoxes"></div>
-        <div class="playtest-message" id="playtestMessage">Click any front item in a cabinet to sort it into a matching visible box.</div>
+        <div class="playtest-buffer-wrap">
+          <span class="playtest-buffer-label">Buffer Slots (4 open + 1 unlockable)</span>
+          <div class="playtest-buffer" id="playtestBuffer"></div>
+        </div>
+        <div class="playtest-message" id="playtestMessage">Click any front item in a cabinet to sort it into a matching visible box (or hold it in a buffer slot).</div>
         <div class="playtest-cabinets" id="playtestCabinets"></div>
       </div>
     </div>
@@ -268,6 +283,14 @@
   <!-- Toast Container -->
   <div class="toast-container" id="toastContainer"></div>
 
-  <script type="module" src="./js/app.js"></script>
+  <script>
+    if (window.location.protocol === 'file:') {
+      var banner = document.createElement('div');
+      banner.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(15,17,23,0.95);color:#eef2ff;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Inter,sans-serif;';
+      banner.innerHTML = '<div style="max-width:520px;background:#1d2130;border:1px solid #f59e0b;border-radius:12px;padding:20px;line-height:1.6"><h2 style="margin:0 0 8px;color:#fbbf24;font-size:16px">Local HTTP Server Required</h2><p style="margin:0 0 12px;color:#cbd5e1;font-size:13px">Browsers block ES modules (<code>&lt;script type="module"&gt;</code>) when opening <code>index.html</code> directly via <code>file://</code>.</p><p style="margin:0 0 8px;color:#9aa4bf;font-size:12px">Run a local server in this folder and open the URL:</p><pre style="margin:0;padding:10px;background:#11141c;border-radius:6px;font-family:monospace;font-size:12px;color:#34d399">npx serve .</pre></div>';
+      document.body.appendChild(banner);
+    }
+  </script>
+  <script type="module" src="./js/app.js?v=13"></script>
 </body>
 </html>

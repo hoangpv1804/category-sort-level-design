@@ -20,18 +20,27 @@ category-sort-level-design/
 │       ├── 2_dogs/
 │       ├── ...
 │       └── 20_laboratory/
+├── data/
+│   └── levels/         # Clean normalized JSON files synced by the MCP server
+├── mcp/
+│   ├── server.js       # Zero-dependency stdio MCP server (11 tools for Claude & Antigravity)
+│   ├── levelStore.js   # Shared storage, atomic edit ops, and headless bot simulator
+│   ├── package.json
+│   └── README.md       # Setup guide for Antigravity, Claude Desktop, and Claude Code
 └── js/
-    ├── schema.js       # 20 built-in categories, GUID/sprite mappings, JSON/YAML import-export, C# struct gen
-    ├── app.js          # Editor state, localStorage persistence, undo/redo, UI rendering & events
-    ├── validator.js    # Level balance validation, auto-sync boxQueue, auto-fill & shuffle
-    └── playtest.js     # Interactive in-browser playtest simulator
+    ├── builtinLevels.js # All 19 Unity levels (Level_01..Level_19) synced in LevelDatabase order
+    ├── schema.js        # 20 built-in categories, GUID/sprite mappings, JSON/YAML import-export, C# struct gen
+    ├── app.js           # Editor state, localStorage persistence, undo/redo, UI rendering & events
+    ├── validator.js     # Level balance & Unity-mirrored validation (dispensers, falling rows, lock deadlocks)
+    └── playtest.js      # Interactive in-browser playtest simulator (with locks & dispensers)
 ```
 
 ---
 
 ## Features
 
-- **Visual Cabinet Grid Editor**: Configure `moveLimit`, `columns`, `visibleBoxCount`, add/duplicate/remove cabinets and slots, drag-and-drop items between slots, and inspect/edit stacked item layers (`items[]`) with live item icon thumbnails.
+- **Visual Cabinet Grid Editor**: Configure `moveLimit`, `columns`, `visibleBoxCount`, and `visibleRowsWhenFalling`, toggle cabinet `kind` (`0 = Shelf`, `1 = Dispenser`), manage `cabinetLocks` (by completed box count or by category), add/duplicate/remove cabinets and slots, drag-and-drop items between slots, and inspect/edit stacked item layers (`items[]`, including empty back-layer spacers `category: null`) with live item icon thumbnails.
+- **19 Built-in Unity Levels**: Preloaded with `Level_01` through `Level_19` in `LevelDatabase.asset` order (covering standard shelves, multi-layer spacers, falling rows, dispensers, and count/category cabinet locks).
 - **20 Built-in Categories with Item Icons**: Preloaded with all 20 Unity `CategoryData` categories (`Cats`, `Dogs`, `Flower`, `Windows`, `Baby`, `Royalty`, `Baby Item`, `Vehicles`, `Book`, `Vegetables`, `Yellow Fruit`, `Cupcakes`, `Fish`, `Clocks`, `Blue Aliens`, `Yellow Hair`, `Dog Bone`, `Hot Drink`, `Greek Gods`, `Laboratory`) and their 112 PNG item sprites, plus a sidebar search filter (`Filter categories...`) and custom image upload support.
 - **Box Queue Editor**: Reorder boxes, adjust `capacity`, see `Visible` vs `Queued` boxes with category icons, and **Sync with Items** in one click.
 - **Live Validation & Balance**: Checks per-category item count vs. total `boxQueue` capacity, `moveLimit`, `visibleBoxCount`, and `spriteIndex` bounds.
@@ -48,7 +57,7 @@ category-sort-level-design/
 All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror the Unity project (`d:\Projects\category-sort`):
 - **Sprite source**: `Assets/_Project/Art/Sprites/Temp/Items/<folder>/*.png` → copied to `assets/items/<folder>/` (without `.meta` files).
 - **Category metadata**: `Assets/_Project/Data/Categories/*.asset` (`displayName`, `guid`, and exact `itemSprites[]` order).
-- **Sample level**: `createSampleLevel01()` mirrors Unity's `Level_01.asset` (`Baby Item`, `Book`, `Cats`).
+- **Built-in levels**: `js/builtinLevels.js` mirrors all 19 Unity levels (`Level_01.asset`–`Level_19.asset`) in `LevelDatabase.asset` order.
 
 | # | Category (`displayName`) | Folder | Sprites | Unity GUID |
 |---:|---|---|---:|---|
@@ -84,9 +93,11 @@ All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror th
   "levelName": "Level_01",
   "moveLimit": 20,
   "columns": 2,
-  "visibleBoxCount": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
   "cabinets": [
     {
+      "kind": 0,
       "slots": [
         {
           "items": [
@@ -110,9 +121,20 @@ All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror th
       },
       "capacity": 4
     }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 5,
+      "count": 8,
+      "category": null
+    }
   ]
 }
 ```
+
+- `cabinets[].kind`: `0` = `Shelf`, `1` = `Dispenser` (only slot index `1` holds items, max 10).
+- `slots[].items[]`: back layers (`index >= 1`) may use `{ "category": null, "spriteIndex": 0 }` as an empty layer spacer.
+- `cabinetLocks[]`: unlocks either after `count` completed boxes (`category: null`) or when `category`'s box completes (`count: 0`).
 
 ---
 
@@ -121,7 +143,7 @@ All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror th
 - **Zero-build static ES modules**: Do not introduce bundlers or frameworks unless requested. Keep all asset paths relative (`./assets/...`, `./js/...`) so GitHub Pages subpath hosting (`/category-sort-level-design/`) works out of the box.
 - **Sprite URLs & filenames**: `buildCategory()` in `js/schema.js` uses `encodeURIComponent(file)` to safely handle filenames with spaces (e.g., `4_windows/window_ 1.png`). Keep `object-fit: contain` on icon images since item sprites are transparent, non-square PNGs.
 - **State & Hydration**:
-  - Editor state is saved in `localStorage` under `STORAGE_KEY = 'category_sort_editor_state_v2'` in `js/app.js`.
+  - Editor state is saved in `localStorage` under `STORAGE_KEY = 'category_sort_editor_state_v3'` in `js/app.js`.
   - `hydrateCategoryPreviews(categories)` in `js/schema.js` runs on `loadState()`, `importLevelFromJson()`, and `parseUnityAsset()` to backfill missing `spritePreviews` by matching `guid` or `displayName` while preserving custom uploaded previews.
 - **Adding/Updating Categories**:
   1. Copy new PNGs into `assets/items/<folder>/` (no `.meta` files).
@@ -129,6 +151,7 @@ All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror th
   3. If breaking default categories for existing users, bump `STORAGE_KEY` in `js/app.js`.
 - **Quick Verification**:
   ```bash
+  node --check js/builtinLevels.js
   node --check js/schema.js
   node --check js/app.js
   node --check js/playtest.js

@@ -1,6 +1,23 @@
-// Data models, default sample (from Level_01.asset & Baby.asset),
+// Data models, built-in categories & levels (synced from Unity Assets/_Project/Data),
 // JSON serialization (Embedded Struct & Normalized), C# struct generator,
 // and Unity .asset YAML parser.
+
+import * as builtinLevelsMod from './builtinLevels.js';
+
+const BUILTIN_LEVEL_DEFS = builtinLevelsMod.BUILTIN_LEVEL_DEFS;
+
+export function getBuiltinLevelsUpdatedAt() {
+  return builtinLevelsMod.BUILTIN_LEVELS_UPDATED_AT || null;
+}
+
+export const CABINET_KIND = {
+  SHELF: 0,
+  DISPENSER: 1
+};
+
+export const CABINET_SLOT_COUNT = 3;
+export const DISPENSER_SLOT = 1;
+export const MAX_DISPENSER_ITEMS = 10;
 
 export const DEFAULT_COLORS = [
   '#f97316', '#a855f7', '#ec4899', '#38bdf8',
@@ -234,65 +251,76 @@ export function hydrateCategoryPreviews(categories) {
   return categories;
 }
 
-// Mirrors the Unity Level_01.asset exactly (Baby Item, Book, Cats)
-export function createSampleLevel01() {
-  return {
-    id: 'lvl_01',
-    levelName: 'Level_01',
-    moveLimit: 20,
-    columns: 2,
-    visibleBoxCount: 3,
-    cabinets: [
-      {
-        slots: [
-          { items: [{ categoryId: 'cat_baby_item', spriteIndex: 1 }] },
-          { items: [{ categoryId: 'cat_book', spriteIndex: 5 }] },
-          { items: [{ categoryId: 'cat_cats', spriteIndex: 0 }] }
-        ]
-      },
-      {
-        slots: [
-          { items: [{ categoryId: 'cat_book', spriteIndex: 2 }] },
-          { items: [{ categoryId: 'cat_baby_item', spriteIndex: 5 }] },
-          { items: [{ categoryId: 'cat_book', spriteIndex: 0 }] }
-        ]
-      },
-      {
-        slots: [
-          { items: [{ categoryId: 'cat_cats', spriteIndex: 3 }] },
-          { items: [{ categoryId: 'cat_cats', spriteIndex: 1 }] },
-          { items: [{ categoryId: 'cat_baby_item', spriteIndex: 0 }] }
-        ]
-      },
-      {
-        slots: [
-          { items: [{ categoryId: 'cat_cats', spriteIndex: 5 }] },
-          { items: [{ categoryId: 'cat_book', spriteIndex: 1 }] },
-          { items: [{ categoryId: 'cat_baby_item', spriteIndex: 4 }] }
-        ]
-      }
-    ],
-    boxQueue: [
-      { categoryId: 'cat_cats', capacity: 4 },
-      { categoryId: 'cat_book', capacity: 4 },
-      { categoryId: 'cat_baby_item', capacity: 4 }
-    ]
-  };
+export function createDefaultLevels() {
+  return JSON.parse(JSON.stringify(BUILTIN_LEVEL_DEFS)).map(normalizeLevel);
 }
 
-export function createBlankLevel(name = 'Level_02', categories = []) {
+// Mirrors the Unity Level_01.asset exactly (Baby Item, Book, Cats)
+export function createSampleLevel01() {
+  return normalizeLevel(JSON.parse(JSON.stringify(BUILTIN_LEVEL_DEFS[0])));
+}
+
+export function createBlankLevel(name = 'Level_20', categories = []) {
   const firstCat = categories[0]?.id || null;
   return {
     id: uid('lvl'),
     levelName: name,
     moveLimit: 20,
     columns: 2,
-    visibleBoxCount: 3,
+    visibleBoxCount: 2,
+    visibleRowsWhenFalling: 0,
     cabinets: [
-      { slots: [{ items: [] }, { items: [] }, { items: [] }] },
-      { slots: [{ items: [] }, { items: [] }, { items: [] }] }
+      { kind: CABINET_KIND.SHELF, slots: [{ items: [] }, { items: [] }, { items: [] }] },
+      { kind: CABINET_KIND.SHELF, slots: [{ items: [] }, { items: [] }, { items: [] }] }
     ],
-    boxQueue: firstCat ? [{ categoryId: firstCat, capacity: 3 }] : []
+    boxQueue: firstCat ? [{ categoryId: firstCat, capacity: 3 }] : [],
+    cabinetLocks: []
+  };
+}
+
+export function parseCabinetKind(raw) {
+  if (raw === CABINET_KIND.DISPENSER || raw === '1') return CABINET_KIND.DISPENSER;
+  if (typeof raw === 'string' && raw.trim().toLowerCase() === 'dispenser') {
+    return CABINET_KIND.DISPENSER;
+  }
+  return CABINET_KIND.SHELF;
+}
+
+export function normalizeLevel(level) {
+  const cabinets = (level.cabinets || []).map((cab) => ({
+    kind: parseCabinetKind(cab.kind),
+    slots: (cab.slots || []).map((slot) => ({
+      items: (slot.items || []).map((it) => ({
+        categoryId: it.categoryId ?? null,
+        spriteIndex: it.categoryId == null ? 0 : Math.max(0, Number(it.spriteIndex) || 0)
+      }))
+    }))
+  }));
+
+  const cabinetLocks = Array.isArray(level.cabinetLocks)
+    ? level.cabinetLocks.map((lock) => {
+        const categoryId = lock.categoryId ?? null;
+        return {
+          cabinet: Math.max(0, Number(lock.cabinet) || 0),
+          count: categoryId ? 0 : Math.max(0, Number(lock.count) || 0),
+          categoryId
+        };
+      })
+    : [];
+
+  return {
+    id: level.id || uid('lvl'),
+    levelName: level.levelName || 'Level_01',
+    moveLimit: Math.max(1, Number(level.moveLimit) || 20),
+    columns: Math.max(1, Number(level.columns) || 2),
+    visibleBoxCount: Math.max(1, Number(level.visibleBoxCount) || 2),
+    visibleRowsWhenFalling: Math.max(0, Number(level.visibleRowsWhenFalling) || 0),
+    cabinets,
+    boxQueue: (level.boxQueue || []).map((b) => ({
+      categoryId: b.categoryId,
+      capacity: Math.max(1, Number(b.capacity) || 3)
+    })),
+    cabinetLocks
   };
 }
 
@@ -309,20 +337,29 @@ function toCategoryStruct(cat) {
 /**
  * Serialize a level into clean Unity-compatible JSON.
  * format: 'embedded' | 'normalized'
- * - 'embedded': stores CategoryData as a nested struct inside every item & boxQueue entry (1:1 SO mirror).
+ * - 'embedded': stores CategoryData as a nested struct inside every item, boxQueue, and cabinetLocks entry (1:1 SO mirror).
  * - 'normalized': stores CategoryData structs in a root `categories[]` array and references them by `displayName`.
  */
 export function exportLevelToJson(level, categories, format = 'embedded') {
   const catMap = new Map(categories.map((c) => [c.id, c]));
+  const locks = Array.isArray(level.cabinetLocks) ? level.cabinetLocks : [];
+  const visibleRowsWhenFalling = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
 
   if (format === 'normalized') {
     const usedIds = new Set();
     level.cabinets.forEach((cab) =>
       cab.slots.forEach((slot) =>
-        slot.items.forEach((it) => usedIds.add(it.categoryId))
+        slot.items.forEach((it) => {
+          if (it.categoryId != null) usedIds.add(it.categoryId);
+        })
       )
     );
-    level.boxQueue.forEach((b) => usedIds.add(b.categoryId));
+    level.boxQueue.forEach((b) => {
+      if (b.categoryId != null) usedIds.add(b.categoryId);
+    });
+    locks.forEach((lock) => {
+      if (lock.categoryId != null) usedIds.add(lock.categoryId);
+    });
 
     const usedCategories = categories
       .filter((c) => usedIds.has(c.id))
@@ -333,18 +370,25 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
       moveLimit: level.moveLimit,
       columns: level.columns,
       visibleBoxCount: level.visibleBoxCount,
+      visibleRowsWhenFalling,
       categories: usedCategories,
       cabinets: level.cabinets.map((cab) => ({
+        kind: parseCabinetKind(cab.kind),
         slots: cab.slots.map((slot) => ({
           items: slot.items.map((it) => ({
-            category: catMap.get(it.categoryId)?.displayName || 'Unknown',
-            spriteIndex: it.spriteIndex
+            category: it.categoryId == null ? null : (catMap.get(it.categoryId)?.displayName || 'Unknown'),
+            spriteIndex: it.categoryId == null ? 0 : it.spriteIndex
           }))
         }))
       })),
       boxQueue: level.boxQueue.map((box) => ({
         category: catMap.get(box.categoryId)?.displayName || 'Unknown',
         capacity: box.capacity
+      })),
+      cabinetLocks: locks.map((lock) => ({
+        cabinet: lock.cabinet,
+        count: lock.categoryId ? 0 : lock.count,
+        category: lock.categoryId ? (catMap.get(lock.categoryId)?.displayName || 'Unknown') : null
       }))
     };
   }
@@ -355,24 +399,31 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
     moveLimit: level.moveLimit,
     columns: level.columns,
     visibleBoxCount: level.visibleBoxCount,
+    visibleRowsWhenFalling,
     cabinets: level.cabinets.map((cab) => ({
+      kind: parseCabinetKind(cab.kind),
       slots: cab.slots.map((slot) => ({
         items: slot.items.map((it) => ({
-          category: toCategoryStruct(catMap.get(it.categoryId)),
-          spriteIndex: it.spriteIndex
+          category: it.categoryId == null ? null : toCategoryStruct(catMap.get(it.categoryId)),
+          spriteIndex: it.categoryId == null ? 0 : it.spriteIndex
         }))
       }))
     })),
     boxQueue: level.boxQueue.map((box) => ({
       category: toCategoryStruct(catMap.get(box.categoryId)),
       capacity: box.capacity
+    })),
+    cabinetLocks: locks.map((lock) => ({
+      cabinet: lock.cabinet,
+      count: lock.categoryId ? 0 : lock.count,
+      category: lock.categoryId ? toCategoryStruct(catMap.get(lock.categoryId)) : null
     }))
   };
 }
 
 /**
  * Import JSON (either 'embedded' or 'normalized' format) into internal state.
- * Returns { level, newCategories }
+ * Returns { level, categories }
  */
 export function importLevelFromJson(rawJson, existingCategories) {
   const data = typeof rawJson === 'string' ? JSON.parse(rawJson) : rawJson;
@@ -383,7 +434,10 @@ export function importLevelFromJson(rawJson, existingCategories) {
   const categories = [...existingCategories];
   const byName = new Map(categories.map((c) => [c.displayName.toLowerCase(), c]));
 
-  const ensureCategory = (catField) => {
+  const ensureCategory = (catField, allowNull = false) => {
+    if (allowNull && (catField === null || catField === undefined || catField === '')) {
+      return null;
+    }
     if (catField && typeof catField === 'object') {
       const name = (catField.displayName || 'Category').trim();
       let found = byName.get(name.toLowerCase());
@@ -433,19 +487,34 @@ export function importLevelFromJson(rawJson, existingCategories) {
     levelName: data.levelName || data.m_Name || 'Imported_Level',
     moveLimit: Number(data.moveLimit) || 20,
     columns: Math.max(1, Number(data.columns) || 2),
-    visibleBoxCount: Math.max(1, Number(data.visibleBoxCount) || 3),
+    visibleBoxCount: Math.max(1, Number(data.visibleBoxCount) || 2),
+    visibleRowsWhenFalling: Math.max(0, Number(data.visibleRowsWhenFalling) || 0),
     cabinets: data.cabinets.map((cab) => ({
+      kind: parseCabinetKind(cab.kind),
       slots: (cab.slots || []).map((slot) => ({
-        items: (slot.items || []).map((it) => ({
-          categoryId: ensureCategory(it.category),
-          spriteIndex: Math.max(0, Number(it.spriteIndex) || 0)
-        }))
+        items: (slot.items || []).map((it) => {
+          const categoryId = ensureCategory(it.category, true);
+          return {
+            categoryId,
+            spriteIndex: categoryId == null ? 0 : Math.max(0, Number(it.spriteIndex) || 0)
+          };
+        })
       }))
     })),
     boxQueue: data.boxQueue.map((b) => ({
       categoryId: ensureCategory(b.category),
       capacity: Math.max(1, Number(b.capacity) || 3)
-    }))
+    })),
+    cabinetLocks: Array.isArray(data.cabinetLocks)
+      ? data.cabinetLocks.map((lock) => {
+          const categoryId = ensureCategory(lock.category, true);
+          return {
+            cabinet: Math.max(0, Number(lock.cabinet) || 0),
+            count: categoryId ? 0 : Math.max(0, Number(lock.count) || 0),
+            categoryId
+          };
+        })
+      : []
   };
 
   hydrateCategoryPreviews(categories);
@@ -462,8 +531,6 @@ export function parseUnityAsset(text, existingCategories) {
   if (isCategory && !isLevel) {
     const nameMatch = text.match(/displayName:\s*(.+)/) || text.match(/m_Name:\s*(.+)/);
     const displayName = (nameMatch ? nameMatch[1] : 'Category').trim();
-    const spriteMatches = [...text.matchAll(/guid:\s*([a-f0-9]+)/gi)];
-    // Skip first guid if it is m_Script
     const lines = text.split(/\r?\n/);
     const sprites = [];
     let inSprites = false;
@@ -508,6 +575,7 @@ export function parseUnityAsset(text, existingCategories) {
     const byGuid = new Map(categories.filter((c) => c.guid).map((c) => [c.guid, c]));
 
     const ensureByGuid = (guid) => {
+      if (!guid) return null;
       let found = byGuid.get(guid);
       if (!found) {
         const idx = categories.length + 1;
@@ -528,17 +596,20 @@ export function parseUnityAsset(text, existingCategories) {
     const mName = (text.match(/m_Name:\s*(.+)/)?.[1] || 'Unity_Level').trim();
     const moveLimit = Number(text.match(/moveLimit:\s*(\d+)/)?.[1] || 20);
     const columns = Number(text.match(/columns:\s*(\d+)/)?.[1] || 2);
-    const visibleBoxCount = Number(text.match(/visibleBoxCount:\s*(\d+)/)?.[1] || 3);
+    const visibleBoxCount = Number(text.match(/visibleBoxCount:\s*(\d+)/)?.[1] || 2);
+    const visibleRowsWhenFalling = Number(text.match(/visibleRowsWhenFalling:\s*(\d+)/)?.[1] || 0);
 
     const lines = text.split(/\r?\n/);
     const cabinets = [];
     const boxQueue = [];
+    const cabinetLocks = [];
 
     let section = null;
     let curCabinet = null;
     let curSlot = null;
     let curItem = null;
     let curBox = null;
+    let curLock = null;
 
     for (const rawLine of lines) {
       const line = rawLine.replace(/\r$/, '');
@@ -550,10 +621,20 @@ export function parseUnityAsset(text, existingCategories) {
         section = 'boxQueue';
         continue;
       }
+      if (/^\s{2}cabinetLocks:/.test(line)) {
+        section = 'cabinetLocks';
+        continue;
+      }
 
       if (section === 'cabinets') {
-        if (/^\s{2}-\s+slots:/.test(line)) {
-          curCabinet = { slots: [] };
+        if (/^\s{2}-\s+kind:\s*(\d+)/.test(line)) {
+          const kind = Number(line.match(/kind:\s*(\d+)/)[1]);
+          curCabinet = { kind: parseCabinetKind(kind), slots: [] };
+          cabinets.push(curCabinet);
+          curSlot = null;
+          curItem = null;
+        } else if (/^\s{2}-\s+slots:/.test(line)) {
+          curCabinet = { kind: CABINET_KIND.SHELF, slots: [] };
           cabinets.push(curCabinet);
           curSlot = null;
           curItem = null;
@@ -562,21 +643,32 @@ export function parseUnityAsset(text, existingCategories) {
           if (curCabinet) curCabinet.slots.push(curSlot);
           curItem = null;
         } else if (/^\s{6}-\s+category:/.test(line)) {
-          const g = line.match(/guid:\s*([a-f0-9]+)/i)?.[1] || 'unknown';
+          const g = line.match(/guid:\s*([a-f0-9]+)/i)?.[1] || null;
           curItem = { categoryId: ensureByGuid(g), spriteIndex: 0 };
           if (curSlot) curSlot.items.push(curItem);
         } else if (/^\s{8}spriteIndex:\s*(\d+)/.test(line)) {
           const idx = Number(line.match(/spriteIndex:\s*(\d+)/)[1]);
-          if (curItem) curItem.spriteIndex = idx;
+          if (curItem) curItem.spriteIndex = curItem.categoryId == null ? 0 : idx;
         }
       } else if (section === 'boxQueue') {
         if (/^\s{2}-\s+category:/.test(line)) {
-          const g = line.match(/guid:\s*([a-f0-9]+)/i)?.[1] || 'unknown';
-          curBox = { categoryId: ensureByGuid(g), capacity: 3 };
+          const g = line.match(/guid:\s*([a-f0-9]+)/i)?.[1] || null;
+          curBox = { categoryId: ensureByGuid(g) || categories[0]?.id || null, capacity: 3 };
           boxQueue.push(curBox);
         } else if (/^\s{4}capacity:\s*(\d+)/.test(line)) {
           const cap = Number(line.match(/capacity:\s*(\d+)/)[1]);
           if (curBox) curBox.capacity = cap;
+        }
+      } else if (section === 'cabinetLocks') {
+        if (/^\s{2}-\s+cabinet:\s*(\d+)/.test(line)) {
+          const cabIdx = Number(line.match(/cabinet:\s*(\d+)/)[1]);
+          curLock = { cabinet: cabIdx, count: 0, categoryId: null };
+          cabinetLocks.push(curLock);
+        } else if (/^\s{4}count:\s*(\d+)/.test(line)) {
+          if (curLock) curLock.count = Number(line.match(/count:\s*(\d+)/)[1]);
+        } else if (/^\s{4}category:/.test(line)) {
+          const g = line.match(/guid:\s*([a-f0-9]+)/i)?.[1] || null;
+          if (curLock) curLock.categoryId = ensureByGuid(g);
         }
       }
     }
@@ -587,8 +679,10 @@ export function parseUnityAsset(text, existingCategories) {
       moveLimit,
       columns,
       visibleBoxCount,
+      visibleRowsWhenFalling,
       cabinets,
-      boxQueue
+      boxQueue,
+      cabinetLocks
     };
 
     hydrateCategoryPreviews(categories);
@@ -605,6 +699,12 @@ using System.Collections.Generic;
 
 namespace CategorySort.Gameplay.Data
 {
+    public enum CabinetKindJson
+    {
+        Shelf = 0,
+        Dispenser = 1
+    }
+
     [Serializable]
     public struct CategoryDataJson
     {
@@ -615,7 +715,7 @@ namespace CategorySort.Gameplay.Data
     [Serializable]
     public struct SlotItemJson
     {
-        public string category; // matches CategoryDataJson.displayName
+        public string category; // matches CategoryDataJson.displayName, or null for empty back-layer spacer
         public int spriteIndex;
     }
 
@@ -628,6 +728,7 @@ namespace CategorySort.Gameplay.Data
     [Serializable]
     public struct CabinetJson
     {
+        public CabinetKindJson kind;
         public List<CabinetSlotJson> slots;
     }
 
@@ -639,15 +740,25 @@ namespace CategorySort.Gameplay.Data
     }
 
     [Serializable]
+    public struct CabinetLockJson
+    {
+        public int cabinet;
+        public int count;       // > 0 when opening by completed box count (category == null)
+        public string category; // matches CategoryDataJson.displayName when opening by category, or null
+    }
+
+    [Serializable]
     public struct LevelDataJson
     {
         public string levelName;
         public int moveLimit;
         public int columns;
         public int visibleBoxCount;
+        public int visibleRowsWhenFalling;
         public List<CategoryDataJson> categories;
         public List<CabinetJson> cabinets;
         public List<BoxQueueEntryJson> boxQueue;
+        public List<CabinetLockJson> cabinetLocks;
     }
 }`;
   }
@@ -657,6 +768,12 @@ using System.Collections.Generic;
 
 namespace CategorySort.Gameplay.Data
 {
+    public enum CabinetKindJson
+    {
+        Shelf = 0,
+        Dispenser = 1
+    }
+
     [Serializable]
     public struct CategoryDataJson
     {
@@ -667,7 +784,7 @@ namespace CategorySort.Gameplay.Data
     [Serializable]
     public struct SlotItemJson
     {
-        public CategoryDataJson category;
+        public CategoryDataJson category; // null for empty back-layer spacer
         public int spriteIndex;
     }
 
@@ -680,6 +797,7 @@ namespace CategorySort.Gameplay.Data
     [Serializable]
     public struct CabinetJson
     {
+        public CabinetKindJson kind;
         public List<CabinetSlotJson> slots;
     }
 
@@ -691,14 +809,24 @@ namespace CategorySort.Gameplay.Data
     }
 
     [Serializable]
+    public struct CabinetLockJson
+    {
+        public int cabinet;
+        public int count;                 // > 0 when opening by completed box count (category == null)
+        public CategoryDataJson category; // non-null when opening by category
+    }
+
+    [Serializable]
     public struct LevelDataJson
     {
         public string levelName;
         public int moveLimit;
         public int columns;
         public int visibleBoxCount;
+        public int visibleRowsWhenFalling;
         public List<CabinetJson> cabinets;
         public List<BoxQueueEntryJson> boxQueue;
+        public List<CabinetLockJson> cabinetLocks;
     }
 }`;
 }
