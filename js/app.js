@@ -1007,12 +1007,12 @@ function renderCabinetGrid() {
           .join('');
         lockControlsHtml += `
           <select class="select-input cab-lock-cat" title="Unlock when category box completes">${lockCatOptions}</select>
-          <button type="button" class="icon-btn btn-cab-lock-mode" title="Switch to unlock by step count">#</button>
+          <button type="button" class="btn-cab-lock-mode" title="Mode: Category — click to switch to Step Count">Cat ⇄</button>
         `;
       } else {
         lockControlsHtml += `
           <input type="number" min="1" max="99" value="${Math.max(1, lock.count || 1)}" class="num-input cab-lock-count" title="Steps to unlock" />
-          <button type="button" class="icon-btn btn-cab-lock-mode" title="Switch to unlock by category">🏷</button>
+          <button type="button" class="btn-cab-lock-mode" title="Mode: Step Count — click to switch to Category">Step ⇄</button>
         `;
       }
     }
@@ -1030,8 +1030,6 @@ function renderCabinetGrid() {
         ${lockControlsHtml}
       </div>
       <div class="cabinet-actions">
-        <button class="icon-btn btn-slot-remove" title="Remove last slot" ${cab.slots.length <= 1 ? 'disabled' : ''}>−S</button>
-        <button class="icon-btn btn-slot-add" title="Add slot">+S</button>
         <button class="icon-btn btn-cab-dup" title="Duplicate cabinet">❐</button>
         <button class="icon-btn btn-cab-del" title="Delete cabinet">✕</button>
       </div>
@@ -1097,20 +1095,6 @@ function renderCabinetGrid() {
       saveState();
       renderAll();
     });
-    header.querySelector('.btn-slot-add').addEventListener('click', () => {
-      pushHistory();
-      cab.slots.push({ items: [] });
-      saveState();
-      renderCabinetGrid();
-      renderValidation();
-    });
-    header.querySelector('.btn-slot-remove').addEventListener('click', () => {
-      if (cab.slots.length <= 1) return;
-      pushHistory();
-      cab.slots.pop();
-      saveState();
-      renderAll();
-    });
     header.querySelector('.btn-cab-dup').addEventListener('click', () => {
       pushHistory();
       level.cabinets.splice(ci + 1, 0, cloneData(cab));
@@ -1158,8 +1142,12 @@ function renderCabinetGrid() {
       const hasFrontItem = !inactiveDispenserSlot && top && top.categoryId != null;
       cell.draggable = hasFrontItem;
 
+      const deleteSlotHtml = cab.slots.length > 1
+        ? '<button type="button" class="slot-del-btn" title="Delete this slot">✕</button>'
+        : '';
+
       if (inactiveDispenserSlot) {
-        cell.innerHTML = '<span class="slot-empty-label">—</span>';
+        cell.innerHTML = `${deleteSlotHtml}<span class="slot-empty-label">—</span>`;
       } else {
         const backItems = slot.items.slice(1);
         const queueColumnHtml = backItems.length
@@ -1195,7 +1183,7 @@ function renderCabinetGrid() {
 
         if (!hasFrontItem) {
           const layerBadge = slot.items.length > 0 ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : '';
-          cell.innerHTML = `${quickAddHtml}${layerBadge}<span class="slot-empty-label">Empty</span>${queueColumnHtml}${queueDropHtml}`;
+          cell.innerHTML = `${quickAddHtml}${deleteSlotHtml}${layerBadge}<span class="slot-empty-label">Empty</span>${queueColumnHtml}${queueDropHtml}`;
         } else {
           const cat = getCategory(top.categoryId);
           const preview = cat?.spritePreviews?.[top.spriteIndex];
@@ -1203,6 +1191,7 @@ function renderCabinetGrid() {
           cell.style.setProperty('--cat-color', cat?.color || '#6366f1');
           cell.innerHTML = `
             ${quickAddHtml}
+            ${deleteSlotHtml}
             ${hasBack ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : ''}
             <div class="slot-item-visual ${preview ? 'has-img' : ''} ${hasBack ? 'is-queue-top' : ''}">
               ${preview ? `<img src="${preview}" alt="" />` : `#${top.spriteIndex}`}
@@ -1423,6 +1412,21 @@ function renderCabinetGrid() {
         }
       }
 
+      const delSlotBtn = cell.querySelector('.slot-del-btn');
+      if (delSlotBtn) {
+        delSlotBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (cab.slots.length <= 1) return;
+          pushHistory();
+          cab.slots.splice(si, 1);
+          if (state.selectedSlot && state.selectedSlot.cabIdx === ci) {
+            state.selectedSlot = null;
+          }
+          saveState();
+          renderAll();
+        });
+      }
+
       // Click handler
       cell.addEventListener('click', () => {
         if (inactiveDispenserSlot) return;
@@ -1561,6 +1565,20 @@ function renderCabinetGrid() {
 
       slotsEl.appendChild(cell);
     });
+
+    const addSlotBtn = document.createElement('button');
+    addSlotBtn.type = 'button';
+    addSlotBtn.className = 'slot-add-tile';
+    addSlotBtn.title = 'Add slot to this cabinet';
+    addSlotBtn.textContent = '+';
+    addSlotBtn.addEventListener('click', () => {
+      pushHistory();
+      cab.slots.push({ items: [] });
+      saveState();
+      renderCabinetGrid();
+      renderValidation();
+    });
+    slotsEl.appendChild(addSlotBtn);
 
     card.appendChild(slotsEl);
     card.dataset.cabIdx = String(ci);
