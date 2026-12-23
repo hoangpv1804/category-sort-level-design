@@ -1,0 +1,12 @@
+name = "category-sort-level-mcp"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+GITHUB_OWNER = "hoangpv1804"
+GITHUB_REPO = "category-sort-level-design"
+GITHUB_BRANCH = "deploy"
+
+# Set secrets via Wrangler CLI (never commit tokens here):
+#   npx wrangler secret put GITHUB_TOKEN
+#   npx wrangler secret put API_KEY   (optional bearer token for MCP & Web Save)

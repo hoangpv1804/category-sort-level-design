@@ -23,7 +23,10 @@ import {
 import { PlaytestSession } from './playtest.js?v=3';
 
 const STORAGE_KEY = 'category_sort_editor_state_v3';
+const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
 const MAX_HISTORY = 40;
+
+let cloudConfig = { workerUrl: '', apiKey: '' };
 
 // Application State
 let state = {
@@ -54,6 +57,7 @@ const els = {
   btnNewLevel: document.getElementById('btnNewLevel'),
   btnDuplicateLevel: document.getElementById('btnDuplicateLevel'),
   btnDeleteLevel: document.getElementById('btnDeleteLevel'),
+  btnCloudSync: document.getElementById('btnCloudSync'),
   btnSaveLevel: document.getElementById('btnSaveLevel'),
   btnDiscardLevel: document.getElementById('btnDiscardLevel'),
   btnUndo: document.getElementById('btnUndo'),
@@ -126,6 +130,13 @@ const els = {
   playtestMessage: document.getElementById('playtestMessage'),
   playtestCabinets: document.getElementById('playtestCabinets'),
 
+  // Cloud Sync modal
+  cloudModal: document.getElementById('cloudModal'),
+  cloudWorkerUrl: document.getElementById('cloudWorkerUrl'),
+  cloudApiKey: document.getElementById('cloudApiKey'),
+  btnDisconnectCloud: document.getElementById('btnDisconnectCloud'),
+  btnSaveCloudConfig: document.getElementById('btnSaveCloudConfig'),
+
   toastContainer: document.getElementById('toastContainer')
 };
 
@@ -176,7 +187,109 @@ function updateSaveButtons() {
   }
 }
 
-function commitWorkingLevel() {
+function loadCloudConfig() {
+  try {
+    const raw = localStorage.getItem(CLOUD_CONFIG_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      cloudConfig = {
+        workerUrl: String(parsed.workerUrl || '').trim().replace(/\/+$/, ''),
+        apiKey: String(parsed.apiKey || '').trim()
+      };
+    }
+  } catch {
+    cloudConfig = { workerUrl: '', apiKey: '' };
+  }
+  updateCloudButton();
+}
+
+function saveCloudConfig() {
+  try {
+    localStorage.setItem(CLOUD_CONFIG_KEY, JSON.stringify(cloudConfig));
+  } catch {
+    // ignore
+  }
+  updateCloudButton();
+}
+
+function updateCloudButton() {
+  if (!els.btnCloudSync) return;
+  const connected = Boolean(cloudConfig.workerUrl);
+  els.btnCloudSync.classList.toggle('btn-cloud-connected', connected);
+  els.btnCloudSync.textContent = connected ? '☁ Synced' : '☁ Cloud';
+}
+
+function cloudHeaders(extra = {}) {
+  const h = { ...extra };
+  if (cloudConfig.apiKey) {
+    h.Authorization = `Bearer ${cloudConfig.apiKey}`;
+  }
+  return h;
+}
+
+async function syncLevelsFromCloud(silent = false) {
+  if (!cloudConfig.workerUrl) return false;
+  try {
+    const res = await fetch(`${cloudConfig.workerUrl}/api/levels`, {
+      headers: cloudHeaders()
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    if (!Array.isArray(data.levels) || !data.levels.length) {
+      throw new Error('Empty levels response from Worker');
+    }
+    const prevId = state.activeLevelId;
+    state.levels = data.levels.map(normalizeLevel);
+    state.activeLevelId = state.levels.some((l) => l.id === prevId)
+      ? prevId
+      : state.levels[0].id;
+    loadWorkingLevelFromSaved();
+    persistSavedState();
+    renderAll();
+    if (!silent) {
+      toast(`Synced ${state.levels.length} levels from "${data.branch || 'deploy'}"`, 'ok');
+    }
+    return true;
+  } catch (err) {
+    if (!silent) toast(`Cloud sync failed: ${err.message}`, 'err');
+    return false;
+  }
+}
+
+async function pushLevelToCloud(levelObj, commitMessage) {
+  if (!cloudConfig.workerUrl) return null;
+  const res = await fetch(
+    `${cloudConfig.workerUrl}/api/levels/${encodeURIComponent(levelObj.id)}`,
+    {
+      method: 'PUT',
+      headers: cloudHeaders({ 'Content-Type': 'application/json' }),
+      body: JSON.stringify({ level: levelObj, commitMessage })
+    }
+  );
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(errText || `HTTP ${res.status}`);
+  }
+  return res.json();
+}
+
+async function deleteLevelFromCloud(levelId) {
+  if (!cloudConfig.workerUrl) return null;
+  const res = await fetch(
+    `${cloudConfig.workerUrl}/api/levels/${encodeURIComponent(levelId)}`,
+    {
+      method: 'DELETE',
+      headers: cloudHeaders()
+    }
+  );
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(errText || `HTTP ${res.status}`);
+  }
+  return res.json();
+}
+
+async function commitWorkingLevel() {
   if (!workingLevel) return;
   const idx = state.levels.findIndex((l) => l.id === state.activeLevelId);
   const committed = cloneData(workingLevel);
@@ -189,7 +302,20 @@ function commitWorkingLevel() {
   persistSavedState();
   renderTopbar();
   updateSaveButtons();
-  toast(`Saved "${committed.levelName}"`, 'ok');
+
+  if (cloudConfig.workerUrl) {
+    if (els.btnSaveLevel) els.btnSaveLevel.textContent = '☁ Saving...';
+    try {
+      const res = await pushLevelToCloud(committed);
+      toast(`Saved "${committed.levelName}" → deploy (${res?.git?.commitSha || 'ok'})`, 'ok');
+    } catch (err) {
+      toast(`Saved locally, but Cloud commit failed: ${err.message}`, 'err');
+    } finally {
+      updateSaveButtons();
+    }
+  } else {
+    toast(`Saved "${committed.levelName}"`, 'ok');
+  }
 }
 
 function discardWorkingLevel() {
@@ -1567,6 +1693,31 @@ function bindEvents() {
     });
   });
 
+  // Cloud Sync Modal
+  els.btnCloudSync?.addEventListener('click', () => {
+    els.cloudWorkerUrl.value = cloudConfig.workerUrl;
+    els.cloudApiKey.value = cloudConfig.apiKey;
+    els.btnDisconnectCloud.style.display = cloudConfig.workerUrl ? '' : 'none';
+    els.cloudModal.classList.remove('hidden');
+  });
+  els.btnSaveCloudConfig?.addEventListener('click', async () => {
+    const url = els.cloudWorkerUrl.value.trim().replace(/\/+$/, '');
+    if (!url) {
+      toast('Enter your Cloudflare Worker URL', 'err');
+      return;
+    }
+    cloudConfig = { workerUrl: url, apiKey: els.cloudApiKey.value.trim() };
+    saveCloudConfig();
+    els.cloudModal.classList.add('hidden');
+    await syncLevelsFromCloud(false);
+  });
+  els.btnDisconnectCloud?.addEventListener('click', () => {
+    cloudConfig = { workerUrl: '', apiKey: '' };
+    saveCloudConfig();
+    els.cloudModal.classList.add('hidden');
+    toast('Disconnected Cloud Sync (using local browser storage)');
+  });
+
   // Save / Discard
   els.btnSaveLevel?.addEventListener('click', commitWorkingLevel);
   els.btnDiscardLevel?.addEventListener('click', discardWorkingLevel);
@@ -1588,7 +1739,7 @@ function bindEvents() {
     level.levelName = e.target.value;
     saveState();
   });
-  els.btnNewLevel.addEventListener('click', () => {
+  els.btnNewLevel.addEventListener('click', async () => {
     if (!confirmDiscardIfDirty()) return;
     const nextIdx = String(state.levels.length + 1).padStart(2, '0');
     const lvl = createBlankLevel(`Level_${nextIdx}`, state.categories);
@@ -1598,9 +1749,19 @@ function bindEvents() {
     loadWorkingLevelFromSaved();
     persistSavedState();
     renderAll();
+    if (cloudConfig.workerUrl) {
+      try {
+        await pushLevelToCloud(lvl, `feat(levels): create ${lvl.levelName} via Web Editor`);
+        toast(`Created ${lvl.levelName} → deploy`, 'ok');
+        return;
+      } catch (err) {
+        toast(`Created locally, Cloud sync failed: ${err.message}`, 'err');
+        return;
+      }
+    }
     toast(`Created ${lvl.levelName}`, 'ok');
   });
-  els.btnDuplicateLevel.addEventListener('click', () => {
+  els.btnDuplicateLevel.addEventListener('click', async () => {
     if (!confirmDiscardIfDirty()) return;
     const copy = cloneData(getSavedActiveLevel());
     copy.id = uid('lvl');
@@ -1611,9 +1772,19 @@ function bindEvents() {
     loadWorkingLevelFromSaved();
     persistSavedState();
     renderAll();
+    if (cloudConfig.workerUrl) {
+      try {
+        await pushLevelToCloud(copy, `feat(levels): duplicate as ${copy.levelName} via Web Editor`);
+        toast(`Duplicated as ${copy.levelName} → deploy`, 'ok');
+        return;
+      } catch (err) {
+        toast(`Duplicated locally, Cloud sync failed: ${err.message}`, 'err');
+        return;
+      }
+    }
     toast(`Duplicated as ${copy.levelName}`, 'ok');
   });
-  els.btnDeleteLevel.addEventListener('click', () => {
+  els.btnDeleteLevel.addEventListener('click', async () => {
     if (state.levels.length <= 1) return;
     const level = getSavedActiveLevel();
     if (!confirm(`Delete "${level.levelName}"?`)) return;
@@ -1623,6 +1794,16 @@ function bindEvents() {
     loadWorkingLevelFromSaved();
     persistSavedState();
     renderAll();
+    if (cloudConfig.workerUrl) {
+      try {
+        await deleteLevelFromCloud(level.id);
+        toast(`Deleted ${level.levelName} → deploy`);
+        return;
+      } catch (err) {
+        toast(`Deleted locally, Cloud sync failed: ${err.message}`, 'err');
+        return;
+      }
+    }
     toast(`Deleted ${level.levelName}`);
   });
 
@@ -1863,6 +2044,10 @@ function bindEvents() {
 }
 
 // Init
+loadCloudConfig();
 loadState();
 bindEvents();
 renderAll();
+if (cloudConfig.workerUrl) {
+  syncLevelsFromCloud(true);
+}

@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=14" />
+  <link rel="stylesheet" href="./styles.css?v=15" />
 </head>
 <body>
   <div class="app-shell">
@@ -34,6 +34,10 @@
       </div>
 
       <div class="topbar-right">
+        <button id="btnCloudSync" class="btn btn-ghost btn-sm" title="Connect to Cloudflare Worker for live GitHub deploy sync">☁ Cloud</button>
+
+        <div class="divider-v"></div>
+
         <div class="btn-group">
           <button id="btnDiscardLevel" class="btn btn-ghost btn-sm" title="Discard unsaved edits" disabled>Discard</button>
           <button id="btnSaveLevel" class="btn btn-save btn-sm" title="Save edits to level (Ctrl+S)" disabled>✓ Saved</button>
@@ -280,6 +284,35 @@
     </div>
   </div>
 
+  <!-- Cloud Sync Modal -->
+  <div class="modal-backdrop hidden" id="cloudModal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3>Cloud Sync (Cloudflare Worker → GitHub deploy)</h3>
+        <button class="icon-btn" data-close-modal="cloudModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="empty-hint" style="margin-bottom:12px">
+          Connect your Cloudflare Worker URL so every <strong>Save</strong> commits directly to the <code>deploy</code> branch on GitHub and pulls live edits made by AI Agents.
+        </p>
+        <div class="form-group" style="margin-bottom:10px">
+          <label for="cloudWorkerUrl">Worker Base URL</label>
+          <input id="cloudWorkerUrl" type="url" class="text-input" placeholder="https://category-sort-level-mcp.your-name.workers.dev" />
+        </div>
+        <div class="form-group">
+          <label for="cloudApiKey">API Key <span class="muted">(optional, only if API_KEY secret is set)</span></label>
+          <input id="cloudApiKey" type="password" class="text-input" placeholder="Leave blank if no API_KEY secret" />
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="btnDisconnectCloud" class="btn btn-danger btn-sm">Disconnect</button>
+        <div class="params-spacer"></div>
+        <button class="btn btn-ghost btn-sm" data-close-modal="cloudModal">Cancel</button>
+        <button id="btnSaveCloudConfig" class="btn btn-primary btn-sm">Connect &amp; Sync</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Container -->
   <div class="toast-container" id="toastContainer"></div>
 
@@ -291,6 +324,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=13"></script>
+  <script type="module" src="./js/app.js?v=14"></script>
 </body>
 </html>

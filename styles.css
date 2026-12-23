@@ -183,6 +183,16 @@ html, body {
   background: #fbbf24;
 }
 
+.btn-cloud-connected {
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.35);
+  background: rgba(16, 185, 129, 0.12);
+}
+.btn-cloud-connected:hover:not(:disabled) {
+  background: rgba(16, 185, 129, 0.22);
+  color: #6ee7b7;
+}
+
 .btn-secondary {
   background: var(--bg-card);
   border-color: var(--border);
