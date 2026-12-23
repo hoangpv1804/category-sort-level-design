@@ -1,136 +1,176 @@
 {
   "levelName": "Level_19",
-  "moveLimit": 52,
+  "moveLimit": 70,
   "columns": 3,
-  "visibleBoxCount": 2,
+  "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Cats",
+      "displayName": "Baby Bibs",
       "itemSprites": [
-        "cat_1",
-        "cat_2",
-        "cat_3",
-        "cat_4",
-        "cat_5",
-        "cat_6"
-      ]
-    },
-    {
-      "displayName": "Dogs",
-      "itemSprites": [
-        "dog_1",
-        "dog_2",
-        "dog_3",
-        "dog_4",
-        "dog_5",
-        "dog_6"
-      ]
-    },
-    {
-      "displayName": "Windows",
-      "itemSprites": [
-        "window_ 1",
-        "window_2",
-        "window_3",
-        "window_4"
-      ]
-    },
-    {
-      "displayName": "Baby",
-      "itemSprites": [
-        "baby1",
-        "baby2",
-        "baby3",
-        "baby4",
-        "baby5",
-        "baby6"
-      ]
-    },
-    {
-      "displayName": "Book",
-      "itemSprites": [
-        "book1",
-        "book2",
-        "book3",
-        "book4",
-        "book5",
-        "book6"
-      ]
-    },
-    {
-      "displayName": "Yellow Fruit",
-      "itemSprites": [
-        "yellow_fruits1",
-        "yellow_fruits2",
-        "yellow_fruits3",
-        "yellow_fruits4",
-        "yellow_fruits5",
-        "yellow_fruits6"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
       "displayName": "Cupcakes",
       "itemSprites": [
-        "cupcake_1",
-        "cupcake_2",
-        "cupcake_3",
-        "cupcake_4",
-        "cupcake_5",
-        "cupcake_6",
-        "cupcake_7"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Fish",
+      "displayName": "Drinks",
       "itemSprites": [
-        "fish1",
-        "fish2",
-        "fish3",
-        "fish4",
-        "fish5",
-        "fish6"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Yellow Hair",
+      "displayName": "Flower",
       "itemSprites": [
-        "yellowhair_1",
-        "yellowhair_2",
-        "yellowhair_3",
-        "yellowhair_4",
-        "yellowhair_5"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Dog Bone",
+      "displayName": "Garden Tools",
       "itemSprites": [
-        "bone1",
-        "bone2",
-        "bone3",
-        "bone4",
-        "bone5",
-        "bone6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Greek Gods",
+      "displayName": "Ice Cream",
       "itemSprites": [
-        "god1",
-        "god2",
-        "god3",
-        "god4"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Laboratory",
+      "displayName": "Mushroom",
       "itemSprites": [
-        "laboratory_1",
-        "laboratory_2",
-        "laboratory_3",
-        "laboratory_4",
-        "laboratory_5",
-        "laboratory_6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Sushi",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -141,8 +181,53 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 2
+              "category": "Flower",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 10
             }
           ]
         },
@@ -150,14 +235,59 @@
           "items": [
             {
               "category": "Cupcakes",
-              "spriteIndex": 5
+              "spriteIndex": 6
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby",
+              "category": "Baby Bibs",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Garden Tools",
               "spriteIndex": 2
             }
           ]
@@ -170,11 +300,122 @@
         {
           "items": [
             {
-              "category": "Dog Bone",
-              "spriteIndex": 2
+              "category": "Ice Cream",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 6
             },
             {
-              "category": "Laboratory",
+              "category": "Garden Tools",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Sushi",
               "spriteIndex": 3
             }
           ]
@@ -182,12 +423,107 @@
         {
           "items": [
             {
-              "category": "Greek Gods",
-              "spriteIndex": 3
+              "category": "Flower",
+              "spriteIndex": 12
             },
             {
-              "category": "Book",
-              "spriteIndex": 2
+              "category": "Cupcakes",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
             }
           ]
         },
@@ -195,11 +531,11 @@
           "items": [
             {
               "category": "Cupcakes",
-              "spriteIndex": 2
+              "spriteIndex": 10
             },
             {
-              "category": "Laboratory",
-              "spriteIndex": 1
+              "category": "Cupcakes",
+              "spriteIndex": 8
             }
           ]
         }
@@ -208,171 +544,55 @@
     {
       "kind": 0,
       "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Windows",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Yellow Fruit",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dog Bone",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Book",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Yellow Fruit",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
         {
           "items": [
             {
               "category": "Cupcakes",
-              "spriteIndex": 1
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 0
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Windows",
-              "spriteIndex": 1
+              "category": "Garden Tools",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Windows",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dog Bone",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Laboratory",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 3
+              "category": "Baby Bibs",
+              "spriteIndex": 8
             },
             {
-              "category": "Laboratory",
+              "category": "Sushi",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
               "spriteIndex": 2
             }
           ]
@@ -380,152 +600,8 @@
         {
           "items": [
             {
-              "category": "Yellow Hair",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Yellow Fruit",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
+              "category": "Ice Cream",
               "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Greek Gods",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Greek Gods",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Windows",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dog Bone",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Book",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         }
@@ -534,69 +610,43 @@
   ],
   "boxQueue": [
     {
-      "category": "Greek Gods",
-      "capacity": 3
+      "category": "Ice Cream",
+      "capacity": 5
     },
     {
-      "category": "Fish",
-      "capacity": 3
+      "category": "Flower",
+      "capacity": 8
     },
     {
-      "category": "Dogs",
-      "capacity": 3
+      "category": "Baby Bibs",
+      "capacity": 5
+    },
+    {
+      "category": "Mushroom",
+      "capacity": 7
+    },
+    {
+      "category": "Drinks",
+      "capacity": 8
     },
     {
       "category": "Cupcakes",
-      "capacity": 4
+      "capacity": 8
     },
     {
-      "category": "Yellow Fruit",
-      "capacity": 3
+      "category": "Sushi",
+      "capacity": 7
     },
     {
-      "category": "Baby",
-      "capacity": 4
-    },
-    {
-      "category": "Windows",
-      "capacity": 4
-    },
-    {
-      "category": "Dog Bone",
-      "capacity": 4
-    },
-    {
-      "category": "Laboratory",
-      "capacity": 4
-    },
-    {
-      "category": "Yellow Hair",
-      "capacity": 4
-    },
-    {
-      "category": "Cats",
-      "capacity": 4
-    },
-    {
-      "category": "Book",
-      "capacity": 3
+      "category": "Garden Tools",
+      "capacity": 9
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 4,
-      "count": 0,
-      "category": "Fish"
-    },
-    {
-      "cabinet": 7,
-      "count": 0,
-      "category": "Dogs"
-    },
-    {
       "cabinet": 0,
-      "count": 0,
-      "category": "Greek Gods"
+      "count": 6,
+      "category": null
     }
   ]
 }

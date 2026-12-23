@@ -1,89 +1,113 @@
 {
   "levelName": "Level_03",
-  "moveLimit": 38,
+  "moveLimit": 39,
   "columns": 3,
-  "visibleBoxCount": 2,
+  "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Cats",
+      "displayName": "Drinks",
       "itemSprites": [
-        "cat_1",
-        "cat_2",
-        "cat_3",
-        "cat_4",
-        "cat_5",
-        "cat_6"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Windows",
+      "displayName": "Jam Jars",
       "itemSprites": [
-        "window_ 1",
-        "window_2",
-        "window_3",
-        "window_4"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Juice",
       "itemSprites": [
-        "vegetable_1",
-        "vegetable_2",
-        "vegetable_3",
-        "vegetable_4"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Cupcakes",
+      "displayName": "Mushroom",
       "itemSprites": [
-        "cupcake_1",
-        "cupcake_2",
-        "cupcake_3",
-        "cupcake_4",
-        "cupcake_5",
-        "cupcake_6",
-        "cupcake_7"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Blue Aliens",
+      "displayName": "Sushi",
       "itemSprites": [
-        "alien1",
-        "alien2",
-        "alien3",
-        "alien4",
-        "alien5"
-      ]
-    },
-    {
-      "displayName": "Yellow Hair",
-      "itemSprites": [
-        "yellowhair_1",
-        "yellowhair_2",
-        "yellowhair_3",
-        "yellowhair_4",
-        "yellowhair_5"
-      ]
-    },
-    {
-      "displayName": "Dog Bone",
-      "itemSprites": [
-        "bone1",
-        "bone2",
-        "bone3",
-        "bone4",
-        "bone5",
-        "bone6"
-      ]
-    },
-    {
-      "displayName": "Hot Drink",
-      "itemSprites": [
-        "hot_drink_1",
-        "hot_drink_2",
-        "hot_drink_3",
-        "hot_drink_4"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -94,15 +118,15 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 3
+              "category": "Sushi",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Windows",
+              "category": "Juice",
               "spriteIndex": 2
             }
           ]
@@ -110,7 +134,65 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
+              "category": "Mushroom",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
               "spriteIndex": 4
             }
           ]
@@ -123,15 +205,77 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 2
+              "category": "Mushroom",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dog Bone",
+              "category": "Mushroom",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
               "spriteIndex": 5
             }
           ]
@@ -139,8 +283,16 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 2
+              "category": "Mushroom",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 15
             }
           ]
         }
@@ -152,7 +304,15 @@
         {
           "items": [
             {
-              "category": "Hot Drink",
+              "category": "Mushroom",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
               "spriteIndex": 1
             }
           ]
@@ -160,16 +320,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 1
+              "category": "Sushi",
+              "spriteIndex": 14
             }
           ]
         }
@@ -181,15 +333,11 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Jam Jars",
+              "spriteIndex": 8
+            },
             {
-              "category": "Vegetables",
+              "category": "Juice",
               "spriteIndex": 0
             }
           ]
@@ -197,8 +345,20 @@
         {
           "items": [
             {
-              "category": "Dog Bone",
-              "spriteIndex": 1
+              "category": "Jam Jars",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
             }
           ]
         }
@@ -210,164 +370,24 @@
         {
           "items": [
             {
-              "category": "Blue Aliens",
-              "spriteIndex": 1
+              "category": "Drinks",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Blue Aliens",
-              "spriteIndex": 3
+              "category": "Jam Jars",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Hot Drink",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
+              "category": "Sushi",
               "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Windows",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Windows",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dog Bone",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Windows",
-              "spriteIndex": 1
             }
           ]
         }
@@ -376,36 +396,24 @@
   ],
   "boxQueue": [
     {
-      "category": "Windows",
-      "capacity": 4
+      "category": "Drinks",
+      "capacity": 5
     },
     {
-      "category": "Vegetables",
-      "capacity": 4
+      "category": "Jam Jars",
+      "capacity": 5
     },
     {
-      "category": "Cupcakes",
-      "capacity": 4
+      "category": "Mushroom",
+      "capacity": 8
     },
     {
-      "category": "Dog Bone",
-      "capacity": 3
+      "category": "Sushi",
+      "capacity": 9
     },
     {
-      "category": "Cats",
-      "capacity": 4
-    },
-    {
-      "category": "Hot Drink",
-      "capacity": 4
-    },
-    {
-      "category": "Yellow Hair",
-      "capacity": 3
-    },
-    {
-      "category": "Blue Aliens",
-      "capacity": 4
+      "category": "Juice",
+      "capacity": 5
     }
   ],
   "cabinetLocks": []

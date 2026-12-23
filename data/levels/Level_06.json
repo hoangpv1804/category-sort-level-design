@@ -1,134 +1,134 @@
 {
   "levelName": "Level_06",
-  "moveLimit": 53,
+  "moveLimit": 49,
   "columns": 3,
-  "visibleBoxCount": 2,
+  "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Dogs",
+      "displayName": "Drinks",
       "itemSprites": [
-        "dog_1",
-        "dog_2",
-        "dog_3",
-        "dog_4",
-        "dog_5",
-        "dog_6"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Flower",
+      "displayName": "Jam Jars",
       "itemSprites": [
-        "flower1",
-        "flower2",
-        "flower3",
-        "flower4",
-        "flower5",
-        "flower6"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Baby",
+      "displayName": "Juice",
       "itemSprites": [
-        "baby1",
-        "baby2",
-        "baby3",
-        "baby4",
-        "baby5",
-        "baby6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Royalty",
+      "displayName": "Mushroom",
       "itemSprites": [
-        "royalty_1",
-        "royalty_2",
-        "royalty_3",
-        "royalty_4",
-        "royalty_5"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Baby Item",
+      "displayName": "Sushi",
       "itemSprites": [
-        "beby_items1",
-        "beby_item2",
-        "beby_item3",
-        "beby_item4",
-        "beby_item5",
-        "beby_item6"
-      ]
-    },
-    {
-      "displayName": "Book",
-      "itemSprites": [
-        "book1",
-        "book2",
-        "book3",
-        "book4",
-        "book5",
-        "book6"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
       "displayName": "Vegetables",
       "itemSprites": [
-        "vegetable_1",
-        "vegetable_2",
-        "vegetable_3",
-        "vegetable_4"
-      ]
-    },
-    {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "cupcake_1",
-        "cupcake_2",
-        "cupcake_3",
-        "cupcake_4",
-        "cupcake_5",
-        "cupcake_6",
-        "cupcake_7"
-      ]
-    },
-    {
-      "displayName": "Blue Aliens",
-      "itemSprites": [
-        "alien1",
-        "alien2",
-        "alien3",
-        "alien4",
-        "alien5"
-      ]
-    },
-    {
-      "displayName": "Yellow Hair",
-      "itemSprites": [
-        "yellowhair_1",
-        "yellowhair_2",
-        "yellowhair_3",
-        "yellowhair_4",
-        "yellowhair_5"
-      ]
-    },
-    {
-      "displayName": "Hot Drink",
-      "itemSprites": [
-        "hot_drink_1",
-        "hot_drink_2",
-        "hot_drink_3",
-        "hot_drink_4"
-      ]
-    },
-    {
-      "displayName": "Laboratory",
-      "itemSprites": [
-        "laboratory_1",
-        "laboratory_2",
-        "laboratory_3",
-        "laboratory_4",
-        "laboratory_5",
-        "laboratory_6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -139,151 +139,23 @@
         {
           "items": [
             {
-              "category": "Royalty",
-              "spriteIndex": 0
+              "category": "Drinks",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 3
+              "category": "Sushi",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Book",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Baby Item",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Laboratory",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
+              "category": "Sushi",
               "spriteIndex": 2
             }
           ]
@@ -296,7 +168,102 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
+              "category": "Jam Jars",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
               "spriteIndex": 6
             }
           ]
@@ -304,16 +271,16 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 0
+              "category": "Mushroom",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Item",
-              "spriteIndex": 1
+              "category": "Jam Jars",
+              "spriteIndex": 11
             }
           ]
         }
@@ -325,40 +292,7 @@
         {
           "items": [
             {
-              "category": "Blue Aliens",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Laboratory",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Baby Item",
+              "category": "Vegetables",
               "spriteIndex": 4
             }
           ]
@@ -366,12 +300,58 @@
         {
           "items": [
             {
-              "category": "Yellow Hair",
-              "spriteIndex": 1
-            },
+              "category": "Drinks",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Juice",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 7
             }
           ]
         },
@@ -379,11 +359,15 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 1
-            },
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Baby Item",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 13
             }
           ]
         }
@@ -395,24 +379,24 @@
         {
           "items": [
             {
-              "category": "Baby",
-              "spriteIndex": 2
+              "category": "Sushi",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Laboratory",
-              "spriteIndex": 2
+              "category": "Sushi",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Book",
-              "spriteIndex": 2
+              "category": "Vegetables",
+              "spriteIndex": 12
             }
           ]
         }
@@ -424,79 +408,26 @@
         {
           "items": [
             {
-              "category": "Blue Aliens",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Book",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Baby",
+              "category": "Mushroom",
               "spriteIndex": 4
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 9
+            }
+          ]
         }
       ]
     },
@@ -506,7 +437,15 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
+              "category": "Vegetables",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
               "spriteIndex": 3
             }
           ]
@@ -514,16 +453,45 @@
         {
           "items": [
             {
-              "category": "Laboratory",
+              "category": "Sushi",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Drinks",
               "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 3
             }
           ]
         }
@@ -532,52 +500,28 @@
   ],
   "boxQueue": [
     {
-      "category": "Cupcakes",
-      "capacity": 4
+      "category": "Sushi",
+      "capacity": 9
     },
     {
-      "category": "Royalty",
-      "capacity": 4
+      "category": "Mushroom",
+      "capacity": 5
+    },
+    {
+      "category": "Juice",
+      "capacity": 8
     },
     {
       "category": "Vegetables",
-      "capacity": 4
+      "capacity": 7
     },
     {
-      "category": "Laboratory",
-      "capacity": 4
+      "category": "Jam Jars",
+      "capacity": 6
     },
     {
-      "category": "Yellow Hair",
-      "capacity": 4
-    },
-    {
-      "category": "Flower",
-      "capacity": 3
-    },
-    {
-      "category": "Baby Item",
-      "capacity": 4
-    },
-    {
-      "category": "Dogs",
-      "capacity": 3
-    },
-    {
-      "category": "Baby",
-      "capacity": 3
-    },
-    {
-      "category": "Book",
-      "capacity": 3
-    },
-    {
-      "category": "Blue Aliens",
-      "capacity": 4
-    },
-    {
-      "category": "Hot Drink",
-      "capacity": 4
+      "category": "Drinks",
+      "capacity": 5
     }
   ],
   "cabinetLocks": []

@@ -1,93 +1,197 @@
 {
   "levelName": "Level_18",
-  "moveLimit": 38,
-  "columns": 3,
-  "visibleBoxCount": 2,
-  "visibleRowsWhenFalling": 0,
+  "moveLimit": 73,
+  "columns": 2,
+  "visibleBoxCount": 3,
+  "visibleRowsWhenFalling": 4,
   "categories": [
     {
-      "displayName": "Dogs",
+      "displayName": "Animals",
       "itemSprites": [
-        "dog_1",
-        "dog_2",
-        "dog_3",
-        "dog_4",
-        "dog_5",
-        "dog_6"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Baby",
+      "displayName": "Fruits",
       "itemSprites": [
-        "baby1",
-        "baby2",
-        "baby3",
-        "baby4",
-        "baby5",
-        "baby6"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
       ]
     },
     {
-      "displayName": "Royalty",
+      "displayName": "Jam Jars",
       "itemSprites": [
-        "royalty_1",
-        "royalty_2",
-        "royalty_3",
-        "royalty_4",
-        "royalty_5"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vehicles",
+      "displayName": "Juice",
       "itemSprites": [
-        "vehicle_1",
-        "vehicle_2",
-        "vehicle_3",
-        "vehicle_4",
-        "vehicle_5",
-        "vehicle_6",
-        "vehicle_7",
-        "vehicle_8"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Cupcakes",
+      "displayName": "Noodle",
       "itemSprites": [
-        "cupcake_1",
-        "cupcake_2",
-        "cupcake_3",
-        "cupcake_4",
-        "cupcake_5",
-        "cupcake_6",
-        "cupcake_7"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Blue Aliens",
+      "displayName": "Nuts",
       "itemSprites": [
-        "alien1",
-        "alien2",
-        "alien3",
-        "alien4",
-        "alien5"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Hot Drink",
+      "displayName": "Seashells",
       "itemSprites": [
-        "hot_drink_1",
-        "hot_drink_2",
-        "hot_drink_3",
-        "hot_drink_4"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Greek Gods",
+      "displayName": "Snacks",
       "itemSprites": [
-        "god1",
-        "god2",
-        "god3",
-        "god4"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -98,7 +202,7 @@
         {
           "items": [
             {
-              "category": "Hot Drink",
+              "category": "Nuts",
               "spriteIndex": 0
             }
           ]
@@ -106,114 +210,7 @@
         {
           "items": [
             {
-              "category": "Greek Gods",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Vehicles",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Vehicles",
+              "category": "Nuts",
               "spriteIndex": 5
             }
           ]
@@ -221,11 +218,36 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 2
-            },
+              "category": "Nuts",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Vehicles",
+              "category": "Nuts",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
               "spriteIndex": 4
             }
           ]
@@ -238,15 +260,102 @@
         {
           "items": [
             {
-              "category": "Greek Gods",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
+              "category": "Snacks",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
               "spriteIndex": 5
             }
           ]
@@ -254,7 +363,268 @@
         {
           "items": [
             {
-              "category": "Greek Gods",
+              "category": "Fruits",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
               "spriteIndex": 3
             }
           ]
@@ -267,23 +637,81 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 1
+              "category": "Juice",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 4
+              "category": "Seashells",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
+              "category": "Seashells",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
               "spriteIndex": 2
             }
           ]
@@ -296,15 +724,15 @@
         {
           "items": [
             {
-              "category": "Baby",
-              "spriteIndex": 1
+              "category": "Juice",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Greek Gods",
+              "category": "Jam Jars",
               "spriteIndex": 2
             }
           ]
@@ -312,66 +740,37 @@
         {
           "items": [
             {
-              "category": "Baby",
+              "category": "Jam Jars",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
               "spriteIndex": 5
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 3
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Royalty",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 4
+              "category": "Jam Jars",
+              "spriteIndex": 6
             }
           ]
         }
@@ -380,43 +779,41 @@
   ],
   "boxQueue": [
     {
-      "category": "Greek Gods",
-      "capacity": 4
+      "category": "Nuts",
+      "capacity": 8
     },
     {
-      "category": "Cupcakes",
-      "capacity": 4
+      "category": "Snacks",
+      "capacity": 6
     },
     {
-      "category": "Dogs",
-      "capacity": 4
+      "category": "Fruits",
+      "capacity": 7
     },
     {
-      "category": "Blue Aliens",
-      "capacity": 4
+      "category": "Animals",
+      "capacity": 6
     },
     {
-      "category": "Royalty",
-      "capacity": 4
+      "category": "Noodle",
+      "capacity": 8
     },
     {
-      "category": "Hot Drink",
-      "capacity": 3
+      "category": "Seashells",
+      "capacity": 8
     },
     {
-      "category": "Baby",
-      "capacity": 4
+      "category": "Vegetables",
+      "capacity": 7
     },
     {
-      "category": "Vehicles",
-      "capacity": 3
+      "category": "Juice",
+      "capacity": 5
+    },
+    {
+      "category": "Jam Jars",
+      "capacity": 5
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 6,
-      "count": 0,
-      "category": "Dogs"
-    }
-  ]
+  "cabinetLocks": []
 }

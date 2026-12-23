@@ -1,161 +1,213 @@
 {
   "levelName": "Level_14",
-  "moveLimit": 38,
+  "moveLimit": 52,
   "columns": 3,
-  "visibleBoxCount": 2,
+  "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Baby",
+      "displayName": "Baby Bibs",
       "itemSprites": [
-        "baby1",
-        "baby2",
-        "baby3",
-        "baby4",
-        "baby5",
-        "baby6"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vehicles",
+      "displayName": "Cupcakes",
       "itemSprites": [
-        "vehicle_1",
-        "vehicle_2",
-        "vehicle_3",
-        "vehicle_4",
-        "vehicle_5",
-        "vehicle_6",
-        "vehicle_7",
-        "vehicle_8"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Clocks",
+      "displayName": "Juice",
       "itemSprites": [
-        "clock_1",
-        "clock_2",
-        "clock_3",
-        "clock_4",
-        "clock_5",
-        "clock_6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Blue Aliens",
+      "displayName": "Mushroom",
       "itemSprites": [
-        "alien1",
-        "alien2",
-        "alien3",
-        "alien4",
-        "alien5"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Yellow Hair",
+      "displayName": "Snacks",
       "itemSprites": [
-        "yellowhair_1",
-        "yellowhair_2",
-        "yellowhair_3",
-        "yellowhair_4",
-        "yellowhair_5"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Dog Bone",
+      "displayName": "Vegetables",
       "itemSprites": [
-        "bone1",
-        "bone2",
-        "bone3",
-        "bone4",
-        "bone5",
-        "bone6"
-      ]
-    },
-    {
-      "displayName": "Hot Drink",
-      "itemSprites": [
-        "hot_drink_1",
-        "hot_drink_2",
-        "hot_drink_3",
-        "hot_drink_4"
-      ]
-    },
-    {
-      "displayName": "Greek Gods",
-      "itemSprites": [
-        "god1",
-        "god2",
-        "god3",
-        "god4"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
   "cabinets": [
     {
-      "kind": 0,
+      "kind": 1,
       "slots": [
         {
-          "items": [
-            {
-              "category": "Clocks",
-              "spriteIndex": 1
-            }
-          ]
+          "items": []
         },
         {
           "items": [
             {
-              "category": "Greek Gods",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dog Bone",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Greek Gods",
+              "category": "Mushroom",
               "spriteIndex": 2
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vehicles",
+              "category": "Snacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
               "spriteIndex": 0
             },
             {
-              "category": "Yellow Hair",
-              "spriteIndex": 1
+              "category": "Cupcakes",
+              "spriteIndex": 13
             }
           ]
         }
@@ -167,93 +219,208 @@
         {
           "items": [
             {
-              "category": "Blue Aliens",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clocks",
+              "category": "Mushroom",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
               "spriteIndex": 5
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vehicles",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Yellow Hair",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vehicles",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dog Bone",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dog Bone",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clocks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
+              "category": "Cupcakes",
               "spriteIndex": 3
             }
           ]
@@ -266,111 +433,24 @@
         {
           "items": [
             {
-              "category": "Dog Bone",
-              "spriteIndex": 3
+              "category": "Cupcakes",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Hot Drink",
-              "spriteIndex": 3
+              "category": "Cupcakes",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Blue Aliens",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vehicles",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Greek Gods",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hot Drink",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Greek Gods",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clocks",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby",
-              "spriteIndex": 3
+              "category": "Mushroom",
+              "spriteIndex": 12
             }
           ]
         }
@@ -379,43 +459,29 @@
   ],
   "boxQueue": [
     {
-      "category": "Baby",
-      "capacity": 3
+      "category": "Mushroom",
+      "capacity": 6
     },
     {
-      "category": "Hot Drink",
-      "capacity": 4
+      "category": "Juice",
+      "capacity": 6
     },
     {
-      "category": "Vehicles",
-      "capacity": 4
+      "category": "Snacks",
+      "capacity": 7
     },
     {
-      "category": "Yellow Hair",
-      "capacity": 3
+      "category": "Cupcakes",
+      "capacity": 9
     },
     {
-      "category": "Greek Gods",
-      "capacity": 4
+      "category": "Baby Bibs",
+      "capacity": 9
     },
     {
-      "category": "Clocks",
-      "capacity": 4
-    },
-    {
-      "category": "Blue Aliens",
-      "capacity": 4
-    },
-    {
-      "category": "Dog Bone",
-      "capacity": 4
+      "category": "Vegetables",
+      "capacity": 6
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 5,
-      "count": 8,
-      "category": null
-    }
-  ]
+  "cabinetLocks": []
 }

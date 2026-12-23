@@ -1,100 +1,155 @@
 {
   "levelName": "Level_16",
-  "moveLimit": 42,
+  "moveLimit": 65,
   "columns": 3,
-  "visibleBoxCount": 2,
+  "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Cats",
+      "displayName": "Cupcakes",
       "itemSprites": [
-        "cat_1",
-        "cat_2",
-        "cat_3",
-        "cat_4",
-        "cat_5",
-        "cat_6"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Windows",
+      "displayName": "Garden Tools",
       "itemSprites": [
-        "window_ 1",
-        "window_2",
-        "window_3",
-        "window_4"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Royalty",
+      "displayName": "Jam Jars",
       "itemSprites": [
-        "royalty_1",
-        "royalty_2",
-        "royalty_3",
-        "royalty_4",
-        "royalty_5"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Book",
+      "displayName": "Juice",
       "itemSprites": [
-        "book1",
-        "book2",
-        "book3",
-        "book4",
-        "book5",
-        "book6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Fish",
+      "displayName": "Noodle",
       "itemSprites": [
-        "fish1",
-        "fish2",
-        "fish3",
-        "fish4",
-        "fish5",
-        "fish6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Blue Aliens",
+      "displayName": "Snacks",
       "itemSprites": [
-        "alien1",
-        "alien2",
-        "alien3",
-        "alien4",
-        "alien5"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Yellow Hair",
+      "displayName": "Vegetables",
       "itemSprites": [
-        "yellowhair_1",
-        "yellowhair_2",
-        "yellowhair_3",
-        "yellowhair_4",
-        "yellowhair_5"
-      ]
-    },
-    {
-      "displayName": "Greek Gods",
-      "itemSprites": [
-        "god1",
-        "god2",
-        "god3",
-        "god4"
-      ]
-    },
-    {
-      "displayName": "Laboratory",
-      "itemSprites": [
-        "laboratory_1",
-        "laboratory_2",
-        "laboratory_3",
-        "laboratory_4",
-        "laboratory_5",
-        "laboratory_6"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -105,23 +160,64 @@
         {
           "items": [
             {
-              "category": "Yellow Hair",
-              "spriteIndex": 2
+              "category": "Garden Tools",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Yellow Hair",
-              "spriteIndex": 0
+              "category": "Juice",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Yellow Hair",
+              "category": "Noodle",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Jam Jars",
               "spriteIndex": 4
             }
           ]
@@ -134,100 +230,24 @@
         {
           "items": [
             {
-              "category": "Book",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Windows",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Windows",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Cats",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Greek Gods",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Cats",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Windows",
+              "category": "Juice",
               "spriteIndex": 3
-            },
-            {
-              "category": "Greek Gods",
-              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Blue Aliens",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Snacks",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Book",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Juice",
+              "spriteIndex": 9
             }
           ]
         }
@@ -239,106 +259,7 @@
         {
           "items": [
             {
-              "category": "Laboratory",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Laboratory",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Greek Gods",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Cats",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Royalty",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Blue Aliens",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Royalty",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Royalty",
+              "category": "Juice",
               "spriteIndex": 4
             }
           ]
@@ -346,16 +267,16 @@
         {
           "items": [
             {
-              "category": "Yellow Hair",
-              "spriteIndex": 3
+              "category": "Vegetables",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Book",
-              "spriteIndex": 5
+              "category": "Noodle",
+              "spriteIndex": 13
             }
           ]
         }
@@ -367,7 +288,48 @@
         {
           "items": [
             {
-              "category": "Laboratory",
+              "category": "Juice",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
               "spriteIndex": 5
             }
           ]
@@ -375,7 +337,151 @@
         {
           "items": [
             {
-              "category": "Book",
+              "category": "Noodle",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Jam Jars",
               "spriteIndex": 2
             }
           ]
@@ -383,8 +489,78 @@
         {
           "items": [
             {
-              "category": "Laboratory",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
             }
           ]
         }
@@ -393,40 +569,32 @@
   ],
   "boxQueue": [
     {
-      "category": "Book",
-      "capacity": 4
+      "category": "Snacks",
+      "capacity": 9
     },
     {
-      "category": "Royalty",
-      "capacity": 4
+      "category": "Juice",
+      "capacity": 9
     },
     {
-      "category": "Windows",
-      "capacity": 3
+      "category": "Noodle",
+      "capacity": 6
     },
     {
-      "category": "Blue Aliens",
-      "capacity": 4
+      "category": "Garden Tools",
+      "capacity": 7
     },
     {
-      "category": "Laboratory",
-      "capacity": 4
+      "category": "Jam Jars",
+      "capacity": 7
     },
     {
-      "category": "Yellow Hair",
-      "capacity": 4
+      "category": "Vegetables",
+      "capacity": 7
     },
     {
-      "category": "Greek Gods",
-      "capacity": 3
-    },
-    {
-      "category": "Cats",
-      "capacity": 3
-    },
-    {
-      "category": "Fish",
-      "capacity": 4
+      "category": "Cupcakes",
+      "capacity": 7
     }
   ],
   "cabinetLocks": []

@@ -2,7 +2,12 @@
 // Mirrors Unity BoardModel, HoldingQueue (4 open + 1 unlockable buffer slots),
 // CabinetLayers, and CabinetLocks.
 
-import { CABINET_KIND, DISPENSER_SLOT } from './schema.js';
+import {
+  CABINET_KIND,
+  DISPENSER_SLOT,
+  DEFAULT_VISIBLE_BOX_COUNT,
+  MAX_EXTRA_ACTIVE_BOXES
+} from './schema.js';
 import { pickNextBotMove } from './botEvaluator.js';
 
 const DEFAULT_HOLDING_CAPACITY = 5;
@@ -83,7 +88,9 @@ export class PlaytestSession {
   reset() {
     this.stopAutoplay();
     this.movesLeft = this.sourceLevel.moveLimit;
-    this.visibleBoxCount = this.sourceLevel.visibleBoxCount;
+    this.visibleBoxCount = Math.max(1, this.sourceLevel.visibleBoxCount || DEFAULT_VISIBLE_BOX_COUNT);
+    this.extraBoxesUnlocked = 0;
+    this.maxExtraBoxes = MAX_EXTRA_ACTIVE_BOXES;
     this.columns = this.sourceLevel.columns;
     this.cabinets = this.sourceLevel.cabinets.map((cab) => {
       const cloned = {
@@ -198,6 +205,15 @@ export class PlaytestSession {
     if (this.holdingOpenCount >= this.holdingCapacity) return;
     this.holdingOpenCount++;
     this.message = `Unlocked buffer slot #${this.holdingOpenCount}!`;
+    this.render();
+  }
+
+  unlockExtraBox() {
+    if (this.status !== 'playing') return;
+    if (this.extraBoxesUnlocked >= this.maxExtraBoxes) return;
+    this.extraBoxesUnlocked++;
+    this.visibleBoxCount++;
+    this.message = `Unlocked active box #${this.visibleBoxCount} (${this.extraBoxesUnlocked}/${this.maxExtraBoxes} extra)!`;
     this.render();
   }
 
@@ -376,7 +392,21 @@ export class PlaytestSession {
         `;
         boxesEl.appendChild(div);
       });
+      const remainingExtra = this.maxExtraBoxes - this.extraBoxesUnlocked;
       const queuedCount = this.boxQueue.length - visible.length;
+      for (let e = 0; e < remainingExtra; e++) {
+        const unlockBtn = document.createElement('button');
+        unlockBtn.type = 'button';
+        unlockBtn.className = 'pt-box pt-box-unlock';
+        unlockBtn.disabled = this.status !== 'playing' || queuedCount <= 0;
+        unlockBtn.title = `Unlock extra active box (${this.extraBoxesUnlocked}/${this.maxExtraBoxes} unlocked)`;
+        unlockBtn.innerHTML = `
+          <span class="pt-box-unlock-plus">+</span>
+          <span class="pt-box-unlock-sub">Open Box</span>
+        `;
+        unlockBtn.addEventListener('click', () => this.unlockExtraBox());
+        boxesEl.appendChild(unlockBtn);
+      }
       if (queuedCount > 0) {
         const q = document.createElement('div');
         q.className = 'badge badge-muted';

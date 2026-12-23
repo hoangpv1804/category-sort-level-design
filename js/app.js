@@ -20,10 +20,10 @@ import {
   shuffleBoardItems,
   autoFillBalancedLevel
 } from './validator.js';
-import { PlaytestSession } from './playtest.js?v=4';
+import { PlaytestSession } from './playtest.js?v=5';
 import { evaluateLevelWinrate, evaluateAllLevels } from './botEvaluator.js?v=1';
 
-const STORAGE_KEY = 'category_sort_editor_state_v3';
+const STORAGE_KEY = 'category_sort_editor_state_v4';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
 const VERSION_HISTORY_KEY = 'category_sort_history_v1';
 const MAX_HISTORY = 40;

@@ -1860,6 +1860,41 @@ kbd {
   transition: width 0.2s;
 }
 
+.pt-box-unlock {
+  min-width: 112px;
+  border: 2px dashed rgba(56, 189, 248, 0.6);
+  background: rgba(56, 189, 248, 0.1);
+  color: #7dd3fc;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  cursor: pointer;
+  transition: background 0.14s, border-color 0.14s, transform 0.1s;
+}
+
+.pt-box-unlock:hover:not(:disabled) {
+  background: rgba(56, 189, 248, 0.22);
+  border-color: #38bdf8;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.pt-box-unlock:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.pt-box-unlock-plus {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.pt-box-unlock-sub {
+  font-size: 11px;
+  font-weight: 600;
+}
+
 .playtest-message {
   font-size: 12px;
   color: var(--text-secondary);
