@@ -1,0 +1,417 @@
+{
+  "levelName": "Level_11",
+  "moveLimit": 42,
+  "columns": 1,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 4,
+  "categories": [
+    {
+      "displayName": "Dogs",
+      "itemSprites": [
+        "dog_1",
+        "dog_2",
+        "dog_3",
+        "dog_4",
+        "dog_5",
+        "dog_6"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "flower1",
+        "flower2",
+        "flower3",
+        "flower4",
+        "flower5",
+        "flower6"
+      ]
+    },
+    {
+      "displayName": "Windows",
+      "itemSprites": [
+        "window_ 1",
+        "window_2",
+        "window_3",
+        "window_4"
+      ]
+    },
+    {
+      "displayName": "Baby",
+      "itemSprites": [
+        "baby1",
+        "baby2",
+        "baby3",
+        "baby4",
+        "baby5",
+        "baby6"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "vegetable_1",
+        "vegetable_2",
+        "vegetable_3",
+        "vegetable_4"
+      ]
+    },
+    {
+      "displayName": "Yellow Fruit",
+      "itemSprites": [
+        "yellow_fruits1",
+        "yellow_fruits2",
+        "yellow_fruits3",
+        "yellow_fruits4",
+        "yellow_fruits5",
+        "yellow_fruits6"
+      ]
+    },
+    {
+      "displayName": "Blue Aliens",
+      "itemSprites": [
+        "alien1",
+        "alien2",
+        "alien3",
+        "alien4",
+        "alien5"
+      ]
+    },
+    {
+      "displayName": "Hot Drink",
+      "itemSprites": [
+        "hot_drink_1",
+        "hot_drink_2",
+        "hot_drink_3",
+        "hot_drink_4"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Windows",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Windows",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Windows",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Baby",
+      "capacity": 3
+    },
+    {
+      "category": "Yellow Fruit",
+      "capacity": 4
+    },
+    {
+      "category": "Windows",
+      "capacity": 3
+    },
+    {
+      "category": "Flower",
+      "capacity": 4
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 4
+    },
+    {
+      "category": "Hot Drink",
+      "capacity": 4
+    },
+    {
+      "category": "Blue Aliens",
+      "capacity": 4
+    },
+    {
+      "category": "Dogs",
+      "capacity": 4
+    }
+  ],
+  "cabinetLocks": []
+}

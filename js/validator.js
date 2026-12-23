@@ -1,4 +1,50 @@
-// Level validation, balance checking, auto-sync boxQueue, auto-fill & shuffle.
+// Level validation (mirrors Unity LevelData.Validate & CategoryLockDeadlock),
+// balance checking, auto-sync boxQueue, auto-fill & shuffle.
+
+import {
+  CABINET_KIND,
+  CABINET_SLOT_COUNT,
+  DISPENSER_SLOT,
+  MAX_DISPENSER_ITEMS
+} from './schema.js';
+
+function countLayers(cabinet) {
+  let layerCount = 0;
+  for (const slot of cabinet.slots || []) {
+    if (slot?.items) layerCount = Math.max(layerCount, slot.items.length);
+  }
+  return layerCount;
+}
+
+function findStuckLocks(cabinets, locks) {
+  const stuck = [];
+  for (let i = 0; i < locks.length; i++) {
+    if (locks[i].categoryId != null) stuck.push(i);
+  }
+
+  let opened = true;
+  while (opened) {
+    const hidden = new Set();
+    for (const i of stuck) {
+      const cab = cabinets[locks[i].cabinet];
+      if (!cab) continue;
+      for (const slot of cab.slots || []) {
+        for (const item of slot.items || []) {
+          if (item.categoryId != null) hidden.add(item.categoryId);
+        }
+      }
+    }
+    const before = stuck.length;
+    for (let idx = stuck.length - 1; idx >= 0; idx--) {
+      if (!hidden.has(locks[stuck[idx]].categoryId)) {
+        stuck.splice(idx, 1);
+      }
+    }
+    opened = stuck.length < before;
+  }
+
+  return stuck;
+}
 
 export function validateLevel(level, categories) {
   const catMap = new Map(categories.map((c) => [c.id, c]));
@@ -8,17 +54,50 @@ export function validateLevel(level, categories) {
 
   let totalItems = 0;
   let totalCapacity = 0;
+  const hasFallingCabinets = (Number(level.visibleRowsWhenFalling) || 0) > 0;
+  const locks = Array.isArray(level.cabinetLocks) ? level.cabinetLocks : [];
 
-  level.cabinets.forEach((cab, ci) => {
-    cab.slots.forEach((slot, si) => {
-      slot.items.forEach((it, ii) => {
+  if (!level.cabinets || level.cabinets.length === 0) {
+    issues.push({ severity: 'err', message: 'Level has no cabinets.' });
+  }
+
+  (level.cabinets || []).forEach((cab, ci) => {
+    const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
+    if (!cab.slots || cab.slots.length !== CABINET_SLOT_COUNT) {
+      issues.push({
+        severity: 'warn',
+        message: `Cabinet #${ci + 1} has ${cab.slots?.length || 0} slot(s) (Unity expects ${CABINET_SLOT_COUNT}).`
+      });
+    }
+
+    (cab.slots || []).forEach((slot, si) => {
+      const items = slot.items || [];
+      if (isDispenser && si !== DISPENSER_SLOT) {
+        if (items.length > 0) {
+          issues.push({
+            severity: 'err',
+            message: `Cabinet #${ci + 1} is a Dispenser: only Slot #${DISPENSER_SLOT + 1} may hold items.`
+          });
+        }
+        return;
+      }
+
+      if (items.length === 0 || items[0].categoryId == null) {
+        issues.push({
+          severity: 'warn',
+          message: `Cabinet #${ci + 1} Slot #${si + 1} has an empty front layer (every active slot must hold an item at the start).`
+        });
+      }
+
+      items.forEach((it, ii) => {
+        if (it.categoryId == null) return; // Empty back-layer spacer
         totalItems++;
         itemCounts.set(it.categoryId, (itemCounts.get(it.categoryId) || 0) + 1);
         const cat = catMap.get(it.categoryId);
         if (!cat) {
           issues.push({
             severity: 'err',
-            message: `Cabinet #${ci + 1} Slot #${si + 1} item #${ii + 1} references missing category.`
+            message: `Cabinet #${ci + 1} Slot #${si + 1} layer ${ii} references missing category.`
           });
         } else if (it.spriteIndex < 0 || it.spriteIndex >= cat.itemSprites.length) {
           issues.push({
@@ -28,9 +107,41 @@ export function validateLevel(level, categories) {
         }
       });
     });
+
+    // Report empty back layers (mirrors LevelData.ReportEmptyLayers)
+    const layerCount = countLayers(cab);
+    for (let depth = 1; depth < layerCount; depth++) {
+      let hasItem = false;
+      for (const slot of cab.slots || []) {
+        if (slot.items && depth < slot.items.length && slot.items[depth].categoryId != null) {
+          hasItem = true;
+          break;
+        }
+      }
+      if (!hasItem) {
+        issues.push({
+          severity: 'err',
+          message: `Cabinet #${ci + 1} layer ${depth} has no items (all slots are empty spacers).`
+        });
+      }
+    }
+
+    if (isDispenser && layerCount > MAX_DISPENSER_ITEMS) {
+      issues.push({
+        severity: 'err',
+        message: `Cabinet #${ci + 1} dispenses ${layerCount} items (max ${MAX_DISPENSER_ITEMS}).`
+      });
+    }
+
+    if (hasFallingCabinets && !isDispenser && layerCount > 1) {
+      issues.push({
+        severity: 'err',
+        message: `Cabinet #${ci + 1} has ${layerCount} layers: falling cabinets hold a single layer.`
+      });
+    }
   });
 
-  level.boxQueue.forEach((box, bi) => {
+  (level.boxQueue || []).forEach((box, bi) => {
     totalCapacity += box.capacity;
     boxCaps.set(box.categoryId, (boxCaps.get(box.categoryId) || 0) + box.capacity);
     if (!catMap.has(box.categoryId)) {
@@ -74,6 +185,59 @@ export function validateLevel(level, categories) {
     }
   });
 
+  // Validate cabinetLocks (mirrors LevelData.ReportInvalidLocks)
+  const lockedCabinets = new Set();
+  let lockStructError = false;
+  locks.forEach((lock, li) => {
+    const opensByCat = lock.categoryId != null;
+    if (!opensByCat && (Number(lock.count) || 0) < 1) {
+      issues.push({
+        severity: 'err',
+        message: `Lock #${li + 1} count must be at least 1.`
+      });
+      lockStructError = true;
+    }
+    if (opensByCat && !boxCaps.has(lock.categoryId)) {
+      const name = catMap.get(lock.categoryId)?.displayName || 'Unknown';
+      issues.push({
+        severity: 'err',
+        message: `Lock #${li + 1} waits for "${name}" but the level has no box of it.`
+      });
+      lockStructError = true;
+    }
+    if (lock.cabinet < 0 || lock.cabinet >= (level.cabinets?.length || 0)) {
+      issues.push({
+        severity: 'err',
+        message: `Lock #${li + 1} targets Cabinet #${lock.cabinet + 1} (out of range).`
+      });
+      lockStructError = true;
+    } else if (lockedCabinets.has(lock.cabinet)) {
+      issues.push({
+        severity: 'err',
+        message: `Lock #${li + 1} targets Cabinet #${lock.cabinet + 1} again.`
+      });
+      lockStructError = true;
+    } else {
+      lockedCabinets.add(lock.cabinet);
+    }
+  });
+
+  if (level.cabinets?.length > 0 && lockedCabinets.size === level.cabinets.length) {
+    issues.push({ severity: 'err', message: 'Every cabinet is locked.' });
+    lockStructError = true;
+  }
+
+  if (!lockStructError && locks.length > 0) {
+    const stuck = findStuckLocks(level.cabinets, locks);
+    stuck.forEach((li) => {
+      const name = catMap.get(locks[li].categoryId)?.displayName || 'Unknown';
+      issues.push({
+        severity: 'err',
+        message: `Lock #${li + 1} can never open: "${name}" items are behind locks that wait for each other.`
+      });
+    });
+  }
+
   if (totalItems === 0) {
     issues.push({
       severity: 'warn',
@@ -81,7 +245,7 @@ export function validateLevel(level, categories) {
     });
   }
 
-  if (level.boxQueue.length === 0) {
+  if (!level.boxQueue || level.boxQueue.length === 0) {
     issues.push({
       severity: 'err',
       message: 'Box Queue is empty.'
@@ -122,6 +286,7 @@ export function syncBoxQueueWithItems(level) {
   level.cabinets.forEach((cab) =>
     cab.slots.forEach((slot) =>
       slot.items.forEach((it) => {
+        if (it.categoryId == null) return;
         counts.set(it.categoryId, (counts.get(it.categoryId) || 0) + 1);
       })
     )
@@ -149,16 +314,16 @@ export function syncBoxQueueWithItems(level) {
 }
 
 /**
- * Shuffle all existing items across all slots while preserving slot stack sizes.
+ * Shuffle all non-empty items across slots while preserving empty spacer positions.
  */
 export function shuffleBoardItems(level) {
   const pool = [];
-  const lengths = [];
 
   level.cabinets.forEach((cab) =>
     cab.slots.forEach((slot) => {
-      lengths.push(slot.items.length);
-      slot.items.forEach((it) => pool.push({ ...it }));
+      slot.items.forEach((it) => {
+        if (it.categoryId != null) pool.push({ ...it });
+      });
     })
   );
 
@@ -168,26 +333,35 @@ export function shuffleBoardItems(level) {
   }
 
   let cursor = 0;
-  let slotIdx = 0;
   level.cabinets.forEach((cab) =>
     cab.slots.forEach((slot) => {
-      const len = lengths[slotIdx++];
-      slot.items = pool.slice(cursor, cursor + len);
-      cursor += len;
+      slot.items = slot.items.map((it) =>
+        it.categoryId == null ? { categoryId: null, spriteIndex: 0 } : pool[cursor++]
+      );
     })
   );
 }
 
 /**
- * Auto-fill all cabinet slots with balanced random items matching the boxQueue
+ * Auto-fill active cabinet slots with balanced random items matching the boxQueue
  * (or evenly across categories if boxQueue is empty).
  */
 export function autoFillBalancedLevel(level, categories) {
   if (!categories.length) return;
   const catMap = new Map(categories.map((c) => [c.id, c]));
 
-  const totalSlots = level.cabinets.reduce((sum, c) => sum + c.slots.length, 0);
-  if (totalSlots === 0) return;
+  const activeSlots = [];
+  level.cabinets.forEach((cab) => {
+    const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
+    cab.slots.forEach((slot, si) => {
+      slot.items = [];
+      if (!isDispenser || si === DISPENSER_SLOT) {
+        activeSlots.push(slot);
+      }
+    });
+  });
+
+  if (activeSlots.length === 0) return;
 
   // Build item pool from boxQueue if non-empty, otherwise evenly from categories
   const pool = [];
@@ -203,7 +377,7 @@ export function autoFillBalancedLevel(level, categories) {
       }
     });
   } else {
-    for (let i = 0; i < totalSlots; i++) {
+    for (let i = 0; i < activeSlots.length; i++) {
       const cat = categories[i % categories.length];
       const spriteCount = Math.max(1, cat.itemSprites.length);
       pool.push({
@@ -219,18 +393,9 @@ export function autoFillBalancedLevel(level, categories) {
     [pool[i], pool[j]] = [pool[j], pool[i]];
   }
 
-  // Clear slots first
-  const allSlots = [];
-  level.cabinets.forEach((cab) =>
-    cab.slots.forEach((slot) => {
-      slot.items = [];
-      allSlots.push(slot);
-    })
-  );
-
-  // Distribute items across slots (stacks evenly if pool > totalSlots)
+  // Distribute items across active slots
   pool.forEach((item, idx) => {
-    allSlots[idx % allSlots.length].items.push(item);
+    activeSlots[idx % activeSlots.length].items.push(item);
   });
 
   if (level.boxQueue.length === 0) {

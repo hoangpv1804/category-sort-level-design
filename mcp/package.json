@@ -1,0 +1,13 @@
+{
+  "name": "category-sort-level-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for creating, editing, validating, and simulating Category Sort levels",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "category-sort-mcp": "./server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

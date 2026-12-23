@@ -1,0 +1,421 @@
+{
+  "levelName": "Level_14",
+  "moveLimit": 38,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Baby",
+      "itemSprites": [
+        "baby1",
+        "baby2",
+        "baby3",
+        "baby4",
+        "baby5",
+        "baby6"
+      ]
+    },
+    {
+      "displayName": "Vehicles",
+      "itemSprites": [
+        "vehicle_1",
+        "vehicle_2",
+        "vehicle_3",
+        "vehicle_4",
+        "vehicle_5",
+        "vehicle_6",
+        "vehicle_7",
+        "vehicle_8"
+      ]
+    },
+    {
+      "displayName": "Clocks",
+      "itemSprites": [
+        "clock_1",
+        "clock_2",
+        "clock_3",
+        "clock_4",
+        "clock_5",
+        "clock_6"
+      ]
+    },
+    {
+      "displayName": "Blue Aliens",
+      "itemSprites": [
+        "alien1",
+        "alien2",
+        "alien3",
+        "alien4",
+        "alien5"
+      ]
+    },
+    {
+      "displayName": "Yellow Hair",
+      "itemSprites": [
+        "yellowhair_1",
+        "yellowhair_2",
+        "yellowhair_3",
+        "yellowhair_4",
+        "yellowhair_5"
+      ]
+    },
+    {
+      "displayName": "Dog Bone",
+      "itemSprites": [
+        "bone1",
+        "bone2",
+        "bone3",
+        "bone4",
+        "bone5",
+        "bone6"
+      ]
+    },
+    {
+      "displayName": "Hot Drink",
+      "itemSprites": [
+        "hot_drink_1",
+        "hot_drink_2",
+        "hot_drink_3",
+        "hot_drink_4"
+      ]
+    },
+    {
+      "displayName": "Greek Gods",
+      "itemSprites": [
+        "god1",
+        "god2",
+        "god3",
+        "god4"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clocks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Greek Gods",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Greek Gods",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clocks",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clocks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Greek Gods",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Greek Gods",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clocks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Baby",
+      "capacity": 3
+    },
+    {
+      "category": "Hot Drink",
+      "capacity": 4
+    },
+    {
+      "category": "Vehicles",
+      "capacity": 4
+    },
+    {
+      "category": "Yellow Hair",
+      "capacity": 3
+    },
+    {
+      "category": "Greek Gods",
+      "capacity": 4
+    },
+    {
+      "category": "Clocks",
+      "capacity": 4
+    },
+    {
+      "category": "Blue Aliens",
+      "capacity": 4
+    },
+    {
+      "category": "Dog Bone",
+      "capacity": 4
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 5,
+      "count": 8,
+      "category": null
+    }
+  ]
+}

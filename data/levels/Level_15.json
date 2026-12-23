@@ -1,0 +1,592 @@
+{
+  "levelName": "Level_15",
+  "moveLimit": 52,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "flower1",
+        "flower2",
+        "flower3",
+        "flower4",
+        "flower5",
+        "flower6"
+      ]
+    },
+    {
+      "displayName": "Windows",
+      "itemSprites": [
+        "window_ 1",
+        "window_2",
+        "window_3",
+        "window_4"
+      ]
+    },
+    {
+      "displayName": "Baby",
+      "itemSprites": [
+        "baby1",
+        "baby2",
+        "baby3",
+        "baby4",
+        "baby5",
+        "baby6"
+      ]
+    },
+    {
+      "displayName": "Royalty",
+      "itemSprites": [
+        "royalty_1",
+        "royalty_2",
+        "royalty_3",
+        "royalty_4",
+        "royalty_5"
+      ]
+    },
+    {
+      "displayName": "Vehicles",
+      "itemSprites": [
+        "vehicle_1",
+        "vehicle_2",
+        "vehicle_3",
+        "vehicle_4",
+        "vehicle_5",
+        "vehicle_6",
+        "vehicle_7",
+        "vehicle_8"
+      ]
+    },
+    {
+      "displayName": "Yellow Fruit",
+      "itemSprites": [
+        "yellow_fruits1",
+        "yellow_fruits2",
+        "yellow_fruits3",
+        "yellow_fruits4",
+        "yellow_fruits5",
+        "yellow_fruits6"
+      ]
+    },
+    {
+      "displayName": "Cupcakes",
+      "itemSprites": [
+        "cupcake_1",
+        "cupcake_2",
+        "cupcake_3",
+        "cupcake_4",
+        "cupcake_5",
+        "cupcake_6",
+        "cupcake_7"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "itemSprites": [
+        "fish1",
+        "fish2",
+        "fish3",
+        "fish4",
+        "fish5",
+        "fish6"
+      ]
+    },
+    {
+      "displayName": "Clocks",
+      "itemSprites": [
+        "clock_1",
+        "clock_2",
+        "clock_3",
+        "clock_4",
+        "clock_5",
+        "clock_6"
+      ]
+    },
+    {
+      "displayName": "Blue Aliens",
+      "itemSprites": [
+        "alien1",
+        "alien2",
+        "alien3",
+        "alien4",
+        "alien5"
+      ]
+    },
+    {
+      "displayName": "Yellow Hair",
+      "itemSprites": [
+        "yellowhair_1",
+        "yellowhair_2",
+        "yellowhair_3",
+        "yellowhair_4",
+        "yellowhair_5"
+      ]
+    },
+    {
+      "displayName": "Dog Bone",
+      "itemSprites": [
+        "bone1",
+        "bone2",
+        "bone3",
+        "bone4",
+        "bone5",
+        "bone6"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clocks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Royalty",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Windows",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Royalty",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clocks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Windows",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clocks",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Fruit",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Windows",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Windows",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Clocks",
+      "capacity": 3
+    },
+    {
+      "category": "Fish",
+      "capacity": 4
+    },
+    {
+      "category": "Flower",
+      "capacity": 3
+    },
+    {
+      "category": "Baby",
+      "capacity": 4
+    },
+    {
+      "category": "Dog Bone",
+      "capacity": 3
+    },
+    {
+      "category": "Yellow Hair",
+      "capacity": 4
+    },
+    {
+      "category": "Blue Aliens",
+      "capacity": 3
+    },
+    {
+      "category": "Windows",
+      "capacity": 4
+    },
+    {
+      "category": "Yellow Fruit",
+      "capacity": 4
+    },
+    {
+      "category": "Cupcakes",
+      "capacity": 4
+    },
+    {
+      "category": "Vehicles",
+      "capacity": 4
+    },
+    {
+      "category": "Royalty",
+      "capacity": 3
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 3,
+      "count": 6,
+      "category": null
+    },
+    {
+      "cabinet": 10,
+      "count": 6,
+      "category": null
+    },
+    {
+      "cabinet": 9,
+      "count": 6,
+      "category": null
+    }
+  ]
+}

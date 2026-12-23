@@ -1,0 +1,471 @@
+{
+  "levelName": "Level_04",
+  "moveLimit": 42,
+  "columns": 2,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Baby Item",
+      "itemSprites": [
+        "beby_items1",
+        "beby_item2",
+        "beby_item3",
+        "beby_item4",
+        "beby_item5",
+        "beby_item6"
+      ]
+    },
+    {
+      "displayName": "Vehicles",
+      "itemSprites": [
+        "vehicle_1",
+        "vehicle_2",
+        "vehicle_3",
+        "vehicle_4",
+        "vehicle_5",
+        "vehicle_6",
+        "vehicle_7",
+        "vehicle_8"
+      ]
+    },
+    {
+      "displayName": "Book",
+      "itemSprites": [
+        "book1",
+        "book2",
+        "book3",
+        "book4",
+        "book5",
+        "book6"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "vegetable_1",
+        "vegetable_2",
+        "vegetable_3",
+        "vegetable_4"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "itemSprites": [
+        "fish1",
+        "fish2",
+        "fish3",
+        "fish4",
+        "fish5",
+        "fish6"
+      ]
+    },
+    {
+      "displayName": "Blue Aliens",
+      "itemSprites": [
+        "alien1",
+        "alien2",
+        "alien3",
+        "alien4",
+        "alien5"
+      ]
+    },
+    {
+      "displayName": "Yellow Hair",
+      "itemSprites": [
+        "yellowhair_1",
+        "yellowhair_2",
+        "yellowhair_3",
+        "yellowhair_4",
+        "yellowhair_5"
+      ]
+    },
+    {
+      "displayName": "Dog Bone",
+      "itemSprites": [
+        "bone1",
+        "bone2",
+        "bone3",
+        "bone4",
+        "bone5",
+        "bone6"
+      ]
+    },
+    {
+      "displayName": "Hot Drink",
+      "itemSprites": [
+        "hot_drink_1",
+        "hot_drink_2",
+        "hot_drink_3",
+        "hot_drink_4"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Item",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Item",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Item",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vehicles",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dog Bone",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hot Drink",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Item",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Baby Item",
+      "capacity": 4
+    },
+    {
+      "category": "Blue Aliens",
+      "capacity": 4
+    },
+    {
+      "category": "Dog Bone",
+      "capacity": 4
+    },
+    {
+      "category": "Yellow Hair",
+      "capacity": 3
+    },
+    {
+      "category": "Vehicles",
+      "capacity": 4
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 3
+    },
+    {
+      "category": "Fish",
+      "capacity": 4
+    },
+    {
+      "category": "Book",
+      "capacity": 4
+    },
+    {
+      "category": "Hot Drink",
+      "capacity": 4
+    }
+  ],
+  "cabinetLocks": []
+}

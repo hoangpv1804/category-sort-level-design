@@ -1,4 +1,11 @@
-// Interactive Playtest Simulator for Category Sort levels.
+// Interactive Playtest Simulator for Category Sort levels
+// Mirrors Unity BoardModel, HoldingQueue (4 open + 1 unlockable buffer slots),
+// CabinetLayers, and CabinetLocks.
+
+import { CABINET_KIND, DISPENSER_SLOT } from './schema.js';
+
+const DEFAULT_HOLDING_CAPACITY = 5;
+const DEFAULT_HOLDING_OPEN = 4;
 
 export class PlaytestSession {
   constructor(level, categories, els) {
@@ -13,37 +20,157 @@ export class PlaytestSession {
     this.movesLeft = this.sourceLevel.moveLimit;
     this.visibleBoxCount = this.sourceLevel.visibleBoxCount;
     this.columns = this.sourceLevel.columns;
-    this.cabinets = this.sourceLevel.cabinets.map((cab) => ({
-      slots: cab.slots.map((slot) => ({
-        items: slot.items.map((it) => ({ ...it }))
-      }))
-    }));
+    this.cabinets = this.sourceLevel.cabinets.map((cab) => {
+      const cloned = {
+        kind: cab.kind || CABINET_KIND.SHELF,
+        slots: cab.slots.map((slot) => ({
+          items: slot.items.map((it) => ({ ...it }))
+        }))
+      };
+      this.advanceCabinetLayers(cloned);
+      return cloned;
+    });
     this.boxQueue = this.sourceLevel.boxQueue.map((b) => ({
       categoryId: b.categoryId,
       capacity: b.capacity,
       filled: 0
     }));
+    this.holdingCapacity = DEFAULT_HOLDING_CAPACITY;
+    this.holdingOpenCount = DEFAULT_HOLDING_OPEN;
+    this.holdingSlots = Array.from({ length: this.holdingCapacity }, () => null);
+    this.locks = (this.sourceLevel.cabinetLocks || []).map((l) => ({
+      cabinet: l.cabinet,
+      remainingCount: l.categoryId != null ? 0 : Math.max(0, l.count || 0),
+      categoryId: l.categoryId ?? null,
+      unlocked: false
+    }));
     this.completedBoxes = 0;
     this.totalBoxes = this.boxQueue.length;
     this.status = 'playing'; // playing | won | lost
-    this.message = 'Click any front item in a cabinet to sort it into a matching visible box.';
+    this.message = 'Click a front item to sort into a visible box, or hold a non-matching item in a buffer slot.';
     this.render();
+  }
+
+  getCabinetLock(cabIdx) {
+    return this.locks.find((l) => l.cabinet === cabIdx && !l.unlocked) || null;
+  }
+
+  countDownLocks() {
+    const opened = [];
+    for (const lock of this.locks) {
+      if (lock.unlocked || lock.categoryId != null) continue;
+      if (lock.remainingCount > 0) {
+        lock.remainingCount--;
+        if (lock.remainingCount <= 0) {
+          lock.unlocked = true;
+          opened.push(lock.cabinet + 1);
+        }
+      }
+    }
+    return opened;
+  }
+
+  openCategoryLocks(categoryId) {
+    // Mirrors BoardModel.RemoveBox: opens when no box of that category remains
+    const stillHasBox = this.boxQueue.some((b) => b.categoryId === categoryId);
+    if (stillHasBox) return [];
+    const opened = [];
+    for (const lock of this.locks) {
+      if (!lock.unlocked && lock.categoryId === categoryId) {
+        lock.unlocked = true;
+        opened.push(lock.cabinet + 1);
+      }
+    }
+    return opened;
+  }
+
+  advanceCabinetLayers(cab) {
+    let safety = 0;
+    while (safety++ < 30) {
+      const anyFrontItem = cab.slots.some((s) => s.items.length > 0 && s.items[0].categoryId != null);
+      const anyRemaining = cab.slots.some((s) => s.items.length > 0);
+      if (anyFrontItem || !anyRemaining) break;
+      cab.slots.forEach((s) => {
+        if (s.items.length > 0) s.items.shift();
+      });
+    }
+  }
+
+  takeFrontItem(cab, slot) {
+    if (cab.kind === CABINET_KIND.DISPENSER) {
+      slot.items.shift();
+      this.advanceCabinetLayers(cab);
+      return;
+    }
+    slot.items[0] = { categoryId: null, spriteIndex: 0 };
+    this.advanceCabinetLayers(cab);
   }
 
   getRemainingItems() {
     let count = 0;
     this.cabinets.forEach((c) =>
       c.slots.forEach((s) => {
-        count += s.items.length;
+        s.items.forEach((it) => {
+          if (it.categoryId != null) count++;
+        });
       })
     );
+    this.holdingSlots.forEach((it) => {
+      if (it && it.categoryId != null) count++;
+    });
     return count;
+  }
+
+  firstFreeHoldingIndex() {
+    for (let i = 0; i < this.holdingOpenCount; i++) {
+      if (!this.holdingSlots[i]) return i;
+    }
+    return -1;
+  }
+
+  unlockExtraBufferSlot() {
+    if (this.status !== 'playing') return;
+    if (this.holdingOpenCount >= this.holdingCapacity) return;
+    this.holdingOpenCount++;
+    this.message = `Unlocked buffer slot #${this.holdingOpenCount}!`;
+    this.render();
+  }
+
+  collectItem(item, matchIdx) {
+    this.movesLeft--;
+    const box = this.boxQueue[matchIdx];
+    box.filled++;
+
+    const openedFromCount = this.countDownLocks();
+    let openedFromCat = [];
+    const catName = this.catMap.get(item.categoryId)?.displayName || 'Unknown';
+
+    if (box.filled >= box.capacity) {
+      const completedCatId = box.categoryId;
+      this.boxQueue.splice(matchIdx, 1);
+      this.completedBoxes++;
+      openedFromCat = this.openCategoryLocks(completedCatId);
+      const opened = [...openedFromCount, ...openedFromCat];
+      this.message =
+        `Completed "${catName}" box!` +
+        (opened.length ? ` Unlocked Cabinet #${opened.join(', #')}!` : ' Next queued box slides in.');
+    } else {
+      const opened = openedFromCount;
+      this.message =
+        `Sorted "${catName}" #${item.spriteIndex} (${box.filled}/${box.capacity}).` +
+        (opened.length ? ` Unlocked Cabinet #${opened.join(', #')}!` : '');
+    }
+
+    this.checkOutcome();
   }
 
   handlePick(cabIdx, slotIdx) {
     if (this.status !== 'playing') return;
-    const slot = this.cabinets[cabIdx]?.slots[slotIdx];
-    if (!slot || slot.items.length === 0) return;
+    if (this.getCabinetLock(cabIdx)) return;
+
+    const cab = this.cabinets[cabIdx];
+    const slot = cab?.slots[slotIdx];
+    if (!slot || slot.items.length === 0 || slot.items[0].categoryId == null) return;
 
     const topItem = slot.items[0];
     const visibleBoxes = this.boxQueue.slice(0, this.visibleBoxCount);
@@ -51,28 +178,53 @@ export class PlaytestSession {
       (b) => b.categoryId === topItem.categoryId && b.filled < b.capacity
     );
 
-    if (matchIdx === -1) {
-      const catName = this.catMap.get(topItem.categoryId)?.displayName || 'Unknown';
-      this.message = `No visible box accepts "${catName}" right now!`;
+    if (matchIdx !== -1) {
+      this.takeFrontItem(cab, slot);
+      this.collectItem(topItem, matchIdx);
       this.render();
       return;
     }
 
-    // Perform move
-    slot.items.shift();
-    this.movesLeft--;
-    const box = this.boxQueue[matchIdx];
-    box.filled++;
-
+    // Doesn't match any visible box -> try placing into a free buffer slot
+    const freeIdx = this.firstFreeHoldingIndex();
     const catName = this.catMap.get(topItem.categoryId)?.displayName || 'Unknown';
-    if (box.filled >= box.capacity) {
-      this.boxQueue.splice(matchIdx, 1);
-      this.completedBoxes++;
-      this.message = `Completed "${catName}" box! Next queued box slides in.`;
-    } else {
-      this.message = `Sorted "${catName}" #${topItem.spriteIndex} (${box.filled}/${box.capacity}).`;
+    if (freeIdx === -1) {
+      this.message = `Buffer slots are full! "${catName}" cannot be buffered — sort a matching item first.`;
+      this.render();
+      return;
     }
 
+    this.takeFrontItem(cab, slot);
+    this.holdingSlots[freeIdx] = { ...topItem };
+    this.movesLeft--;
+    this.message = `Moved "${catName}" #${topItem.spriteIndex} to Buffer #${freeIdx + 1} (-1 move). Click it later when its box appears.`;
+    this.checkOutcome();
+    this.render();
+  }
+
+  handlePickHolding(holdingIdx) {
+    if (this.status !== 'playing') return;
+    const item = this.holdingSlots[holdingIdx];
+    if (!item) return;
+
+    const visibleBoxes = this.boxQueue.slice(0, this.visibleBoxCount);
+    const matchIdx = visibleBoxes.findIndex(
+      (b) => b.categoryId === item.categoryId && b.filled < b.capacity
+    );
+
+    if (matchIdx === -1) {
+      const catName = this.catMap.get(item.categoryId)?.displayName || 'Unknown';
+      this.message = `No visible box accepts buffered "${catName}" yet.`;
+      this.render();
+      return;
+    }
+
+    this.holdingSlots[holdingIdx] = null;
+    this.collectItem(item, matchIdx);
+    this.render();
+  }
+
+  checkOutcome() {
     const remaining = this.getRemainingItems();
     if (remaining === 0 && this.boxQueue.length === 0) {
       this.status = 'won';
@@ -82,20 +234,31 @@ export class PlaytestSession {
       this.message = 'Out of moves! Try increasing moveLimit or adjusting box order.';
     } else if (!this.hasAnyValidMove()) {
       this.status = 'lost';
-      this.message = 'Deadlock: No front cabinet item matches any visible box!';
+      this.message = 'Deadlock: Buffer is full and no accessible item matches any visible box!';
     }
-
-    this.render();
   }
 
   hasAnyValidMove() {
     const visibleCats = new Set(
       this.boxQueue.slice(0, this.visibleBoxCount).map((b) => b.categoryId)
     );
-    for (const cab of this.cabinets) {
+
+    // 1. Any buffered item matches a visible box?
+    for (let i = 0; i < this.holdingOpenCount; i++) {
+      const item = this.holdingSlots[i];
+      if (item && visibleCats.has(item.categoryId)) return true;
+    }
+
+    // 2. Any unlocked front cabinet item matches a visible box, or can be buffered?
+    const hasFreeBuffer = this.firstFreeHoldingIndex() !== -1;
+    for (let ci = 0; ci < this.cabinets.length; ci++) {
+      if (this.getCabinetLock(ci)) continue;
+      const cab = this.cabinets[ci];
       for (const slot of cab.slots) {
-        if (slot.items.length > 0 && visibleCats.has(slot.items[0].categoryId)) {
-          return true;
+        if (slot.items.length > 0 && slot.items[0].categoryId != null) {
+          if (hasFreeBuffer || visibleCats.has(slot.items[0].categoryId)) {
+            return true;
+          }
         }
       }
     }
@@ -103,7 +266,17 @@ export class PlaytestSession {
   }
 
   render() {
-    const { movesEl, remainingEl, completedEl, statusBadge, boxesEl, messageEl, cabinetsEl } = this.els;
+    const {
+      movesEl,
+      remainingEl,
+      completedEl,
+      statusBadge,
+      boxesEl,
+      bufferEl,
+      messageEl,
+      cabinetsEl
+    } = this.els;
+
     movesEl.textContent = String(this.movesLeft);
     remainingEl.textContent = String(this.getRemainingItems());
     completedEl.textContent = `${this.completedBoxes} / ${this.totalBoxes}`;
@@ -147,32 +320,123 @@ export class PlaytestSession {
       }
     }
 
+    // Buffer / Holding Slots
+    if (bufferEl) {
+      bufferEl.innerHTML = '';
+      for (let i = 0; i < this.holdingCapacity; i++) {
+        const isOpen = i < this.holdingOpenCount;
+        const item = this.holdingSlots[i];
+        const btn = document.createElement('button');
+
+        if (!isOpen) {
+          btn.className = 'pt-buffer-slot is-locked';
+          btn.title = 'Unlock extra buffer slot (+1)';
+          btn.textContent = '+';
+          btn.disabled = this.status !== 'playing';
+          btn.addEventListener('click', () => this.unlockExtraBufferSlot());
+        } else if (!item) {
+          btn.className = 'pt-buffer-slot is-empty';
+          btn.disabled = true;
+          btn.innerHTML = '<span class="slot-empty-label">Empty</span>';
+        } else {
+          const cat = this.catMap.get(item.categoryId);
+          const preview = cat?.spritePreviews?.[item.spriteIndex];
+          btn.className = 'pt-buffer-slot has-item';
+          btn.style.setProperty('--cat-color', cat?.color || '#6366f1');
+          btn.title = `Click to sort "${cat?.displayName || '?'}" (-1 move)`;
+          btn.disabled = this.status !== 'playing';
+          btn.innerHTML = `
+            <div class="slot-item-visual ${preview ? 'has-img' : ''}">
+              ${preview ? `<img src="${preview}" alt="" />` : `#${item.spriteIndex}`}
+            </div>
+            <div class="slot-item-name">${escapeHtml(cat?.displayName || '?')}</div>
+          `;
+          btn.addEventListener('click', () => this.handlePickHolding(i));
+        }
+
+        bufferEl.appendChild(btn);
+      }
+    }
+
     // Cabinets
     cabinetsEl.style.gridTemplateColumns = `repeat(${Math.max(1, this.columns)}, minmax(180px, 1fr))`;
     cabinetsEl.innerHTML = '';
     this.cabinets.forEach((cab, ci) => {
+      const lock = this.getCabinetLock(ci);
+      const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
       const card = document.createElement('div');
-      card.className = 'cabinet-card';
+      card.className = `cabinet-card ${lock ? 'cabinet-locked' : ''} ${isDispenser ? 'cabinet-dispenser' : ''}`;
+
+      if (lock || isDispenser) {
+        const meta = document.createElement('div');
+        meta.className = 'cabinet-header';
+        const lockLabel = lock
+          ? (lock.categoryId != null
+              ? `🔒 ${escapeHtml(this.catMap.get(lock.categoryId)?.displayName || '?')}`
+              : `🔒 ${Math.max(0, lock.remainingCount)}`)
+          : '';
+        meta.innerHTML = `
+          <span class="cabinet-title">Cab #${ci + 1}${isDispenser ? ' · Dispenser' : ''}</span>
+          ${lock ? `<span class="badge badge-warn">${lockLabel}</span>` : ''}
+        `;
+        card.appendChild(meta);
+      }
+
       const slotsDiv = document.createElement('div');
       slotsDiv.className = 'cabinet-slots';
 
       cab.slots.forEach((slot, si) => {
+        const inactiveDispenserSlot = isDispenser && si !== DISPENSER_SLOT;
         const btn = document.createElement('button');
-        btn.className = 'pt-slot-btn';
-        if (slot.items.length === 0 || this.status !== 'playing') {
+        btn.className = `pt-slot-btn ${inactiveDispenserSlot ? 'slot-inactive' : ''}`;
+        const top = slot.items[0];
+        const nextItem = slot.items[1];
+        const hasFront = !inactiveDispenserSlot && top && top.categoryId != null;
+
+        if (!hasFront || lock || this.status !== 'playing') {
           btn.disabled = true;
         }
-        if (slot.items.length === 0) {
-          btn.innerHTML = '<span class="slot-empty-label">Empty</span>';
+        if (inactiveDispenserSlot) {
+          btn.innerHTML = '<span class="slot-empty-label">—</span>';
+        } else if (!hasFront) {
+          if (nextItem && nextItem.categoryId != null) {
+            const nonEmptyCount = slot.items.filter((it) => it.categoryId != null).length;
+            const backCat = this.catMap.get(nextItem.categoryId);
+            const backPreview = backCat?.spritePreviews?.[nextItem.spriteIndex];
+            btn.classList.add('slot-waiting-layer');
+            btn.title = 'Clear all remaining front items in this cabinet to unlock';
+            btn.innerHTML = `
+              ${nonEmptyCount > 1 ? `<span class="slot-stack-badge">×${nonEmptyCount}</span>` : ''}
+              <div class="slot-item-visual slot-waiting-visual ${backPreview ? 'has-img' : ''}" style="--cat-color:${backCat?.color || '#475569'}">
+                ${backPreview ? `<img src="${backPreview}" alt="" />` : `#${nextItem.spriteIndex}`}
+              </div>
+              <div class="slot-item-name">${escapeHtml(backCat?.displayName || '?')}</div>
+            `;
+          } else {
+            btn.innerHTML = '<span class="slot-empty-label">Empty</span>';
+          }
         } else {
-          const top = slot.items[0];
+          const nonEmptyCount = slot.items.filter((it) => it.categoryId != null).length;
           const cat = this.catMap.get(top.categoryId);
           const preview = cat?.spritePreviews?.[top.spriteIndex];
+          let backPeekHtml = '';
+          if (nextItem && nextItem.categoryId != null) {
+            const backCat = this.catMap.get(nextItem.categoryId);
+            const backPreview = backCat?.spritePreviews?.[nextItem.spriteIndex];
+            backPeekHtml = `
+              <div class="slot-back-peek ${backPreview ? 'has-img' : ''}" style="--back-color:${backCat?.color || '#475569'}">
+                ${backPreview ? `<img src="${backPreview}" alt="" />` : `#${nextItem.spriteIndex}`}
+              </div>
+            `;
+          }
           btn.style.setProperty('--cat-color', cat?.color || '#6366f1');
           btn.innerHTML = `
-            ${slot.items.length > 1 ? `<span class="slot-stack-badge">×${slot.items.length}</span>` : ''}
-            <div class="slot-item-visual ${preview ? 'has-img' : ''}">
-              ${preview ? `<img src="${preview}" alt="" />` : `#${top.spriteIndex}`}
+            ${nonEmptyCount > 1 ? `<span class="slot-stack-badge">×${nonEmptyCount}</span>` : ''}
+            <div class="slot-visual-stack">
+              ${backPeekHtml}
+              <div class="slot-item-visual ${preview ? 'has-img' : ''}">
+                ${preview ? `<img src="${preview}" alt="" />` : `#${top.spriteIndex}`}
+              </div>
             </div>
             <div class="slot-item-name">${escapeHtml(cat?.displayName || '?')}</div>
           `;

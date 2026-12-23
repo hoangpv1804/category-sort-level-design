@@ -1,0 +1,433 @@
+{
+  "levelName": "Level_16",
+  "moveLimit": 42,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Cats",
+      "itemSprites": [
+        "cat_1",
+        "cat_2",
+        "cat_3",
+        "cat_4",
+        "cat_5",
+        "cat_6"
+      ]
+    },
+    {
+      "displayName": "Windows",
+      "itemSprites": [
+        "window_ 1",
+        "window_2",
+        "window_3",
+        "window_4"
+      ]
+    },
+    {
+      "displayName": "Royalty",
+      "itemSprites": [
+        "royalty_1",
+        "royalty_2",
+        "royalty_3",
+        "royalty_4",
+        "royalty_5"
+      ]
+    },
+    {
+      "displayName": "Book",
+      "itemSprites": [
+        "book1",
+        "book2",
+        "book3",
+        "book4",
+        "book5",
+        "book6"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "itemSprites": [
+        "fish1",
+        "fish2",
+        "fish3",
+        "fish4",
+        "fish5",
+        "fish6"
+      ]
+    },
+    {
+      "displayName": "Blue Aliens",
+      "itemSprites": [
+        "alien1",
+        "alien2",
+        "alien3",
+        "alien4",
+        "alien5"
+      ]
+    },
+    {
+      "displayName": "Yellow Hair",
+      "itemSprites": [
+        "yellowhair_1",
+        "yellowhair_2",
+        "yellowhair_3",
+        "yellowhair_4",
+        "yellowhair_5"
+      ]
+    },
+    {
+      "displayName": "Greek Gods",
+      "itemSprites": [
+        "god1",
+        "god2",
+        "god3",
+        "god4"
+      ]
+    },
+    {
+      "displayName": "Laboratory",
+      "itemSprites": [
+        "laboratory_1",
+        "laboratory_2",
+        "laboratory_3",
+        "laboratory_4",
+        "laboratory_5",
+        "laboratory_6"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Windows",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Windows",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Greek Gods",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Windows",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Greek Gods",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Greek Gods",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Royalty",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Blue Aliens",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Royalty",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yellow Hair",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Book",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Laboratory",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Book",
+      "capacity": 4
+    },
+    {
+      "category": "Royalty",
+      "capacity": 4
+    },
+    {
+      "category": "Windows",
+      "capacity": 3
+    },
+    {
+      "category": "Blue Aliens",
+      "capacity": 4
+    },
+    {
+      "category": "Laboratory",
+      "capacity": 4
+    },
+    {
+      "category": "Yellow Hair",
+      "capacity": 4
+    },
+    {
+      "category": "Greek Gods",
+      "capacity": 3
+    },
+    {
+      "category": "Cats",
+      "capacity": 3
+    },
+    {
+      "category": "Fish",
+      "capacity": 4
+    }
+  ],
+  "cabinetLocks": []
+}
