@@ -2,7 +2,9 @@
 // Uses the exact same schema & validator modules as the web editor.
 
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
+import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import {
   CABINET_KIND,
@@ -159,6 +161,118 @@ export function saveAllLevels(levels, categories = getCategories()) {
   }
 
   return { updatedAt, count: normalized.length };
+}
+
+export const DEPLOY_BRANCH = 'deploy';
+
+function git(cwd, args) {
+  return execFileSync('git', args, {
+    cwd,
+    encoding: 'utf8',
+    stdio: ['ignore', 'pipe', 'pipe']
+  }).trim();
+}
+
+function copyLevelsIntoDir(targetRepoDir) {
+  const dstBuiltin = path.join(targetRepoDir, 'js', 'builtinLevels.js');
+  fs.mkdirSync(path.dirname(dstBuiltin), { recursive: true });
+  fs.copyFileSync(BUILTIN_LEVELS_PATH, dstBuiltin);
+
+  const dstDataDir = path.join(targetRepoDir, 'data', 'levels');
+  fs.mkdirSync(dstDataDir, { recursive: true });
+
+  const srcFiles = new Set(
+    fs.existsSync(DATA_LEVELS_DIR)
+      ? fs.readdirSync(DATA_LEVELS_DIR).filter((f) => f.endsWith('.json'))
+      : []
+  );
+
+  for (const f of srcFiles) {
+    fs.copyFileSync(path.join(DATA_LEVELS_DIR, f), path.join(dstDataDir, f));
+  }
+  for (const existing of fs.readdirSync(dstDataDir)) {
+    if (existing.endsWith('.json') && !srcFiles.has(existing)) {
+      fs.unlinkSync(path.join(dstDataDir, existing));
+    }
+  }
+}
+
+/**
+ * Commit js/builtinLevels.js and data/levels/*.json directly onto the `deploy` branch.
+ * - If REPO_ROOT is currently on `deploy`, stages & commits in place.
+ * - Otherwise, uses a temporary git worktree on `deploy` so the active branch is untouched.
+ */
+export function commitLevelsToDeployBranch({
+  message = 'chore(levels): update levels via MCP',
+  push = false
+} = {}) {
+  const currentBranch = git(REPO_ROOT, ['rev-parse', '--abbrev-ref', 'HEAD']);
+
+  const commitInDir = (workDir) => {
+    git(workDir, ['add', '-A', '--', 'js/builtinLevels.js', 'data/levels']);
+    const staged = git(workDir, ['diff', '--cached', '--name-only']);
+    if (!staged) {
+      let pushed = false;
+      if (push) {
+        git(workDir, ['push', 'origin', DEPLOY_BRANCH]);
+        pushed = true;
+      }
+      const sha = git(workDir, ['rev-parse', '--short', 'HEAD']);
+      return {
+        branch: DEPLOY_BRANCH,
+        committed: false,
+        pushed,
+        commitSha: sha,
+        message: 'No level changes to commit.'
+      };
+    }
+
+    git(workDir, ['commit', '-m', message]);
+    const sha = git(workDir, ['rev-parse', '--short', 'HEAD']);
+    let pushed = false;
+    if (push) {
+      git(workDir, ['push', 'origin', DEPLOY_BRANCH]);
+      pushed = true;
+    }
+    return {
+      branch: DEPLOY_BRANCH,
+      committed: true,
+      pushed,
+      commitSha: sha,
+      commitMessage: message,
+      files: staged.split(/\r?\n/).filter(Boolean)
+    };
+  };
+
+  if (currentBranch === DEPLOY_BRANCH) {
+    return commitInDir(REPO_ROOT);
+  }
+
+  // Ensure local `deploy` branch exists
+  try {
+    git(REPO_ROOT, ['rev-parse', '--verify', DEPLOY_BRANCH]);
+  } catch {
+    git(REPO_ROOT, ['branch', DEPLOY_BRANCH, `origin/${DEPLOY_BRANCH}`]);
+  }
+
+  const tmpWorktree = fs.mkdtempSync(path.join(os.tmpdir(), 'category-sort-deploy-'));
+  try {
+    git(REPO_ROOT, ['worktree', 'add', tmpWorktree, DEPLOY_BRANCH]);
+    copyLevelsIntoDir(tmpWorktree);
+    return commitInDir(tmpWorktree);
+  } finally {
+    try {
+      git(REPO_ROOT, ['worktree', 'remove', '--force', tmpWorktree]);
+    } catch {
+      // Fallback cleanup if worktree remove fails
+      fs.rmSync(tmpWorktree, { recursive: true, force: true });
+      try {
+        git(REPO_ROOT, ['worktree', 'prune']);
+      } catch {
+        // ignore
+      }
+    }
+  }
 }
 
 export function findLevelIndex(levels, levelRef) {

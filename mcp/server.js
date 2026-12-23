@@ -10,9 +10,11 @@ import { validateLevel } from '../js/validator.js';
 import {
   REPO_ROOT,
   DATA_LEVELS_DIR,
+  DEPLOY_BRANCH,
   getCategories,
   loadAllLevels,
   saveAllLevels,
+  commitLevelsToDeployBranch,
   findLevelIndex,
   normalizeExternalLevelInput,
   applyEditOps,
@@ -107,7 +109,7 @@ const TOOLS = [
   },
   {
     name: 'create_level',
-    description: 'Create and save a new level. Categories can be referenced by displayName (e.g. "Cats") or id (e.g. "cat_cats"), or null for empty back-layer spacers. Automatically validates and syncs to data/levels/*.json and js/builtinLevels.js.',
+    description: 'Create and save a new level. Automatically validates, syncs to data/levels/*.json + js/builtinLevels.js, and commits onto the "deploy" branch by default.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -122,6 +124,18 @@ const TOOLS = [
         overwrite: {
           type: 'boolean',
           description: 'If true, overwrite an existing level with the same levelName.'
+        },
+        autoCommit: {
+          type: 'boolean',
+          description: 'Automatically commit level changes to the "deploy" branch (default: true).'
+        },
+        commitMessage: {
+          type: 'string',
+          description: 'Optional custom git commit message.'
+        },
+        push: {
+          type: 'boolean',
+          description: 'If true, also push the "deploy" branch to origin (default: false).'
         }
       },
       required: ['level']
@@ -129,7 +143,7 @@ const TOOLS = [
   },
   {
     name: 'update_level',
-    description: 'Update an existing level by levelName or id (supports partial patch or full replacement of fields). Validates and saves.',
+    description: 'Update an existing level by levelName or id (partial patch or full replacement). Validates, saves, and commits onto the "deploy" branch by default.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -140,6 +154,18 @@ const TOOLS = [
         patch: {
           type: 'object',
           description: 'Fields to update (any subset of: levelName, moveLimit, columns, visibleBoxCount, visibleRowsWhenFalling, cabinets, boxQueue, cabinetLocks).'
+        },
+        autoCommit: {
+          type: 'boolean',
+          description: 'Automatically commit level changes to the "deploy" branch (default: true).'
+        },
+        commitMessage: {
+          type: 'string',
+          description: 'Optional custom git commit message.'
+        },
+        push: {
+          type: 'boolean',
+          description: 'If true, also push the "deploy" branch to origin (default: false).'
         }
       },
       required: ['levelName', 'patch']
@@ -147,7 +173,7 @@ const TOOLS = [
   },
   {
     name: 'edit_level_ops',
-    description: 'Apply a list of targeted atomic edits to an existing level without resending the whole level JSON. Supported ops: set_params, add_cabinet, remove_cabinet, set_cabinet_kind, set_slot_items, push_slot_item, remove_slot_item, swap_slots, set_cabinet_lock, set_box_queue, sync_box_queue, shuffle_items.',
+    description: 'Apply a list of targeted atomic edits to an existing level and commit onto the "deploy" branch by default. Supported ops: set_params, add_cabinet, remove_cabinet, set_cabinet_kind, set_slot_items, push_slot_item, remove_slot_item, swap_slots, set_cabinet_lock, set_box_queue, sync_box_queue, shuffle_items.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -162,7 +188,19 @@ const TOOLS = [
         },
         dryRun: {
           type: 'boolean',
-          description: 'If true, validate and preview without saving to disk.'
+          description: 'If true, validate and preview without saving or committing.'
+        },
+        autoCommit: {
+          type: 'boolean',
+          description: 'Automatically commit level changes to the "deploy" branch (default: true).'
+        },
+        commitMessage: {
+          type: 'string',
+          description: 'Optional custom git commit message.'
+        },
+        push: {
+          type: 'boolean',
+          description: 'If true, also push the "deploy" branch to origin (default: false).'
         }
       },
       required: ['levelName', 'ops']
@@ -170,16 +208,45 @@ const TOOLS = [
   },
   {
     name: 'delete_level',
-    description: 'Delete a level by levelName or id from js/builtinLevels.js and data/levels/.',
+    description: 'Delete a level by levelName or id from js/builtinLevels.js and data/levels/, and commit onto the "deploy" branch by default.',
     inputSchema: {
       type: 'object',
       properties: {
         levelName: {
           type: 'string',
           description: 'Level name or id to delete.'
+        },
+        autoCommit: {
+          type: 'boolean',
+          description: 'Automatically commit deletion to the "deploy" branch (default: true).'
+        },
+        commitMessage: {
+          type: 'string',
+          description: 'Optional custom git commit message.'
+        },
+        push: {
+          type: 'boolean',
+          description: 'If true, also push the "deploy" branch to origin (default: false).'
         }
       },
       required: ['levelName']
+    }
+  },
+  {
+    name: 'publish_to_deploy',
+    description: 'Commit any pending level changes onto the "deploy" branch and optionally push to origin/deploy.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        commitMessage: {
+          type: 'string',
+          description: 'Optional git commit message.'
+        },
+        push: {
+          type: 'boolean',
+          description: 'If true, push the "deploy" branch to origin (default: false).'
+        }
+      }
     }
   },
   {
@@ -335,10 +402,20 @@ function handleToolCall(name, args = {}) {
       }
 
       const savedMeta = saveAllLevels(levels, categories);
+      const gitResult =
+        args.autoCommit === false
+          ? { branch: DEPLOY_BRANCH, committed: false }
+          : commitLevelsToDeployBranch({
+              message:
+                args.commitMessage ||
+                `feat(levels): ${existingIdx !== -1 ? 'overwrite' : 'create'} ${newLevel.levelName}`,
+              push: Boolean(args.push)
+            });
       const validation = validateLevel(newLevel, categories);
       return {
         saved: true,
         ...savedMeta,
+        git: gitResult,
         levelName: newLevel.levelName,
         validation,
         level: exportLevelToJson(newLevel, categories, 'normalized')
@@ -358,9 +435,17 @@ function handleToolCall(name, args = {}) {
       const updated = normalizeExternalLevelInput(merged, categories, current.levelName);
       levels[idx] = updated;
       const savedMeta = saveAllLevels(levels, categories);
+      const gitResult =
+        args.autoCommit === false
+          ? { branch: DEPLOY_BRANCH, committed: false }
+          : commitLevelsToDeployBranch({
+              message: args.commitMessage || `chore(levels): update ${updated.levelName}`,
+              push: Boolean(args.push)
+            });
       return {
         saved: true,
         ...savedMeta,
+        git: gitResult,
         levelName: updated.levelName,
         validation: validateLevel(updated, categories),
         level: exportLevelToJson(updated, categories, 'normalized')
@@ -374,13 +459,23 @@ function handleToolCall(name, args = {}) {
       const updated = applyEditOps(levels[idx], args.ops || [], categories);
       const validation = validateLevel(updated, categories);
 
+      let gitResult = { branch: DEPLOY_BRANCH, committed: false };
       if (!args.dryRun) {
         levels[idx] = updated;
         saveAllLevels(levels, categories);
+        if (args.autoCommit !== false) {
+          gitResult = commitLevelsToDeployBranch({
+            message:
+              args.commitMessage ||
+              `chore(levels): edit ${updated.levelName} (${(args.ops || []).length} ops)`,
+            push: Boolean(args.push)
+          });
+        }
       }
 
       return {
         saved: !args.dryRun,
+        git: gitResult,
         levelName: updated.levelName,
         appliedOps: (args.ops || []).length,
         validation,
@@ -395,10 +490,27 @@ function handleToolCall(name, args = {}) {
       if (levels.length <= 1) throw new Error('Cannot delete the last remaining level.');
       const [removed] = levels.splice(idx, 1);
       const savedMeta = saveAllLevels(levels, categories);
+      const gitResult =
+        args.autoCommit === false
+          ? { branch: DEPLOY_BRANCH, committed: false }
+          : commitLevelsToDeployBranch({
+              message: args.commitMessage || `chore(levels): delete ${removed.levelName}`,
+              push: Boolean(args.push)
+            });
       return {
         deleted: removed.levelName,
-        remainingCount: savedMeta.count
+        remainingCount: savedMeta.count,
+        git: gitResult
       };
+    }
+
+    case 'publish_to_deploy': {
+      const levels = loadAllLevels();
+      saveAllLevels(levels, categories);
+      return commitLevelsToDeployBranch({
+        message: args.commitMessage || 'chore(levels): publish levels to deploy',
+        push: Boolean(args.push)
+      });
     }
 
     case 'validate_level': {
