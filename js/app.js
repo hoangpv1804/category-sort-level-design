@@ -27,6 +27,9 @@ const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
 const MAX_HISTORY = 40;
 
 let cloudConfig = { workerUrl: '', apiKey: '' };
+let lastCloudUpdatedAt = null;
+let cloudPollTimer = null;
+let cloudSyncInFlight = false;
 
 // Application State
 let state = {
@@ -228,31 +231,79 @@ function cloudHeaders(extra = {}) {
 }
 
 async function syncLevelsFromCloud(silent = false) {
-  if (!cloudConfig.workerUrl) return false;
+  if (!cloudConfig.workerUrl || cloudSyncInFlight) return false;
+  cloudSyncInFlight = true;
   try {
     const res = await fetch(`${cloudConfig.workerUrl}/api/levels`, {
-      headers: cloudHeaders()
+      headers: cloudHeaders(),
+      cache: 'no-store'
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     if (!Array.isArray(data.levels) || !data.levels.length) {
       throw new Error('Empty levels response from Worker');
     }
+
+    const incomingUpdatedAt = data.updatedAt || JSON.stringify(data.levels.map((l) => l.id));
+    if (silent && lastCloudUpdatedAt && incomingUpdatedAt === lastCloudUpdatedAt) {
+      return false;
+    }
+
+    const hadPrevSync = lastCloudUpdatedAt !== null;
+    lastCloudUpdatedAt = incomingUpdatedAt;
+
+    const incomingLevels = data.levels.map(normalizeLevel);
     const prevId = state.activeLevelId;
-    state.levels = data.levels.map(normalizeLevel);
+    const dirty = isLevelDirty();
+
+    if (dirty && silent) {
+      // Preserve user's unsaved draft on active level, but still pull new/updated other levels into switcher
+      const currentSaved = getSavedActiveLevel();
+      state.levels = incomingLevels.map((lvl) =>
+        currentSaved && lvl.id === currentSaved.id ? currentSaved : lvl
+      );
+      if (currentSaved && !state.levels.some((l) => l.id === currentSaved.id)) {
+        state.levels.unshift(currentSaved);
+      }
+      renderTopbar();
+      toast('☁ Cloud updated (unsaved edits on current level kept)', 'info');
+      return true;
+    }
+
+    state.levels = incomingLevels;
     state.activeLevelId = state.levels.some((l) => l.id === prevId)
       ? prevId
       : state.levels[0].id;
     loadWorkingLevelFromSaved();
     persistSavedState();
     renderAll();
-    if (!silent) {
-      toast(`Synced ${state.levels.length} levels from "${data.branch || 'deploy'}"`, 'ok');
+
+    if (!silent || hadPrevSync) {
+      toast(`☁ Synced ${state.levels.length} levels from "${data.branch || 'deploy'}"`, 'ok');
     }
     return true;
   } catch (err) {
     if (!silent) toast(`Cloud sync failed: ${err.message}`, 'err');
     return false;
+  } finally {
+    cloudSyncInFlight = false;
+  }
+}
+
+function startCloudPolling() {
+  stopCloudPolling();
+  if (!cloudConfig.workerUrl) return;
+  cloudPollTimer = setInterval(() => {
+    if (document.visibilityState === 'visible') {
+      syncLevelsFromCloud(true);
+    }
+  }, 10000);
+}
+
+function stopCloudPolling() {
+  if (cloudPollTimer) {
+    clearInterval(cloudPollTimer);
+    cloudPollTimer = null;
   }
 }
 
@@ -1707,15 +1758,28 @@ function bindEvents() {
       return;
     }
     cloudConfig = { workerUrl: url, apiKey: els.cloudApiKey.value.trim() };
+    lastCloudUpdatedAt = null;
     saveCloudConfig();
     els.cloudModal.classList.add('hidden');
     await syncLevelsFromCloud(false);
+    startCloudPolling();
   });
   els.btnDisconnectCloud?.addEventListener('click', () => {
     cloudConfig = { workerUrl: '', apiKey: '' };
+    lastCloudUpdatedAt = null;
+    stopCloudPolling();
     saveCloudConfig();
     els.cloudModal.classList.add('hidden');
     toast('Disconnected Cloud Sync (using local browser storage)');
+  });
+
+  window.addEventListener('focus', () => {
+    if (cloudConfig.workerUrl) syncLevelsFromCloud(true);
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && cloudConfig.workerUrl) {
+      syncLevelsFromCloud(true);
+    }
   });
 
   // Save / Discard
@@ -2050,4 +2114,5 @@ bindEvents();
 renderAll();
 if (cloudConfig.workerUrl) {
   syncLevelsFromCloud(true);
+  startCloudPolling();
 }
