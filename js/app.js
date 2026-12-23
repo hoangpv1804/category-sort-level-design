@@ -879,7 +879,7 @@ function renderBoxQueue() {
 
     card.innerHTML = `
       <div class="box-card-top">
-        <span class="box-index">${isVisible ? `● Visible #${idx + 1}` : `Queued #${idx + 1}`}</span>
+        <span class="box-index" title="${isVisible ? 'Active visible box' : 'Queued box'}">#${idx + 1}</span>
         <button class="icon-btn btn-del-box" title="Remove box">✕</button>
       </div>
       <div class="box-cat-row">
@@ -887,17 +887,11 @@ function renderBoxQueue() {
         <select class="select-input box-cat-select">${catOptions}</select>
       </div>
       <div class="box-cap-row">
-        <span class="box-cap-label">Capacity</span>
-        <div class="stepper">
+        <div class="stepper" title="Box capacity">
           <button class="btn-cap-dec">−</button>
           <span>${box.capacity}</span>
           <button class="btn-cap-inc">+</button>
         </div>
-      </div>
-      <div class="box-card-footer">
-        <button class="icon-btn btn-move-left" title="Move left" ${idx === 0 ? 'disabled' : ''}>←</button>
-        <button class="icon-btn btn-dup-box" title="Duplicate box">❐</button>
-        <button class="icon-btn btn-move-right" title="Move right" ${idx === level.boxQueue.length - 1 ? 'disabled' : ''}>→</button>
       </div>
     `;
 
@@ -929,27 +923,6 @@ function renderBoxQueue() {
       saveState();
       renderBoxQueue();
       renderValidation();
-    });
-    card.querySelector('.btn-dup-box').addEventListener('click', () => {
-      pushHistory();
-      level.boxQueue.splice(idx + 1, 0, { ...box });
-      saveState();
-      renderBoxQueue();
-      renderValidation();
-    });
-    card.querySelector('.btn-move-left').addEventListener('click', () => {
-      if (idx === 0) return;
-      pushHistory();
-      [level.boxQueue[idx - 1], level.boxQueue[idx]] = [level.boxQueue[idx], level.boxQueue[idx - 1]];
-      saveState();
-      renderBoxQueue();
-    });
-    card.querySelector('.btn-move-right').addEventListener('click', () => {
-      if (idx >= level.boxQueue.length - 1) return;
-      pushHistory();
-      [level.boxQueue[idx + 1], level.boxQueue[idx]] = [level.boxQueue[idx], level.boxQueue[idx + 1]];
-      saveState();
-      renderBoxQueue();
     });
 
     // Drag to swap two boxes in the queue

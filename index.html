@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=17" />
+  <link rel="stylesheet" href="./styles.css?v=19" />
 </head>
 <body>
   <div class="app-shell">
@@ -77,11 +77,16 @@
         </div>
 
         <div class="tool-mode-bar">
-          <span class="field-label">Tool</span>
-          <div class="segmented-control" id="toolModeControl">
-            <button data-mode="inspect" class="seg-btn active" title="Inspect &amp; select slot queue (Shortcut: 1)">🔍 Inspect <kbd>1</kbd></button>
-            <button data-mode="paint" class="seg-btn" title="Replace front item with brush (Shortcut: 2)">🖌 Paint <kbd>2</kbd></button>
-            <button data-mode="stack" class="seg-btn" title="Push brush item to slot queue (Shortcut: 3)">📚 Stack <kbd>3</kbd></button>
+          <div class="segmented-control tool-segmented" id="toolModeControl">
+            <button data-mode="inspect" class="seg-btn active" title="Inspect &amp; select slot queue (Shortcut: 1)">
+              <span>Inspect</span><kbd>1</kbd>
+            </button>
+            <button data-mode="paint" class="seg-btn" title="Replace front item with brush (Shortcut: 2)">
+              <span>Paint</span><kbd>2</kbd>
+            </button>
+            <button data-mode="stack" class="seg-btn" title="Push brush item to slot queue (Shortcut: 3)">
+              <span>Stack</span><kbd>3</kbd>
+            </button>
           </div>
         </div>
 
@@ -447,6 +452,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=17"></script>
+  <script type="module" src="./js/app.js?v=18"></script>
 </body>
 </html>

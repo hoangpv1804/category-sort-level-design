@@ -204,12 +204,14 @@ html, body {
 }
 
 .btn-ghost {
-  background: transparent;
-  color: var(--text-secondary);
+  background: rgba(29, 33, 48, 0.75);
+  border-color: var(--border);
+  color: var(--text-primary);
 }
 .btn-ghost:hover:not(:disabled) {
-  background: var(--bg-card);
-  color: var(--text-primary);
+  background: var(--bg-card-hover);
+  border-color: var(--border-strong);
+  color: #fff;
 }
 
 .btn-danger {
@@ -234,20 +236,27 @@ html, body {
 }
 
 .icon-btn {
-  width: 26px;
+  min-width: 26px;
   height: 26px;
+  padding: 0 5px;
   border-radius: 6px;
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--text-secondary);
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-  font-size: 13px;
-}
-.icon-btn:hover {
-  background: var(--bg-card-hover);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-input);
   color: var(--text-primary);
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+  font-size: 12px;
+  transition: background 0.14s, border-color 0.14s, color 0.14s, opacity 0.14s;
+}
+.icon-btn:hover:not(:disabled) {
+  background: var(--bg-card-hover);
+  border-color: var(--primary);
+  color: #fff;
+}
+.icon-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
 }
 
 .text-input, .select-input, .num-input {
@@ -404,10 +413,39 @@ kbd {
 
 /* Tool Mode & Brush */
 .tool-mode-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   margin-bottom: 10px;
+}
+
+.tool-segmented {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  padding: 3px;
+  gap: 3px;
+}
+
+.tool-segmented .seg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tool-segmented .seg-btn kbd {
+  font-size: 10px;
+  padding: 0 4px;
+  opacity: 0.75;
+}
+
+.tool-segmented .seg-btn.active kbd {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.35);
+  opacity: 1;
 }
 
 .field-label {
@@ -661,14 +699,14 @@ kbd {
 }
 
 .box-card {
-  min-width: 148px;
+  min-width: 142px;
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 10px;
+  padding: 9px 10px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 7px;
   position: relative;
   border-top: 3px solid var(--cat-color, var(--primary));
   cursor: grab;
@@ -690,13 +728,19 @@ kbd {
 }
 
 .box-card.visible-box {
-  background: linear-gradient(180deg, rgba(99, 102, 241, 0.08), var(--bg-card));
-  border-color: var(--border-strong);
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.16), #1f2738);
+  border: 1.5px solid rgba(16, 185, 129, 0.7);
+  border-top: 3px solid var(--cat-color, var(--accent));
+  box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.18), 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 .box-card.queued-box {
-  opacity: 0.72;
+  background: #161923;
+  opacity: 0.68;
   border-style: dashed;
+  border-color: #31384e;
+  border-top-style: solid;
+  border-top-color: var(--cat-color, var(--border));
 }
 
 .box-card-top {
@@ -707,10 +751,9 @@ kbd {
 }
 
 .box-index {
-  font-size: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   color: var(--text-muted);
 }
 
@@ -744,13 +787,21 @@ kbd {
 .box-cap-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 6px;
+  justify-content: center;
 }
 
-.box-cap-label {
-  font-size: 11px;
-  color: var(--text-secondary);
+.box-cap-row .stepper {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.box-cap-row .stepper button {
+  width: 28px;
+  height: 24px;
+}
+
+.box-cap-row .stepper span {
+  flex: 1;
 }
 
 .stepper {
@@ -766,14 +817,21 @@ kbd {
   width: 22px;
   height: 22px;
   border: none;
-  background: transparent;
-  color: var(--text-secondary);
+  background: var(--bg-card);
+  color: var(--text-primary);
   cursor: pointer;
   font-weight: 700;
+  transition: background 0.12s, color 0.12s;
+}
+.stepper button:first-child {
+  border-right: 1px solid var(--border);
+}
+.stepper button:last-child {
+  border-left: 1px solid var(--border);
 }
 .stepper button:hover {
   background: var(--bg-card-hover);
-  color: var(--text-primary);
+  color: #fff;
 }
 
 .stepper span {
