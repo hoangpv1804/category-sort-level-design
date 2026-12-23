@@ -66,6 +66,7 @@ export function validateLevel(level, categories) {
     if (!cab.slots || cab.slots.length !== CABINET_SLOT_COUNT) {
       issues.push({
         severity: 'warn',
+        target: { cabIdx: ci },
         message: `Cabinet #${ci + 1} has ${cab.slots?.length || 0} slot(s) (Unity expects ${CABINET_SLOT_COUNT}).`
       });
     }
@@ -76,6 +77,7 @@ export function validateLevel(level, categories) {
         if (items.length > 0) {
           issues.push({
             severity: 'err',
+            target: { cabIdx: ci, slotIdx: si },
             message: `Cabinet #${ci + 1} is a Dispenser: only Slot #${DISPENSER_SLOT + 1} may hold items.`
           });
         }
@@ -85,6 +87,7 @@ export function validateLevel(level, categories) {
       if (items.length === 0 || items[0].categoryId == null) {
         issues.push({
           severity: 'warn',
+          target: { cabIdx: ci, slotIdx: si },
           message: `Cabinet #${ci + 1} Slot #${si + 1} has an empty front layer (every active slot must hold an item at the start).`
         });
       }
@@ -97,11 +100,13 @@ export function validateLevel(level, categories) {
         if (!cat) {
           issues.push({
             severity: 'err',
+            target: { cabIdx: ci, slotIdx: si },
             message: `Cabinet #${ci + 1} Slot #${si + 1} layer ${ii} references missing category.`
           });
         } else if (it.spriteIndex < 0 || it.spriteIndex >= cat.itemSprites.length) {
           issues.push({
             severity: 'warn',
+            target: { cabIdx: ci, slotIdx: si },
             message: `Cabinet #${ci + 1} Slot #${si + 1}: spriteIndex ${it.spriteIndex} is out of range for "${cat.displayName}" (0..${Math.max(0, cat.itemSprites.length - 1)}).`
           });
         }
@@ -121,6 +126,7 @@ export function validateLevel(level, categories) {
       if (!hasItem) {
         issues.push({
           severity: 'err',
+          target: { cabIdx: ci },
           message: `Cabinet #${ci + 1} layer ${depth} has no items (all slots are empty spacers).`
         });
       }
@@ -129,6 +135,7 @@ export function validateLevel(level, categories) {
     if (isDispenser && layerCount > MAX_DISPENSER_ITEMS) {
       issues.push({
         severity: 'err',
+        target: { cabIdx: ci, slotIdx: DISPENSER_SLOT },
         message: `Cabinet #${ci + 1} dispenses ${layerCount} items (max ${MAX_DISPENSER_ITEMS}).`
       });
     }
@@ -136,6 +143,7 @@ export function validateLevel(level, categories) {
     if (hasFallingCabinets && !isDispenser && layerCount > 1) {
       issues.push({
         severity: 'err',
+        target: { cabIdx: ci },
         message: `Cabinet #${ci + 1} has ${layerCount} layers: falling cabinets hold a single layer.`
       });
     }
@@ -264,6 +272,11 @@ export function validateLevel(level, categories) {
       severity: 'err',
       message: `moveLimit (${level.moveLimit}) is less than total items (${totalItems}) — level cannot be completed.`
     });
+  } else if (totalItems > 0 && level.moveLimit - totalItems < 4) {
+    issues.push({
+      severity: 'suggestion',
+      message: `Tight move margin: only ${level.moveLimit - totalItems} buffer move(s) above ${totalItems} items. Consider +4..10 buffer moves.`
+    });
   }
 
   const hasErrors = issues.some((i) => i.severity === 'err');
@@ -274,6 +287,13 @@ export function validateLevel(level, categories) {
     totalCapacity,
     balance,
     issues,
+    info: {
+      cabinets: (level.cabinets || []).length,
+      boxes: (level.boxQueue || []).length,
+      locks: locks.length,
+      categoriesUsed: allCatIds.size,
+      bufferMoves: Math.max(0, level.moveLimit - totalItems)
+    },
     status: hasErrors ? 'err' : hasWarnings ? 'warn' : 'ok'
   };
 }

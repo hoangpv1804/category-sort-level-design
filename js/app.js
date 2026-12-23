@@ -25,12 +25,17 @@ import { evaluateLevelWinrate, evaluateAllLevels } from './botEvaluator.js?v=1';
 
 const STORAGE_KEY = 'category_sort_editor_state_v3';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
+const VERSION_HISTORY_KEY = 'category_sort_history_v1';
 const MAX_HISTORY = 40;
+const MAX_VERSION_SNAPSHOTS = 15;
 
 let cloudConfig = { workerUrl: '', apiKey: '' };
 let lastCloudUpdatedAt = null;
 let cloudPollTimer = null;
 let cloudSyncInFlight = false;
+let clipboardSlotItems = null;
+let canvasZoom = 1;
+let lastSavedAt = null;
 
 // Application State
 let state = {
@@ -56,6 +61,11 @@ let playtestSession = null;
 
 // DOM References
 const els = {
+  workspace: document.querySelector('.workspace'),
+  btnToggleLeft: document.getElementById('btnToggleLeft'),
+  btnToggleRight: document.getElementById('btnToggleRight'),
+  btnVersionHistory: document.getElementById('btnVersionHistory'),
+  btnShortcutsHelp: document.getElementById('btnShortcutsHelp'),
   levelSelect: document.getElementById('levelSelect'),
   levelNameInput: document.getElementById('levelNameInput'),
   btnNewLevel: document.getElementById('btnNewLevel'),
@@ -93,6 +103,17 @@ const els = {
   boxQueueTrack: document.getElementById('boxQueueTrack'),
 
   cabinetSummary: document.getElementById('cabinetSummary'),
+  btnZoomOut: document.getElementById('btnZoomOut'),
+  btnZoomIn: document.getElementById('btnZoomIn'),
+  btnZoomReset: document.getElementById('btnZoomReset'),
+  zoomLabel: document.getElementById('zoomLabel'),
+  selectionToolbar: document.getElementById('selectionToolbar'),
+  selectionToolbarLabel: document.getElementById('selectionToolbarLabel'),
+  btnCtxCopySlot: document.getElementById('btnCtxCopySlot'),
+  btnCtxPasteSlot: document.getElementById('btnCtxPasteSlot'),
+  btnCtxDupCab: document.getElementById('btnCtxDupCab'),
+  btnCtxClearSlot: document.getElementById('btnCtxClearSlot'),
+  btnCtxDeselect: document.getElementById('btnCtxDeselect'),
   cabinetGrid: document.getElementById('cabinetGrid'),
 
   inspectorSlotLabel: document.getElementById('inspectorSlotLabel'),
@@ -136,6 +157,7 @@ const els = {
 
   // Playtest modal
   playtestModal: document.getElementById('playtestModal'),
+  playtestVersionBadge: document.getElementById('playtestVersionBadge'),
   playtestStatusBadge: document.getElementById('playtestStatusBadge'),
   playtestMoves: document.getElementById('playtestMoves'),
   playtestRemaining: document.getElementById('playtestRemaining'),
@@ -153,6 +175,12 @@ const els = {
   cloudApiKey: document.getElementById('cloudApiKey'),
   btnDisconnectCloud: document.getElementById('btnDisconnectCloud'),
   btnSaveCloudConfig: document.getElementById('btnSaveCloudConfig'),
+
+  // Shortcuts & History modals
+  shortcutsModal: document.getElementById('shortcutsModal'),
+  historyModal: document.getElementById('historyModal'),
+  historyModalTitle: document.getElementById('historyModalTitle'),
+  historyList: document.getElementById('historyList'),
 
   toastContainer: document.getElementById('toastContainer')
 };
@@ -192,7 +220,12 @@ function updateSaveButtons() {
   if (els.btnSaveLevel) {
     els.btnSaveLevel.disabled = !dirty;
     els.btnSaveLevel.classList.toggle('is-dirty', dirty);
-    els.btnSaveLevel.textContent = dirty ? '● Save' : '✓ Saved';
+    els.btnSaveLevel.textContent = dirty ? '● Unsaved · Save' : '✓ Saved';
+    els.btnSaveLevel.title = dirty
+      ? 'You have unsaved changes — click or press Ctrl+S to save'
+      : lastSavedAt
+        ? `All changes saved (last saved ${new Date(lastSavedAt).toLocaleTimeString()})`
+        : 'All changes saved';
   }
   if (els.btnDiscardLevel) {
     els.btnDiscardLevel.disabled = !dirty;
@@ -202,6 +235,81 @@ function updateSaveButtons() {
   if (opt) {
     opt.textContent = dirty ? `● ${saved.levelName}` : saved.levelName;
   }
+}
+
+function recordVersionSnapshot(levelObj, source = 'Manual Save') {
+  try {
+    const raw = localStorage.getItem(VERSION_HISTORY_KEY);
+    const store = raw ? JSON.parse(raw) : {};
+    const list = Array.isArray(store[levelObj.id]) ? store[levelObj.id] : [];
+    const totalItems = levelObj.cabinets.reduce(
+      (s, c) => s + c.slots.reduce((s2, sl) => s2 + sl.items.filter((i) => i.categoryId != null).length, 0),
+      0
+    );
+    list.unshift({
+      savedAt: new Date().toISOString(),
+      source,
+      levelName: levelObj.levelName,
+      cabinets: levelObj.cabinets.length,
+      totalItems,
+      moveLimit: levelObj.moveLimit,
+      snapshot: cloneData(levelObj)
+    });
+    store[levelObj.id] = list.slice(0, MAX_VERSION_SNAPSHOTS);
+    localStorage.setItem(VERSION_HISTORY_KEY, JSON.stringify(store));
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
+function getVersionSnapshots(levelId) {
+  try {
+    const raw = localStorage.getItem(VERSION_HISTORY_KEY);
+    const store = raw ? JSON.parse(raw) : {};
+    return Array.isArray(store[levelId]) ? store[levelId] : [];
+  } catch {
+    return [];
+  }
+}
+
+function openHistoryModal() {
+  const level = getSavedActiveLevel();
+  if (!level) return;
+  els.historyModalTitle.textContent = `Version History — ${level.levelName}`;
+  const list = getVersionSnapshots(level.id);
+  els.historyList.innerHTML = '';
+
+  if (list.length === 0) {
+    els.historyList.innerHTML =
+      '<p class="empty-hint">No saved snapshots yet for this level. Snapshots are created automatically each time you click <strong>Save</strong>.</p>';
+  } else {
+    list.forEach((entry, idx) => {
+      const row = document.createElement('div');
+      row.className = 'history-row';
+      const timeStr = new Date(entry.savedAt).toLocaleString();
+      row.innerHTML = `
+        <div class="history-meta">
+          <span class="history-time">${idx === 0 ? 'Latest · ' : ''}${escapeHtml(timeStr)}</span>
+          <span class="history-sub">${escapeHtml(entry.source)} · ${entry.cabinets} cab · ${entry.totalItems} items · moveLimit ${entry.moveLimit}</span>
+        </div>
+        <button type="button" class="btn btn-secondary btn-xs btn-restore-ver">Restore</button>
+      `;
+      row.querySelector('.btn-restore-ver').addEventListener('click', () => {
+        if (!confirm(`Restore snapshot from ${timeStr} into your working draft? (Click Save afterward to apply)`)) {
+          return;
+        }
+        pushHistory();
+        workingLevel = normalizeLevel(cloneData(entry.snapshot));
+        state.selectedSlot = null;
+        els.historyModal.classList.add('hidden');
+        renderAll();
+        toast('Restored snapshot into draft — click Save to apply', 'ok');
+      });
+      els.historyList.appendChild(row);
+    });
+  }
+
+  els.historyModal.classList.remove('hidden');
 }
 
 function loadCloudConfig() {
@@ -365,6 +473,8 @@ async function commitWorkingLevel() {
     state.activeLevelId = committed.id;
   }
   persistSavedState();
+  lastSavedAt = Date.now();
+  recordVersionSnapshot(committed, cloudConfig.workerUrl ? 'Cloud + Local Save' : 'Local Save');
   renderTopbar();
   updateSaveButtons();
 
@@ -1040,6 +1150,13 @@ function renderCabinetGrid() {
       renderAll();
     });
     header.querySelector('.btn-cab-del').addEventListener('click', () => {
+      const cabItemCount = cab.slots.reduce(
+        (s, sl) => s + sl.items.filter((it) => it.categoryId != null).length,
+        0
+      );
+      if (cabItemCount > 0 && !confirm(`Delete Cabinet #${ci + 1} (contains ${cabItemCount} item(s))?`)) {
+        return;
+      }
       pushHistory();
       level.cabinets.splice(ci, 1);
       if (Array.isArray(level.cabinetLocks)) {
@@ -1473,8 +1590,56 @@ function renderCabinetGrid() {
     });
 
     card.appendChild(slotsEl);
+    card.dataset.cabIdx = String(ci);
     els.cabinetGrid.appendChild(card);
   });
+
+  renderSelectionToolbar();
+  applyCanvasZoom();
+}
+
+function applyCanvasZoom() {
+  if (!els.cabinetGrid) return;
+  els.cabinetGrid.style.zoom = String(canvasZoom);
+  if (els.zoomLabel) {
+    els.zoomLabel.textContent = `${Math.round(canvasZoom * 100)}%`;
+  }
+}
+
+function renderSelectionToolbar() {
+  if (!els.selectionToolbar) return;
+  const level = getActiveLevel();
+  const sel = state.selectedSlot;
+  const slot = sel && level.cabinets[sel.cabIdx]?.slots[sel.slotIdx];
+  if (!slot) {
+    els.selectionToolbar.classList.add('hidden');
+    return;
+  }
+  els.selectionToolbar.classList.remove('hidden');
+  els.selectionToolbarLabel.textContent = `Selected: Cab #${sel.cabIdx + 1} · Slot #${sel.slotIdx + 1} (${slot.items.length} layer${slot.items.length === 1 ? '' : 's'})`;
+  if (els.btnCtxPasteSlot) {
+    els.btnCtxPasteSlot.disabled = !Array.isArray(clipboardSlotItems);
+  }
+  if (els.btnCtxClearSlot) {
+    els.btnCtxClearSlot.disabled = slot.items.length === 0;
+  }
+}
+
+function focusValidationTarget(target) {
+  if (!target) return;
+  const level = getActiveLevel();
+  if (target.cabIdx !== undefined && target.slotIdx !== undefined && level.cabinets[target.cabIdx]?.slots[target.slotIdx]) {
+    state.selectedSlot = { cabIdx: target.cabIdx, slotIdx: target.slotIdx };
+    renderCabinetGrid();
+    renderSlotInspector();
+  }
+  const cabCard = els.cabinetGrid?.querySelector(`.cabinet-card[data-cab-idx="${target.cabIdx}"]`);
+  if (cabCard) {
+    cabCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    cabCard.classList.remove('cabinet-flash');
+    void cabCard.offsetWidth;
+    cabCard.classList.add('cabinet-flash');
+  }
 }
 
 function renderSlotInspector() {
@@ -1653,16 +1818,29 @@ function renderValidation() {
     els.balanceTable.appendChild(row);
   });
 
-  // Issues list
+  // Issues list (categorized: Error / Warning / Suggestion / Info + click-to-navigate)
   els.validationList.innerHTML = '';
+  if (report.info) {
+    const infoDiv = document.createElement('div');
+    infoDiv.className = 'val-item info';
+    infoDiv.textContent = `ℹ ${report.info.cabinets} cabinets · ${report.totalItems} items · ${report.info.boxes} boxes · +${report.info.bufferMoves} buffer moves`;
+    els.validationList.appendChild(infoDiv);
+  }
   if (report.issues.length === 0) {
-    els.validationList.innerHTML =
-      '<div class="val-item ok">All category item counts match boxQueue capacities and constraints pass.</div>';
+    const okDiv = document.createElement('div');
+    okDiv.className = 'val-item ok';
+    okDiv.textContent = '✓ All category item counts match boxQueue capacities and constraints pass.';
+    els.validationList.appendChild(okDiv);
   } else {
+    const prefixMap = { err: '✕ ', warn: '⚠ ', suggestion: '💡 ', info: 'ℹ ' };
     report.issues.forEach((issue) => {
       const div = document.createElement('div');
-      div.className = `val-item ${issue.severity}`;
-      div.textContent = issue.message;
+      div.className = `val-item ${issue.severity} ${issue.target ? 'is-clickable' : ''}`;
+      div.textContent = (prefixMap[issue.severity] || '') + issue.message;
+      if (issue.target) {
+        div.title = 'Click to jump to this cabinet/slot';
+        div.addEventListener('click', () => focusValidationTarget(issue.target));
+      }
       els.validationList.appendChild(div);
     });
   }
@@ -1674,6 +1852,9 @@ function setToolMode(mode) {
   els.toolModeControl.querySelectorAll('.seg-btn').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.mode === mode);
   });
+  if (els.cabinetGrid) {
+    els.cabinetGrid.dataset.toolMode = mode;
+  }
 }
 
 // Category Modal
@@ -1991,26 +2172,160 @@ function bindEvents() {
     toast(`Deleted ${level.levelName}`);
   });
 
-  // Undo / Redo / Save shortcut
+  // Sidebar toggles, History, Shortcuts, Zoom, Contextual Selection Bar
+  els.btnToggleLeft?.addEventListener('click', () => {
+    els.workspace?.classList.toggle('collapse-left');
+  });
+  els.btnToggleRight?.addEventListener('click', () => {
+    els.workspace?.classList.toggle('collapse-right');
+  });
+  els.btnVersionHistory?.addEventListener('click', openHistoryModal);
+  els.btnShortcutsHelp?.addEventListener('click', () => {
+    els.shortcutsModal?.classList.remove('hidden');
+  });
+  els.btnZoomOut?.addEventListener('click', () => {
+    canvasZoom = Math.max(0.6, Number((canvasZoom - 0.1).toFixed(2)));
+    applyCanvasZoom();
+  });
+  els.btnZoomIn?.addEventListener('click', () => {
+    canvasZoom = Math.min(1.3, Number((canvasZoom + 0.1).toFixed(2)));
+    applyCanvasZoom();
+  });
+  els.btnZoomReset?.addEventListener('click', () => {
+    canvasZoom = 1;
+    applyCanvasZoom();
+  });
+
+  const copySelectedSlot = () => {
+    const sel = state.selectedSlot;
+    const slot = sel && getActiveLevel().cabinets[sel.cabIdx]?.slots[sel.slotIdx];
+    if (!slot) return;
+    clipboardSlotItems = cloneData(slot.items);
+    renderSelectionToolbar();
+    toast(`Copied ${clipboardSlotItems.length} item(s) from Cab #${sel.cabIdx + 1} Slot #${sel.slotIdx + 1}`);
+  };
+  const pasteIntoSelectedSlot = () => {
+    if (!Array.isArray(clipboardSlotItems)) return;
+    const sel = state.selectedSlot;
+    const level = getActiveLevel();
+    const cab = sel && level.cabinets[sel.cabIdx];
+    const slot = cab?.slots[sel.slotIdx];
+    if (!slot) return;
+    if (cab.kind === CABINET_KIND.DISPENSER && sel.slotIdx !== DISPENSER_SLOT) {
+      toast('Cannot paste into inactive Dispenser slot', 'err');
+      return;
+    }
+    pushHistory();
+    slot.items = cloneData(clipboardSlotItems);
+    saveState();
+    renderCabinetGrid();
+    renderSlotInspector();
+    renderValidation();
+    toast(`Pasted ${slot.items.length} item(s) into Cab #${sel.cabIdx + 1} Slot #${sel.slotIdx + 1}`, 'ok');
+  };
+  const duplicateSelectedCabinet = () => {
+    const sel = state.selectedSlot;
+    const level = getActiveLevel();
+    if (!sel || !level.cabinets[sel.cabIdx]) return;
+    pushHistory();
+    level.cabinets.splice(sel.cabIdx + 1, 0, cloneData(level.cabinets[sel.cabIdx]));
+    if (Array.isArray(level.cabinetLocks)) {
+      level.cabinetLocks.forEach((l) => {
+        if (l.cabinet > sel.cabIdx) l.cabinet++;
+      });
+    }
+    state.selectedSlot = { cabIdx: sel.cabIdx + 1, slotIdx: sel.slotIdx };
+    saveState();
+    renderAll();
+    toast(`Duplicated Cabinet #${sel.cabIdx + 1}`, 'ok');
+  };
+  const clearSelectedSlot = () => {
+    const sel = state.selectedSlot;
+    const slot = sel && getActiveLevel().cabinets[sel.cabIdx]?.slots[sel.slotIdx];
+    if (!slot || slot.items.length === 0) return;
+    pushHistory();
+    slot.items = [];
+    saveState();
+    renderCabinetGrid();
+    renderSlotInspector();
+    renderValidation();
+  };
+
+  els.btnCtxCopySlot?.addEventListener('click', copySelectedSlot);
+  els.btnCtxPasteSlot?.addEventListener('click', pasteIntoSelectedSlot);
+  els.btnCtxDupCab?.addEventListener('click', duplicateSelectedCabinet);
+  els.btnCtxClearSlot?.addEventListener('click', clearSelectedSlot);
+  els.btnCtxDeselect?.addEventListener('click', () => {
+    state.selectedSlot = null;
+    renderCabinetGrid();
+    renderSlotInspector();
+  });
+
+  // Warn before closing/reloading tab with unsaved changes
+  window.addEventListener('beforeunload', (e) => {
+    if (isLevelDirty()) {
+      e.preventDefault();
+      e.returnValue = '';
+    }
+  });
+
+  // Undo / Redo / Save / Productivity shortcuts
   els.btnUndo.addEventListener('click', undo);
   els.btnRedo.addEventListener('click', redo);
   window.addEventListener('keydown', (e) => {
+    const tag = document.activeElement?.tagName;
+    const inTextField = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
       e.preventDefault();
       if (isLevelDirty()) commitWorkingLevel();
       return;
     }
+    if (e.key === 'Escape') {
+      const openModal = document.querySelector('.modal-backdrop:not(.hidden)');
+      if (openModal) {
+        if (openModal.id === 'playtestModal' && playtestSession) playtestSession.stopAutoplay();
+        openModal.classList.add('hidden');
+        return;
+      }
+      if (state.selectedSlot) {
+        state.selectedSlot = null;
+        renderCabinetGrid();
+        renderSlotInspector();
+      }
+      return;
+    }
+    if (inTextField) return;
+
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !e.shiftKey) {
-      if (document.activeElement.tagName === 'INPUT') return;
       e.preventDefault();
       undo();
     } else if (
       ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'y') ||
       ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'z')
     ) {
-      if (document.activeElement.tagName === 'INPUT') return;
       e.preventDefault();
       redo();
+    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'c' && state.selectedSlot) {
+      e.preventDefault();
+      copySelectedSlot();
+    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'v' && state.selectedSlot && clipboardSlotItems) {
+      e.preventDefault();
+      pasteIntoSelectedSlot();
+    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'd' && state.selectedSlot) {
+      e.preventDefault();
+      duplicateSelectedCabinet();
+    } else if ((e.key === 'Delete' || e.key === 'Backspace') && state.selectedSlot) {
+      e.preventDefault();
+      clearSelectedSlot();
+    } else if (e.key === '1') {
+      setToolMode('inspect');
+    } else if (e.key === '2') {
+      setToolMode('paint');
+    } else if (e.key === '3') {
+      setToolMode('stack');
+    } else if (e.key === '?') {
+      els.shortcutsModal?.classList.remove('hidden');
     }
   });
 
@@ -2074,8 +2389,16 @@ function bindEvents() {
     toast('Shuffled board items');
   });
   els.btnClearBoard.addEventListener('click', () => {
+    const level = getActiveLevel();
+    const total = level.cabinets.reduce(
+      (s, c) => s + c.slots.reduce((s2, sl) => s2 + sl.items.filter((i) => i.categoryId != null).length, 0),
+      0
+    );
+    if (total > 0 && !confirm(`Clear all ${total} item(s) across ${level.cabinets.length} cabinets in "${level.levelName}"?`)) {
+      return;
+    }
     pushHistory();
-    getActiveLevel().cabinets.forEach((c) => c.slots.forEach((s) => (s.items = [])));
+    level.cabinets.forEach((c) => c.slots.forEach((s) => (s.items = [])));
     saveState();
     renderAll();
     toast('Cleared all items from cabinets');
@@ -2154,6 +2477,20 @@ function bindEvents() {
   });
   els.btnDeleteCategoryModal.addEventListener('click', () => {
     if (!editingCategoryId || state.categories.length <= 1) return;
+    const cat = getCategory(editingCategoryId);
+    const affectedLevels = state.levels.filter(
+      (lvl) =>
+        lvl.boxQueue.some((b) => b.categoryId === editingCategoryId) ||
+        lvl.cabinets.some((c) => c.slots.some((s) => s.items.some((i) => i.categoryId === editingCategoryId)))
+    ).length;
+    if (
+      affectedLevels > 0 &&
+      !confirm(
+        `Category "${cat?.displayName || editingCategoryId}" is used in ${affectedLevels} level(s). Delete it and remove all its items/boxes?`
+      )
+    ) {
+      return;
+    }
     state.categories = state.categories.filter((c) => c.id !== editingCategoryId);
     // Clean references across saved levels & working draft
     const targets = workingLevel ? [...state.levels, workingLevel] : state.levels;
@@ -2215,11 +2552,19 @@ function bindEvents() {
 
   // Playtest (uses saved level)
   els.btnPlaytest.addEventListener('click', () => {
-    if (isLevelDirty()) {
+    const savedLvl = getSavedActiveLevel();
+    const dirty = isLevelDirty();
+    if (els.playtestVersionBadge) {
+      els.playtestVersionBadge.textContent = dirty
+        ? `${savedLvl.levelName} · Saved (unsaved draft not included)`
+        : `${savedLvl.levelName} · Saved`;
+      els.playtestVersionBadge.className = `badge ${dirty ? 'badge-warn' : 'badge-muted'}`;
+    }
+    if (dirty) {
       toast('Playtesting last saved level — click Save to apply current edits.', 'info');
     }
     if (playtestSession) playtestSession.stopAutoplay();
-    playtestSession = new PlaytestSession(getSavedActiveLevel(), state.categories, {
+    playtestSession = new PlaytestSession(savedLvl, state.categories, {
       movesEl: els.playtestMoves,
       remainingEl: els.playtestRemaining,
       completedEl: els.playtestCompleted,

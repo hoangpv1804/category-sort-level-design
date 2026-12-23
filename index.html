@@ -7,13 +7,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=16" />
+  <link rel="stylesheet" href="./styles.css?v=17" />
 </head>
 <body>
   <div class="app-shell">
     <!-- Top Header Bar -->
     <header class="topbar">
       <div class="topbar-left">
+        <button id="btnToggleLeft" class="icon-btn" title="Toggle Content Library sidebar">◧</button>
         <div class="brand">
           <span class="brand-icon" aria-hidden="true">◈</span>
           <div>
@@ -35,6 +36,7 @@
 
       <div class="topbar-right">
         <button id="btnCloudSync" class="btn btn-ghost btn-sm" title="Connect to Cloudflare Worker for live GitHub deploy sync">☁ Cloud</button>
+        <button id="btnVersionHistory" class="btn btn-ghost btn-sm" title="View &amp; restore saved snapshots of this level">🕘 History</button>
 
         <div class="divider-v"></div>
 
@@ -47,7 +49,7 @@
 
         <div class="btn-group">
           <button id="btnUndo" class="btn btn-ghost btn-sm" title="Undo (Ctrl+Z)">↶ Undo</button>
-          <button id="btnRedo" class="btn btn-ghost btn-sm" title="Redo (Ctrl+Y)">↷ Redo</button>
+          <button id="btnRedo" class="btn btn-ghost btn-sm" title="Redo (Ctrl+Y / Ctrl+Shift+Z)">↷ Redo</button>
         </div>
 
         <div class="divider-v"></div>
@@ -56,9 +58,11 @@
 
         <div class="btn-group">
           <button id="btnImportFile" class="btn btn-secondary btn-sm" title="Import .json or Unity .asset">↑ Import</button>
-          <button id="btnJsonPreview" class="btn btn-secondary btn-sm" title="View JSON & C# structs">{ } JSON</button>
-          <button id="btnExportJson" class="btn btn-primary btn-sm" title="Download level JSON">↓ Export JSON</button>
+          <button id="btnJsonPreview" class="btn btn-secondary btn-sm" title="View JSON &amp; C# structs">{ } JSON</button>
+          <button id="btnExportJson" class="btn btn-primary btn-sm" title="Download level JSON">↓ Export</button>
         </div>
+        <button id="btnShortcutsHelp" class="icon-btn" title="Keyboard shortcuts (?)">?</button>
+        <button id="btnToggleRight" class="icon-btn" title="Toggle Inspector &amp; Validation sidebar">◨</button>
         <input id="fileImportInput" type="file" accept=".json,.asset,.yaml,.yml" multiple hidden />
       </div>
     </header>
@@ -73,11 +77,11 @@
         </div>
 
         <div class="tool-mode-bar">
-          <span class="field-label">Click Mode</span>
+          <span class="field-label">Tool</span>
           <div class="segmented-control" id="toolModeControl">
-            <button data-mode="paint" class="seg-btn" title="Replace or set top item in slot">Paint</button>
-            <button data-mode="stack" class="seg-btn" title="Push item onto slot stack">Stack</button>
-            <button data-mode="inspect" class="seg-btn active" title="Select slot to inspect layers">Inspect</button>
+            <button data-mode="inspect" class="seg-btn active" title="Inspect &amp; select slot queue (Shortcut: 1)">🔍 Inspect <kbd>1</kbd></button>
+            <button data-mode="paint" class="seg-btn" title="Replace front item with brush (Shortcut: 2)">🖌 Paint <kbd>2</kbd></button>
+            <button data-mode="stack" class="seg-btn" title="Push brush item to slot queue (Shortcut: 3)">📚 Stack <kbd>3</kbd></button>
           </div>
         </div>
 
@@ -141,9 +145,30 @@
               <h3>Cabinets</h3>
               <span class="badge badge-muted" id="cabinetSummary">0 cabinets · 0 items</span>
             </div>
-            <div class="hint-text">Click slot: apply brush &amp; inspect queue · Hover <strong>+</strong>: queue item behind · Right-click: pop front · Drag: move</div>
+            <div class="section-actions">
+              <div class="zoom-control" title="Canvas zoom">
+                <button id="btnZoomOut" class="icon-btn" title="Zoom out">−</button>
+                <span id="zoomLabel" class="zoom-label">100%</span>
+                <button id="btnZoomIn" class="icon-btn" title="Zoom in">+</button>
+                <button id="btnZoomReset" class="icon-btn" title="Reset zoom to 100%">1:1</button>
+              </div>
+            </div>
           </div>
-          <div class="cabinet-grid" id="cabinetGrid"></div>
+
+          <!-- Contextual Selection Toolbar (visible when a slot is selected) -->
+          <div id="selectionToolbar" class="selection-toolbar hidden">
+            <span id="selectionToolbarLabel" class="selection-toolbar-label">Selected: Cab #1 · Slot #1</span>
+            <div class="params-spacer"></div>
+            <button id="btnCtxCopySlot" class="btn btn-secondary btn-xs" title="Copy slot queue (Ctrl+C)">❐ Copy</button>
+            <button id="btnCtxPasteSlot" class="btn btn-secondary btn-xs" title="Paste copied slot queue (Ctrl+V)" disabled>📋 Paste</button>
+            <button id="btnCtxDupCab" class="btn btn-secondary btn-xs" title="Duplicate selected cabinet (Ctrl+D)">+ Dup Cab</button>
+            <button id="btnCtxClearSlot" class="btn btn-ghost btn-xs btn-danger-hover" title="Clear selected slot (Delete)">✕ Clear</button>
+            <button id="btnCtxDeselect" class="icon-btn" title="Deselect (Esc)">✕</button>
+          </div>
+
+          <div class="cabinet-zoom-stage" id="cabinetZoomStage">
+            <div class="cabinet-grid" id="cabinetGrid" data-tool-mode="inspect"></div>
+          </div>
         </div>
       </section>
 
@@ -273,6 +298,7 @@
       <div class="modal-header">
         <div class="playtest-header-info">
           <h3>Interactive Playtest</h3>
+          <span id="playtestVersionBadge" class="badge badge-muted">Level_01 · Saved</span>
           <span id="playtestStatusBadge" class="badge badge-accent">Playing</span>
         </div>
         <button class="icon-btn" data-close-modal="playtestModal" aria-label="Close">✕</button>
@@ -368,6 +394,48 @@
     </div>
   </div>
 
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal-backdrop hidden" id="shortcutsModal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3>Keyboard Shortcuts</h3>
+        <button class="icon-btn" data-close-modal="shortcutsModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="shortcuts-grid">
+          <div class="shortcut-row"><span>Save level</span><kbd>Ctrl / Cmd + S</kbd></div>
+          <div class="shortcut-row"><span>Undo</span><kbd>Ctrl / Cmd + Z</kbd></div>
+          <div class="shortcut-row"><span>Redo</span><kbd>Ctrl / Cmd + Shift + Z</kbd></div>
+          <div class="shortcut-row"><span>Inspect tool</span><kbd>1</kbd></div>
+          <div class="shortcut-row"><span>Paint tool</span><kbd>2</kbd></div>
+          <div class="shortcut-row"><span>Stack tool</span><kbd>3</kbd></div>
+          <div class="shortcut-row"><span>Copy selected slot queue</span><kbd>Ctrl / Cmd + C</kbd></div>
+          <div class="shortcut-row"><span>Paste into selected slot</span><kbd>Ctrl / Cmd + V</kbd></div>
+          <div class="shortcut-row"><span>Duplicate selected cabinet</span><kbd>Ctrl / Cmd + D</kbd></div>
+          <div class="shortcut-row"><span>Clear selected slot</span><kbd>Delete / Backspace</kbd></div>
+          <div class="shortcut-row"><span>Deselect / close modal</span><kbd>Esc</kbd></div>
+          <div class="shortcut-row"><span>Show shortcuts</span><kbd>?</kbd></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Version History Modal -->
+  <div class="modal-backdrop hidden" id="historyModal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3 id="historyModalTitle">Version History</h3>
+        <button class="icon-btn" data-close-modal="historyModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="empty-hint" style="margin-bottom:10px">
+          Every time you click <strong>Save</strong>, a local snapshot is stored (up to 15 per level). Restoring loads it into your draft so you can review before clicking <strong>Save</strong>.
+        </p>
+        <div id="historyList" class="history-list"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Container -->
   <div class="toast-container" id="toastContainer"></div>
 
@@ -379,6 +447,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=16"></script>
+  <script type="module" src="./js/app.js?v=17"></script>
 </body>
 </html>
