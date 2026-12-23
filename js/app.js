@@ -21,7 +21,11 @@ import {
   autoFillBalancedLevel
 } from './validator.js';
 import { PlaytestSession } from './playtest.js?v=5';
-import { evaluateLevelWinrate, evaluateAllLevels } from './botEvaluator.js?v=1';
+import {
+  evaluateLevelWinrate,
+  evaluateAllLevels,
+  smartAutoFillLevel
+} from './botEvaluator.js?v=2';
 
 const STORAGE_KEY = 'category_sort_editor_state_v4';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
@@ -36,6 +40,12 @@ let cloudSyncInFlight = false;
 let clipboardSlotItems = null;
 let canvasZoom = 1;
 let lastSavedAt = null;
+let autoFillState = {
+  difficulty: 'normal',
+  trials: 100,
+  candidateResult: null,
+  running: false
+};
 
 // Application State
 let state = {
@@ -181,6 +191,15 @@ const els = {
   historyModal: document.getElementById('historyModal'),
   historyModalTitle: document.getElementById('historyModalTitle'),
   historyList: document.getElementById('historyList'),
+
+  // Smart Auto-Fill modal
+  autoFillModal: document.getElementById('autoFillModal'),
+  autoFillTierGroup: document.getElementById('autoFillTierGroup'),
+  autoFillBotSelect: document.getElementById('autoFillBotSelect'),
+  autoFillTrialsGroup: document.getElementById('autoFillTrialsGroup'),
+  autoFillResultBox: document.getElementById('autoFillResultBox'),
+  btnAutoFillRun: document.getElementById('btnAutoFillRun'),
+  btnAutoFillApply: document.getElementById('btnAutoFillApply'),
 
   toastContainer: document.getElementById('toastContainer')
 };
@@ -646,9 +665,9 @@ function renderAll() {
 }
 
 function getWinrateColor(winRate) {
-  if (winRate >= 70) return '#10b981';
-  if (winRate >= 45) return '#6366f1';
-  if (winRate >= 20) return '#f59e0b';
+  if (winRate > 95) return '#10b981';
+  if (winRate > 65) return '#f59e0b';
+  if (winRate > 40) return '#fb7185';
   return '#ef4444';
 }
 
@@ -660,12 +679,7 @@ function resetWinrateCard() {
     '<p class="empty-hint">Click <strong>▶ Run</strong> to simulate this level with the autoplay bot.</p>';
 }
 
-function runCurrentLevelWinrate() {
-  const level = getActiveLevel();
-  const strategy = els.botStrategySelect?.value || 'smart';
-  const trials = Math.min(300, Math.max(10, Number(els.botTrialsInput?.value) || 50));
-  const rep = evaluateLevelWinrate(level, state.categories, { trials, strategy });
-
+function renderWinrateReportIntoCard(rep) {
   els.winrateDiffBadge.className = `badge ${rep.difficulty.cls}`;
   els.winrateDiffBadge.textContent = rep.difficulty.label;
 
@@ -697,6 +711,107 @@ function runCurrentLevelWinrate() {
       </div>
     </div>
   `;
+}
+
+function runCurrentLevelWinrate() {
+  const level = getActiveLevel();
+  const strategy = els.botStrategySelect?.value || 'smart';
+  const trials = Math.min(500, Math.max(10, Number(els.botTrialsInput?.value) || 100));
+  const rep = evaluateLevelWinrate(level, state.categories, { trials, strategy });
+  renderWinrateReportIntoCard(rep);
+}
+
+function openAutoFillModal() {
+  autoFillState.candidateResult = null;
+  if (els.autoFillBotSelect && els.botStrategySelect) {
+    els.autoFillBotSelect.value = els.botStrategySelect.value;
+  }
+  if (els.btnAutoFillApply) els.btnAutoFillApply.disabled = true;
+  if (els.btnAutoFillRun) {
+    els.btnAutoFillRun.disabled = false;
+    els.btnAutoFillRun.textContent = '✦ Generate';
+  }
+  if (els.autoFillResultBox) {
+    els.autoFillResultBox.innerHTML =
+      '<p class="empty-hint">Choose difficulty, bot mode, and trial count (100 / 300 / 500), then click <strong>✦ Generate</strong> to find a solvable layout.</p>';
+  }
+  els.autoFillModal?.classList.remove('hidden');
+}
+
+async function runSmartAutoFillSearch() {
+  if (autoFillState.running) return;
+  autoFillState.running = true;
+  autoFillState.candidateResult = null;
+  els.btnAutoFillRun.disabled = true;
+  els.btnAutoFillApply.disabled = true;
+  els.btnAutoFillRun.textContent = '⏳ Searching...';
+
+  const strategy = els.autoFillBotSelect?.value || 'smart';
+  const trials = autoFillState.trials;
+  const difficulty = autoFillState.difficulty;
+
+  try {
+    const res = await smartAutoFillLevel(getActiveLevel(), state.categories, {
+      difficulty,
+      strategy,
+      trials,
+      onProgress: ({ tested, maxCandidates, lastWinRate }) => {
+        els.autoFillResultBox.innerHTML = `
+          <div class="winrate-big-row">
+            <strong>Testing candidate ${tested} / ${maxCandidates}...</strong>
+            <span class="muted">Last screen: ${lastWinRate}%</span>
+          </div>
+          <div class="winrate-bar">
+            <div class="winrate-bar-fill" style="width:${Math.round((tested / maxCandidates) * 100)}%;background:var(--primary)"></div>
+          </div>
+        `;
+      }
+    });
+
+    autoFillState.candidateResult = res;
+    const rep = res.report;
+    const barColor = getWinrateColor(rep.winRate);
+    const matchBadge = res.matched
+      ? `<span class="badge badge-ok">✓ Matched ${res.tier.label} (${res.tier.desc})</span>`
+      : res.solvable
+        ? `<span class="badge badge-warn">Closest Solvable (${rep.winRate}%)</span>`
+        : '<span class="badge badge-err">Unsolvable — check moveLimit or locks</span>';
+
+    els.autoFillResultBox.innerHTML = `
+      <div class="winrate-big-row">
+        <strong class="winrate-pct" style="color:${barColor}">${rep.winRate}%</strong>
+        ${matchBadge}
+      </div>
+      <div class="winrate-bar">
+        <div class="winrate-bar-fill" style="width:${rep.winRate}%;background:${barColor}"></div>
+      </div>
+      <div class="winrate-stats-grid">
+        <div class="winrate-stat">
+          <span>Wins / Trials</span>
+          <strong>${rep.wins} / ${rep.trials} (${rep.strategy === 'smart' ? 'Smart' : 'Casual'})</strong>
+        </div>
+        <div class="winrate-stat">
+          <span>Avg Moves / Limit</span>
+          <strong>${rep.avgMovesOnWin !== null ? rep.avgMovesOnWin : '—'} / ${rep.moveLimit}</strong>
+        </div>
+        <div class="winrate-stat">
+          <span>Deadlocks / OOM</span>
+          <strong>${rep.deadlocks} / ${rep.outOfMoves}</strong>
+        </div>
+        <div class="winrate-stat">
+          <span>Candidates Tested</span>
+          <strong>${res.testedCandidates} · Buf Peak ${rep.avgBufferPeak}</strong>
+        </div>
+      </div>
+    `;
+    els.btnAutoFillApply.disabled = !res.solvable;
+  } catch (err) {
+    els.autoFillResultBox.innerHTML = `<div class="val-item err">Error: ${escapeHtml(err.message)}</div>`;
+  } finally {
+    autoFillState.running = false;
+    els.btnAutoFillRun.disabled = false;
+    els.btnAutoFillRun.textContent = '↻ Re-roll';
+  }
 }
 
 function runAllLevelsBenchmark() {
@@ -2364,12 +2479,38 @@ function bindEvents() {
     renderCabinetGrid();
     renderValidation();
   });
-  els.btnGenerateLevel.addEventListener('click', () => {
+  els.btnGenerateLevel.addEventListener('click', openAutoFillModal);
+  els.autoFillTierGroup?.querySelectorAll('.autofill-tier-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      autoFillState.difficulty = btn.dataset.tier;
+      els.autoFillTierGroup.querySelectorAll('.autofill-tier-btn').forEach((b) => {
+        b.classList.toggle('active', b === btn);
+      });
+    });
+  });
+  els.autoFillTrialsGroup?.querySelectorAll('.seg-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      autoFillState.trials = Number(btn.dataset.trials) || 100;
+      els.autoFillTrialsGroup.querySelectorAll('.seg-btn').forEach((b) => {
+        b.classList.toggle('active', b === btn);
+      });
+    });
+  });
+  els.btnAutoFillRun?.addEventListener('click', runSmartAutoFillSearch);
+  els.btnAutoFillApply?.addEventListener('click', () => {
+    const res = autoFillState.candidateResult;
+    if (!res || !res.level) return;
     pushHistory();
-    autoFillBalancedLevel(getActiveLevel(), state.categories);
+    workingLevel = normalizeLevel(cloneData(res.level));
+    state.selectedSlot = null;
+    els.autoFillModal.classList.add('hidden');
     saveState();
     renderAll();
-    toast('Auto-filled balanced items across cabinets', 'ok');
+    renderWinrateReportIntoCard(res.report);
+    toast(
+      `Applied Auto-Fill (${res.report.winRate}% winrate over ${res.report.trials} trials)`,
+      'ok'
+    );
   });
   els.btnShuffleBoard.addEventListener('click', () => {
     pushHistory();

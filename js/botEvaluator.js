@@ -2,8 +2,8 @@
 // Mirrors Unity BoardModel rules: 4 open buffer slots, cabinet-wide queue[0] -> queue[1]
 // layer sync, Dispenser cabinets, count locks (per collected item), and category locks.
 
-import { CABINET_KIND } from './schema.js';
-import { validateLevel } from './validator.js';
+import { CABINET_KIND, DISPENSER_SLOT, MAX_DISPENSER_ITEMS } from './schema.js';
+import { validateLevel, syncBoxQueueWithItems } from './validator.js';
 
 function advanceCabinetLayers(cab) {
   let safety = 0;
@@ -17,12 +17,41 @@ function advanceCabinetLayers(cab) {
   }
 }
 
+export const DIFFICULTY_TIERS = {
+  normal: {
+    id: 'normal',
+    label: 'Normal',
+    desc: '> 95% winrate',
+    min: 95,
+    max: 100,
+    target: 98,
+    cls: 'badge-ok'
+  },
+  hard: {
+    id: 'hard',
+    label: 'Hard',
+    desc: '> 65% winrate',
+    min: 65,
+    max: 95,
+    target: 78,
+    cls: 'badge-warn'
+  },
+  super_hard: {
+    id: 'super_hard',
+    label: 'Super Hard',
+    desc: '> 40% winrate',
+    min: 40,
+    max: 65,
+    target: 52,
+    cls: 'badge-err'
+  }
+};
+
 export function getDifficultyBadge(winRate) {
-  if (winRate >= 90) return { label: 'Very Easy', cls: 'badge-ok' };
-  if (winRate >= 70) return { label: 'Easy', cls: 'badge-ok' };
-  if (winRate >= 45) return { label: 'Medium', cls: 'badge-accent' };
-  if (winRate >= 20) return { label: 'Hard', cls: 'badge-warn' };
-  return { label: 'Very Hard', cls: 'badge-err' };
+  if (winRate > 95) return { label: 'Normal (>95%)', cls: 'badge-ok' };
+  if (winRate > 65) return { label: 'Hard (>65%)', cls: 'badge-warn' };
+  if (winRate > 40) return { label: 'Super Hard (>40%)', cls: 'badge-err' };
+  return { label: 'Unsolvable / ≤40%', cls: 'badge-err' };
 }
 
 /**
@@ -303,9 +332,9 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
 export function evaluateLevelWinrate(
   level,
   categories,
-  { trials = 50, strategy = 'smart', holdingOpen = 4 } = {}
+  { trials = 100, strategy = 'smart', holdingOpen = 4 } = {}
 ) {
-  const numTrials = Math.min(300, Math.max(1, Number(trials) || 50));
+  const numTrials = Math.min(500, Math.max(1, Number(trials) || 100));
   const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 4));
   const strat = strategy === 'casual' ? 'casual' : 'smart';
 
@@ -359,4 +388,266 @@ export function evaluateLevelWinrate(
 
 export function evaluateAllLevels(levels, categories, options = {}) {
   return levels.map((lvl) => evaluateLevelWinrate(lvl, categories, options));
+}
+
+function shuffleInPlace(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+/**
+ * Generate a single valid candidate arrangement for `sourceLevel` with controllable
+ * burialBias (0 = early-box items on front layer / easiest, 1 = early-box items buried / hardest).
+ */
+function generateCandidateBoard(sourceLevel, categories, burialBias = 0) {
+  const candidate = JSON.parse(JSON.stringify(sourceLevel));
+  const catMap = new Map(categories.map((c) => [c.id, c]));
+
+  // Collect active slots (respecting Dispenser slot 1)
+  const activeSlotRefs = [];
+  candidate.cabinets.forEach((cab, ci) => {
+    const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
+    cab.slots.forEach((slot, si) => {
+      slot.items = [];
+      if (!isDispenser || si === DISPENSER_SLOT) {
+        activeSlotRefs.push({ ci, si, slot, isDispenser });
+      }
+    });
+  });
+  if (activeSlotRefs.length === 0) return candidate;
+
+  // Build balanced item pool from boxQueue (or evenly from categories if boxQueue is empty)
+  const pool = [];
+  const spriteCursor = new Map();
+  const nextSpriteIdx = (cat) => {
+    const count = Math.max(1, cat.itemSprites.length);
+    const cur = spriteCursor.get(cat.id) ?? Math.floor(Math.random() * count);
+    spriteCursor.set(cat.id, cur + 1);
+    return cur % count;
+  };
+
+  if (candidate.boxQueue.length > 0) {
+    candidate.boxQueue.forEach((box, boxOrder) => {
+      const cat = catMap.get(box.categoryId) || categories[0];
+      for (let i = 0; i < box.capacity; i++) {
+        pool.push({
+          categoryId: cat.id,
+          spriteIndex: nextSpriteIdx(cat),
+          boxOrder
+        });
+      }
+    });
+  } else {
+    for (let i = 0; i < activeSlotRefs.length; i++) {
+      const cat = categories[i % categories.length];
+      pool.push({
+        categoryId: cat.id,
+        spriteIndex: nextSpriteIdx(cat),
+        boxOrder: i % Math.max(1, categories.length)
+      });
+    }
+  }
+
+  // Track category-locked cabinets so we never create a circular lock deadlock
+  const catLockedCabinets = new Map();
+  (candidate.cabinetLocks || []).forEach((l) => {
+    if (l.categoryId != null) catLockedCabinets.set(l.cabinet, l.categoryId);
+  });
+
+  // Sort pool according to burialBias:
+  // burialBias ~ 0 => early boxOrder items go into Layer 0 first (easier)
+  // burialBias ~ 1 => late boxOrder items go into Layer 0 first, burying early items in Layer 1+ (harder)
+  const maxBoxOrder = Math.max(1, ...pool.map((p) => p.boxOrder));
+  pool.forEach((item) => {
+    const normOrder = item.boxOrder / maxBoxOrder; // 0 = earliest box, 1 = latest box
+    // When burialBias = 0: early items get small sortKey (placed first -> Layer 0)
+    // When burialBias = 1: late items get small sortKey (placed first -> Layer 0, burying early items)
+    const targetKey = (1 - burialBias) * normOrder + burialBias * (1 - normOrder);
+    item._sortKey = targetKey + (Math.random() - 0.5) * 0.45;
+  });
+  pool.sort((a, b) => a._sortKey - b._sortKey);
+
+  // Determine slot capacities (respecting Dispenser max 10 & falling cabinets single-layer rule)
+  const hasFalling = (Number(candidate.visibleRowsWhenFalling) || 0) > 0;
+  const maxSlotDepth = (ref) => {
+    if (ref.isDispenser) return MAX_DISPENSER_ITEMS;
+    if (hasFalling) return 1;
+    return 12;
+  };
+
+  // Fill Layer 0 first across all active slots, then Layer 1, Layer 2, ...
+  const remaining = [...pool];
+  let layer = 0;
+  while (remaining.length > 0 && layer < 12) {
+    const layerSlots = shuffleInPlace(
+      activeSlotRefs.filter((ref) => ref.slot.items.length === layer && layer < maxSlotDepth(ref))
+    );
+    if (layerSlots.length === 0) break;
+
+    for (const ref of layerSlots) {
+      if (remaining.length === 0) break;
+      const forbiddenCat = catLockedCabinets.get(ref.ci);
+      // Prefer an item that does not violate this cabinet's category lock
+      let pickIdx = remaining.findIndex((it) => it.categoryId !== forbiddenCat);
+      if (pickIdx === -1) pickIdx = 0;
+      const [chosen] = remaining.splice(pickIdx, 1);
+      ref.slot.items.push({
+        categoryId: chosen.categoryId,
+        spriteIndex: chosen.spriteIndex
+      });
+    }
+    layer++;
+  }
+
+  // Pad uneven back layers within each Shelf cabinet with explicit null spacers so layers align cleanly
+  candidate.cabinets.forEach((cab) => {
+    if (cab.kind === CABINET_KIND.DISPENSER) return;
+    const maxLen = Math.max(0, ...cab.slots.map((s) => s.items.length));
+    if (maxLen <= 1) return;
+    cab.slots.forEach((s) => {
+      while (s.items.length < maxLen) {
+        s.items.push({ categoryId: null, spriteIndex: 0 });
+      }
+    });
+  });
+
+  if (candidate.boxQueue.length === 0) {
+    syncBoxQueueWithItems(candidate);
+  }
+
+  return candidate;
+}
+
+function inDifficultyBand(winRate, tier) {
+  if (tier.id === 'normal') return winRate > 95;
+  if (tier.id === 'hard') return winRate > 65 && winRate <= 95;
+  if (tier.id === 'super_hard') return winRate > 40 && winRate <= 65;
+  return winRate > 0;
+}
+
+function distanceToTier(winRate, tier) {
+  if (inDifficultyBand(winRate, tier)) return Math.abs(winRate - tier.target) * 0.1;
+  if (winRate <= 0) return 1000;
+  if (winRate <= tier.min) return (tier.min - winRate) + 20;
+  return (winRate - tier.max) + 10;
+}
+
+/**
+ * Smart Auto-Fill: generates valid, solvable candidate arrangements and evaluates them
+ * with the selected bot (`smart` | `casual`) over `trials` (100 | 300 | 500) to match
+ * the target difficulty tier (`normal` >95%, `hard` >65%, `super_hard` >40%).
+ */
+export async function smartAutoFillLevel(
+  sourceLevel,
+  categories,
+  {
+    difficulty = 'normal',
+    strategy = 'smart',
+    trials = 100,
+    holdingOpen = 4,
+    maxCandidates = 28,
+    onProgress = null
+  } = {}
+) {
+  const tier = DIFFICULTY_TIERS[difficulty] || DIFFICULTY_TIERS.normal;
+  const finalTrials = [100, 300, 500].includes(Number(trials)) ? Number(trials) : 100;
+  const screenTrials = 25;
+
+  // Adaptive bracket search over burialBias in [0.0, 1.0]
+  // bias=0 => easiest (highest winrate), bias=1 => hardest (lowest winrate)
+  let lowBias = tier.id === 'normal' ? 0.0 : 0.05;
+  let highBias = tier.id === 'normal' ? 0.35 : 0.95;
+
+  let bestCandidate = null;
+  let bestScreenScore = Infinity;
+  let matchedCandidate = null;
+  let matchedReport = null;
+  let tested = 0;
+
+  for (let i = 0; i < maxCandidates; i++) {
+    tested++;
+    const mid = (lowBias + highBias) / 2;
+    const jitter = (Math.random() - 0.5) * Math.max(0.06, (highBias - lowBias) * 0.35);
+    const bias = Math.max(0, Math.min(1, i === 0 && tier.id === 'normal' ? 0 : mid + jitter));
+
+    const cand = generateCandidateBoard(sourceLevel, categories, bias);
+    const val = validateLevel(cand, categories);
+    if (val.status === 'err') continue;
+
+    // Stage 1: fast screening
+    const screenRep = evaluateLevelWinrate(cand, categories, {
+      trials: screenTrials,
+      strategy,
+      holdingOpen
+    });
+
+    // Adapt bracket toward target winrate band
+    if (screenRep.winRate > tier.max) {
+      lowBias = Math.min(highBias - 0.02, Math.max(lowBias, bias));
+    } else if (screenRep.winRate <= tier.min) {
+      highBias = Math.max(lowBias + 0.02, Math.min(highBias, bias));
+    }
+
+    const score = distanceToTier(screenRep.winRate, tier);
+    if (screenRep.wins > 0 && score < bestScreenScore) {
+      bestScreenScore = score;
+      bestCandidate = cand;
+    }
+
+    if (onProgress) {
+      onProgress({ tested, maxCandidates, lastWinRate: screenRep.winRate });
+      // Yield to browser event loop so UI stays responsive
+      await new Promise((r) => setTimeout(r, 0));
+    }
+
+    // Stage 2: if screening hits inside target band, verify with full 100/300/500 trials
+    if (inDifficultyBand(screenRep.winRate, tier)) {
+      const fullRep = evaluateLevelWinrate(cand, categories, {
+        trials: finalTrials,
+        strategy,
+        holdingOpen
+      });
+      if (inDifficultyBand(fullRep.winRate, tier)) {
+        matchedCandidate = cand;
+        matchedReport = fullRep;
+        break;
+      }
+      const fullScore = distanceToTier(fullRep.winRate, tier);
+      if (fullRep.wins > 0 && fullScore < bestScreenScore) {
+        bestScreenScore = fullScore;
+        bestCandidate = cand;
+      }
+    }
+  }
+
+  if (matchedCandidate && matchedReport) {
+    return {
+      matched: true,
+      solvable: matchedReport.wins > 0,
+      testedCandidates: tested,
+      tier,
+      level: matchedCandidate,
+      report: matchedReport
+    };
+  }
+
+  // Fallback: run full evaluation on the best solvable candidate found
+  const finalCand = bestCandidate || generateCandidateBoard(sourceLevel, categories, 0);
+  const finalRep = evaluateLevelWinrate(finalCand, categories, {
+    trials: finalTrials,
+    strategy,
+    holdingOpen
+  });
+
+  return {
+    matched: inDifficultyBand(finalRep.winRate, tier),
+    solvable: finalRep.wins > 0,
+    testedCandidates: tested,
+    tier,
+    level: finalCand,
+    report: finalRep
+  };
 }

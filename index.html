@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=23" />
+  <link rel="stylesheet" href="./styles.css?v=24" />
 </head>
 <body>
   <div class="app-shell">
@@ -215,7 +215,11 @@
               <option value="smart">Smart Bot</option>
               <option value="casual">Casual Bot</option>
             </select>
-            <input id="botTrialsInput" type="number" min="10" max="300" step="10" value="50" class="num-input bot-trials-input" title="Number of autoplay trials" />
+            <select id="botTrialsInput" class="select-input select-sm bot-trials-input" title="Number of autoplay trials">
+              <option value="100" selected>100</option>
+              <option value="300">300</option>
+              <option value="500">500</option>
+            </select>
             <button id="btnRunWinrate" class="btn btn-primary btn-xs" title="Evaluate current level winrate">▶ Run</button>
           </div>
           <div id="winrateResultCard" class="winrate-result-card">
@@ -441,6 +445,63 @@
     </div>
   </div>
 
+  <!-- Smart Auto-Fill Modal -->
+  <div class="modal-backdrop hidden" id="autoFillModal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3>✦ Smart Auto-Fill &amp; Difficulty Solver</h3>
+        <button class="icon-btn" data-close-modal="autoFillModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group" style="margin-bottom:12px">
+          <label>Target Difficulty</label>
+          <div class="autofill-tier-grid" id="autoFillTierGroup">
+            <button type="button" class="autofill-tier-btn active" data-tier="normal">
+              <strong>Normal</strong>
+              <span>&gt; 95% winrate</span>
+            </button>
+            <button type="button" class="autofill-tier-btn" data-tier="hard">
+              <strong>Hard</strong>
+              <span>&gt; 65% winrate</span>
+            </button>
+            <button type="button" class="autofill-tier-btn" data-tier="super_hard">
+              <strong>Super Hard</strong>
+              <span>&gt; 40% winrate</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-row" style="margin-bottom:12px">
+          <div class="form-group flex-1">
+            <label for="autoFillBotSelect">Evaluation Bot</label>
+            <select id="autoFillBotSelect" class="select-input">
+              <option value="smart">Smart Bot</option>
+              <option value="casual">Casual Bot</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Trials (Wins / Total)</label>
+            <div class="segmented-control" id="autoFillTrialsGroup">
+              <button type="button" class="seg-btn active" data-trials="100">100</button>
+              <button type="button" class="seg-btn" data-trials="300">300</button>
+              <button type="button" class="seg-btn" data-trials="500">500</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="autoFillResultBox" class="autofill-result-box">
+          <p class="empty-hint">Choose difficulty, bot mode, and trial count, then click <strong>✦ Generate</strong> to search for a solvable layout matching your target winrate.</p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost btn-sm" data-close-modal="autoFillModal">Cancel</button>
+        <div class="params-spacer"></div>
+        <button id="btnAutoFillRun" class="btn btn-secondary btn-sm">✦ Generate</button>
+        <button id="btnAutoFillApply" class="btn btn-primary btn-sm" disabled>✓ Apply to Level</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Container -->
   <div class="toast-container" id="toastContainer"></div>
 
@@ -452,6 +513,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=22"></script>
+  <script type="module" src="./js/app.js?v=23"></script>
 </body>
 </html>

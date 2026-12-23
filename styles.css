@@ -2115,9 +2115,78 @@ kbd {
 }
 
 .bot-trials-input {
-  width: 54px;
+  width: 64px;
   height: 26px;
   font-size: 11px;
+  font-family: var(--font-mono);
+}
+
+/* Smart Auto-Fill Modal */
+.autofill-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.autofill-tier-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 10px 8px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+
+.autofill-tier-btn strong {
+  font-size: 13px;
+}
+
+.autofill-tier-btn span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.autofill-tier-btn:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--primary);
+}
+
+.autofill-tier-btn.active[data-tier="normal"] {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.14);
+  box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.35);
+}
+
+.autofill-tier-btn.active[data-tier="hard"] {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.14);
+  box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35);
+}
+
+.autofill-tier-btn.active[data-tier="super_hard"] {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.14);
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.35);
+}
+
+.autofill-result-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 92px;
+  justify-content: center;
 }
 
 .winrate-result-card {
