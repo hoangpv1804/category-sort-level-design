@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=15" />
+  <link rel="stylesheet" href="./styles.css?v=16" />
 </head>
 <body>
   <div class="app-shell">
@@ -171,6 +171,28 @@
           <div id="balanceTable" class="balance-table"></div>
           <div id="validationList" class="validation-list"></div>
         </div>
+
+        <div class="divider-h"></div>
+
+        <!-- Bot Winrate Evaluation -->
+        <div class="winrate-section">
+          <div class="panel-header">
+            <h2>Bot Winrate</h2>
+            <span id="winrateDiffBadge" class="badge badge-muted">Not run</span>
+          </div>
+          <div class="winrate-controls">
+            <select id="botStrategySelect" class="select-input select-sm flex-1" title="Bot AI strategy">
+              <option value="smart">Smart Bot</option>
+              <option value="casual">Casual Bot</option>
+            </select>
+            <input id="botTrialsInput" type="number" min="10" max="300" step="10" value="50" class="num-input bot-trials-input" title="Number of autoplay trials" />
+            <button id="btnRunWinrate" class="btn btn-primary btn-xs" title="Evaluate current level winrate">▶ Run</button>
+          </div>
+          <div id="winrateResultCard" class="winrate-result-card">
+            <p class="empty-hint">Click <strong>▶ Run</strong> to simulate this level with the autoplay bot.</p>
+          </div>
+          <button id="btnBenchmarkAll" class="btn btn-secondary btn-xs" style="width:100%;margin-top:8px" title="Evaluate winrate across all levels">📊 Benchmark All Levels</button>
+        </div>
       </aside>
     </main>
   </div>
@@ -270,6 +292,7 @@
             <strong id="playtestCompleted">0 / 3</strong>
           </div>
           <div class="params-spacer"></div>
+          <button id="btnAutoplayPlaytest" class="btn btn-secondary btn-sm" title="Watch the bot play this level step-by-step">🤖 Autoplay</button>
           <button id="btnRestartPlaytest" class="btn btn-secondary btn-sm">↻ Restart</button>
         </div>
 
@@ -313,6 +336,38 @@
     </div>
   </div>
 
+  <!-- All Levels Benchmark Modal -->
+  <div class="modal-backdrop hidden" id="benchmarkModal">
+    <div class="modal modal-lg">
+      <div class="modal-header">
+        <h3>Bot Winrate Benchmark — All Levels</h3>
+        <button class="icon-btn" data-close-modal="benchmarkModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="benchmark-toolbar">
+          <span class="field-label" id="benchmarkSummaryLabel">Evaluating...</span>
+          <div class="params-spacer"></div>
+          <button id="btnRerunBenchmark" class="btn btn-primary btn-xs">↻ Re-run</button>
+        </div>
+        <div class="benchmark-table-wrap">
+          <table class="benchmark-table">
+            <thead>
+              <tr>
+                <th>Level</th>
+                <th>Winrate</th>
+                <th>Difficulty</th>
+                <th>Wins / DL / OOM</th>
+                <th>Avg Moves / Limit</th>
+                <th>Buf Peak</th>
+              </tr>
+            </thead>
+            <tbody id="benchmarkTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Container -->
   <div class="toast-container" id="toastContainer"></div>
 
@@ -324,6 +379,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=15"></script>
+  <script type="module" src="./js/app.js?v=16"></script>
 </body>
 </html>

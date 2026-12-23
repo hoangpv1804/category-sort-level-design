@@ -3,6 +3,7 @@
 // CabinetLayers, and CabinetLocks.
 
 import { CABINET_KIND, DISPENSER_SLOT } from './schema.js';
+import { pickNextBotMove } from './botEvaluator.js';
 
 const DEFAULT_HOLDING_CAPACITY = 5;
 const DEFAULT_HOLDING_OPEN = 4;
@@ -13,10 +14,74 @@ export class PlaytestSession {
     this.categories = categories;
     this.catMap = new Map(categories.map((c) => [c.id, c]));
     this.els = els;
+    this.autoplayTimer = null;
+    this.autoplayRunning = false;
     this.reset();
   }
 
+  stopAutoplay() {
+    if (this.autoplayTimer) {
+      clearInterval(this.autoplayTimer);
+      this.autoplayTimer = null;
+    }
+    this.autoplayRunning = false;
+    this.updateAutoplayButton();
+  }
+
+  updateAutoplayButton() {
+    const btn = this.els.autoplayBtn;
+    if (!btn) return;
+    btn.textContent = this.autoplayRunning ? '⏸ Pause Bot' : '🤖 Autoplay';
+    btn.classList.toggle('btn-primary', this.autoplayRunning);
+    btn.classList.toggle('btn-secondary', !this.autoplayRunning);
+    btn.disabled = this.status !== 'playing';
+  }
+
+  toggleAutoplay(strategy = 'smart', intervalMs = 260) {
+    if (this.autoplayRunning) {
+      this.stopAutoplay();
+      return;
+    }
+    if (this.status !== 'playing') return;
+    this.autoplayRunning = true;
+    this.updateAutoplayButton();
+    const step = () => {
+      if (this.status !== 'playing') {
+        this.stopAutoplay();
+        return;
+      }
+      const move = pickNextBotMove(
+        {
+          cabinets: this.cabinets,
+          boxQueue: this.boxQueue,
+          visibleBoxCount: this.visibleBoxCount,
+          holdingSlots: this.holdingSlots,
+          holdingOpenCount: this.holdingOpenCount,
+          isCabinetLocked: (ci) => Boolean(this.getCabinetLock(ci))
+        },
+        strategy
+      );
+      if (!move) {
+        this.stopAutoplay();
+        return;
+      }
+      if (move.type === 'holding') {
+        this.handlePickHolding(move.index);
+      } else {
+        this.handlePick(move.cabIdx, move.slotIdx);
+      }
+      if (this.status !== 'playing') {
+        this.stopAutoplay();
+      }
+    };
+    step();
+    if (this.autoplayRunning) {
+      this.autoplayTimer = setInterval(step, intervalMs);
+    }
+  }
+
   reset() {
+    this.stopAutoplay();
     this.movesLeft = this.sourceLevel.moveLimit;
     this.visibleBoxCount = this.sourceLevel.visibleBoxCount;
     this.columns = this.sourceLevel.columns;
@@ -287,6 +352,7 @@ export class PlaytestSession {
     );
     statusBadge.textContent =
       this.status === 'won' ? 'Cleared!' : this.status === 'lost' ? 'Failed' : 'Playing';
+    this.updateAutoplayButton();
 
     // Visible boxes
     boxesEl.innerHTML = '';

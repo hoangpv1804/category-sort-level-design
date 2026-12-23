@@ -20,7 +20,8 @@ import {
   shuffleBoardItems,
   autoFillBalancedLevel
 } from './validator.js';
-import { PlaytestSession } from './playtest.js?v=3';
+import { PlaytestSession } from './playtest.js?v=4';
+import { evaluateLevelWinrate, evaluateAllLevels } from './botEvaluator.js?v=1';
 
 const STORAGE_KEY = 'category_sort_editor_state_v3';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
@@ -100,6 +101,18 @@ const els = {
   balanceTable: document.getElementById('balanceTable'),
   validationList: document.getElementById('validationList'),
 
+  // Bot Winrate panel & Benchmark modal
+  winrateDiffBadge: document.getElementById('winrateDiffBadge'),
+  botStrategySelect: document.getElementById('botStrategySelect'),
+  botTrialsInput: document.getElementById('botTrialsInput'),
+  btnRunWinrate: document.getElementById('btnRunWinrate'),
+  winrateResultCard: document.getElementById('winrateResultCard'),
+  btnBenchmarkAll: document.getElementById('btnBenchmarkAll'),
+  benchmarkModal: document.getElementById('benchmarkModal'),
+  benchmarkSummaryLabel: document.getElementById('benchmarkSummaryLabel'),
+  btnRerunBenchmark: document.getElementById('btnRerunBenchmark'),
+  benchmarkTableBody: document.getElementById('benchmarkTableBody'),
+
   // Category modal
   categoryModal: document.getElementById('categoryModal'),
   categoryModalTitle: document.getElementById('categoryModalTitle'),
@@ -127,6 +140,7 @@ const els = {
   playtestMoves: document.getElementById('playtestMoves'),
   playtestRemaining: document.getElementById('playtestRemaining'),
   playtestCompleted: document.getElementById('playtestCompleted'),
+  btnAutoplayPlaytest: document.getElementById('btnAutoplayPlaytest'),
   btnRestartPlaytest: document.getElementById('btnRestartPlaytest'),
   playtestBoxes: document.getElementById('playtestBoxes'),
   playtestBuffer: document.getElementById('playtestBuffer'),
@@ -518,6 +532,104 @@ function renderAll() {
   renderCabinetGrid();
   renderSlotInspector();
   renderValidation();
+  resetWinrateCard();
+}
+
+function getWinrateColor(winRate) {
+  if (winRate >= 70) return '#10b981';
+  if (winRate >= 45) return '#6366f1';
+  if (winRate >= 20) return '#f59e0b';
+  return '#ef4444';
+}
+
+function resetWinrateCard() {
+  if (!els.winrateDiffBadge || !els.winrateResultCard) return;
+  els.winrateDiffBadge.className = 'badge badge-muted';
+  els.winrateDiffBadge.textContent = 'Not run';
+  els.winrateResultCard.innerHTML =
+    '<p class="empty-hint">Click <strong>▶ Run</strong> to simulate this level with the autoplay bot.</p>';
+}
+
+function runCurrentLevelWinrate() {
+  const level = getActiveLevel();
+  const strategy = els.botStrategySelect?.value || 'smart';
+  const trials = Math.min(300, Math.max(10, Number(els.botTrialsInput?.value) || 50));
+  const rep = evaluateLevelWinrate(level, state.categories, { trials, strategy });
+
+  els.winrateDiffBadge.className = `badge ${rep.difficulty.cls}`;
+  els.winrateDiffBadge.textContent = rep.difficulty.label;
+
+  const barColor = getWinrateColor(rep.winRate);
+  els.winrateResultCard.innerHTML = `
+    <div class="winrate-big-row">
+      <strong class="winrate-pct" style="color:${barColor}">${rep.winRate}%</strong>
+      <span class="muted">${rep.wins}/${rep.trials} wins · ${rep.strategy === 'smart' ? 'Smart' : 'Casual'}</span>
+    </div>
+    <div class="winrate-bar">
+      <div class="winrate-bar-fill" style="width:${rep.winRate}%;background:${barColor}"></div>
+    </div>
+    <div class="winrate-stats-grid">
+      <div class="winrate-stat">
+        <span>Avg Moves (Win)</span>
+        <strong>${rep.avgMovesOnWin !== null ? `${rep.avgMovesOnWin} / ${rep.moveLimit}` : `— / ${rep.moveLimit}`}</strong>
+      </div>
+      <div class="winrate-stat">
+        <span>Avg Buffer Peak</span>
+        <strong>${rep.avgBufferPeak} / 4</strong>
+      </div>
+      <div class="winrate-stat">
+        <span>Deadlocks</span>
+        <strong>${rep.deadlocks}</strong>
+      </div>
+      <div class="winrate-stat">
+        <span>Out of Moves</span>
+        <strong>${rep.outOfMoves}</strong>
+      </div>
+    </div>
+  `;
+}
+
+function runAllLevelsBenchmark() {
+  const strategy = els.botStrategySelect?.value || 'smart';
+  const trials = Math.min(200, Math.max(10, Number(els.botTrialsInput?.value) || 50));
+  const results = evaluateAllLevels(state.levels, state.categories, { trials, strategy });
+
+  const avgWin =
+    results.length > 0
+      ? (results.reduce((s, r) => s + r.winRate, 0) / results.length).toFixed(1)
+      : '0.0';
+  els.benchmarkSummaryLabel.textContent = `${results.length} levels · ${trials} trials each · ${
+    strategy === 'smart' ? 'Smart Bot' : 'Casual Bot'
+  } · Avg Winrate: ${avgWin}%`;
+
+  els.benchmarkTableBody.innerHTML = '';
+  results.forEach((r) => {
+    const tr = document.createElement('tr');
+    const barColor = getWinrateColor(r.winRate);
+    tr.innerHTML = `
+      <td><button type="button" class="benchmark-level-btn" data-lvl-id="${r.levelId}">${escapeHtml(r.levelName)}</button></td>
+      <td>
+        <div class="benchmark-bar-cell">
+          <div class="winrate-bar"><div class="winrate-bar-fill" style="width:${r.winRate}%;background:${barColor}"></div></div>
+          <strong style="color:${barColor};min-width:42px;text-align:right">${r.winRate}%</strong>
+        </div>
+      </td>
+      <td><span class="badge ${r.difficulty.cls}">${r.difficulty.label}</span></td>
+      <td>${r.wins} / ${r.deadlocks} / ${r.outOfMoves}</td>
+      <td>${r.avgMovesOnWin !== null ? r.avgMovesOnWin : '—'} / ${r.moveLimit}</td>
+      <td>${r.avgBufferPeak}</td>
+    `;
+    tr.querySelector('.benchmark-level-btn').addEventListener('click', () => {
+      if (!confirmDiscardIfDirty()) return;
+      state.activeLevelId = r.levelId;
+      state.selectedSlot = null;
+      loadWorkingLevelFromSaved();
+      els.benchmarkModal.classList.add('hidden');
+      renderAll();
+      runCurrentLevelWinrate();
+    });
+    els.benchmarkTableBody.appendChild(tr);
+  });
 }
 
 function renderTopbar() {
@@ -1735,12 +1847,20 @@ function bindEvents() {
   // Close modals
   document.querySelectorAll('[data-close-modal]').forEach((btn) => {
     btn.addEventListener('click', () => {
+      if (btn.dataset.closeModal === 'playtestModal' && playtestSession) {
+        playtestSession.stopAutoplay();
+      }
       document.getElementById(btn.dataset.closeModal).classList.add('hidden');
     });
   });
   document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
     backdrop.addEventListener('click', (e) => {
-      if (e.target === backdrop) backdrop.classList.add('hidden');
+      if (e.target === backdrop) {
+        if (backdrop.id === 'playtestModal' && playtestSession) {
+          playtestSession.stopAutoplay();
+        }
+        backdrop.classList.add('hidden');
+      }
     });
   });
 
@@ -2085,11 +2205,20 @@ function bindEvents() {
     els.fileImportInput.value = '';
   });
 
+  // Bot Winrate & Benchmark
+  els.btnRunWinrate?.addEventListener('click', runCurrentLevelWinrate);
+  els.btnBenchmarkAll?.addEventListener('click', () => {
+    els.benchmarkModal.classList.remove('hidden');
+    runAllLevelsBenchmark();
+  });
+  els.btnRerunBenchmark?.addEventListener('click', runAllLevelsBenchmark);
+
   // Playtest (uses saved level)
   els.btnPlaytest.addEventListener('click', () => {
     if (isLevelDirty()) {
       toast('Playtesting last saved level — click Save to apply current edits.', 'info');
     }
+    if (playtestSession) playtestSession.stopAutoplay();
     playtestSession = new PlaytestSession(getSavedActiveLevel(), state.categories, {
       movesEl: els.playtestMoves,
       remainingEl: els.playtestRemaining,
@@ -2098,9 +2227,15 @@ function bindEvents() {
       boxesEl: els.playtestBoxes,
       bufferEl: els.playtestBuffer,
       messageEl: els.playtestMessage,
-      cabinetsEl: els.playtestCabinets
+      cabinetsEl: els.playtestCabinets,
+      autoplayBtn: els.btnAutoplayPlaytest
     });
     els.playtestModal.classList.remove('hidden');
+  });
+  els.btnAutoplayPlaytest?.addEventListener('click', () => {
+    if (!playtestSession) return;
+    const strategy = els.botStrategySelect?.value || 'smart';
+    playtestSession.toggleAutoplay(strategy, 260);
   });
   els.btnRestartPlaytest.addEventListener('click', () => {
     if (playtestSession) playtestSession.reset();
