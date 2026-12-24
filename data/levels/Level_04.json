@@ -6,28 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Baby Bibs",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
+      "displayName": "Breakfast",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -38,17 +17,59 @@
         "item_7",
         "item_8",
         "item_9",
+        "item_10",
         "item_11",
         "item_12",
         "item_13",
         "item_14",
         "item_15",
-        "item_16",
-        "item_110"
+        "item_16"
       ]
     },
     {
-      "displayName": "Garden Tools",
+      "displayName": "Cupcakes",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Juice",
       "itemSprites": [
         "1",
         "2",
@@ -69,7 +90,7 @@
       ]
     },
     {
-      "displayName": "Noodle",
+      "displayName": "Vegetables",
       "itemSprites": [
         "1",
         "2",
@@ -87,48 +108,6 @@
         "14",
         "15",
         "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Snacks",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
       ]
     }
   ],
@@ -139,23 +118,76 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 7
+              "category": "Cupcakes",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 5
+              "category": "Cupcakes",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Breakfast",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -168,44 +200,11 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Cupcakes",
+              "spriteIndex": 12
+            },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
+              "category": "Drinks",
               "spriteIndex": 12
             }
           ]
@@ -213,82 +212,93 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Juice",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
               "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
+            },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 2
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 10
+              "category": "Breakfast",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
+              "category": "Juice",
               "spriteIndex": 6
             },
             {
-              "category": "Snacks",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Drinks",
               "spriteIndex": 14
             }
           ]
@@ -296,24 +306,53 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Juice",
               "spriteIndex": 7
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 9
+              "category": null,
+              "spriteIndex": 0
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 3
+              "category": "Breakfast",
+              "spriteIndex": 13
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 6
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 4
             }
           ]
         }
@@ -325,36 +364,7 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Vegetables",
               "spriteIndex": 11
             }
           ]
@@ -362,144 +372,98 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 15
+              "category": "Vegetables",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nuts",
+              "category": "Cupcakes",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Drinks",
               "spriteIndex": 13
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Juice",
               "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 11
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 11
+              "category": "Vegetables",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Juice",
+              "spriteIndex": 5
+            },
             {
-              "category": "Nuts",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Vegetables",
               "spriteIndex": 10
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 7
             }
           ]
         }
@@ -508,28 +472,24 @@
   ],
   "boxQueue": [
     {
-      "category": "Garden Tools",
+      "category": "Cupcakes",
       "capacity": 9
     },
     {
-      "category": "Baby Bibs",
-      "capacity": 5
+      "category": "Breakfast",
+      "capacity": 8
     },
     {
-      "category": "Nuts",
-      "capacity": 6
-    },
-    {
-      "category": "Fruits",
-      "capacity": 6
-    },
-    {
-      "category": "Snacks",
-      "capacity": 9
-    },
-    {
-      "category": "Noodle",
+      "category": "Juice",
       "capacity": 7
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 8
+    },
+    {
+      "category": "Drinks",
+      "capacity": 9
     }
   ],
   "cabinetLocks": []
