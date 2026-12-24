@@ -1,6 +1,6 @@
 {
   "levelName": "Level_02",
-  "moveLimit": 28,
+  "moveLimit": 40,
   "columns": 2,
   "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
