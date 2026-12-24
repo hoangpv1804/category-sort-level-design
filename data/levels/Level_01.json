@@ -27,7 +27,28 @@
       ]
     },
     {
-      "displayName": "Nuts",
+      "displayName": "Drinks",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
       "itemSprites": [
         "1",
         "2",
@@ -55,11 +76,44 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 5
+              "category": "Breakfast",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
@@ -71,8 +125,16 @@
         {
           "items": [
             {
+              "category": "Vegetables",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Breakfast",
-              "spriteIndex": 8
+              "spriteIndex": 13
             }
           ]
         }
@@ -84,78 +146,8 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 9
+              "category": "Drinks",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -166,12 +158,53 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 8
+              "category": "Drinks",
+              "spriteIndex": 12
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 15
             }
           ]
         }
@@ -181,11 +214,15 @@
   "boxQueue": [
     {
       "category": "Breakfast",
-      "capacity": 6
+      "capacity": 4
     },
     {
-      "category": "Nuts",
-      "capacity": 7
+      "category": "Vegetables",
+      "capacity": 5
+    },
+    {
+      "category": "Drinks",
+      "capacity": 5
     }
   ],
   "cabinetLocks": []
