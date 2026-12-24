@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T09:05:49.657Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T09:24:51.433Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -9357,7 +9357,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "moveLimit": 57,
     "columns": 3,
     "visibleBoxCount": 2,
-    "visibleRowsWhenFalling": 0,
+    "visibleRowsWhenFalling": 10,
     "cabinets": [
       {
         "kind": 0,
@@ -9517,19 +9517,10 @@ export const BUILTIN_LEVEL_DEFS = [
         ]
       },
       {
-        "kind": 0,
+        "kind": 1,
         "slots": [
           {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 11
-              }
-            ]
+            "items": []
           },
           {
             "items": [
@@ -9540,20 +9531,23 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_sushi",
                 "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 15
               }
             ]
           },
           {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 15
-              }
-            ]
+            "items": []
           }
         ]
       },
@@ -9754,31 +9748,31 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_garden_tools",
-        "capacity": 6
+        "categoryId": "cat_baby_bibs",
+        "capacity": 8
       },
       {
-        "categoryId": "cat_baby_bibs",
-        "capacity": 6
+        "categoryId": "cat_garden_tools",
+        "capacity": 9
       },
       {
         "categoryId": "cat_ice_cream",
-        "capacity": 8
+        "capacity": 13
       },
       {
         "categoryId": "cat_flower",
-        "capacity": 8
+        "capacity": 9
       },
       {
         "categoryId": "cat_cupcakes",
-        "capacity": 5
+        "capacity": 13
       },
       {
         "categoryId": "cat_mushroom",
-        "capacity": 5
+        "capacity": 9
       },
       {
-        "categoryId": "cat_sushi",
+        "categoryId": "cat_snacks",
         "capacity": 9
       }
     ],
@@ -9786,7 +9780,7 @@ export const BUILTIN_LEVEL_DEFS = [
       {
         "cabinet": 7,
         "count": 0,
-        "categoryId": "cat_baby_bibs"
+        "categoryId": "cat_garden_tools"
       }
     ]
   },

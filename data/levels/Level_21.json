@@ -3,7 +3,7 @@
   "moveLimit": 57,
   "columns": 3,
   "visibleBoxCount": 2,
-  "visibleRowsWhenFalling": 0,
+  "visibleRowsWhenFalling": 10,
   "categories": [
     {
       "displayName": "Baby Bibs",
@@ -129,6 +129,27 @@
         "14",
         "15",
         "16"
+      ]
+    },
+    {
+      "displayName": "Snacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -312,19 +333,10 @@
       ]
     },
     {
-      "kind": 0,
+      "kind": 1,
       "slots": [
         {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 11
-            }
-          ]
+          "items": []
         },
         {
           "items": [
@@ -335,20 +347,23 @@
             {
               "category": "Sushi",
               "spriteIndex": 4
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 15
             }
           ]
         },
         {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 15
-            }
-          ]
+          "items": []
         }
       ]
     },
@@ -549,31 +564,31 @@
   ],
   "boxQueue": [
     {
-      "category": "Garden Tools",
-      "capacity": 6
+      "category": "Baby Bibs",
+      "capacity": 8
     },
     {
-      "category": "Baby Bibs",
-      "capacity": 6
+      "category": "Garden Tools",
+      "capacity": 9
     },
     {
       "category": "Ice Cream",
-      "capacity": 8
+      "capacity": 13
     },
     {
       "category": "Flower",
-      "capacity": 8
+      "capacity": 9
     },
     {
       "category": "Cupcakes",
-      "capacity": 5
+      "capacity": 13
     },
     {
       "category": "Mushroom",
-      "capacity": 5
+      "capacity": 9
     },
     {
-      "category": "Sushi",
+      "category": "Snacks",
       "capacity": 9
     }
   ],
@@ -581,7 +596,7 @@
     {
       "cabinet": 7,
       "count": 0,
-      "category": "Baby Bibs"
+      "category": "Garden Tools"
     }
   ]
 }
