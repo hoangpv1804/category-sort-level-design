@@ -29,6 +29,7 @@ import {
 
 const STORAGE_KEY = 'category_sort_editor_state_v4';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
+const DEFAULT_WORKER_URL = 'https://category-sort-level-mcp.catesort.workers.dev';
 const VERSION_HISTORY_KEY = 'category_sort_history_v1';
 const MAX_HISTORY = 40;
 const MAX_VERSION_SNAPSHOTS = 15;
@@ -337,13 +338,35 @@ function loadCloudConfig() {
     if (raw) {
       const parsed = JSON.parse(raw);
       cloudConfig = {
-        workerUrl: String(parsed.workerUrl || '').trim().replace(/\/+$/, ''),
+        workerUrl: String(parsed.workerUrl || DEFAULT_WORKER_URL).trim().replace(/\/+$/, ''),
         apiKey: String(parsed.apiKey || '').trim()
       };
+    } else {
+      cloudConfig = { workerUrl: DEFAULT_WORKER_URL, apiKey: '' };
     }
   } catch {
-    cloudConfig = { workerUrl: '', apiKey: '' };
+    cloudConfig = { workerUrl: DEFAULT_WORKER_URL, apiKey: '' };
   }
+
+  // Allow 1-click team invite URL: ?key=<API_KEY>&worker=<OPTIONAL_URL>
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const urlKey = params.get('key');
+    const urlWorker = params.get('worker');
+    if (urlKey !== null || urlWorker !== null) {
+      if (urlWorker) cloudConfig.workerUrl = urlWorker.trim().replace(/\/+$/, '');
+      if (urlKey !== null) cloudConfig.apiKey = urlKey.trim();
+      saveCloudConfig();
+      params.delete('key');
+      params.delete('worker');
+      const cleanQuery = params.toString();
+      const cleanUrl = window.location.pathname + (cleanQuery ? `?${cleanQuery}` : '') + window.location.hash;
+      window.history.replaceState({}, '', cleanUrl);
+    }
+  } catch {
+    // ignore URL parse errors
+  }
+
   updateCloudButton();
 }
 
@@ -458,6 +481,11 @@ async function pushLevelToCloud(levelObj, commitMessage) {
       body: JSON.stringify({ level: levelObj, commitMessage })
     }
   );
+  if (res.status === 401) {
+    const err = new Error('Missing or invalid API Key — enter API Key in ☁ Cloud to commit.');
+    err.code = 401;
+    throw err;
+  }
   if (!res.ok) {
     const errText = await res.text();
     throw new Error(errText || `HTTP ${res.status}`);
@@ -474,6 +502,11 @@ async function deleteLevelFromCloud(levelId) {
       headers: cloudHeaders()
     }
   );
+  if (res.status === 401) {
+    const err = new Error('Missing or invalid API Key — enter API Key in ☁ Cloud to commit.');
+    err.code = 401;
+    throw err;
+  }
   if (!res.ok) {
     const errText = await res.text();
     throw new Error(errText || `HTTP ${res.status}`);
@@ -504,6 +537,12 @@ async function commitWorkingLevel() {
       toast(`Saved "${committed.levelName}" → deploy (${res?.git?.commitSha || 'ok'})`, 'ok');
     } catch (err) {
       toast(`Saved locally, but Cloud commit failed: ${err.message}`, 'err');
+      if (err.code === 401 && els.cloudModal) {
+        els.cloudWorkerUrl.value = cloudConfig.workerUrl || DEFAULT_WORKER_URL;
+        els.cloudApiKey.value = cloudConfig.apiKey;
+        els.cloudModal.classList.remove('hidden');
+        els.cloudApiKey.focus();
+      }
     } finally {
       updateSaveButtons();
     }
@@ -2195,10 +2234,25 @@ function bindEvents() {
 
   // Cloud Sync Modal
   els.btnCloudSync?.addEventListener('click', () => {
-    els.cloudWorkerUrl.value = cloudConfig.workerUrl;
+    els.cloudWorkerUrl.value = cloudConfig.workerUrl || DEFAULT_WORKER_URL;
     els.cloudApiKey.value = cloudConfig.apiKey;
     els.btnDisconnectCloud.style.display = cloudConfig.workerUrl ? '' : 'none';
     els.cloudModal.classList.remove('hidden');
+  });
+  document.getElementById('btnCopyTeamLink')?.addEventListener('click', async () => {
+    const url = (els.cloudWorkerUrl.value || cloudConfig.workerUrl || DEFAULT_WORKER_URL).trim().replace(/\/+$/, '');
+    const key = (els.cloudApiKey.value || cloudConfig.apiKey || '').trim();
+    const base = window.location.origin + window.location.pathname;
+    const params = new URLSearchParams();
+    if (key) params.set('key', key);
+    if (url && url !== DEFAULT_WORKER_URL) params.set('worker', url);
+    const shareUrl = params.toString() ? `${base}?${params.toString()}` : base;
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      toast('Copied 1-click Team Link to clipboard!', 'ok');
+    } catch {
+      toast('Could not copy link', 'err');
+    }
   });
   els.btnSaveCloudConfig?.addEventListener('click', async () => {
     const url = els.cloudWorkerUrl.value.trim().replace(/\/+$/, '');
