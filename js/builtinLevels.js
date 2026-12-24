@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:01:56.553Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:11:51.515Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -1004,7 +1004,7 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_05",
     "levelName": "Level_05",
-    "moveLimit": 61,
+    "moveLimit": 50,
     "columns": 3,
     "visibleBoxCount": 3,
     "visibleRowsWhenFalling": 0,
@@ -1317,131 +1317,36 @@ export const BUILTIN_LEVEL_DEFS = [
             ]
           }
         ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 2
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 6
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 9
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 6
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 4
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 0
-              }
-            ]
-          }
-        ]
       }
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_ice_cream",
-        "capacity": 9
-      },
-      {
         "categoryId": "cat_cupcakes",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_breakfast",
-        "capacity": 8
-      },
-      {
-        "categoryId": "cat_seashells",
-        "capacity": 8
-      },
-      {
-        "categoryId": "cat_animals",
         "capacity": 6
       },
       {
-        "categoryId": "cat_flower",
+        "categoryId": "cat_drinks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_ice_cream",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_vegetables",
         "capacity": 7
       },
       {
         "categoryId": "cat_fast_food",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_juice",
         "capacity": 7
+      },
+      {
+        "categoryId": "cat_breakfast",
+        "capacity": 8
       }
     ],
     "cabinetLocks": []

@@ -1,6 +1,6 @@
 {
   "levelName": "Level_05",
-  "moveLimit": 61,
+  "moveLimit": 50,
   "columns": 3,
   "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
@@ -49,6 +49,27 @@
     },
     {
       "displayName": "Cupcakes",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -132,6 +153,27 @@
       ]
     },
     {
+      "displayName": "Juice",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Seashells",
       "itemSprites": [
         "Item_1",
@@ -150,6 +192,27 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -462,131 +525,36 @@
           ]
         }
       ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
     }
   ],
   "boxQueue": [
     {
-      "category": "Ice Cream",
-      "capacity": 9
-    },
-    {
       "category": "Cupcakes",
-      "capacity": 5
-    },
-    {
-      "category": "Breakfast",
-      "capacity": 8
-    },
-    {
-      "category": "Seashells",
-      "capacity": 8
-    },
-    {
-      "category": "Animals",
       "capacity": 6
     },
     {
-      "category": "Flower",
+      "category": "Drinks",
+      "capacity": 8
+    },
+    {
+      "category": "Ice Cream",
+      "capacity": 7
+    },
+    {
+      "category": "Vegetables",
       "capacity": 7
     },
     {
       "category": "Fast Food",
+      "capacity": 8
+    },
+    {
+      "category": "Juice",
       "capacity": 7
+    },
+    {
+      "category": "Breakfast",
+      "capacity": 8
     }
   ],
   "cabinetLocks": []
