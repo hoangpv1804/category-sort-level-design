@@ -1,0 +1,82 @@
+{
+  "levelName": "Level_51",
+  "moveLimit": 20,
+  "columns": 2,
+  "visibleBoxCount": 3,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Animals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Animals",
+      "capacity": 3
+    }
+  ],
+  "cabinetLocks": []
+}

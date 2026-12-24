@@ -1,5 +1,5 @@
-// Synced from Unity Assets/_Project/Data/Levels & MCP Level Server
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-23T09:53:00.343Z";
+// Synced via Category Sort Cloud MCP Worker
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T04:32:40.900Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -27108,5 +27108,65 @@ export const BUILTIN_LEVEL_DEFS = [
         "categoryId": "cat_nuts"
       }
     ]
+  },
+  {
+    "id": "lvl_y7vmslg",
+    "levelName": "Level_51",
+    "moveLimit": 20,
+    "columns": 2,
+    "visibleBoxCount": 3,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_animals",
+        "capacity": 3
+      }
+    ],
+    "cabinetLocks": []
   }
 ];
