@@ -161,31 +161,11 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Vegetables",
               "spriteIndex": 3
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Fruits",
+              "spriteIndex": 9
             }
           ]
         },
@@ -193,17 +173,107 @@
           "items": [
             {
               "category": "Sushi",
-              "spriteIndex": 5
+              "spriteIndex": 10
             },
             {
               "category": "Jam Jars",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Vegetables",
               "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 7
             },
             {
               "category": "Fruits",
               "spriteIndex": 14
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 7
+            }
+          ]
         }
       ]
     },
@@ -214,11 +284,11 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 0
+              "spriteIndex": 1
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 10
+              "category": "Juice",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -230,27 +300,27 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 2
+              "spriteIndex": 13
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 6
             },
             {
               "category": "Fruits",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 4
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
+              "category": "Breakfast",
+              "spriteIndex": 8
             },
             {
               "category": "Vegetables",
-              "spriteIndex": 15
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -271,89 +341,7 @@
             },
             {
               "category": "Vegetables",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 1
             },
             {
               "category": null,
@@ -368,28 +356,28 @@
               "spriteIndex": 9
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 2
+              "category": "Vegetables",
+              "spriteIndex": 1
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 5
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 15
+              "category": "Vegetables",
+              "spriteIndex": 2
             },
             {
               "category": "Drinks",
-              "spriteIndex": 7
+              "spriteIndex": 9
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Fruits",
+              "spriteIndex": 13
             }
           ]
         }
@@ -401,12 +389,16 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 7
+              "category": "Breakfast",
+              "spriteIndex": 5
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 4
+              "category": "Drinks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -414,14 +406,39 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 3
+              "spriteIndex": 10
             },
             {
               "category": "Jam Jars",
-              "spriteIndex": 15
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
@@ -429,28 +446,7 @@
               "spriteIndex": 13
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Fruits",
+              "category": "Juice",
               "spriteIndex": 15
             }
           ]
@@ -458,57 +454,8 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 9
-            },
-            {
               "category": "Juice",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 11
+              "spriteIndex": 10
             },
             {
               "category": "Drinks",
@@ -519,12 +466,65 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 1
+              "category": "Juice",
+              "spriteIndex": 0
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 14
+              "category": "Drinks",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
             }
           ]
         }
@@ -537,11 +537,23 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 5
+              "spriteIndex": 9
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 6
             },
             {
               "category": "Fruits",
-              "spriteIndex": 0
+              "spriteIndex": 12
             }
           ]
         },
@@ -552,20 +564,8 @@
               "spriteIndex": 6
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
+              "category": "Jam Jars",
+              "spriteIndex": 15
             }
           ]
         }
