@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:45:00.387Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:47:42.291Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -8239,93 +8239,6 @@ export const BUILTIN_LEVEL_DEFS = [
             ]
           }
         ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 3
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 9
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 6
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 11
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 4
-              }
-            ]
-          }
-        ]
       }
     ],
     "boxQueue": [
@@ -8363,7 +8276,7 @@ export const BUILTIN_LEVEL_DEFS = [
       },
       {
         "categoryId": "cat_drinks",
-        "capacity": 6
+        "capacity": 7
       }
     ],
     "cabinetLocks": []
