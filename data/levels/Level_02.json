@@ -97,49 +97,12 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
               "category": "Breakfast",
-              "spriteIndex": 7
+              "spriteIndex": 6
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -151,59 +114,26 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
               "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 14
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Cupcakes",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
+              "category": "Drinks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Cupcakes",
               "spriteIndex": 6
             },
             {
@@ -220,93 +150,56 @@
         {
           "items": [
             {
+              "category": "Drinks",
+              "spriteIndex": 15
+            },
+            {
               "category": "Cupcakes",
-              "spriteIndex": 2
-            },
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": null,
+              "category": "Drinks",
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 9
             },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
             {
               "category": "Cupcakes",
               "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 1
             }
           ]
         },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
         {
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 11
+              "spriteIndex": 3
             },
             {
               "category": "Vegetables",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -315,14 +208,39 @@
           "items": [
             {
               "category": "Breakfast",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Vegetables",
               "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
@@ -330,8 +248,32 @@
               "spriteIndex": 1
             },
             {
+              "category": "Cupcakes",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 10
+            },
+            {
               "category": "Vegetables",
-              "spriteIndex": 15
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 2
             }
           ]
         }
@@ -345,7 +287,7 @@
     },
     {
       "category": "Breakfast",
-      "capacity": 7
+      "capacity": 6
     },
     {
       "category": "Cupcakes",
