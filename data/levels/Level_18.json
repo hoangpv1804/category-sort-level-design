@@ -48,27 +48,6 @@
       ]
     },
     {
-      "displayName": "Jam Jars",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Juice",
       "itemSprites": [
         "1",
@@ -717,64 +696,6 @@
           ]
         }
       ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
     }
   ],
   "boxQueue": [
@@ -808,10 +729,6 @@
     },
     {
       "category": "Juice",
-      "capacity": 5
-    },
-    {
-      "category": "Jam Jars",
       "capacity": 5
     }
   ],
