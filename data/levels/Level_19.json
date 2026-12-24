@@ -6,49 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Baby Bibs",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -182,19 +140,19 @@
           "items": [
             {
               "category": "Flower",
-              "spriteIndex": 3
+              "spriteIndex": 9
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 14
+              "category": "Mushroom",
+              "spriteIndex": 12
             },
             {
               "category": "Sushi",
@@ -206,11 +164,11 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 3
+              "spriteIndex": 13
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 11
+              "category": "Garden Tools",
+              "spriteIndex": 0
             }
           ]
         }
@@ -222,12 +180,147 @@
         {
           "items": [
             {
+              "category": "Ice Cream",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Mushroom",
               "spriteIndex": 11
             },
             {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Sushi",
               "spriteIndex": 10
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -235,23 +328,11 @@
           "items": [
             {
               "category": "Cupcakes",
-              "spriteIndex": 6
+              "spriteIndex": 12
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 6
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -263,8 +344,131 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Mushroom",
               "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 12
             },
             {
               "category": "Sushi",
@@ -275,51 +479,14 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 14
+              "category": "Ice Cream",
+              "spriteIndex": 8
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
+              "category": "Sushi",
               "spriteIndex": 5
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 0
-            }
-          ]
         }
       ]
     },
@@ -329,122 +496,11 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Cupcakes",
               "spriteIndex": 6
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 9
-            },
-            {
               "category": "Sushi",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Garden Tools",
               "spriteIndex": 11
             }
           ]
@@ -452,156 +508,106 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Mushroom",
-              "spriteIndex": 12
+              "spriteIndex": 1
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
+              "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 9
             },
             {
               "category": "Garden Tools",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
               "spriteIndex": 2
             }
           ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         },
         {
           "items": [
             {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Ice Cream",
-              "spriteIndex": 5
+              "spriteIndex": 10
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 4
             }
           ]
         }
@@ -611,41 +617,33 @@
   "boxQueue": [
     {
       "category": "Ice Cream",
-      "capacity": 5
+      "capacity": 8
     },
     {
       "category": "Flower",
       "capacity": 8
     },
     {
-      "category": "Baby Bibs",
-      "capacity": 5
-    },
-    {
       "category": "Mushroom",
-      "capacity": 7
-    },
-    {
-      "category": "Drinks",
-      "capacity": 8
+      "capacity": 10
     },
     {
       "category": "Cupcakes",
-      "capacity": 8
+      "capacity": 9
     },
     {
       "category": "Sushi",
-      "capacity": 7
+      "capacity": 9
     },
     {
       "category": "Garden Tools",
-      "capacity": 9
+      "capacity": 10
     }
   ],
   "cabinetLocks": [
     {
       "cabinet": 0,
-      "count": 6,
+      "count": 20,
       "category": null
     }
   ]
