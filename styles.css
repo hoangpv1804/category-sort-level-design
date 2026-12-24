@@ -1008,6 +1008,7 @@ kbd {
 }
 
 .cabinet-slots {
+  position: relative;
   display: flex;
   align-items: stretch;
   gap: 8px;
@@ -1026,6 +1027,88 @@ kbd {
     inset 9px 0 12px rgba(42, 14, 0, 0.45),
     inset -9px 0 12px rgba(42, 14, 0, 0.45),
     inset 0 -3px 5px rgba(255, 195, 118, 0.25);
+}
+
+/* Lock Trap Visual Overlay (Crossed Steel Chains + Golden Padlock) */
+.cabinet-lock-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  overflow: hidden;
+  transition: opacity 0.18s ease;
+}
+
+.cabinet-grid .cabinet-card:hover .cabinet-lock-overlay {
+  opacity: 0.28;
+}
+
+.cabinet-lock-chains {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.65));
+}
+
+.cabinet-lock-padlock {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.65));
+}
+
+.padlock-shackle {
+  width: 28px;
+  height: 18px;
+  border: 5px solid #cbd5e1;
+  border-bottom: none;
+  border-radius: 14px 14px 0 0;
+  background: transparent;
+  box-shadow:
+    inset 0 2px 0 #ffffff,
+    0 0 0 1.5px #334155;
+  margin-bottom: -4px;
+}
+
+.padlock-body {
+  width: 44px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #fef08a 0%, #facc15 35%, #f59e0b 75%, #ea580c 100%);
+  border: 2px solid #7c2d12;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.75),
+    inset 0 -3px 4px rgba(154, 52, 18, 0.55);
+  display: grid;
+  place-items: center;
+}
+
+.padlock-core {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: #4e260c;
+  border: 1.5px solid rgba(254, 240, 138, 0.45);
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1;
+  overflow: hidden;
+}
+
+.padlock-core img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
 }
 
 .cabinet-card.cabinet-dispenser .cabinet-slots {

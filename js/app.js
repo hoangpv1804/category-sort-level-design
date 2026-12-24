@@ -20,7 +20,7 @@ import {
   shuffleBoardItems,
   autoFillBalancedLevel
 } from './validator.js';
-import { PlaytestSession } from './playtest.js?v=5';
+import { PlaytestSession } from './playtest.js?v=6';
 import {
   evaluateLevelWinrate,
   evaluateAllLevels,
@@ -1168,6 +1168,7 @@ function renderCabinetGrid() {
         lock.count = Math.max(1, Number(e.target.value) || 1);
         lock.categoryId = null;
         saveState();
+        renderCabinetGrid();
         renderValidation();
       });
     }
@@ -1178,6 +1179,7 @@ function renderCabinetGrid() {
         lock.categoryId = e.target.value;
         lock.count = 0;
         saveState();
+        renderCabinetGrid();
         renderValidation();
       });
     }
@@ -1694,6 +1696,46 @@ function renderCabinetGrid() {
       renderValidation();
     });
     slotsEl.appendChild(addSlotBtn);
+
+    if (lock) {
+      const lockCat = lock.categoryId != null ? getCategory(lock.categoryId) : null;
+      const lockIcon = lockCat?.spritePreviews?.[0];
+      const coreContent = lock.categoryId != null
+        ? (lockIcon ? `<img src="${lockIcon}" alt="" />` : escapeHtml((lockCat?.displayName || '?').slice(0, 2)))
+        : String(Math.max(1, lock.count || 1));
+      const overlay = document.createElement('div');
+      overlay.className = 'cabinet-lock-overlay';
+      overlay.innerHTML = `
+        <svg class="cabinet-lock-chains" viewBox="0 0 240 120" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="chainGradEd_${ci}" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f1f5f9"/>
+              <stop offset="50%" stop-color="#94a3b8"/>
+              <stop offset="100%" stop-color="#475569"/>
+            </linearGradient>
+          </defs>
+          <g stroke="#1e293b" stroke-width="11" stroke-linecap="round" stroke-dasharray="14 8" fill="none">
+            <line x1="36" y1="6" x2="204" y2="114"/>
+            <line x1="204" y1="6" x2="36" y2="114"/>
+          </g>
+          <g stroke="url(#chainGradEd_${ci})" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 8" fill="none">
+            <line x1="36" y1="6" x2="204" y2="114"/>
+            <line x1="204" y1="6" x2="36" y2="114"/>
+          </g>
+          <g stroke="#e2e8f0" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 14" stroke-dashoffset="-2" fill="none">
+            <line x1="36" y1="6" x2="204" y2="114"/>
+            <line x1="204" y1="6" x2="36" y2="114"/>
+          </g>
+        </svg>
+        <div class="cabinet-lock-padlock">
+          <div class="padlock-shackle"></div>
+          <div class="padlock-body">
+            <div class="padlock-core">${coreContent}</div>
+          </div>
+        </div>
+      `;
+      slotsEl.appendChild(overlay);
+    }
 
     card.appendChild(slotsEl);
     card.dataset.cabIdx = String(ci);

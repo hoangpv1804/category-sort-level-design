@@ -541,10 +541,54 @@ export class PlaytestSession {
         slotsDiv.appendChild(btn);
       });
 
+      if (lock) {
+        const lockCat = lock.categoryId != null ? this.catMap.get(lock.categoryId) : null;
+        const lockIcon = lockCat?.spritePreviews?.[0];
+        const coreContent = lock.categoryId != null
+          ? (lockIcon ? `<img src="${lockIcon}" alt="" />` : escapeHtml((lockCat?.displayName || '?').slice(0, 2)))
+          : String(Math.max(0, lock.remainingCount));
+        const overlay = document.createElement('div');
+        overlay.className = 'cabinet-lock-overlay';
+        overlay.innerHTML = buildLockTrapOverlayHtml(coreContent);
+        slotsDiv.appendChild(overlay);
+      }
+
       card.appendChild(slotsDiv);
       cabinetsEl.appendChild(card);
     });
   }
+}
+
+function buildLockTrapOverlayHtml(coreContent) {
+  return `
+    <svg class="cabinet-lock-chains" viewBox="0 0 240 120" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="chainGradPt" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f1f5f9"/>
+          <stop offset="50%" stop-color="#94a3b8"/>
+          <stop offset="100%" stop-color="#475569"/>
+        </linearGradient>
+      </defs>
+      <g stroke="#1e293b" stroke-width="11" stroke-linecap="round" stroke-dasharray="14 8" fill="none">
+        <line x1="36" y1="6" x2="204" y2="114"/>
+        <line x1="204" y1="6" x2="36" y2="114"/>
+      </g>
+      <g stroke="url(#chainGradPt)" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 8" fill="none">
+        <line x1="36" y1="6" x2="204" y2="114"/>
+        <line x1="204" y1="6" x2="36" y2="114"/>
+      </g>
+      <g stroke="#e2e8f0" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 14" stroke-dashoffset="-2" fill="none">
+        <line x1="36" y1="6" x2="204" y2="114"/>
+        <line x1="204" y1="6" x2="36" y2="114"/>
+      </g>
+    </svg>
+    <div class="cabinet-lock-padlock">
+      <div class="padlock-shackle"></div>
+      <div class="padlock-body">
+        <div class="padlock-core">${coreContent}</div>
+      </div>
+    </div>
+  `;
 }
 
 function escapeHtml(str) {
