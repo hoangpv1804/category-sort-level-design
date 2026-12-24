@@ -161,48 +161,7 @@
           "items": [
             {
               "category": "Fast Food",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 0
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -214,7 +173,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 12
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -225,12 +184,53 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 6
+              "category": "Ice Cream",
+              "spriteIndex": 12
             },
             {
-              "category": "Sushi",
+              "category": "Mushroom",
               "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fast Food",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -243,64 +243,23 @@
           "items": [
             {
               "category": "Baby Bibs",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "spriteIndex": 12
             }
           ]
         },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
         {
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 2
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 8
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         }
@@ -312,7 +271,11 @@
         {
           "items": [
             {
-              "category": "Flower",
+              "category": "Fast Food",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Sushi",
               "spriteIndex": 14
             }
           ]
@@ -322,171 +285,10 @@
             {
               "category": "Fast Food",
               "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 10
             },
             {
               "category": "Sushi",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
               "spriteIndex": 12
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -494,23 +296,11 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 8
+              "spriteIndex": 11
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 3
             }
           ]
         }
@@ -519,63 +309,10 @@
     {
       "kind": 0,
       "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
         {
           "items": [
             {
               "category": "Ice Cream",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
               "spriteIndex": 10
             },
             {
@@ -587,12 +324,106 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 7
+              "category": "Mushroom",
+              "spriteIndex": 15
             },
             {
               "category": "Sushi",
-              "spriteIndex": 6
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 10
             }
           ]
         }
@@ -605,19 +436,19 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 4
+              "spriteIndex": 0
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Sushi",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 7
+              "category": "Fast Food",
+              "spriteIndex": 10
             },
             {
               "category": "Sushi",
@@ -628,8 +459,119 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Drinks",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fast Food",
               "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Sushi",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fast Food",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -648,24 +590,24 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Baby Bibs",
               "spriteIndex": 2
             },
             {
               "category": "Mushroom",
-              "spriteIndex": 9
+              "spriteIndex": 10
             },
             {
               "category": "Mushroom",
-              "spriteIndex": 4
+              "spriteIndex": 1
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 3
+              "category": "Flower",
+              "spriteIndex": 1
             },
             {
               "category": "Mushroom",
-              "spriteIndex": 11
+              "spriteIndex": 12
             }
           ]
         },
@@ -680,24 +622,66 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 4
+              "category": "Baby Bibs",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Drinks",
               "spriteIndex": 14
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": null,
+              "category": "Flower",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fast Food",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 9
             }
           ]
         },
@@ -705,11 +689,15 @@
           "items": [
             {
               "category": "Baby Bibs",
-              "spriteIndex": 10
-            },
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Drinks",
+              "spriteIndex": 11
             }
           ]
         }
@@ -719,15 +707,15 @@
   "boxQueue": [
     {
       "category": "Fast Food",
-      "capacity": 7
-    },
-    {
-      "category": "Baby Bibs",
       "capacity": 8
     },
     {
+      "category": "Baby Bibs",
+      "capacity": 9
+    },
+    {
       "category": "Drinks",
-      "capacity": 7
+      "capacity": 8
     },
     {
       "category": "Ice Cream",
@@ -735,7 +723,7 @@
     },
     {
       "category": "Mushroom",
-      "capacity": 12
+      "capacity": 10
     },
     {
       "category": "Flower",
