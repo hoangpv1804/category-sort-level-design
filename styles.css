@@ -1112,6 +1112,7 @@ kbd {
 }
 
 .cabinet-card.cabinet-dispenser .cabinet-slots {
+  justify-content: center;
   background: linear-gradient(
     180deg,
     #082f49 0%,
@@ -1123,6 +1124,19 @@ kbd {
     inset 0 10px 16px rgba(3, 18, 32, 0.65),
     inset 9px 0 12px rgba(6, 28, 48, 0.45),
     inset -9px 0 12px rgba(6, 28, 48, 0.45);
+}
+
+.slot-cell.dispenser-single-slot {
+  max-width: 170px;
+  border-color: rgba(125, 211, 252, 0.45);
+  background: rgba(6, 28, 48, 0.48);
+}
+
+.pt-slot-btn.pt-dispenser-slot {
+  max-width: 150px;
+  margin: 0 auto;
+  border-color: rgba(125, 211, 252, 0.45);
+  background: rgba(6, 28, 48, 0.45);
 }
 
 .slot-cell {
@@ -2258,6 +2272,23 @@ kbd {
   border-color: #ef4444;
   background: rgba(239, 68, 68, 0.14);
   box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.35);
+}
+
+.autofill-objects-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.autofill-objects-grid label {
+  font-size: 11px;
+  color: var(--text-secondary);
+  white-space: nowrap;
 }
 
 .autofill-result-box {

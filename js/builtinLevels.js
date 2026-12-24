@@ -1,12 +1,12 @@
-// Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:53:13.334Z";
+// Synced from Unity Assets/_Project/Data/Levels & MCP Level Server
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:51:02.788Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
     "levelName": "Level_01",
     "moveLimit": 30,
     "columns": 2,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -171,7 +171,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_02",
     "moveLimit": 40,
     "columns": 2,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -388,7 +388,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_03",
     "moveLimit": 40,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -667,7 +667,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_04",
     "moveLimit": 51,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -1006,7 +1006,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_05",
     "moveLimit": 50,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -1412,7 +1412,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_06",
     "moveLimit": 60,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -1870,7 +1870,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_07",
     "moveLimit": 60,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -2282,10 +2282,926 @@ export const BUILTIN_LEVEL_DEFS = [
     "boxQueue": [
       {
         "categoryId": "cat_fruits",
-        "capacity": 10
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_garden_tools",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_noodle",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_snacks",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_baby_bibs",
+        "capacity": 7
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 1,
+        "count": 8,
+        "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_08",
+    "levelName": "Level_08",
+    "moveLimit": 61,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_animals",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_breakfast",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_fast_food",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_seashells",
+        "capacity": 5
+      },
+      {
+        "categoryId": "cat_cupcakes",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_flower",
+        "capacity": 8
       },
       {
         "categoryId": "cat_ice_cream",
+        "capacity": 8
+      }
+    ],
+    "cabinetLocks": []
+  },
+  {
+    "id": "level_09",
+    "levelName": "Level_09",
+    "moveLimit": 68,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_juice",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_drinks",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_fruits",
         "capacity": 9
       },
       {
@@ -2322,7 +3238,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_08",
     "moveLimit": 60,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -3966,7 +4882,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_11",
     "moveLimit": 57,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -4463,7 +5379,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_12",
     "moveLimit": 58,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -4971,7 +5887,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_13",
     "moveLimit": 60,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -5452,7 +6368,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_14",
     "moveLimit": 52,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -5835,7 +6751,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_15",
     "moveLimit": 83,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -6435,7 +7351,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_16",
     "moveLimit": 70,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -6983,7 +7899,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_17",
     "moveLimit": 70,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -7607,7 +8523,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_18",
     "moveLimit": 73,
     "columns": 2,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 4,
     "cabinets": [
       {
@@ -8236,7 +9152,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_19",
     "moveLimit": 70,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -8719,7 +9635,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_20",
     "moveLimit": 90,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -9345,7 +10261,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_21",
     "moveLimit": 57,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -9784,7 +10700,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_22",
     "moveLimit": 70,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -10261,7 +11177,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_23",
     "moveLimit": 74,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -10815,7 +11731,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_24",
     "moveLimit": 70,
     "columns": 2,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -11197,7 +12113,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_25",
     "moveLimit": 95,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -11854,7 +12770,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_26",
     "moveLimit": 73,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -12404,7 +13320,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_27",
     "moveLimit": 67,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -12873,7 +13789,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_28",
     "moveLimit": 77,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -13427,7 +14343,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_29",
     "moveLimit": 76,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -13985,7 +14901,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_30",
     "moveLimit": 101,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -14717,7 +15633,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_31",
     "moveLimit": 71,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -15198,7 +16114,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_32",
     "moveLimit": 78,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -15764,7 +16680,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_33",
     "moveLimit": 81,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -16330,7 +17246,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_34",
     "moveLimit": 105,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -17085,7 +18001,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_35",
     "moveLimit": 73,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -17629,7 +18545,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_36",
     "moveLimit": 88,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 5,
     "cabinets": [
       {
@@ -18384,7 +19300,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_37",
     "moveLimit": 109,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -19145,7 +20061,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_38",
     "moveLimit": 77,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -19701,7 +20617,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_39",
     "moveLimit": 83,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -20287,7 +21203,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_40",
     "moveLimit": 118,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -21118,7 +22034,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_41",
     "moveLimit": 73,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -21662,7 +22578,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_42",
     "moveLimit": 83,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -22240,7 +23156,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_43",
     "moveLimit": 83,
     "columns": 2,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -22719,7 +23635,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_44",
     "moveLimit": 115,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -23517,7 +24433,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_45",
     "moveLimit": 85,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -24111,7 +25027,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_46",
     "moveLimit": 85,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -24705,7 +25621,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_47",
     "moveLimit": 122,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -25537,7 +26453,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_48",
     "moveLimit": 77,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -26093,7 +27009,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_49",
     "moveLimit": 89,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -26691,7 +27607,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_50",
     "moveLimit": 141,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
@@ -27623,7 +28539,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_51",
     "moveLimit": 20,
     "columns": 2,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {

@@ -93,10 +93,15 @@ export class PlaytestSession {
     this.maxExtraBoxes = MAX_EXTRA_ACTIVE_BOXES;
     this.columns = this.sourceLevel.columns;
     this.cabinets = this.sourceLevel.cabinets.map((cab) => {
+      const isDisp = (cab.kind || CABINET_KIND.SHELF) === CABINET_KIND.DISPENSER;
       const cloned = {
         kind: cab.kind || CABINET_KIND.SHELF,
-        slots: cab.slots.map((slot) => ({
-          items: slot.items.map((it) => ({ ...it }))
+        slots: cab.slots.map((slot, si) => ({
+          items: isDisp
+            ? (si === DISPENSER_SLOT
+                ? slot.items.filter((it) => it && it.categoryId != null).map((it) => ({ ...it }))
+                : [])
+            : slot.items.map((it) => ({ ...it }))
         }))
       };
       this.advanceCabinetLayers(cloned);
@@ -171,7 +176,9 @@ export class PlaytestSession {
   takeFrontItem(cab, slot) {
     if (cab.kind === CABINET_KIND.DISPENSER) {
       slot.items.shift();
-      this.advanceCabinetLayers(cab);
+      while (slot.items.length > 0 && slot.items[0].categoryId == null) {
+        slot.items.shift();
+      }
       return;
     }
     slot.items[0] = { categoryId: null, spriteIndex: 0 };
@@ -482,19 +489,19 @@ export class PlaytestSession {
       slotsDiv.className = 'cabinet-slots';
 
       cab.slots.forEach((slot, si) => {
-        const inactiveDispenserSlot = isDispenser && si !== DISPENSER_SLOT;
+        // Dispenser only displays its 1 single active queue slot (index 1)
+        if (isDispenser && si !== DISPENSER_SLOT) return;
+
         const btn = document.createElement('button');
-        btn.className = `pt-slot-btn ${inactiveDispenserSlot ? 'slot-inactive' : ''}`;
+        btn.className = `pt-slot-btn ${isDispenser ? 'pt-dispenser-slot' : ''}`;
         const top = slot.items[0];
         const nextItem = slot.items[1];
-        const hasFront = !inactiveDispenserSlot && top && top.categoryId != null;
+        const hasFront = top && top.categoryId != null;
 
         if (!hasFront || lock || this.status !== 'playing') {
           btn.disabled = true;
         }
-        if (inactiveDispenserSlot) {
-          btn.innerHTML = '<span class="slot-empty-label">—</span>';
-        } else if (!hasFront) {
+        if (!hasFront) {
           if (nextItem && nextItem.categoryId != null) {
             const nonEmptyCount = slot.items.filter((it) => it.categoryId != null).length;
             const backCat = this.catMap.get(nextItem.categoryId);

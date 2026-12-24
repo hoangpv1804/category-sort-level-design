@@ -20,12 +20,12 @@ import {
   shuffleBoardItems,
   autoFillBalancedLevel
 } from './validator.js';
-import { PlaytestSession } from './playtest.js?v=6';
+import { PlaytestSession } from './playtest.js?v=7';
 import {
   evaluateLevelWinrate,
   evaluateAllLevels,
   smartAutoFillLevel
-} from './botEvaluator.js?v=2';
+} from './botEvaluator.js?v=3';
 
 const STORAGE_KEY = 'category_sort_editor_state_v4';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
@@ -198,6 +198,11 @@ const els = {
   autoFillTierGroup: document.getElementById('autoFillTierGroup'),
   autoFillBotSelect: document.getElementById('autoFillBotSelect'),
   autoFillTrialsGroup: document.getElementById('autoFillTrialsGroup'),
+  autoFillDispenserCount: document.getElementById('autoFillDispenserCount'),
+  autoFillDispenserItems: document.getElementById('autoFillDispenserItems'),
+  autoFillStepLocks: document.getElementById('autoFillStepLocks'),
+  autoFillLockSteps: document.getElementById('autoFillLockSteps'),
+  autoFillCatLocks: document.getElementById('autoFillCatLocks'),
   autoFillResultBox: document.getElementById('autoFillResultBox'),
   btnAutoFillRun: document.getElementById('btnAutoFillRun'),
   btnAutoFillApply: document.getElementById('btnAutoFillApply'),
@@ -762,6 +767,18 @@ function runCurrentLevelWinrate() {
 
 function openAutoFillModal() {
   autoFillState.candidateResult = null;
+  const lvl = getActiveLevel();
+  const curDispensers = lvl.cabinets.filter((c) => c.kind === CABINET_KIND.DISPENSER).length;
+  const curLocks = Array.isArray(lvl.cabinetLocks) ? lvl.cabinetLocks : [];
+  const curStepLocks = curLocks.filter((l) => l.categoryId == null);
+  const curCatLocks = curLocks.filter((l) => l.categoryId != null);
+
+  if (els.autoFillDispenserCount) els.autoFillDispenserCount.value = curDispensers;
+  if (els.autoFillDispenserItems) els.autoFillDispenserItems.value = 5;
+  if (els.autoFillStepLocks) els.autoFillStepLocks.value = curStepLocks.length;
+  if (els.autoFillLockSteps) els.autoFillLockSteps.value = curStepLocks[0]?.count || 8;
+  if (els.autoFillCatLocks) els.autoFillCatLocks.value = curCatLocks.length;
+
   if (els.autoFillBotSelect && els.botStrategySelect) {
     els.autoFillBotSelect.value = els.botStrategySelect.value;
   }
@@ -772,7 +789,7 @@ function openAutoFillModal() {
   }
   if (els.autoFillResultBox) {
     els.autoFillResultBox.innerHTML =
-      '<p class="empty-hint">Choose difficulty, bot mode, and trial count (100 / 300 / 500), then click <strong>✦ Generate</strong> to find a solvable layout.</p>';
+      '<p class="empty-hint">Configure difficulty, Dispensers, Lock Cabinets, bot mode, and trials (100 / 300 / 500), then click <strong>✦ Generate</strong>.</p>';
   }
   els.autoFillModal?.classList.remove('hidden');
 }
@@ -788,12 +805,22 @@ async function runSmartAutoFillSearch() {
   const strategy = els.autoFillBotSelect?.value || 'smart';
   const trials = autoFillState.trials;
   const difficulty = autoFillState.difficulty;
+  const dispenserCount = Math.max(0, Number(els.autoFillDispenserCount?.value) || 0);
+  const dispenserItems = Math.min(10, Math.max(2, Number(els.autoFillDispenserItems?.value) || 5));
+  const stepLockCount = Math.max(0, Number(els.autoFillStepLocks?.value) || 0);
+  const lockSteps = Math.max(1, Number(els.autoFillLockSteps?.value) || 8);
+  const categoryLockCount = Math.max(0, Number(els.autoFillCatLocks?.value) || 0);
 
   try {
     const res = await smartAutoFillLevel(getActiveLevel(), state.categories, {
       difficulty,
       strategy,
       trials,
+      dispenserCount,
+      dispenserItems,
+      stepLockCount,
+      lockSteps,
+      categoryLockCount,
       onProgress: ({ tested, maxCandidates, lastWinRate }) => {
         els.autoFillResultBox.innerHTML = `
           <div class="winrate-big-row">
@@ -1287,18 +1314,21 @@ function renderCabinetGrid() {
     slotsEl.className = 'cabinet-slots';
 
     cab.slots.forEach((slot, si) => {
-      const inactiveDispenserSlot = isDispenser && si !== DISPENSER_SLOT;
+      // Dispenser only displays its 1 single queue slot (index 1)
+      if (isDispenser && si !== DISPENSER_SLOT) return;
+
+      const inactiveDispenserSlot = false;
       const cell = document.createElement('div');
       const isSelected =
         state.selectedSlot &&
         state.selectedSlot.cabIdx === ci &&
         state.selectedSlot.slotIdx === si;
-      cell.className = `slot-cell ${isSelected ? 'selected' : ''} ${inactiveDispenserSlot ? 'slot-inactive' : ''}`;
+      cell.className = `slot-cell ${isSelected ? 'selected' : ''} ${isDispenser ? 'dispenser-single-slot' : ''}`;
       const top = slot.items[0];
-      const hasFrontItem = !inactiveDispenserSlot && top && top.categoryId != null;
+      const hasFrontItem = top && top.categoryId != null;
       cell.draggable = hasFrontItem;
 
-      const deleteSlotHtml = cab.slots.length > 1
+      const deleteSlotHtml = !isDispenser && cab.slots.length > 1
         ? '<button type="button" class="slot-del-btn" title="Delete this slot">✕</button>'
         : '';
 
@@ -1722,19 +1752,21 @@ function renderCabinetGrid() {
       slotsEl.appendChild(cell);
     });
 
-    const addSlotBtn = document.createElement('button');
-    addSlotBtn.type = 'button';
-    addSlotBtn.className = 'slot-add-tile';
-    addSlotBtn.title = 'Add slot to this cabinet';
-    addSlotBtn.textContent = '+';
-    addSlotBtn.addEventListener('click', () => {
-      pushHistory();
-      cab.slots.push({ items: [] });
-      saveState();
-      renderCabinetGrid();
-      renderValidation();
-    });
-    slotsEl.appendChild(addSlotBtn);
+    if (!isDispenser) {
+      const addSlotBtn = document.createElement('button');
+      addSlotBtn.type = 'button';
+      addSlotBtn.className = 'slot-add-tile';
+      addSlotBtn.title = 'Add slot to this cabinet';
+      addSlotBtn.textContent = '+';
+      addSlotBtn.addEventListener('click', () => {
+        pushHistory();
+        cab.slots.push({ items: [] });
+        saveState();
+        renderCabinetGrid();
+        renderValidation();
+      });
+      slotsEl.appendChild(addSlotBtn);
+    }
 
     if (lock) {
       const lockCat = lock.categoryId != null ? getCategory(lock.categoryId) : null;

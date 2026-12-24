@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=25" />
+  <link rel="stylesheet" href="./styles.css?v=26" />
 </head>
 <body>
   <div class="app-shell">
@@ -490,6 +490,29 @@
           </div>
         </div>
 
+        <div class="autofill-objects-grid">
+          <div class="form-group">
+            <label for="autoFillDispenserCount">Dispensers</label>
+            <input id="autoFillDispenserCount" type="number" min="0" max="8" value="0" class="num-input" style="width:100%" title="Number of Dispenser cabinets" />
+          </div>
+          <div class="form-group">
+            <label for="autoFillDispenserItems">Items / Disp</label>
+            <input id="autoFillDispenserItems" type="number" min="2" max="10" value="5" class="num-input" style="width:100%" title="Queue length per Dispenser (2..10)" />
+          </div>
+          <div class="form-group">
+            <label for="autoFillStepLocks">Step Locks</label>
+            <input id="autoFillStepLocks" type="number" min="0" max="8" value="0" class="num-input" style="width:100%" title="Number of step-locked cabinets" />
+          </div>
+          <div class="form-group">
+            <label for="autoFillLockSteps">Lock Steps</label>
+            <input id="autoFillLockSteps" type="number" min="1" max="30" value="8" class="num-input" style="width:100%" title="Steps required to unlock each step lock" />
+          </div>
+          <div class="form-group">
+            <label for="autoFillCatLocks">Cat Locks</label>
+            <input id="autoFillCatLocks" type="number" min="0" max="6" value="0" class="num-input" style="width:100%" title="Number of category-locked cabinets" />
+          </div>
+        </div>
+
         <div id="autoFillResultBox" class="autofill-result-box">
           <p class="empty-hint">Choose difficulty, bot mode, and trial count, then click <strong>✦ Generate</strong> to search for a solvable layout matching your target winrate.</p>
         </div>
@@ -514,6 +537,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=25"></script>
+  <script type="module" src="./js/app.js?v=26"></script>
 </body>
 </html>

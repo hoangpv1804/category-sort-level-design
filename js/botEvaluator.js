@@ -201,9 +201,16 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
   const visibleBoxCount = level.visibleBoxCount;
 
   const cabinets = level.cabinets.map((cab) => {
+    const isDisp = (cab.kind || CABINET_KIND.SHELF) === CABINET_KIND.DISPENSER;
     const c = {
       kind: cab.kind || CABINET_KIND.SHELF,
-      slots: cab.slots.map((s) => ({ items: s.items.map((it) => ({ ...it })) }))
+      slots: cab.slots.map((s, si) => ({
+        items: isDisp
+          ? (si === DISPENSER_SLOT
+              ? s.items.filter((it) => it && it.categoryId != null).map((it) => ({ ...it }))
+              : [])
+          : s.items.map((it) => ({ ...it }))
+      }))
     };
     advanceCabinetLayers(c);
     return c;
@@ -400,26 +407,102 @@ function shuffleInPlace(arr) {
 
 /**
  * Generate a single valid candidate arrangement for `sourceLevel` with controllable
- * burialBias (0 = early-box items on front layer / easiest, 1 = early-box items buried / hardest).
+ * burialBias (0 = early-box items on front layer / easiest, 1 = early-box items buried / hardest),
+ * plus optional Dispenser & Lock Cabinet configuration.
  */
-function generateCandidateBoard(sourceLevel, categories, burialBias = 0) {
+function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectCfg = {}) {
   const candidate = JSON.parse(JSON.stringify(sourceLevel));
   const catMap = new Map(categories.map((c) => [c.id, c]));
+  const totalCabs = candidate.cabinets.length;
+  if (totalCabs === 0) return candidate;
 
-  // Collect active slots (respecting Dispenser slot 1)
-  const activeSlotRefs = [];
+  // 1. Configure cabinet kinds (Dispensers vs Shelves) if specified
+  const hasDispenserCfg = objectCfg.dispenserCount !== undefined && objectCfg.dispenserCount !== null;
+  if (hasDispenserCfg) {
+    const targetDisp = Math.max(0, Math.min(totalCabs - 1, Number(objectCfg.dispenserCount) || 0));
+    const cabIndices = shuffleInPlace(Array.from({ length: totalCabs }, (_, i) => i));
+    const dispSet = new Set(cabIndices.slice(0, targetDisp));
+    candidate.cabinets.forEach((cab, ci) => {
+      cab.kind = dispSet.has(ci) ? CABINET_KIND.DISPENSER : CABINET_KIND.SHELF;
+      if (!cab.slots || cab.slots.length < 3) {
+        cab.slots = [{ items: [] }, { items: [] }, { items: [] }];
+      }
+    });
+  }
+
+  // 2. Configure cabinet locks (Step Locks & Category Locks) if specified
+  const hasLockCfg =
+    (objectCfg.stepLockCount !== undefined && objectCfg.stepLockCount !== null) ||
+    (objectCfg.categoryLockCount !== undefined && objectCfg.categoryLockCount !== null);
+
+  if (hasLockCfg) {
+    const maxLockable = Math.max(0, totalCabs - 1);
+    const reqStep = Math.max(0, Number(objectCfg.stepLockCount) || 0);
+    const reqCat = Math.max(0, Number(objectCfg.categoryLockCount) || 0);
+    const lockSteps = Math.max(1, Number(objectCfg.lockSteps) || 8);
+
+    // Prefer locking non-dispenser cabinets first, then any cabinet
+    const shelfIdx = [];
+    const dispIdx = [];
+    candidate.cabinets.forEach((c, ci) => {
+      if (c.kind === CABINET_KIND.DISPENSER) dispIdx.push(ci);
+      else shelfIdx.push(ci);
+    });
+    const lockPool = [...shuffleInPlace(shelfIdx), ...shuffleInPlace(dispIdx)].slice(0, maxLockable);
+
+    const newLocks = [];
+    let cursor = 0;
+
+    // Assign Step Locks
+    for (let i = 0; i < reqStep && cursor < lockPool.length; i++) {
+      newLocks.push({
+        cabinet: lockPool[cursor++],
+        count: lockSteps,
+        categoryId: null
+      });
+    }
+
+    // Assign Category Locks (pick distinct early/mid categories from boxQueue)
+    const boxCats = [];
+    const seenCats = new Set();
+    (candidate.boxQueue || []).forEach((b) => {
+      if (!seenCats.has(b.categoryId)) {
+        seenCats.add(b.categoryId);
+        boxCats.push(b.categoryId);
+      }
+    });
+    const eligibleLockCats = boxCats.slice(0, Math.max(1, Math.ceil(boxCats.length * 0.6)));
+    for (let i = 0; i < reqCat && cursor < lockPool.length && eligibleLockCats.length > 0; i++) {
+      const catId = eligibleLockCats[i % eligibleLockCats.length];
+      newLocks.push({
+        cabinet: lockPool[cursor++],
+        count: 0,
+        categoryId: catId
+      });
+    }
+
+    candidate.cabinetLocks = newLocks;
+  }
+
+  // 3. Collect active slots (respecting Dispenser slot 1)
+  const shelfSlotRefs = [];
+  const dispenserSlotRefs = [];
   candidate.cabinets.forEach((cab, ci) => {
     const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
     cab.slots.forEach((slot, si) => {
       slot.items = [];
-      if (!isDispenser || si === DISPENSER_SLOT) {
-        activeSlotRefs.push({ ci, si, slot, isDispenser });
+      if (isDispenser) {
+        if (si === DISPENSER_SLOT) dispenserSlotRefs.push({ ci, si, slot, isDispenser: true });
+      } else {
+        shelfSlotRefs.push({ ci, si, slot, isDispenser: false });
       }
     });
   });
+
+  const activeSlotRefs = [...shelfSlotRefs, ...dispenserSlotRefs];
   if (activeSlotRefs.length === 0) return candidate;
 
-  // Build balanced item pool from boxQueue (or evenly from categories if boxQueue is empty)
+  // 4. Build balanced item pool from boxQueue (or evenly from categories if boxQueue is empty)
   const pool = [];
   const spriteCursor = new Map();
   const nextSpriteIdx = (cat) => {
@@ -441,7 +524,9 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0) {
       }
     });
   } else {
-    for (let i = 0; i < activeSlotRefs.length; i++) {
+    const targetDispenserItems = Math.min(MAX_DISPENSER_ITEMS, Math.max(2, Number(objectCfg.dispenserItems) || 5));
+    const totalNeeded = shelfSlotRefs.length + dispenserSlotRefs.length * targetDispenserItems;
+    for (let i = 0; i < totalNeeded; i++) {
       const cat = categories[i % categories.length];
       pool.push({
         categoryId: cat.id,
@@ -451,26 +536,58 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0) {
     }
   }
 
-  // Track category-locked cabinets so we never create a circular lock deadlock
-  const catLockedCabinets = new Map();
+  // Track all category-lock unlock categories so we NEVER trap any unlock category inside any category-locked cabinet
+  const allCatLockUnlockCats = new Set();
+  const catLockedCabinetSet = new Set();
   (candidate.cabinetLocks || []).forEach((l) => {
-    if (l.categoryId != null) catLockedCabinets.set(l.cabinet, l.categoryId);
+    if (l.categoryId != null) {
+      catLockedCabinetSet.add(l.cabinet);
+      allCatLockUnlockCats.add(l.categoryId);
+    }
   });
 
-  // Sort pool according to burialBias:
-  // burialBias ~ 0 => early boxOrder items go into Layer 0 first (easier)
-  // burialBias ~ 1 => late boxOrder items go into Layer 0 first, burying early items in Layer 1+ (harder)
+  // Sort pool according to burialBias
   const maxBoxOrder = Math.max(1, ...pool.map((p) => p.boxOrder));
   pool.forEach((item) => {
-    const normOrder = item.boxOrder / maxBoxOrder; // 0 = earliest box, 1 = latest box
-    // When burialBias = 0: early items get small sortKey (placed first -> Layer 0)
-    // When burialBias = 1: late items get small sortKey (placed first -> Layer 0, burying early items)
+    const normOrder = item.boxOrder / maxBoxOrder;
     const targetKey = (1 - burialBias) * normOrder + burialBias * (1 - normOrder);
     item._sortKey = targetKey + (Math.random() - 0.5) * 0.45;
   });
   pool.sort((a, b) => a._sortKey - b._sortKey);
 
-  // Determine slot capacities (respecting Dispenser max 10 & falling cabinets single-layer rule)
+  const remaining = [...pool];
+  const pickForCabinet = (ci) => {
+    if (catLockedCabinetSet.has(ci)) {
+      const safeIdx = remaining.findIndex((it) => !allCatLockUnlockCats.has(it.categoryId));
+      if (safeIdx !== -1) return remaining.splice(safeIdx, 1)[0];
+    }
+    return remaining.shift();
+  };
+
+  // 5. Fill Layer 0 on every active slot first (so no slot starts empty)
+  for (const ref of shuffleInPlace([...activeSlotRefs])) {
+    if (remaining.length === 0) break;
+    const chosen = pickForCabinet(ref.ci);
+    ref.slot.items.push({ categoryId: chosen.categoryId, spriteIndex: chosen.spriteIndex });
+  }
+
+  // 6. Fill Dispenser queues up to configured `dispenserItems` (while reserving items if needed)
+  const targetDispItems = Math.min(
+    MAX_DISPENSER_ITEMS,
+    Math.max(1, Number(objectCfg.dispenserItems) || 5)
+  );
+  if (dispenserSlotRefs.length > 0 && remaining.length > 0) {
+    for (let depth = 1; depth < targetDispItems && remaining.length > 0; depth++) {
+      for (const ref of shuffleInPlace([...dispenserSlotRefs])) {
+        if (remaining.length === 0) break;
+        if (ref.slot.items.length >= MAX_DISPENSER_ITEMS) continue;
+        const chosen = pickForCabinet(ref.ci);
+        ref.slot.items.push({ categoryId: chosen.categoryId, spriteIndex: chosen.spriteIndex });
+      }
+    }
+  }
+
+  // 7. Distribute any remaining items across back layers (respecting falling cabinets single-layer rule)
   const hasFalling = (Number(candidate.visibleRowsWhenFalling) || 0) > 0;
   const maxSlotDepth = (ref) => {
     if (ref.isDispenser) return MAX_DISPENSER_ITEMS;
@@ -478,31 +595,32 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0) {
     return 12;
   };
 
-  // Fill Layer 0 first across all active slots, then Layer 1, Layer 2, ...
-  const remaining = [...pool];
-  let layer = 0;
+  let layer = 1;
   while (remaining.length > 0 && layer < 12) {
     const layerSlots = shuffleInPlace(
       activeSlotRefs.filter((ref) => ref.slot.items.length === layer && layer < maxSlotDepth(ref))
     );
-    if (layerSlots.length === 0) break;
+    if (layerSlots.length === 0) {
+      // Fallback: push into any dispenser slot that still has room
+      const roomDisp = dispenserSlotRefs.filter((ref) => ref.slot.items.length < MAX_DISPENSER_ITEMS);
+      if (roomDisp.length === 0) break;
+      for (const ref of roomDisp) {
+        if (remaining.length === 0) break;
+        const chosen = pickForCabinet(ref.ci);
+        ref.slot.items.push({ categoryId: chosen.categoryId, spriteIndex: chosen.spriteIndex });
+      }
+      continue;
+    }
 
     for (const ref of layerSlots) {
       if (remaining.length === 0) break;
-      const forbiddenCat = catLockedCabinets.get(ref.ci);
-      // Prefer an item that does not violate this cabinet's category lock
-      let pickIdx = remaining.findIndex((it) => it.categoryId !== forbiddenCat);
-      if (pickIdx === -1) pickIdx = 0;
-      const [chosen] = remaining.splice(pickIdx, 1);
-      ref.slot.items.push({
-        categoryId: chosen.categoryId,
-        spriteIndex: chosen.spriteIndex
-      });
+      const chosen = pickForCabinet(ref.ci);
+      ref.slot.items.push({ categoryId: chosen.categoryId, spriteIndex: chosen.spriteIndex });
     }
     layer++;
   }
 
-  // Pad uneven back layers within each Shelf cabinet with explicit null spacers so layers align cleanly
+  // 8. Pad uneven back layers within each Shelf cabinet with explicit null spacers so layers align cleanly
   candidate.cabinets.forEach((cab) => {
     if (cab.kind === CABINET_KIND.DISPENSER) return;
     const maxLen = Math.max(0, ...cab.slots.map((s) => s.items.length));
@@ -549,12 +667,24 @@ export async function smartAutoFillLevel(
     trials = 100,
     holdingOpen = 4,
     maxCandidates = 28,
+    dispenserCount = null,
+    dispenserItems = 5,
+    stepLockCount = null,
+    lockSteps = 8,
+    categoryLockCount = null,
     onProgress = null
   } = {}
 ) {
   const tier = DIFFICULTY_TIERS[difficulty] || DIFFICULTY_TIERS.normal;
   const finalTrials = [100, 300, 500].includes(Number(trials)) ? Number(trials) : 100;
   const screenTrials = 25;
+  const objectCfg = {
+    dispenserCount,
+    dispenserItems,
+    stepLockCount,
+    lockSteps,
+    categoryLockCount
+  };
 
   // Adaptive bracket search over burialBias in [0.0, 1.0]
   // bias=0 => easiest (highest winrate), bias=1 => hardest (lowest winrate)
@@ -573,7 +703,7 @@ export async function smartAutoFillLevel(
     const jitter = (Math.random() - 0.5) * Math.max(0.06, (highBias - lowBias) * 0.35);
     const bias = Math.max(0, Math.min(1, i === 0 && tier.id === 'normal' ? 0 : mid + jitter));
 
-    const cand = generateCandidateBoard(sourceLevel, categories, bias);
+    const cand = generateCandidateBoard(sourceLevel, categories, bias, objectCfg);
     const val = validateLevel(cand, categories);
     if (val.status === 'err') continue;
 
@@ -635,7 +765,7 @@ export async function smartAutoFillLevel(
   }
 
   // Fallback: run full evaluation on the best solvable candidate found
-  const finalCand = bestCandidate || generateCandidateBoard(sourceLevel, categories, 0);
+  const finalCand = bestCandidate || generateCandidateBoard(sourceLevel, categories, 0, objectCfg);
   const finalRep = evaluateLevelWinrate(finalCand, categories, {
     trials: finalTrials,
     strategy,

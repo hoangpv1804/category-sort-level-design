@@ -2,7 +2,7 @@
   "levelName": "Level_36",
   "moveLimit": 88,
   "columns": 3,
-  "visibleBoxCount": 3,
+  "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 5,
   "categories": [
     {

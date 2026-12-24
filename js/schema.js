@@ -18,8 +18,8 @@ export const CABINET_KIND = {
 export const CABINET_SLOT_COUNT = 3;
 export const DISPENSER_SLOT = 1;
 export const MAX_DISPENSER_ITEMS = 10;
-export const DEFAULT_VISIBLE_BOX_COUNT = 3;
-export const MAX_EXTRA_ACTIVE_BOXES = 2;
+export const DEFAULT_VISIBLE_BOX_COUNT = 2;
+export const MAX_EXTRA_ACTIVE_BOXES = 1;
 
 export const DEFAULT_COLORS = [
   '#f97316', '#a855f7', '#ec4899', '#38bdf8',

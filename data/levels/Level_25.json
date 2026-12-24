@@ -2,7 +2,7 @@
   "levelName": "Level_25",
   "moveLimit": 95,
   "columns": 3,
-  "visibleBoxCount": 3,
+  "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
