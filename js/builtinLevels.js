@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:20:13.669Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:21:03.030Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -4400,131 +4400,24 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_animals",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 2
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 9
+                "categoryId": "cat_sushi",
+                "spriteIndex": 15
               },
               {
                 "categoryId": "cat_fast_food",
-                "spriteIndex": 4
+                "spriteIndex": 10
               }
             ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
+          },
           {
             "items": [
               {
                 "categoryId": "cat_drinks",
-                "spriteIndex": 2
-              },
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 6
+                "spriteIndex": 5
               },
               {
                 "categoryId": null,
                 "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 8
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 6
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 2
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 4
               }
             ]
           },
@@ -4532,73 +4425,11 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_baby_bibs",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
+                "spriteIndex": 6
+              },
               {
                 "categoryId": "cat_animals",
-                "spriteIndex": 14
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 6
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 1
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
                 "spriteIndex": 7
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 14
               }
             ]
           }
@@ -4614,18 +4445,6 @@ export const BUILTIN_LEVEL_DEFS = [
                 "spriteIndex": 3
               },
               {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 8
-              },
-              {
                 "categoryId": null,
                 "spriteIndex": 0
               }
@@ -4635,40 +4454,11 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_baby_bibs",
-                "spriteIndex": 12
+                "spriteIndex": 3
               },
               {
                 "categoryId": null,
                 "spriteIndex": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 7
               }
             ]
           },
@@ -4676,11 +4466,11 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_flower",
-                "spriteIndex": 15
+                "spriteIndex": 9
               },
               {
-                "categoryId": null,
-                "spriteIndex": 0
+                "categoryId": "cat_animals",
+                "spriteIndex": 4
               }
             ]
           }
@@ -4693,7 +4483,60 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_juice",
-                "spriteIndex": 11
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 7
               },
               {
                 "categoryId": "cat_fast_food",
@@ -4704,24 +4547,12 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_animals",
-                "spriteIndex": 8
+                "categoryId": "cat_drinks",
+                "spriteIndex": 2
               },
               {
                 "categoryId": null,
                 "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 7
               }
             ]
           }
@@ -4734,7 +4565,7 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_juice",
-                "spriteIndex": 7
+                "spriteIndex": 5
               },
               {
                 "categoryId": null,
@@ -4745,8 +4576,119 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
+                "categoryId": "cat_animals",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
                 "categoryId": "cat_flower",
-                "spriteIndex": 11
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 3
               },
               {
                 "categoryId": null,
@@ -4758,11 +4700,93 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_sushi",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
                 "spriteIndex": 4
               },
               {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
                 "categoryId": "cat_baby_bibs",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_sushi",
                 "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 6
               }
             ]
           }
@@ -4775,10 +4799,10 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_flower",
-                "spriteIndex": 12
+                "spriteIndex": 4
               },
               {
-                "categoryId": "cat_fast_food",
+                "categoryId": "cat_animals",
                 "spriteIndex": 6
               }
             ]
@@ -4787,23 +4811,23 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_flower",
-                "spriteIndex": 10
+                "spriteIndex": 5
               },
               {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 11
+                "categoryId": "cat_animals",
+                "spriteIndex": 12
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 13
+                "categoryId": "cat_juice",
+                "spriteIndex": 9
               },
               {
-                "categoryId": "cat_animals",
-                "spriteIndex": 11
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           }
@@ -4816,11 +4840,23 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_sushi",
-                "spriteIndex": 5
+                "spriteIndex": 14
               },
               {
                 "categoryId": "cat_fast_food",
-                "spriteIndex": 10
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
@@ -4831,20 +4867,8 @@ export const BUILTIN_LEVEL_DEFS = [
                 "spriteIndex": 9
               },
               {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 14
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 4
               }
             ]
           }
@@ -4883,13 +4907,8 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "cabinetLocks": [
       {
-        "cabinet": 4,
+        "cabinet": 7,
         "count": 30,
-        "categoryId": null
-      },
-      {
-        "cabinet": 8,
-        "count": 20,
         "categoryId": null
       }
     ]

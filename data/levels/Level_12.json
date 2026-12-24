@@ -160,131 +160,24 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 9
+              "category": "Sushi",
+              "spriteIndex": 15
             },
             {
               "category": "Fast Food",
-              "spriteIndex": 4
+              "spriteIndex": 10
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 6
+              "spriteIndex": 5
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 4
             }
           ]
         },
@@ -292,73 +185,11 @@
           "items": [
             {
               "category": "Baby Bibs",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
+              "spriteIndex": 6
+            },
             {
               "category": "Animals",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
               "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
             }
           ]
         }
@@ -374,18 +205,6 @@
               "spriteIndex": 3
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 8
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -395,40 +214,11 @@
           "items": [
             {
               "category": "Baby Bibs",
-              "spriteIndex": 12
+              "spriteIndex": 3
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 7
             }
           ]
         },
@@ -436,11 +226,11 @@
           "items": [
             {
               "category": "Flower",
-              "spriteIndex": 15
+              "spriteIndex": 9
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Animals",
+              "spriteIndex": 4
             }
           ]
         }
@@ -453,7 +243,60 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 11
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 7
             },
             {
               "category": "Fast Food",
@@ -464,24 +307,12 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Drinks",
+              "spriteIndex": 2
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 7
             }
           ]
         }
@@ -494,7 +325,7 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 7
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -505,8 +336,119 @@
         {
           "items": [
             {
+              "category": "Animals",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Animals",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Flower",
-              "spriteIndex": 11
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -518,11 +460,93 @@
           "items": [
             {
               "category": "Sushi",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Animals",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
               "spriteIndex": 4
             },
             {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Baby Bibs",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
               "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 6
             }
           ]
         }
@@ -535,10 +559,10 @@
           "items": [
             {
               "category": "Flower",
-              "spriteIndex": 12
+              "spriteIndex": 4
             },
             {
-              "category": "Fast Food",
+              "category": "Animals",
               "spriteIndex": 6
             }
           ]
@@ -547,23 +571,23 @@
           "items": [
             {
               "category": "Flower",
-              "spriteIndex": 10
+              "spriteIndex": 5
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 11
+              "category": "Animals",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
+              "category": "Juice",
+              "spriteIndex": 9
             },
             {
-              "category": "Animals",
-              "spriteIndex": 11
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -576,11 +600,23 @@
           "items": [
             {
               "category": "Sushi",
-              "spriteIndex": 5
+              "spriteIndex": 14
             },
             {
               "category": "Fast Food",
-              "spriteIndex": 10
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -591,20 +627,8 @@
               "spriteIndex": 9
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Fast Food",
+              "spriteIndex": 4
             }
           ]
         }
@@ -643,13 +667,8 @@
   ],
   "cabinetLocks": [
     {
-      "cabinet": 4,
+      "cabinet": 7,
       "count": 30,
-      "category": null
-    },
-    {
-      "cabinet": 8,
-      "count": 20,
       "category": null
     }
   ]
