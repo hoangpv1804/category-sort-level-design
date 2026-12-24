@@ -90,10 +90,6 @@
             {
               "category": "Drinks",
               "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -101,10 +97,6 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -189,10 +181,6 @@
             {
               "category": "Breakfast",
               "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -201,10 +189,6 @@
             {
               "category": "Breakfast",
               "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         }

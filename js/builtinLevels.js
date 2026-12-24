@@ -1,5 +1,5 @@
-// Synced from Unity Assets/_Project/Data/Levels & MCP Level Server
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:51:02.788Z";
+// Synced via Category Sort Cloud MCP Worker
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:02:35.627Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -29,10 +29,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_drinks",
                 "spriteIndex": 15
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -40,10 +36,6 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_vegetables",
-                "spriteIndex": 0
-              },
-              {
-                "categoryId": null,
                 "spriteIndex": 0
               }
             ]
@@ -128,10 +120,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_breakfast",
                 "spriteIndex": 0
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -140,10 +128,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_breakfast",
                 "spriteIndex": 14
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           }
