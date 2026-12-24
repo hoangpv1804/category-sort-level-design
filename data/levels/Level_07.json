@@ -1,10 +1,31 @@
 {
   "levelName": "Level_07",
-  "moveLimit": 54,
+  "moveLimit": 60,
   "columns": 3,
   "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
+    {
+      "displayName": "Animals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
     {
       "displayName": "Baby Bibs",
       "itemSprites": [
@@ -24,6 +45,48 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Breakfast",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fast Food",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -49,6 +112,48 @@
     },
     {
       "displayName": "Garden Tools",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Juice",
       "itemSprites": [
         "1",
         "2",
@@ -129,6 +234,27 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -405,145 +531,42 @@
           ]
         }
       ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
     }
   ],
   "boxQueue": [
     {
-      "category": "Nuts",
-      "capacity": 6
-    },
-    {
       "category": "Fruits",
-      "capacity": 8
+      "capacity": 10
     },
     {
-      "category": "Garden Tools",
-      "capacity": 7
-    },
-    {
-      "category": "Noodle",
-      "capacity": 7
-    },
-    {
-      "category": "Snacks",
+      "category": "Ice Cream",
       "capacity": 9
     },
     {
-      "category": "Baby Bibs",
-      "capacity": 7
+      "category": "Animals",
+      "capacity": 6
+    },
+    {
+      "category": "Breakfast",
+      "capacity": 10
+    },
+    {
+      "category": "Juice",
+      "capacity": 9
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 8
+    },
+    {
+      "category": "Fast Food",
+      "capacity": 8
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 1,
-      "count": 8,
+      "cabinet": 4,
+      "count": 10,
       "category": null
     }
   ]

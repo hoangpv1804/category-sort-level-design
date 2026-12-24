@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:13:57.511Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:15:54.999Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -1868,7 +1868,7 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_07",
     "levelName": "Level_07",
-    "moveLimit": 54,
+    "moveLimit": 60,
     "columns": 3,
     "visibleBoxCount": 3,
     "visibleRowsWhenFalling": 0,
@@ -2145,145 +2145,42 @@ export const BUILTIN_LEVEL_DEFS = [
             ]
           }
         ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 7
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 13
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 2
-              },
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 12
-              }
-            ]
-          }
-        ]
       }
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_nuts",
-        "capacity": 6
-      },
-      {
         "categoryId": "cat_fruits",
-        "capacity": 8
+        "capacity": 10
       },
       {
-        "categoryId": "cat_garden_tools",
-        "capacity": 7
-      },
-      {
-        "categoryId": "cat_noodle",
-        "capacity": 7
-      },
-      {
-        "categoryId": "cat_snacks",
+        "categoryId": "cat_ice_cream",
         "capacity": 9
       },
       {
-        "categoryId": "cat_baby_bibs",
-        "capacity": 7
+        "categoryId": "cat_animals",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_breakfast",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_juice",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_vegetables",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_fast_food",
+        "capacity": 8
       }
     ],
     "cabinetLocks": [
       {
-        "cabinet": 1,
-        "count": 8,
+        "cabinet": 4,
+        "count": 10,
         "categoryId": null
       }
     ]
