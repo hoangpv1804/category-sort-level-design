@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Baby Bibs",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -24,48 +24,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Breakfast",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fast Food",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
       ]
     },
     {
@@ -90,7 +48,49 @@
       ]
     },
     {
-      "displayName": "Ice Cream",
+      "displayName": "Garden Tools",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Noodle",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Snacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -109,48 +109,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Juice",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Vegetables",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
     }
   ],
   "cabinets": [
@@ -160,146 +118,7 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Breakfast",
+              "category": "Garden Tools",
               "spriteIndex": 9
             },
             {
@@ -311,12 +130,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 8
+              "category": "Fruits",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -327,97 +142,110 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Snacks",
               "spriteIndex": 15
             },
             {
-              "category": "Vegetables",
+              "category": "Snacks",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
               "spriteIndex": 3
             }
           ]
@@ -430,32 +258,12 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 2
+              "category": "Garden Tools",
+              "spriteIndex": 7
             },
             {
-              "category": "Juice",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 8
+              "category": "Baby Bibs",
+              "spriteIndex": 4
             }
           ]
         },
@@ -463,11 +271,19 @@
           "items": [
             {
               "category": "Fruits",
-              "spriteIndex": 11
+              "spriteIndex": 7
             },
             {
-              "category": "Juice",
-              "spriteIndex": 9
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -483,23 +299,11 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 6
+              "category": "Garden Tools",
+              "spriteIndex": 8
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Fast Food",
+              "category": "Snacks",
               "spriteIndex": 4
             }
           ]
@@ -507,11 +311,64 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Noodle",
               "spriteIndex": 12
             },
             {
-              "category": "Juice",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Baby Bibs",
               "spriteIndex": 6
             }
           ]
@@ -524,12 +381,41 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 11
+              "category": "Fruits",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
             },
             {
-              "category": "Breakfast",
-              "spriteIndex": 1
+              "category": "Baby Bibs",
+              "spriteIndex": 3
             }
           ]
         },
@@ -537,22 +423,22 @@
           "items": [
             {
               "category": "Fruits",
-              "spriteIndex": 9
+              "spriteIndex": 3
             },
             {
-              "category": "Breakfast",
-              "spriteIndex": 15
+              "category": "Snacks",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 1
+              "category": "Noodle",
+              "spriteIndex": 11
             },
             {
-              "category": "Breakfast",
+              "category": "Baby Bibs",
               "spriteIndex": 0
             }
           ]
@@ -563,37 +449,29 @@
   "boxQueue": [
     {
       "category": "Fruits",
-      "capacity": 10
-    },
-    {
-      "category": "Ice Cream",
-      "capacity": 9
-    },
-    {
-      "category": "Animals",
-      "capacity": 6
-    },
-    {
-      "category": "Breakfast",
-      "capacity": 10
-    },
-    {
-      "category": "Juice",
-      "capacity": 9
-    },
-    {
-      "category": "Vegetables",
       "capacity": 8
     },
     {
-      "category": "Fast Food",
-      "capacity": 8
+      "category": "Garden Tools",
+      "capacity": 7
+    },
+    {
+      "category": "Noodle",
+      "capacity": 7
+    },
+    {
+      "category": "Snacks",
+      "capacity": 9
+    },
+    {
+      "category": "Baby Bibs",
+      "capacity": 7
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 4,
-      "count": 10,
+      "cabinet": 3,
+      "count": 8,
       "category": null
     }
   ]
