@@ -416,6 +416,29 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   const totalCabs = candidate.cabinets.length;
   if (totalCabs === 0) return candidate;
 
+  // 0. Optionally auto-order boxQueue so the solver explores both box arrival orders & item placements
+  if (objectCfg.autoOrderBoxes !== false && Array.isArray(candidate.boxQueue) && candidate.boxQueue.length > 1) {
+    const existingCatLockCats = new Set(
+      (candidate.cabinetLocks || []).filter((l) => l.categoryId != null).map((l) => l.categoryId)
+    );
+    const reordered = shuffleInPlace([...candidate.boxQueue]);
+    // Keep any existing category-lock unlock categories in the earlier half of boxQueue so locks can open in time
+    if (existingCatLockCats.size > 0 && !hasLockCfg) {
+      const early = [];
+      const rest = [];
+      reordered.forEach((b) => {
+        if (existingCatLockCats.has(b.categoryId)) early.push(b);
+        else rest.push(b);
+      });
+      const frontSlice = Math.max(early.length, Math.ceil(reordered.length * 0.5));
+      const mixedFront = shuffleInPlace([...early, ...rest.slice(0, Math.max(0, frontSlice - early.length))]);
+      const tail = rest.slice(Math.max(0, frontSlice - early.length));
+      candidate.boxQueue = [...mixedFront, ...tail];
+    } else {
+      candidate.boxQueue = reordered;
+    }
+  }
+
   // 1. Configure cabinet kinds (Dispensers vs Shelves) if specified
   const hasDispenserCfg = objectCfg.dispenserCount !== undefined && objectCfg.dispenserCount !== null;
   if (hasDispenserCfg) {
@@ -672,6 +695,7 @@ export async function smartAutoFillLevel(
     stepLockCount = null,
     lockSteps = 8,
     categoryLockCount = null,
+    autoOrderBoxes = true,
     onProgress = null
   } = {}
 ) {
@@ -683,7 +707,8 @@ export async function smartAutoFillLevel(
     dispenserItems,
     stepLockCount,
     lockSteps,
-    categoryLockCount
+    categoryLockCount,
+    autoOrderBoxes
   };
 
   // Adaptive bracket search over burialBias in [0.0, 1.0]

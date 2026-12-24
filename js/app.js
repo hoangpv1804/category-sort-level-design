@@ -25,7 +25,7 @@ import {
   evaluateLevelWinrate,
   evaluateAllLevels,
   smartAutoFillLevel
-} from './botEvaluator.js?v=3';
+} from './botEvaluator.js?v=4';
 
 const STORAGE_KEY = 'category_sort_editor_state_v4';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
@@ -203,6 +203,7 @@ const els = {
   autoFillStepLocks: document.getElementById('autoFillStepLocks'),
   autoFillLockSteps: document.getElementById('autoFillLockSteps'),
   autoFillCatLocks: document.getElementById('autoFillCatLocks'),
+  autoFillOrderBoxes: document.getElementById('autoFillOrderBoxes'),
   autoFillResultBox: document.getElementById('autoFillResultBox'),
   btnAutoFillRun: document.getElementById('btnAutoFillRun'),
   btnAutoFillApply: document.getElementById('btnAutoFillApply'),
@@ -810,6 +811,7 @@ async function runSmartAutoFillSearch() {
   const stepLockCount = Math.max(0, Number(els.autoFillStepLocks?.value) || 0);
   const lockSteps = Math.max(1, Number(els.autoFillLockSteps?.value) || 8);
   const categoryLockCount = Math.max(0, Number(els.autoFillCatLocks?.value) || 0);
+  const autoOrderBoxes = els.autoFillOrderBoxes ? els.autoFillOrderBoxes.checked : true;
 
   try {
     const res = await smartAutoFillLevel(getActiveLevel(), state.categories, {
@@ -821,6 +823,7 @@ async function runSmartAutoFillSearch() {
       stepLockCount,
       lockSteps,
       categoryLockCount,
+      autoOrderBoxes,
       onProgress: ({ tested, maxCandidates, lastWinRate }) => {
         els.autoFillResultBox.innerHTML = `
           <div class="winrate-big-row">
