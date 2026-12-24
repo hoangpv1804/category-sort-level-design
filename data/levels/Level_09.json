@@ -1,29 +1,29 @@
 {
   "levelName": "Level_09",
-  "moveLimit": 68,
+  "moveLimit": 70,
   "columns": 3,
   "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Drinks",
+      "displayName": "Animals",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -90,49 +90,7 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
       "displayName": "Snacks",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Sushi",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,123 +139,12 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 2
+              "category": "Animals",
+              "spriteIndex": 5
             },
             {
               "category": "Jam Jars",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
               "spriteIndex": 4
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 11
             }
           ]
         },
@@ -305,60 +152,23 @@
           "items": [
             {
               "category": "Fruits",
-              "spriteIndex": 13
+              "spriteIndex": 14
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 13
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 1
+            },
             {
               "category": "Snacks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
               "spriteIndex": 8
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
             }
           ]
         }
@@ -367,10 +177,67 @@
     {
       "kind": 0,
       "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 4
+            }
+          ]
+        },
         {
           "items": [
             {
               "category": "Juice",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -379,19 +246,52 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 13
+              "spriteIndex": 7
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 5
+              "category": "Animals",
+              "spriteIndex": 6
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 4
+              "category": "Snacks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 2
             }
           ]
         }
@@ -404,10 +304,22 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 9
+              "spriteIndex": 1
             },
             {
               "category": "Jam Jars",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Vegetables",
               "spriteIndex": 5
             }
           ]
@@ -415,12 +327,123 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 11
+              "category": "Fruits",
+              "spriteIndex": 3
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 9
             }
           ]
         },
@@ -432,64 +455,6 @@
             },
             {
               "category": "Jam Jars",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
               "spriteIndex": 15
             }
           ]
@@ -502,12 +467,123 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 12
+              "category": "Fruits",
+              "spriteIndex": 6
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 14
+              "category": "Jam Jars",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 12
             }
           ]
         },
@@ -515,73 +591,11 @@
           "items": [
             {
               "category": "Snacks",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Sushi",
               "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
+            },
             {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "category": "Jam Jars",
+              "spriteIndex": 1
             }
           ]
         },
@@ -589,15 +603,11 @@
           "items": [
             {
               "category": "Fruits",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
+              "spriteIndex": 4
+            },
             {
-              "category": "Vegetables",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 10
             }
           ]
         }
@@ -607,15 +617,15 @@
   "boxQueue": [
     {
       "category": "Juice",
-      "capacity": 6
+      "capacity": 11
     },
     {
-      "category": "Drinks",
-      "capacity": 6
+      "category": "Animals",
+      "capacity": 9
     },
     {
       "category": "Fruits",
-      "capacity": 9
+      "capacity": 12
     },
     {
       "category": "Snacks",
@@ -623,26 +633,12 @@
     },
     {
       "category": "Vegetables",
-      "capacity": 8
+      "capacity": 11
     },
     {
       "category": "Jam Jars",
-      "capacity": 6
-    },
-    {
-      "category": "Sushi",
-      "capacity": 6
-    },
-    {
-      "category": "Mushroom",
-      "capacity": 6
+      "capacity": 9
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 4,
-      "count": 10,
-      "category": null
-    }
-  ]
+  "cabinetLocks": []
 }
