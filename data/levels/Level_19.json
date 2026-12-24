@@ -182,10 +182,6 @@
             {
               "category": "Ice Cream",
               "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -194,10 +190,6 @@
             {
               "category": "Mushroom",
               "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -223,10 +215,6 @@
             {
               "category": "Flower",
               "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -264,10 +252,6 @@
             {
               "category": "Cupcakes",
               "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -276,10 +260,6 @@
             {
               "category": "Ice Cream",
               "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -375,10 +355,6 @@
             {
               "category": "Cupcakes",
               "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -416,10 +392,6 @@
             {
               "category": "Sushi",
               "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -428,10 +400,6 @@
             {
               "category": "Cupcakes",
               "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },

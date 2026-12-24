@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:50:26.180Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:51:00.690Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -8338,10 +8338,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_ice_cream",
                 "spriteIndex": 13
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -8350,10 +8346,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_mushroom",
                 "spriteIndex": 11
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -8379,10 +8371,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_flower",
                 "spriteIndex": 10
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -8420,10 +8408,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_cupcakes",
                 "spriteIndex": 10
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -8432,10 +8416,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_ice_cream",
                 "spriteIndex": 7
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -8531,10 +8511,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_cupcakes",
                 "spriteIndex": 4
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -8572,10 +8548,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_sushi",
                 "spriteIndex": 7
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -8584,10 +8556,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_cupcakes",
                 "spriteIndex": 5
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
