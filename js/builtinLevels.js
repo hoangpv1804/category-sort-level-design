@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:09:10.412Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:11:25.923Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -3772,7 +3772,7 @@ export const BUILTIN_LEVEL_DEFS = [
     "levelName": "Level_10",
     "moveLimit": 60,
     "columns": 3,
-    "visibleBoxCount": 3,
+    "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
