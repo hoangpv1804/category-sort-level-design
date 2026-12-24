@@ -1,10 +1,31 @@
 {
   "levelName": "Level_06",
-  "moveLimit": 49,
+  "moveLimit": 60,
   "columns": 3,
   "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
   "categories": [
+    {
+      "displayName": "Breakfast",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
     {
       "displayName": "Drinks",
       "itemSprites": [
@@ -24,6 +45,27 @@
         "item_14",
         "item_15",
         "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
       ]
     },
     {
@@ -401,127 +443,36 @@
           ]
         }
       ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
     }
   ],
   "boxQueue": [
     {
       "category": "Sushi",
-      "capacity": 9
-    },
-    {
-      "category": "Mushroom",
-      "capacity": 5
-    },
-    {
-      "category": "Juice",
       "capacity": 8
     },
     {
+      "category": "Breakfast",
+      "capacity": 8
+    },
+    {
+      "category": "Juice",
+      "capacity": 9
+    },
+    {
       "category": "Vegetables",
-      "capacity": 7
+      "capacity": 9
     },
     {
       "category": "Jam Jars",
-      "capacity": 6
+      "capacity": 8
     },
     {
       "category": "Drinks",
-      "capacity": 5
+      "capacity": 8
+    },
+    {
+      "category": "Fruits",
+      "capacity": 8
     }
   ],
   "cabinetLocks": []

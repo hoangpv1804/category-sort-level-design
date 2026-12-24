@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:12:21.104Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:13:45.214Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -1410,7 +1410,7 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_06",
     "levelName": "Level_06",
-    "moveLimit": 49,
+    "moveLimit": 60,
     "columns": 3,
     "visibleBoxCount": 3,
     "visibleRowsWhenFalling": 0,
@@ -1683,127 +1683,36 @@ export const BUILTIN_LEVEL_DEFS = [
             ]
           }
         ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_mushroom",
-                "spriteIndex": 4
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 4
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 9
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 13
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 1
-              }
-            ]
-          }
-        ]
       }
     ],
     "boxQueue": [
       {
         "categoryId": "cat_sushi",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_mushroom",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_juice",
         "capacity": 8
       },
       {
+        "categoryId": "cat_breakfast",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_juice",
+        "capacity": 9
+      },
+      {
         "categoryId": "cat_vegetables",
-        "capacity": 7
+        "capacity": 9
       },
       {
         "categoryId": "cat_jam_jars",
-        "capacity": 6
+        "capacity": 8
       },
       {
         "categoryId": "cat_drinks",
-        "capacity": 5
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_fruits",
+        "capacity": 8
       }
     ],
     "cabinetLocks": []
