@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:31:28.087Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T07:32:44.458Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -4969,7 +4969,7 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_13",
     "levelName": "Level_13",
-    "moveLimit": 67,
+    "moveLimit": 60,
     "columns": 3,
     "visibleBoxCount": 3,
     "visibleRowsWhenFalling": 0,
@@ -4980,8 +4980,8 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 10
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 0
               }
             ]
           },
@@ -4989,48 +4989,15 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_jam_jars",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_seashells",
                 "spriteIndex": 2
               }
             ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 14
-              }
-            ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 9
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 8
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 3
               }
             ]
           }
@@ -5042,26 +5009,38 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 8
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 13
               }
             ]
           },
           {
             "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 8
+              },
               {
                 "categoryId": "cat_fruits",
                 "spriteIndex": 9
               }
             ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 10
-              }
-            ]
           }
         ]
       },
@@ -5070,177 +5049,13 @@ export const BUILTIN_LEVEL_DEFS = [
         "slots": [
           {
             "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 2
-              },
               {
                 "categoryId": "cat_garden_tools",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 15
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 14
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 4
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 2
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 15
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_fruits",
                 "spriteIndex": 14
               },
               {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 2
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 1
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 1
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 11
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 11
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
@@ -5248,51 +5063,22 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_noodle",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_garden_tools",
                 "spriteIndex": 6
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 13
               },
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 7
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
               {
                 "categoryId": "cat_fruits",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": null,
                 "spriteIndex": 0
               }
             ]
@@ -5305,73 +5091,11 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 4
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 8
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
                 "categoryId": "cat_ice_cream",
-                "spriteIndex": 15
+                "spriteIndex": 2
               }
             ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
+          },
           {
             "items": [
               {
@@ -5384,7 +5108,77 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_noodle",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
                 "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 10
               }
             ]
           },
@@ -5392,7 +5186,233 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_noodle",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
                 "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 14
               }
             ]
           }
@@ -5401,35 +5421,27 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "boxQueue": [
       {
+        "categoryId": "cat_garden_tools",
+        "capacity": 10
+      },
+      {
         "categoryId": "cat_ice_cream",
-        "capacity": 7
+        "capacity": 8
       },
       {
-        "categoryId": "cat_fruits",
-        "capacity": 6
-      },
-      {
-        "categoryId": "cat_jam_jars",
+        "categoryId": "cat_noodle",
         "capacity": 6
       },
       {
         "categoryId": "cat_breakfast",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_jam_jars",
         "capacity": 7
       },
       {
-        "categoryId": "cat_noodle",
-        "capacity": 7
-      },
-      {
-        "categoryId": "cat_nuts",
-        "capacity": 7
-      },
-      {
-        "categoryId": "cat_garden_tools",
-        "capacity": 8
-      },
-      {
-        "categoryId": "cat_seashells",
+        "categoryId": "cat_fruits",
         "capacity": 7
       }
     ],
