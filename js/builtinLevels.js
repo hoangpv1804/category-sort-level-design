@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T09:31:31.227Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T09:42:56.752Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -9590,7 +9590,7 @@ export const BUILTIN_LEVEL_DEFS = [
         ]
       },
       {
-        "kind": 1,
+        "kind": 0,
         "slots": [
           {
             "items": []
@@ -9825,7 +9825,7 @@ export const BUILTIN_LEVEL_DEFS = [
         "capacity": 8
       },
       {
-        "categoryId": "cat_garden_tools",
+        "categoryId": "cat_seashells",
         "capacity": 9
       },
       {

@@ -132,6 +132,27 @@
       ]
     },
     {
+      "displayName": "Seashells",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Snacks",
       "itemSprites": [
         "Item_1",
@@ -333,7 +354,7 @@
       ]
     },
     {
-      "kind": 1,
+      "kind": 0,
       "slots": [
         {
           "items": []
@@ -568,7 +589,7 @@
       "capacity": 8
     },
     {
-      "category": "Garden Tools",
+      "category": "Seashells",
       "capacity": 9
     },
     {
