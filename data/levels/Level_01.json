@@ -168,12 +168,12 @@
   ],
   "boxQueue": [
     {
-      "category": "Animals",
-      "capacity": 7
-    },
-    {
       "category": "Breakfast",
       "capacity": 5
+    },
+    {
+      "category": "Animals",
+      "capacity": 7
     }
   ],
   "cabinetLocks": []
