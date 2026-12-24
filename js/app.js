@@ -625,6 +625,25 @@ function saveState() {
   updateSaveButtons();
 }
 
+function mergeBuiltinCategories(existingCategories) {
+  const hydrated = hydrateCategoryPreviews(existingCategories);
+  const builtins = createDefaultCategories();
+  const byId = new Set(hydrated.map((c) => c.id));
+  const byGuid = new Set(hydrated.filter((c) => c.guid).map((c) => c.guid));
+  const byName = new Set(hydrated.map((c) => (c.displayName || '').trim().toLowerCase()));
+
+  builtins.forEach((b) => {
+    const exists =
+      byId.has(b.id) ||
+      (b.guid && byGuid.has(b.guid)) ||
+      byName.has(b.displayName.toLowerCase());
+    if (!exists) {
+      hydrated.push(b);
+    }
+  });
+  return hydrated;
+}
+
 function loadState() {
   const latestBuiltinAt = getBuiltinLevelsUpdatedAt();
   try {
@@ -638,7 +657,7 @@ function loadState() {
         Array.isArray(parsed.levels) &&
         parsed.levels.length
       ) {
-        state.categories = hydrateCategoryPreviews(parsed.categories);
+        state.categories = mergeBuiltinCategories(parsed.categories);
         state.levels = parsed.levels.map(normalizeLevel);
         state.activeLevelId = parsed.activeLevelId || state.levels[0].id;
         state.jsonFormat = parsed.jsonFormat || 'embedded';
@@ -647,7 +666,7 @@ function loadState() {
       }
       if (builtinChanged && parsed.activeLevelId) {
         state.categories = Array.isArray(parsed.categories)
-          ? hydrateCategoryPreviews(parsed.categories)
+          ? mergeBuiltinCategories(parsed.categories)
           : createDefaultCategories();
         state.levels = createDefaultLevels();
         const stillExists = state.levels.some((l) => l.id === parsed.activeLevelId);
