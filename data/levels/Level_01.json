@@ -76,28 +76,24 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 0
+              "category": "Breakfast",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 15
+              "category": "Breakfast",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 0
+              "category": "Breakfast",
+              "spriteIndex": 4
             }
           ]
         }
@@ -109,15 +105,11 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Drinks",
+              "spriteIndex": 1
+            },
             {
-              "category": "Vegetables",
+              "category": "Drinks",
               "spriteIndex": 3
             }
           ]
@@ -126,7 +118,23 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 1
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -139,15 +147,23 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 4
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 14
+              "category": "Vegetables",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -155,7 +171,11 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 15
+              "spriteIndex": 3
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 2
             }
           ]
         }
@@ -168,27 +188,23 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
+              "category": "Vegetables",
               "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 0
             }
           ]
         }
