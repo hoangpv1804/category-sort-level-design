@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Breakfast",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
       "displayName": "Drinks",
       "itemSprites": [
         "item_1",
@@ -24,6 +45,27 @@
         "item_14",
         "item_15",
         "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
       ]
     },
     {
@@ -108,6 +150,27 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -396,24 +459,20 @@
   ],
   "boxQueue": [
     {
+      "category": "Breakfast",
+      "capacity": 6
+    },
+    {
+      "category": "Fruits",
+      "capacity": 5
+    },
+    {
       "category": "Drinks",
-      "capacity": 5
+      "capacity": 6
     },
     {
-      "category": "Jam Jars",
-      "capacity": 5
-    },
-    {
-      "category": "Mushroom",
-      "capacity": 8
-    },
-    {
-      "category": "Sushi",
-      "capacity": 9
-    },
-    {
-      "category": "Juice",
-      "capacity": 5
+      "category": "Vegetables",
+      "capacity": 6
     }
   ],
   "cabinetLocks": []

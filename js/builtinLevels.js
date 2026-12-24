@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T06:41:22.730Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T06:44:31.391Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -675,24 +675,20 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "boxQueue": [
       {
+        "categoryId": "cat_breakfast",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_fruits",
+        "capacity": 5
+      },
+      {
         "categoryId": "cat_drinks",
-        "capacity": 5
+        "capacity": 6
       },
       {
-        "categoryId": "cat_jam_jars",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_mushroom",
-        "capacity": 8
-      },
-      {
-        "categoryId": "cat_sushi",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_juice",
-        "capacity": 5
+        "categoryId": "cat_vegetables",
+        "capacity": 6
       }
     ],
     "cabinetLocks": []
