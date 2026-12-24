@@ -1,10 +1,10 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T06:53:43.795Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T06:54:13.373Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
     "levelName": "Level_01",
-    "moveLimit": 50,
+    "moveLimit": 30,
     "columns": 2,
     "visibleBoxCount": 3,
     "visibleRowsWhenFalling": 0,
@@ -16,6 +16,55 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_vegetables",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_vegetables",
                 "spriteIndex": 3
               }
             ]
@@ -23,18 +72,10 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_breakfast",
+                "categoryId": "cat_vegetables",
                 "spriteIndex": 1
               }
             ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 0
-              }
-            ]
           }
         ]
       },
@@ -44,7 +85,7 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_drinks",
+                "categoryId": "cat_vegetables",
                 "spriteIndex": 4
               }
             ]
@@ -52,8 +93,8 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 2
+                "categoryId": "cat_drinks",
+                "spriteIndex": 14
               }
             ]
           },
@@ -61,7 +102,7 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_breakfast",
-                "spriteIndex": 2
+                "spriteIndex": 15
               }
             ]
           }
@@ -74,19 +115,19 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_drinks",
-                "spriteIndex": 5
+                "spriteIndex": 1
               },
               {
-                "categoryId": null,
-                "spriteIndex": 0
+                "categoryId": "cat_drinks",
+                "spriteIndex": 13
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 5
+                "categoryId": "cat_breakfast",
+                "spriteIndex": 0
               },
               {
                 "categoryId": null,
@@ -98,48 +139,7 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_breakfast",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 2
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 6
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 4
+                "spriteIndex": 14
               },
               {
                 "categoryId": null,

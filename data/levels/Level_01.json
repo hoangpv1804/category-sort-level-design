@@ -1,6 +1,6 @@
 {
   "levelName": "Level_01",
-  "moveLimit": 50,
+  "moveLimit": 30,
   "columns": 2,
   "visibleBoxCount": 3,
   "visibleRowsWhenFalling": 0,
@@ -77,6 +77,55 @@
           "items": [
             {
               "category": "Vegetables",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
               "spriteIndex": 3
             }
           ]
@@ -84,18 +133,10 @@
         {
           "items": [
             {
-              "category": "Breakfast",
+              "category": "Vegetables",
               "spriteIndex": 1
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 0
-            }
-          ]
         }
       ]
     },
@@ -105,7 +146,7 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Vegetables",
               "spriteIndex": 4
             }
           ]
@@ -113,8 +154,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 2
+              "category": "Drinks",
+              "spriteIndex": 14
             }
           ]
         },
@@ -122,7 +163,7 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 2
+              "spriteIndex": 15
             }
           ]
         }
@@ -135,19 +176,19 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 5
+              "spriteIndex": 1
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
+              "category": "Breakfast",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -159,48 +200,7 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 4
+              "spriteIndex": 14
             },
             {
               "category": null,
