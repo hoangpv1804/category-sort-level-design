@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:02:35.627Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-24T08:02:55.845Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -211,10 +211,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_vegetables",
                 "spriteIndex": 0
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -227,10 +223,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_cupcakes",
                 "spriteIndex": 12
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -305,10 +297,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_vegetables",
                 "spriteIndex": 2
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           },
@@ -337,10 +325,6 @@ export const BUILTIN_LEVEL_DEFS = [
               {
                 "categoryId": "cat_vegetables",
                 "spriteIndex": 5
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
               }
             ]
           }

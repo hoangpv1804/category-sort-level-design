@@ -144,10 +144,6 @@
             {
               "category": "Vegetables",
               "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -160,10 +156,6 @@
             {
               "category": "Cupcakes",
               "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -238,10 +230,6 @@
             {
               "category": "Vegetables",
               "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -270,10 +258,6 @@
             {
               "category": "Vegetables",
               "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         }
