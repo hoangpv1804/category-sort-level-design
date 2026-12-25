@@ -27,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Corals",
+      "displayName": "Birds",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -45,6 +45,27 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -109,27 +130,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Submarines",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     }
   ],
   "cabinets": [
@@ -140,7 +140,7 @@
           "items": [
             {
               "category": "Beach Toys",
-              "spriteIndex": 5
+              "spriteIndex": 0
             }
           ]
         },
@@ -155,8 +155,8 @@
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 13
+              "category": "Birds",
+              "spriteIndex": 3
             }
           ]
         }
@@ -176,8 +176,8 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 2
+              "category": "Drinks",
+              "spriteIndex": 7
             }
           ]
         },
@@ -221,8 +221,8 @@
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 7
+              "category": "Birds",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -262,8 +262,8 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 6
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
               "category": "Seashells",
@@ -279,16 +279,16 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 15
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 5
+              "category": "Birds",
+              "spriteIndex": 6
             }
           ]
         },
@@ -308,12 +308,12 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 13
+              "category": "Drinks",
+              "spriteIndex": 5
             },
             {
-              "category": "Submarines",
-              "spriteIndex": 10
+              "category": "Birds",
+              "spriteIndex": 15
             }
           ]
         },
@@ -349,8 +349,8 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 1
+              "category": "Drinks",
+              "spriteIndex": 11
             }
           ]
         },
@@ -452,8 +452,8 @@
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 8
+              "category": "Birds",
+              "spriteIndex": 9
             }
           ]
         }
@@ -494,8 +494,8 @@
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 6
+              "category": "Birds",
+              "spriteIndex": 1
             },
             {
               "category": "Beach Toys",
@@ -506,8 +506,8 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 7
+              "category": "Drinks",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -532,7 +532,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Corals",
+      "category": "Drinks",
       "capacity": 6
     },
     {
@@ -552,7 +552,7 @@
       "capacity": 7
     },
     {
-      "category": "Submarines",
+      "category": "Birds",
       "capacity": 6
     }
   ],
