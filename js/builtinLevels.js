@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:05:28.312Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:06:26.266Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -180,23 +180,23 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 11
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 6
               },
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 10
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 7
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 13
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 7
               },
               {
-                "categoryId": "cat_vegetables",
+                "categoryId": "cat_notebooks",
                 "spriteIndex": 6
               }
             ]
@@ -204,143 +204,143 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 14
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 11
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 14
-              },
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 4
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 15
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 13
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 2
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
+                "categoryId": "cat_backpacks",
                 "spriteIndex": 8
               },
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 0
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 9
               },
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 1
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 7
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_breakfast",
+                "categoryId": "cat_pens",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
                 "spriteIndex": 7
               },
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 5
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 12
               }
             ]
           }
@@ -349,19 +349,19 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_drinks",
+        "categoryId": "cat_backpacks",
         "capacity": 6
       },
       {
-        "categoryId": "cat_breakfast",
+        "categoryId": "cat_pens",
         "capacity": 6
       },
       {
-        "categoryId": "cat_cupcakes",
+        "categoryId": "cat_textbooks",
         "capacity": 7
       },
       {
-        "categoryId": "cat_vegetables",
+        "categoryId": "cat_notebooks",
         "capacity": 7
       }
     ],

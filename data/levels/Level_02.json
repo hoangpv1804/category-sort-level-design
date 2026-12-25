@@ -6,87 +6,87 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Breakfast",
+      "displayName": "Backpacks",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Cupcakes",
+      "displayName": "Notebooks",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Drinks",
+      "displayName": "Pens",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Textbooks",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -97,23 +97,23 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 11
+              "category": "Backpacks",
+              "spriteIndex": 6
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 10
+              "category": "Textbooks",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "category": "Backpacks",
+              "spriteIndex": 7
             },
             {
-              "category": "Vegetables",
+              "category": "Notebooks",
               "spriteIndex": 6
             }
           ]
@@ -121,143 +121,143 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
+              "category": "Backpacks",
               "spriteIndex": 8
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 0
+              "category": "Textbooks",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 9
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 1
+              "category": "Notebooks",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
+              "category": "Pens",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
               "spriteIndex": 7
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
+              "category": "Textbooks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 12
             }
           ]
         }
@@ -266,19 +266,19 @@
   ],
   "boxQueue": [
     {
-      "category": "Drinks",
+      "category": "Backpacks",
       "capacity": 6
     },
     {
-      "category": "Breakfast",
+      "category": "Pens",
       "capacity": 6
     },
     {
-      "category": "Cupcakes",
+      "category": "Textbooks",
       "capacity": 7
     },
     {
-      "category": "Vegetables",
+      "category": "Notebooks",
       "capacity": 7
     }
   ],
