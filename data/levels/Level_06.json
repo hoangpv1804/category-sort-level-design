@@ -6,49 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Birds",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cats",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -109,6 +67,48 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Garden Tools",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
     }
   ],
   "cabinets": [
@@ -118,8 +118,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 3
+              "category": "Vegetables",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -146,8 +146,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Animals",
-              "spriteIndex": 12
+              "category": "Vegetables",
+              "spriteIndex": 10
             }
           ]
         }
@@ -171,8 +171,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 0
+              "category": "Garden Tools",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -183,8 +183,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 4
+              "category": "Vegetables",
+              "spriteIndex": 8
             },
             {
               "category": "Fish",
@@ -200,20 +200,20 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 11
+              "category": "Garden Tools",
+              "spriteIndex": 1
             },
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Vegetables",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 13
+              "category": "Vegetables",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -224,8 +224,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 11
+              "category": "Vegetables",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -311,8 +311,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 10
+              "category": "Vegetables",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -327,8 +327,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Cats",
-              "spriteIndex": 9
+              "category": "Garden Tools",
+              "spriteIndex": 12
             }
           ]
         }
@@ -356,8 +356,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 14
+              "category": "Garden Tools",
+              "spriteIndex": 13
             }
           ]
         }
@@ -377,8 +377,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 0
+              "category": "Vegetables",
+              "spriteIndex": 15
             }
           ]
         },
@@ -402,8 +402,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Cats",
-              "spriteIndex": 13
+              "category": "Garden Tools",
+              "spriteIndex": 8
             }
           ]
         },
@@ -414,8 +414,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Cats",
-              "spriteIndex": 15
+              "category": "Garden Tools",
+              "spriteIndex": 11
             }
           ]
         },
@@ -448,11 +448,11 @@
       "capacity": 6
     },
     {
-      "category": "Animals",
+      "category": "Vegetables",
       "capacity": 8
     },
     {
-      "category": "Cats",
+      "category": "Garden Tools",
       "capacity": 6
     }
   ],
