@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:01:41.131Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:01:44.532Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -29969,5 +29969,463 @@ export const BUILTIN_LEVEL_DEFS = [
       }
     ],
     "cabinetLocks": []
+  },
+  {
+    "id": "level_56",
+    "levelName": "Level_56",
+    "moveLimit": 76,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_pens",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_board_games",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_snacks",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_clock",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_backpacks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_notebooks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_chess",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_textbooks",
+        "capacity": 8
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 8,
+        "count": 12,
+        "categoryId": null
+      }
+    ]
   }
 ];
