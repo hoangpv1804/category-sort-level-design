@@ -1,7 +1,7 @@
 {
   "levelName": "Level_24",
-  "moveLimit": 61,
-  "columns": 3,
+  "moveLimit": 63,
+  "columns": 2,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
@@ -155,37 +155,67 @@
   ],
   "cabinets": [
     {
-      "kind": 1,
+      "kind": 0,
       "slots": [
-        {
-          "items": []
-        },
         {
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Mushroom",
               "spriteIndex": 10
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 2
+              "category": "Vegetables",
+              "spriteIndex": 14
             },
             {
-              "category": "Jam Jars",
+              "category": "Fruits",
               "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
-          "items": []
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 14
+            }
+          ]
         }
       ]
     },
@@ -195,8 +225,20 @@
         {
           "items": [
             {
+              "category": "Nuts",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 0
+            },
+            {
               "category": "Mushroom",
-              "spriteIndex": 11
+              "spriteIndex": 9
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 10
             }
           ]
         },
@@ -205,6 +247,18 @@
             {
               "category": "Sauces",
               "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 12
             }
           ]
         },
@@ -212,7 +266,19 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 10
+              "spriteIndex": 8
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -221,37 +287,56 @@
     {
       "kind": 0,
       "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
+            }
+          ]
+        },
         {
           "items": [
             {
               "category": "Nuts",
               "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Fruits",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
+              "category": "Nuts",
+              "spriteIndex": 13
+            },
             {
               "category": "Vegetables",
               "spriteIndex": 9
@@ -261,86 +346,69 @@
               "spriteIndex": 0
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
               "category": "Sauces",
-              "spriteIndex": 0
+              "spriteIndex": 6
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Vegetables",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 9
+              "category": "Nuts",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             },
             {
               "category": "Jam Jars",
               "spriteIndex": 15
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Sauces",
+              "spriteIndex": 9
+            },
             {
               "category": "Nuts",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
+              "spriteIndex": 15
+            },
             {
-              "category": "Vegetables",
+              "category": "Fruits",
               "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Vegetables",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -353,153 +421,14 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 13
+              "spriteIndex": 12
             },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sauces",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
             {
               "category": "Nuts",
               "spriteIndex": 12
             },
             {
               "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sauces",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sauces",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
               "spriteIndex": 0
             },
             {
@@ -507,17 +436,20 @@
               "spriteIndex": 5
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
+              "category": "Nuts",
+              "spriteIndex": 2
+            },
+            {
               "category": "Vegetables",
-              "spriteIndex": 12
+              "spriteIndex": 7
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 5
             },
             {
               "category": "Jam Jars",
@@ -528,61 +460,16 @@
         {
           "items": [
             {
+              "category": "Juice",
+              "spriteIndex": 13
+            },
+            {
               "category": "Vegetables",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Mushroom",
               "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 6
             },
             {
               "category": "Fruits",
               "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 7
             },
             {
               "category": null,
