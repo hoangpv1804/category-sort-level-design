@@ -153,28 +153,28 @@
       ]
     },
     {
-      "displayName": "Gifts",
+      "displayName": "Flower",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Ice Cream",
+      "displayName": "Gifts",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -248,8 +248,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 15
+              "category": "Flower",
+              "spriteIndex": 1
             }
           ]
         },
@@ -286,7 +286,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 0
+              "spriteIndex": 10
             },
             {
               "category": "Gifts",
@@ -301,8 +301,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 14
+              "category": "Flower",
+              "spriteIndex": 0
             }
           ]
         },
@@ -327,7 +327,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 8
+              "spriteIndex": 14
             }
           ]
         },
@@ -356,7 +356,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 7
+              "spriteIndex": 4
             },
             {
               "category": "Firework",
@@ -401,7 +401,7 @@
             },
             {
               "category": "Firework",
-              "spriteIndex": 6
+              "spriteIndex": 3
             }
           ]
         },
@@ -467,7 +467,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 3
+              "spriteIndex": 13
             },
             {
               "category": "Snacks",
@@ -479,7 +479,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 9
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -491,7 +491,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 11
+              "spriteIndex": 2
             },
             {
               "category": "Snacks",
@@ -507,8 +507,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 13
+              "category": "Flower",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -520,7 +520,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 6
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -531,8 +531,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 11
+              "category": "Flower",
+              "spriteIndex": 2
             },
             {
               "category": "Juice",
@@ -565,7 +565,7 @@
             },
             {
               "category": "Firework",
-              "spriteIndex": 9
+              "spriteIndex": 0
             }
           ]
         },
@@ -606,7 +606,7 @@
             },
             {
               "category": "Firework",
-              "spriteIndex": 4
+              "spriteIndex": 2
             }
           ]
         },
@@ -658,8 +658,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 12
+              "category": "Flower",
+              "spriteIndex": 9
             }
           ]
         }
@@ -672,7 +672,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 1
+              "spriteIndex": 11
             },
             {
               "category": "Juice",
@@ -684,7 +684,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 5
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -696,7 +696,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 6
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -716,8 +716,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 1
+              "category": "Flower",
+              "spriteIndex": 11
             }
           ]
         },
@@ -833,8 +833,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 0
+              "category": "Flower",
+              "spriteIndex": 10
             }
           ]
         },
@@ -883,7 +883,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 4
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -916,7 +916,7 @@
             },
             {
               "category": "Firework",
-              "spriteIndex": 5
+              "spriteIndex": 14
             }
           ]
         },
@@ -981,7 +981,7 @@
       "capacity": 9
     },
     {
-      "category": "Ice Cream",
+      "category": "Flower",
       "capacity": 7
     },
     {
