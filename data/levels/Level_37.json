@@ -244,53 +244,12 @@
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Chess",
               "spriteIndex": 0
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 2
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 8
             }
           ]
         },
@@ -298,23 +257,23 @@
           "items": [
             {
               "category": "Textbooks",
-              "spriteIndex": 1
+              "spriteIndex": 3
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 2
+              "category": "Smartphones",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 13
+              "category": "Smartphones",
+              "spriteIndex": 3
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 0
+              "category": "Lamps",
+              "spriteIndex": 15
             }
           ]
         }
@@ -327,10 +286,92 @@
           "items": [
             {
               "category": "First Aid",
-              "spriteIndex": 8
+              "spriteIndex": 9
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 14
             },
             {
               "category": "Backpacks",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Lamps",
               "spriteIndex": 4
             }
           ]
@@ -338,8 +379,66 @@
         {
           "items": [
             {
+              "category": "Textbooks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Snacks",
-              "spriteIndex": 15
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -350,12 +449,65 @@
         {
           "items": [
             {
+              "category": "Chess",
+              "spriteIndex": 14
+            },
+            {
               "category": "Board Games",
-              "spriteIndex": 1
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 13
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 6
             }
           ]
         }
@@ -370,24 +522,24 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Backpacks",
+              "category": "Snacks",
               "spriteIndex": 3
             },
             {
-              "category": "Chess",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Pens",
+              "category": "Board Games",
               "spriteIndex": 15
             },
             {
               "category": "Pens",
-              "spriteIndex": 14
+              "spriteIndex": 2
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 12
             }
           ]
         },
@@ -402,8 +554,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 5
+              "category": "Clock",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -414,41 +566,12 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 12
+              "category": "Textbooks",
+              "spriteIndex": 8
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Chess",
+              "category": null,
               "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 15
             }
           ]
         },
@@ -456,23 +579,11 @@
           "items": [
             {
               "category": "First Aid",
-              "spriteIndex": 9
+              "spriteIndex": 6
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Lamps",
+              "spriteIndex": 2
             }
           ]
         }
@@ -484,322 +595,35 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 2
+              "category": "Textbooks",
+              "spriteIndex": 5
             },
             {
-              "category": "Lamps",
+              "category": "Pens",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
               "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 4
             },
             {
               "category": "Pens",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Lamps",
               "spriteIndex": 6
             }
           ]
@@ -812,90 +636,213 @@
         {
           "items": [
             {
+              "category": "Chess",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Snacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
               "spriteIndex": 12
             },
             {
               "category": "Lamps",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
               "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 13
+              "category": "Notebooks",
+              "spriteIndex": 5
             },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
             {
               "category": "Board Games",
               "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 6
             }
           ]
         },
@@ -910,8 +857,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 5
+              "category": "First Aid",
+              "spriteIndex": 8
             }
           ]
         }
@@ -924,7 +871,7 @@
           "items": [
             {
               "category": "Chess",
-              "spriteIndex": 13
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -935,24 +882,65 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 12
+              "category": "Chess",
+              "spriteIndex": 4
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 4
+              "category": "Pens",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 15
+              "category": "Textbooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 11
             },
             {
               "category": "Pens",
-              "spriteIndex": 10
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -961,15 +949,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Notebooks",
-      "capacity": 6
-    },
-    {
-      "category": "Board Games",
-      "capacity": 8
-    },
-    {
-      "category": "Snacks",
+      "category": "Chess",
       "capacity": 9
     },
     {
@@ -981,6 +961,18 @@
       "capacity": 9
     },
     {
+      "category": "Notebooks",
+      "capacity": 6
+    },
+    {
+      "category": "Snacks",
+      "capacity": 9
+    },
+    {
+      "category": "Clock",
+      "capacity": 6
+    },
+    {
       "category": "Smartphones",
       "capacity": 6
     },
@@ -989,16 +981,12 @@
       "capacity": 8
     },
     {
-      "category": "Chess",
-      "capacity": 9
+      "category": "Board Games",
+      "capacity": 8
     },
     {
       "category": "Backpacks",
       "capacity": 7
-    },
-    {
-      "category": "Clock",
-      "capacity": 6
     },
     {
       "category": "Lamps",
