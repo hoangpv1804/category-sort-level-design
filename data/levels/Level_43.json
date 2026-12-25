@@ -1,12 +1,33 @@
 {
   "levelName": "Level_43",
-  "moveLimit": 83,
-  "columns": 2,
+  "moveLimit": 77,
+  "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Breakfast",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +48,7 @@
       ]
     },
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Coffee Drinks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -45,6 +66,27 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cupcakes",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -69,24 +111,45 @@
       ]
     },
     {
-      "displayName": "Fruits",
+      "displayName": "Ice Cream",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Jam Jars",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -111,69 +174,6 @@
       ]
     },
     {
-      "displayName": "Noodle",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Snacks",
       "itemSprites": [
         "Item_1",
@@ -193,27 +193,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Vegetables",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
     }
   ],
   "cabinets": [
@@ -223,67 +202,175 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 7
+              "category": "Cupcakes",
+              "spriteIndex": 13
             },
             {
-              "category": "Seashells",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Jam Jars",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
               "spriteIndex": 11
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 13
-            },
-            {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 12
+              "category": "Breakfast",
+              "spriteIndex": 13
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 8
             },
             {
-              "category": "Juice",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Baby Bibs",
+              "category": "Jam Jars",
               "spriteIndex": 5
             }
           ]
@@ -296,60 +383,36 @@
         {
           "items": [
             {
+              "category": "Ice Cream",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Drinks",
               "spriteIndex": 13
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 13
-            },
-            {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Cupcakes",
               "spriteIndex": 14
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 7
+              "category": "Jam Jars",
+              "spriteIndex": 11
             }
           ]
         }
@@ -362,42 +425,104 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 0
+              "spriteIndex": 15
             },
             {
               "category": "Juice",
               "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 10
             },
             {
-              "category": "Nuts",
+              "category": "Jam Jars",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -406,161 +531,11 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Animals",
               "spriteIndex": 9
             },
             {
               "category": "Snacks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
               "spriteIndex": 6
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
             }
           ]
         }
@@ -572,24 +547,12 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Candy",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Jam Jars",
               "spriteIndex": 14
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
             }
           ]
         },
@@ -597,23 +560,134 @@
           "items": [
             {
               "category": "Drinks",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
               "spriteIndex": 5
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 0
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 13
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 2
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
+              "category": "Snacks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 6
             }
           ]
         },
@@ -621,23 +695,93 @@
           "items": [
             {
               "category": "Drinks",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Jam Jars",
               "spriteIndex": 8
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 10
+              "category": "Cupcakes",
+              "spriteIndex": 12
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 5
             },
             {
-              "category": "Baby Bibs",
+              "category": "Jam Jars",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Candy",
               "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -646,45 +790,47 @@
   ],
   "boxQueue": [
     {
-      "category": "Drinks",
+      "category": "Breakfast",
+      "capacity": 5
+    },
+    {
+      "category": "Cupcakes",
       "capacity": 8
     },
     {
-      "category": "Fruits",
-      "capacity": 6
-    },
-    {
-      "category": "Vegetables",
+      "category": "Ice Cream",
       "capacity": 9
     },
     {
-      "category": "Noodle",
+      "category": "Coffee Drinks",
       "capacity": 6
     },
     {
-      "category": "Seashells",
-      "capacity": 5
+      "category": "Drinks",
+      "capacity": 6
+    },
+    {
+      "category": "Candy",
+      "capacity": 8
     },
     {
       "category": "Juice",
-      "capacity": 5
-    },
-    {
-      "category": "Animals",
-      "capacity": 5
-    },
-    {
-      "category": "Nuts",
-      "capacity": 9
-    },
-    {
-      "category": "Snacks",
       "capacity": 8
     },
     {
-      "category": "Baby Bibs",
-      "capacity": 7
+      "category": "Snacks",
+      "capacity": 5
+    },
+    {
+      "category": "Jam Jars",
+      "capacity": 9
     }
   ],
-  "cabinetLocks": []
+  "cabinetLocks": [
+    {
+      "cabinet": 9,
+      "count": 0,
+      "category": "Cupcakes"
+    }
+  ]
 }
