@@ -111,6 +111,27 @@
       ]
     },
     {
+      "displayName": "Handbag",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Makeup Kit",
       "itemSprites": [
         "Item_1",
@@ -133,27 +154,6 @@
     },
     {
       "displayName": "Nail Polish",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Perfume Bottles",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -238,8 +238,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 10
+              "category": "Handbag",
+              "spriteIndex": 1
             }
           ]
         }
@@ -293,7 +293,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 8
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -378,8 +378,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 15
+              "category": "Handbag",
+              "spriteIndex": 11
             }
           ]
         },
@@ -477,8 +477,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 12
+              "category": "Handbag",
+              "spriteIndex": 15
             }
           ]
         }
@@ -572,8 +572,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 5
+              "category": "Handbag",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -647,8 +647,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 6
+              "category": "Handbag",
+              "spriteIndex": 10
             },
             {
               "category": "Nail Polish",
@@ -697,7 +697,7 @@
       "capacity": 5
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Handbag",
       "capacity": 5
     },
     {
