@@ -147,6 +147,7 @@ export class PlaytestSession {
   }
 
   countDownLocks() {
+    // Mirrors Unity CabinetLocks.CountDown(): only the FIRST locked step-lock in list order counts down.
     const opened = [];
     for (const lock of this.locks) {
       if (lock.unlocked || lock.categoryId != null) continue;
@@ -156,6 +157,7 @@ export class PlaytestSession {
           lock.unlocked = true;
           opened.push(lock.cabinet + 1);
         }
+        break;
       }
     }
     return opened;
@@ -493,10 +495,17 @@ export class PlaytestSession {
       if (lock || isDispenser || rowIdx !== null) {
         const meta = document.createElement('div');
         meta.className = 'cabinet-header';
+        const activeStepLock = this.locks.find((l) => !l.unlocked && l.categoryId == null);
+        const stepQueuePos =
+          lock && lock.categoryId == null
+            ? this.locks.filter((l) => !l.unlocked && l.categoryId == null).indexOf(lock) + 1
+            : 0;
         const lockLabel = lock
           ? (lock.categoryId != null
               ? `🔒 ${escapeHtml(this.catMap.get(lock.categoryId)?.displayName || '?')}`
-              : `🔒 ${Math.max(0, lock.remainingCount)}`)
+              : stepQueuePos > 1
+                ? `🔒 ${Math.max(0, lock.remainingCount)} (#${stepQueuePos})`
+                : `🔒 ${Math.max(0, lock.remainingCount)}${activeStepLock === lock ? ' · active' : ''}`)
           : '';
         const rowBadge =
           rowIdx !== null

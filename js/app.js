@@ -1222,8 +1222,15 @@ function renderCabinetGrid() {
           <button type="button" class="btn-cab-lock-mode" title="Mode: Category — click to switch to Step Count">Cat ⇄</button>
         `;
       } else {
+        const stepOrder = locks.filter((l, idx) => idx <= lockIdx && l.categoryId == null).length;
+        const totalStepLocks = locks.filter((l) => l.categoryId == null).length;
+        const orderBtnHtml =
+          totalStepLocks > 1
+            ? `<button type="button" class="btn-cab-lock-mode btn-cab-lock-order" title="Unlock order #${stepOrder} of ${totalStepLocks} (click to move earlier in lock list)">#${stepOrder}</button>`
+            : '';
         lockControlsHtml += `
-          <input type="number" min="1" max="99" value="${Math.max(1, lock.count || 1)}" class="num-input cab-lock-count" title="Steps to unlock" />
+          ${orderBtnHtml}
+          <input type="number" min="1" max="99" value="${Math.max(1, lock.count || 1)}" class="num-input cab-lock-count" title="Steps to unlock (counts down after earlier locks open)" />
           <button type="button" class="btn-cab-lock-mode" title="Mode: Step Count — click to switch to Category">Step ⇄</button>
         `;
       }
@@ -1266,6 +1273,35 @@ function renderCabinetGrid() {
       renderCabinetGrid();
       renderValidation();
     });
+    const lockOrderBtn = header.querySelector('.btn-cab-lock-order');
+    if (lockOrderBtn) {
+      lockOrderBtn.addEventListener('click', () => {
+        if (!Array.isArray(level.cabinetLocks)) return;
+        const curIdx = level.cabinetLocks.findIndex((l) => l.cabinet === ci);
+        if (curIdx === -1) return;
+        // Find previous step-lock to swap with (or wrap to end if already first)
+        let prevStepIdx = -1;
+        for (let k = curIdx - 1; k >= 0; k--) {
+          if (level.cabinetLocks[k].categoryId == null) {
+            prevStepIdx = k;
+            break;
+          }
+        }
+        pushHistory();
+        if (prevStepIdx !== -1) {
+          [level.cabinetLocks[prevStepIdx], level.cabinetLocks[curIdx]] = [
+            level.cabinetLocks[curIdx],
+            level.cabinetLocks[prevStepIdx]
+          ];
+        } else {
+          const [moved] = level.cabinetLocks.splice(curIdx, 1);
+          level.cabinetLocks.push(moved);
+        }
+        saveState();
+        renderCabinetGrid();
+        renderValidation();
+      });
+    }
     const lockCountInput = header.querySelector('.cab-lock-count');
     if (lockCountInput) {
       lockCountInput.addEventListener('change', (e) => {

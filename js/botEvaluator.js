@@ -494,10 +494,12 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3 } = {}) {
   const isCabinetReachable = (ci) => !fallingColumns || fallingColumns.isReachable(ci);
 
   const countDownLocks = () => {
+    // Mirrors Unity CabinetLocks.CountDown(): sequential — only the first locked step-lock counts down.
     for (const l of locks) {
       if (!l.unlocked && l.categoryId == null && l.remainingCount > 0) {
         l.remainingCount--;
         if (l.remainingCount <= 0) l.unlocked = true;
+        break;
       }
     }
   };

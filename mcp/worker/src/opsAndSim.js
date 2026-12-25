@@ -359,6 +359,7 @@ function runSingleBotTrial(level, holdingOpen) {
       if (!l.unlocked && l.categoryId == null && l.remainingCount > 0) {
         l.remainingCount--;
         if (l.remainingCount <= 0) l.unlocked = true;
+        break;
       }
     }
   };
