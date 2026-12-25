@@ -1,12 +1,12 @@
 {
   "levelName": "Level_41",
-  "moveLimit": 73,
+  "moveLimit": 68,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Beach Toys",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Board Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,112 +48,7 @@
       ]
     },
     {
-      "displayName": "Drinks",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Juice",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Noodle",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
+      "displayName": "Chess",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -174,24 +69,108 @@
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Firework",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pens",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Ships",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Smartphones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Spaceships",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -202,23 +181,64 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 4
+              "category": "Ships",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Spaceships",
               "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Board Games",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
               "spriteIndex": 7
             }
           ]
@@ -231,7 +251,7 @@
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Firework",
               "spriteIndex": 9
             }
           ]
@@ -239,47 +259,18 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
+              "category": "Pens",
               "spriteIndex": 3
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 13
+            }
+          ]
         }
       ]
     },
@@ -289,15 +280,11 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Board Games",
+              "spriteIndex": 0
+            },
             {
-              "category": "Drinks",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -305,57 +292,11 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
+              "category": "Board Games",
               "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Fruits",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Smartphones",
               "spriteIndex": 6
             }
           ]
@@ -363,8 +304,12 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 3
+              "category": "Spaceships",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -376,77 +321,36 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Beach Toys",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
               "spriteIndex": 13
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 8
+              "category": "Smartphones",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Nuts",
+              "category": "Beach Toys",
               "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 9
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 13
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -458,23 +362,11 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Pens",
               "spriteIndex": 9
             },
             {
-              "category": "Seashells",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Nuts",
+              "category": "Firework",
               "spriteIndex": 5
             }
           ]
@@ -482,61 +374,11 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 10
+              "category": "Pens",
+              "spriteIndex": 2
             },
             {
-              "category": "Seashells",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Noodle",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -544,7 +386,24 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Smartphones",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
               "spriteIndex": 11
             }
           ]
@@ -552,65 +411,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
+              "category": "Spaceships",
               "spriteIndex": 0
             }
           ]
@@ -618,8 +419,8 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 8
+              "category": "Spaceships",
+              "spriteIndex": 11
             }
           ]
         }
@@ -631,48 +432,44 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 14
+              "category": "Pens",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 8
+              "category": "Spaceships",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nuts",
+              "category": "Ships",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ships",
               "spriteIndex": 6
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 9
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Pens",
               "spriteIndex": 5
             }
           ]
@@ -680,12 +477,230 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Beach Toys",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ships",
               "spriteIndex": 9
             },
             {
-              "category": "Nuts",
+              "category": "Beach Toys",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Chess",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Firework",
               "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -694,41 +709,43 @@
   ],
   "boxQueue": [
     {
-      "category": "Drinks",
+      "category": "Board Games",
+      "capacity": 7
+    },
+    {
+      "category": "Ships",
       "capacity": 6
     },
     {
-      "category": "Fruits",
-      "capacity": 6
-    },
-    {
-      "category": "Animals",
+      "category": "Pens",
       "capacity": 9
     },
     {
-      "category": "Juice",
+      "category": "Beach Toys",
+      "capacity": 9
+    },
+    {
+      "category": "Spaceships",
       "capacity": 7
     },
     {
-      "category": "Vegetables",
+      "category": "Firework",
       "capacity": 6
     },
     {
-      "category": "Noodle",
-      "capacity": 6
+      "category": "Chess",
+      "capacity": 5
     },
     {
-      "category": "Seashells",
-      "capacity": 6
-    },
-    {
-      "category": "Nuts",
-      "capacity": 7
-    },
-    {
-      "category": "Baby Bibs",
-      "capacity": 7
+      "category": "Smartphones",
+      "capacity": 5
     }
   ],
-  "cabinetLocks": []
+  "cabinetLocks": [
+    {
+      "cabinet": 9,
+      "count": 12,
+      "category": null
+    }
+  ]
 }
