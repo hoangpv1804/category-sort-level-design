@@ -198,8 +198,8 @@ const TOOLS = [
         },
         strategy: {
           type: 'string',
-          enum: ['smart', 'casual'],
-          description: 'Bot mode used to evaluate winrate (default: smart).'
+          enum: ['human', 'smart', 'casual'],
+          description: 'Bot mode used to evaluate winrate (default: human — realistic fog-of-war + softmax).'
         },
         trials: {
           type: 'integer',
@@ -221,7 +221,7 @@ const TOOLS = [
       properties: {
         levelName: { type: 'string' },
         level: { type: 'object' },
-        strategy: { type: 'string', enum: ['smart', 'casual'], description: 'Bot strategy (default: smart).' },
+        strategy: { type: 'string', enum: ['human', 'smart', 'casual'], description: 'Bot strategy (default: human).' },
         trials: { type: 'integer', description: 'Number of trials (1..500, default: 100).' },
         holdingOpen: { type: 'integer', description: 'Open buffer slots (1..5, default: 4).' }
       }
@@ -510,7 +510,7 @@ async function handleToolCall(env, name, args = {}) {
       }
       return evaluateLevelWinrate(target, categories, {
         trials: args.trials ?? 100,
-        strategy: args.strategy || 'smart',
+        strategy: args.strategy || 'human',
         holdingOpen: args.holdingOpen ?? 4
       });
     }

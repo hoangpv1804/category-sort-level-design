@@ -751,7 +751,7 @@ function renderWinrateReportIntoCard(rep) {
   els.winrateResultCard.innerHTML = `
     <div class="winrate-big-row">
       <strong class="winrate-pct" style="color:${barColor}">${rep.winRate}%</strong>
-      <span class="muted">${rep.wins}/${rep.trials} wins · ${rep.strategy === 'smart' ? 'Smart' : 'Casual'}</span>
+      <span class="muted">${rep.wins}/${rep.trials} wins · ${rep.strategy === 'human' ? 'Human' : rep.strategy === 'smart' ? 'Smart' : 'Casual'}</span>
     </div>
     <div class="winrate-bar">
       <div class="winrate-bar-fill" style="width:${rep.winRate}%;background:${barColor}"></div>
@@ -876,7 +876,7 @@ async function runSmartAutoFillSearch() {
       <div class="winrate-stats-grid">
         <div class="winrate-stat">
           <span>Wins / Trials</span>
-          <strong>${rep.wins} / ${rep.trials} (${rep.strategy === 'smart' ? 'Smart' : 'Casual'})</strong>
+          <strong>${rep.wins} / ${rep.trials} (${rep.strategy === 'human' ? 'Human' : rep.strategy === 'smart' ? 'Smart' : 'Casual'})</strong>
         </div>
         <div class="winrate-stat">
           <span>Avg Moves / Limit</span>
@@ -912,7 +912,7 @@ function runAllLevelsBenchmark() {
       ? (results.reduce((s, r) => s + r.winRate, 0) / results.length).toFixed(1)
       : '0.0';
   els.benchmarkSummaryLabel.textContent = `${results.length} levels · ${trials} trials each · ${
-    strategy === 'smart' ? 'Smart Bot' : 'Casual Bot'
+    strategy === 'human' ? 'Human Bot' : strategy === 'smart' ? 'Smart Bot' : 'Casual Bot'
   } · Avg Winrate: ${avgWin}%`;
 
   els.benchmarkTableBody.innerHTML = '';

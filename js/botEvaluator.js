@@ -59,12 +59,174 @@ export function getDifficultyBadge(winRate) {
   return { label: 'Unsolvable / ≤40%', cls: 'badge-err' };
 }
 
+function softmaxPick(candidates, temperature = 3.0) {
+  if (candidates.length === 1) return candidates[0];
+  const t = Math.max(0.25, temperature);
+  let maxScore = -Infinity;
+  for (const c of candidates) if (c.score > maxScore) maxScore = c.score;
+  let sum = 0;
+  const weights = candidates.map((c) => {
+    const w = Math.exp((c.score - maxScore) / t);
+    sum += w;
+    return w;
+  });
+  let r = Math.random() * sum;
+  for (let i = 0; i < candidates.length; i++) {
+    r -= weights[i];
+    if (r <= 0) return candidates[i];
+  }
+  return candidates[candidates.length - 1];
+}
+
+/**
+ * Human-like Bot decision engine:
+ * 1. Fog of War: only sees active boxes + 1 preview box, and only Shelf queue[0..1] (never peeks inside Dispenser).
+ * 2. Visual Scan Bias: top-to-bottom preference + clustering bonus when multiple matching items share a cabinet.
+ * 3. Softmax + Tunnel Vision: probabilistic choice with realistic ~10% tunnel vision when buffer is safe.
+ * 4. Buffer Caution: plays defensively (low temperature, zero tunnel vision) when buffer is nearly full (3/4).
+ */
+function pickHumanBotMove(simState) {
+  const {
+    cabinets,
+    boxQueue,
+    visibleBoxCount,
+    holdingSlots,
+    holdingOpenCount,
+    isCabinetLocked
+  } = simState;
+
+  const visible = boxQueue.slice(0, visibleBoxCount);
+  const previewBox = boxQueue[visibleBoxCount] || null; // Fog of War: ONLY 1 preview box visible!
+  const findBox = (catId) =>
+    visible.findIndex((b) => b.categoryId === catId && b.filled < b.capacity);
+
+  let usedBuffer = 0;
+  for (let i = 0; i < holdingOpenCount; i++) {
+    if (holdingSlots[i]) usedBuffer++;
+  }
+  const freeBuffer = holdingOpenCount - usedBuffer;
+  const bufferCritical = freeBuffer <= 1; // 3/4 or 4/4 full -> defensive mode!
+  const temperature = bufferCritical ? 1.8 : 4.2;
+
+  // Gather matching holding buffer moves
+  const holdMoves = [];
+  for (let i = 0; i < holdingOpenCount; i++) {
+    const item = holdingSlots[i];
+    if (!item) continue;
+    const bIdx = findBox(item.categoryId);
+    if (bIdx === -1) continue;
+    const box = visible[bIdx];
+    let score = bufferCritical ? 22 : 14;
+    if (box.filled + 1 >= box.capacity) score += 8;
+    score -= i * 0.2;
+    holdMoves.push({ type: 'holding', index: i, score });
+  }
+
+  // Gather matching direct cabinet moves
+  const directMoves = [];
+  for (let ci = 0; ci < cabinets.length; ci++) {
+    if (isCabinetLocked(ci)) continue;
+    const cab = cabinets[ci];
+    const isDisp = cab.kind === CABINET_KIND.DISPENSER;
+    const frontCount = cab.slots.filter((s) => s.items.length > 0 && s.items[0].categoryId != null).length;
+    // Fog of War: player can see Shelf queue[1] dimly, but Dispenser hides back items
+    const visibleBack = !isDisp && cab.slots.some((s) => s.items.length > 1 && s.items[1].categoryId != null);
+
+    // Count matching items in this cabinet (humans notice clusters first!)
+    let clusterMatches = 0;
+    for (const s of cab.slots) {
+      if (s.items.length > 0 && s.items[0].categoryId != null && findBox(s.items[0].categoryId) !== -1) {
+        clusterMatches++;
+      }
+    }
+
+    for (let si = 0; si < cab.slots.length; si++) {
+      const top = cab.slots[si].items[0];
+      if (!top || top.categoryId == null) continue;
+      const bIdx = findBox(top.categoryId);
+      if (bIdx === -1) continue;
+
+      const box = visible[bIdx];
+      let score = 10 - ci * 0.25 - si * 0.1; // Visual top-to-bottom scan bias
+      if (clusterMatches >= 2) score += 3.5; // Cluster salience
+      if (box.filled + 1 >= box.capacity) score += 7; // Closing a box feels rewarding
+      if (visibleBack && frontCount === 1) score += 5.5; // Obvious 1-step layer reveal
+      if (isDisp) score += 2.5;
+      directMoves.push({ type: 'cabinet', cabIdx: ci, slotIdx: si, score });
+    }
+  }
+
+  // 1. If matching buffer moves exist:
+  // When buffer is critical, humans almost always clear buffer first.
+  // When buffer is safe, ~12% tunnel vision: may click a matching cabinet item instead.
+  if (holdMoves.length > 0) {
+    if (!bufferCritical && directMoves.length > 0 && Math.random() < 0.12) {
+      return softmaxPick(directMoves, temperature);
+    }
+    return softmaxPick(holdMoves, temperature);
+  }
+
+  // 2. If direct matching cabinet moves exist:
+  if (directMoves.length > 0) {
+    return softmaxPick(directMoves, temperature);
+  }
+
+  // 3. No direct match -> must buffer a front item (if free buffer exists)
+  if (freeBuffer <= 0) return null;
+
+  const bufferMoves = [];
+  for (let ci = 0; ci < cabinets.length; ci++) {
+    if (isCabinetLocked(ci)) continue;
+    const cab = cabinets[ci];
+    const isDisp = cab.kind === CABINET_KIND.DISPENSER;
+    const frontCount = cab.slots.filter((s) => s.items.length > 0 && s.items[0].categoryId != null).length;
+    const visibleBackMatchesActive =
+      !isDisp &&
+      cab.slots.some(
+        (s) => s.items.length > 1 && s.items[1].categoryId != null && findBox(s.items[1].categoryId) !== -1
+      );
+    const hasVisibleBack =
+      !isDisp && cab.slots.some((s) => s.items.length > 1 && s.items[1].categoryId != null);
+
+    for (let si = 0; si < cab.slots.length; si++) {
+      const top = cab.slots[si].items[0];
+      if (!top || top.categoryId == null) continue;
+
+      let score = 5 - ci * 0.2;
+      // 1-step lookahead: if moving this reveals a visibly matching Shelf queue[1]
+      if (visibleBackMatchesActive && frontCount === 1) {
+        score += bufferCritical ? 18 : 13;
+      } else if (visibleBackMatchesActive) {
+        score += 7 - frontCount * 1.5;
+      } else if (hasVisibleBack) {
+        score += 3;
+      } else if (isDisp) {
+        // Dispenser is a mystery box to humans — tempting when nothing else is obvious
+        score += 4.5;
+      }
+
+      // Fog of War: only knows the 1 preview box (not the rest of boxQueue!)
+      if (previewBox && top.categoryId === previewBox.categoryId) {
+        score += 5.5;
+      }
+
+      bufferMoves.push({ type: 'cabinet', cabIdx: ci, slotIdx: si, score });
+    }
+  }
+
+  if (bufferMoves.length === 0) return null;
+  return softmaxPick(bufferMoves, bufferCritical ? 2.0 : 4.8);
+}
+
 /**
  * Pick the next move for either a live PlaytestSession or headless bot state.
  * State shape: { cabinets, boxQueue, visibleBoxCount, holdingSlots, holdingOpenCount, isCabinetLocked(ci) }
  * Returns: { type: 'holding', index } | { type: 'cabinet', cabIdx, slotIdx } | null
  */
-export function pickNextBotMove(simState, strategy = 'smart') {
+export function pickNextBotMove(simState, strategy = 'human') {
+  if (strategy === 'human') {
+    return pickHumanBotMove(simState);
+  }
   const {
     cabinets,
     boxQueue,
@@ -344,11 +506,11 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
 export function evaluateLevelWinrate(
   level,
   categories,
-  { trials = 100, strategy = 'smart', holdingOpen = 4 } = {}
+  { trials = 100, strategy = 'human', holdingOpen = 4 } = {}
 ) {
   const numTrials = Math.min(500, Math.max(1, Number(trials) || 100));
   const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 4));
-  const strat = strategy === 'casual' ? 'casual' : 'smart';
+  const strat = strategy === 'casual' ? 'casual' : strategy === 'smart' ? 'smart' : 'human';
 
   let wins = 0;
   let deadlocks = 0;
@@ -833,7 +995,7 @@ function resolveCatFromList(ref, allCategories) {
  */
 export async function generateLevelBySpec(allCategories, spec = {}) {
   const difficulty = DIFFICULTY_TIERS[spec.difficulty] ? spec.difficulty : 'normal';
-  const strategy = spec.strategy === 'casual' ? 'casual' : 'smart';
+  const strategy = spec.strategy === 'casual' ? 'casual' : spec.strategy === 'smart' ? 'smart' : 'human';
   const trials = [100, 300, 500].includes(Number(spec.trials)) ? Number(spec.trials) : 100;
   const holdingOpen = Math.min(5, Math.max(1, Number(spec.holdingOpen) || 4));
   const visibleBoxCount = Math.max(1, Number(spec.visibleBoxCount) || DEFAULT_VISIBLE_BOX_COUNT);

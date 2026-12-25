@@ -292,7 +292,7 @@ const TOOLS = [
             categoryLockCount: { type: 'integer' }
           }
         },
-        strategy: { type: 'string', enum: ['smart', 'casual'] },
+        strategy: { type: 'string', enum: ['human', 'smart', 'casual'] },
         trials: { type: 'integer', enum: [100, 300, 500] },
         autoOrderBoxes: { type: 'boolean' },
         save: { type: 'boolean' },
@@ -311,7 +311,7 @@ const TOOLS = [
       properties: {
         levelName: { type: 'string' },
         level: { type: 'object' },
-        strategy: { type: 'string', enum: ['smart', 'casual'] },
+        strategy: { type: 'string', enum: ['human', 'smart', 'casual'] },
         trials: { type: 'integer' },
         holdingOpen: { type: 'integer' }
       }
@@ -614,7 +614,7 @@ async function handleToolCall(name, args = {}) {
       }
       return evaluateLevelWinrate(target, categories, {
         trials: args.trials ?? 100,
-        strategy: args.strategy || 'smart',
+        strategy: args.strategy || 'human',
         holdingOpen: args.holdingOpen ?? 4
       });
     }

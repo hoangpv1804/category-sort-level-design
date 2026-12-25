@@ -212,6 +212,7 @@
           </div>
           <div class="winrate-controls">
             <select id="botStrategySelect" class="select-input select-sm flex-1" title="Bot AI strategy">
+              <option value="human" selected>Human Bot</option>
               <option value="smart">Smart Bot</option>
               <option value="casual">Casual Bot</option>
             </select>
@@ -476,6 +477,7 @@
           <div class="form-group flex-1">
             <label for="autoFillBotSelect">Evaluation Bot</label>
             <select id="autoFillBotSelect" class="select-input">
+              <option value="human" selected>Human Bot (Realistic)</option>
               <option value="smart">Smart Bot</option>
               <option value="casual">Casual Bot</option>
             </select>
@@ -542,6 +544,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=29"></script>
+  <script type="module" src="./js/app.js?v=30"></script>
 </body>
 </html>
