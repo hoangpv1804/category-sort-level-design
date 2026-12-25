@@ -307,31 +307,222 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 3
-            },
-            {
               "category": "Hair Dryer",
-              "spriteIndex": 2
+              "spriteIndex": 14
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 7
+            },
+            {
               "category": "Coffee Drinks",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
               "spriteIndex": 3
             },
             {
               "category": "Cupcakes",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Board Games",
               "spriteIndex": 14
             },
             {
-              "category": "Textbooks",
+              "category": "Board Games",
               "spriteIndex": 1
             }
           ]
@@ -339,16 +530,150 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 8
+              "category": "Perfume Bottles",
+              "spriteIndex": 14
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 9
+              "category": "Tote Bags",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 12
             },
             {
               "category": "Backpacks",
-              "spriteIndex": 10
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -363,23 +688,23 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 14
-            },
-            {
               "category": "Nail Polish",
-              "spriteIndex": 7
+              "spriteIndex": 5
             },
             {
-              "category": "Handbag",
-              "spriteIndex": 7
+              "category": "Hair Dryer",
+              "spriteIndex": 0
             },
             {
               "category": "Smartphones",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Hair Dryer",
               "spriteIndex": 11
             }
           ]
@@ -395,36 +720,16 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 1
-            },
-            {
               "category": "Hair Dryer",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Textbooks",
               "spriteIndex": 1
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 3
+              "category": "Clock",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -435,20 +740,40 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Hair Dryer",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Cupcakes",
               "spriteIndex": 3
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 13
+              "category": "Handbag",
+              "spriteIndex": 4
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 11
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
             },
             {
               "category": "Backpacks",
-              "spriteIndex": 6
+              "spriteIndex": 10
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 7
             }
           ]
         }
@@ -460,103 +785,38 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
-            },
-            {
               "category": "Perfume Bottles",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Clock",
               "spriteIndex": 11
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 5
+              "category": "Coffee Drinks",
+              "spriteIndex": 0
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Coffee Drinks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 6
+              "category": "Smartphones",
+              "spriteIndex": 14
             },
             {
-              "category": "Makeup",
-              "spriteIndex": 4
+              "category": "Perfume Bottles",
+              "spriteIndex": 3
             },
             {
-              "category": "Backpacks",
+              "category": "Clock",
               "spriteIndex": 9
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 12
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -565,280 +825,20 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Gifts",
+              "category": "Makeup",
               "spriteIndex": 2
             },
             {
               "category": "Perfume Bottles",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 11
+              "spriteIndex": 15
             },
             {
               "category": "Cupcakes",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Backpacks",
               "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 4
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 5
             }
           ]
         }
@@ -853,24 +853,24 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 15
+              "category": "Perfume Bottles",
+              "spriteIndex": 12
             },
             {
-              "category": "Cupcakes",
+              "category": "Hair Dryer",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Tote Bags",
               "spriteIndex": 2
             },
             {
-              "category": "Nail Polish",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 12
+              "category": "Tote Bags",
+              "spriteIndex": 13
             }
           ]
         },
@@ -885,60 +885,60 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 9
+              "category": "Gifts",
+              "spriteIndex": 1
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 4
+              "category": "Cupcakes",
+              "spriteIndex": 5
             },
             {
               "category": "Handbag",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 0
+              "spriteIndex": 11
             },
             {
               "category": "Board Games",
-              "spriteIndex": 6
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 4
             },
             {
               "category": "Textbooks",
-              "spriteIndex": 13
+              "spriteIndex": 3
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 13
+              "category": "Coffee Drinks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -950,48 +950,60 @@
         {
           "items": [
             {
+              "category": "Nail Polish",
+              "spriteIndex": 9
+            },
+            {
               "category": "Coffee Drinks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 0
+              "spriteIndex": 15
             },
             {
               "category": "Textbooks",
-              "spriteIndex": 2
+              "spriteIndex": 5
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 12
+              "category": "Makeup",
+              "spriteIndex": 1
             },
             {
               "category": "Makeup",
-              "spriteIndex": 2
+              "spriteIndex": 4
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 14
             },
             {
               "category": "Board Games",
-              "spriteIndex": 10
+              "spriteIndex": 2
             }
           ]
         }
@@ -999,6 +1011,30 @@
     }
   ],
   "boxQueue": [
+    {
+      "category": "Nail Polish",
+      "capacity": 7
+    },
+    {
+      "category": "Gifts",
+      "capacity": 7
+    },
+    {
+      "category": "Smartphones",
+      "capacity": 7
+    },
+    {
+      "category": "Hair Dryer",
+      "capacity": 10
+    },
+    {
+      "category": "Perfume Bottles",
+      "capacity": 9
+    },
+    {
+      "category": "Makeup",
+      "capacity": 7
+    },
     {
       "category": "Coffee Drinks",
       "capacity": 7
@@ -1012,70 +1048,46 @@
       "capacity": 10
     },
     {
-      "category": "Handbag",
+      "category": "Textbooks",
       "capacity": 9
-    },
-    {
-      "category": "Nail Polish",
-      "capacity": 7
     },
     {
       "category": "Clock",
       "capacity": 7
     },
     {
-      "category": "Makeup",
-      "capacity": 7
-    },
-    {
-      "category": "Smartphones",
-      "capacity": 7
-    },
-    {
-      "category": "Textbooks",
+      "category": "Handbag",
       "capacity": 9
-    },
-    {
-      "category": "Gifts",
-      "capacity": 7
-    },
-    {
-      "category": "Board Games",
-      "capacity": 9
-    },
-    {
-      "category": "Perfume Bottles",
-      "capacity": 9
-    },
-    {
-      "category": "Hair Dryer",
-      "capacity": 10
     },
     {
       "category": "Backpacks",
       "capacity": 8
+    },
+    {
+      "category": "Board Games",
+      "capacity": 9
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 6,
-      "count": 8,
+      "cabinet": 1,
+      "count": 5,
       "category": null
     },
     {
-      "cabinet": 10,
-      "count": 8,
+      "cabinet": 11,
+      "count": 5,
       "category": null
     },
     {
       "cabinet": 3,
       "count": 0,
-      "category": "Coffee Drinks"
+      "category": "Nail Polish"
     },
     {
-      "cabinet": 2,
+      "cabinet": 8,
       "count": 0,
-      "category": "Tote Bags"
+      "category": "Gifts"
     }
   ]
 }
