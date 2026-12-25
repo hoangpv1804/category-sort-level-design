@@ -27,27 +27,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Birds",
       "itemSprites": [
         "Item_1",
@@ -87,6 +66,27 @@
         "item_14",
         "item_15",
         "item_16"
+      ]
+    },
+    {
+      "displayName": "First Aid",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -354,8 +354,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "First Aid",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -488,8 +488,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 13
+              "category": "First Aid",
+              "spriteIndex": 7
             }
           ]
         },
@@ -546,8 +546,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "First Aid",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -587,8 +587,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 9
+              "category": "First Aid",
+              "spriteIndex": 3
             },
             {
               "category": "Fast Food",
@@ -669,8 +669,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 3
+              "category": "First Aid",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -752,7 +752,7 @@
       "capacity": 6
     },
     {
-      "category": "Beach Toys",
+      "category": "First Aid",
       "capacity": 5
     },
     {
