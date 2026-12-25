@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:13:06.679Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:13:10.344Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -11415,7 +11415,7 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_26",
     "levelName": "Level_26",
-    "moveLimit": 73,
+    "moveLimit": 69,
     "columns": 3,
     "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
@@ -11426,7 +11426,48 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_animals",
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
                 "spriteIndex": 11
               }
             ]
@@ -11434,15 +11475,155 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 14
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 4
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_smartphones",
                 "spriteIndex": 9
               }
             ]
@@ -11455,24 +11636,36 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_notebooks",
                 "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 8
-              }
-            ]
-          },
-          {
-            "items": [
+                "categoryId": "cat_lamps",
+                "spriteIndex": 14
+              },
               {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 2
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           }
@@ -11484,52 +11677,7 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 8
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": "cat_vegetables",
+                "categoryId": "cat_pens",
                 "spriteIndex": 1
               }
             ]
@@ -11537,57 +11685,217 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_seashells",
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
                 "spriteIndex": 2
               },
               {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 7
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 9
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 9
+                "categoryId": "cat_notebooks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 7
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
+                "categoryId": "cat_pens",
                 "spriteIndex": 3
               },
               {
-                "categoryId": "cat_fast_food",
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_pens",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
                 "spriteIndex": 6
               }
             ]
@@ -11595,23 +11903,7 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 8
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_fast_food",
+                "categoryId": "cat_rotary_phones",
                 "spriteIndex": 2
               }
             ]
@@ -11624,85 +11916,11 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_vegetables",
+                "categoryId": "cat_clock",
                 "spriteIndex": 9
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 1
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 11
               },
               {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 5
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 8
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 1
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
+                "categoryId": null,
                 "spriteIndex": 0
               }
             ]
@@ -11710,98 +11928,11 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 14
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 9
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 1
-              },
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 15
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
+                "categoryId": "cat_textbooks",
                 "spriteIndex": 3
               },
               {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 11
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 1
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
+                "categoryId": null,
                 "spriteIndex": 0
               }
             ]
@@ -11809,106 +11940,11 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 11
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 8
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
+                "categoryId": "cat_rotary_phones",
                 "spriteIndex": 3
               },
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 8
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 12
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 11
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
+                "categoryId": "cat_smartphones",
                 "spriteIndex": 1
               }
             ]
@@ -11918,46 +11954,42 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_juice",
-        "capacity": 6
+        "categoryId": "cat_pens",
+        "capacity": 9
       },
       {
-        "categoryId": "cat_noodle",
-        "capacity": 6
-      },
-      {
-        "categoryId": "cat_seashells",
-        "capacity": 8
-      },
-      {
-        "categoryId": "cat_snacks",
-        "capacity": 6
-      },
-      {
-        "categoryId": "cat_cupcakes",
-        "capacity": 8
-      },
-      {
-        "categoryId": "cat_animals",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_baby_bibs",
+        "categoryId": "cat_rotary_phones",
         "capacity": 7
       },
       {
-        "categoryId": "cat_vegetables",
-        "capacity": 8
+        "categoryId": "cat_clock",
+        "capacity": 7
       },
       {
-        "categoryId": "cat_fast_food",
+        "categoryId": "cat_lamps",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_coffee_drinks",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_notebooks",
+        "capacity": 5
+      },
+      {
+        "categoryId": "cat_smartphones",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_textbooks",
         "capacity": 6
       }
     ],
     "cabinetLocks": [
       {
-        "cabinet": 1,
-        "count": 9,
+        "cabinet": 6,
+        "count": 15,
         "categoryId": null
       }
     ]
