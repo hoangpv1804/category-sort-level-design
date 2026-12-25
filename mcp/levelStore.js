@@ -130,12 +130,12 @@ export function saveAllLevels(levels, categories = getCategories()) {
   const normalized = levels.map(normalizeLevel);
   const updatedAt = new Date().toISOString();
 
-  // 1. Update js/builtinLevels.js (used directly by the web editor)
+  // 1. Update js/builtinLevels.js (compact JSON to keep bundle fast & well under GitHub 1MB contents limit)
   const jsOut =
     '// Synced from Unity Assets/_Project/Data/Levels & MCP Level Server\n' +
     `export const BUILTIN_LEVELS_UPDATED_AT = ${JSON.stringify(updatedAt)};\n` +
     'export const BUILTIN_LEVEL_DEFS = ' +
-    JSON.stringify(normalized, null, 2) +
+    JSON.stringify(normalized) +
     ';\n';
   fs.writeFileSync(BUILTIN_LEVELS_PATH, jsOut, 'utf8');
 

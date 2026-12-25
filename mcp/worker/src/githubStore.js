@@ -51,7 +51,14 @@ export async function loadLevelsFromGitHub(env) {
     env,
     `/repos/${owner}/${repo}/contents/js/builtinLevels.js?ref=${encodeURIComponent(branch)}`
   );
-  const text = decodeBase64Utf8(data.content || '');
+  let text = '';
+  if (data.content) {
+    text = decodeBase64Utf8(data.content);
+  } else if (data.sha) {
+    // GitHub Contents API omits `content` for files > 1 MB; fetch via Git Blob API (up to 100 MB)
+    const blob = await ghFetch(env, `/repos/${owner}/${repo}/git/blobs/${data.sha}`);
+    text = decodeBase64Utf8(blob.content || '');
+  }
   const match = text.match(/export const BUILTIN_LEVEL_DEFS\s*=\s*(\[[\s\S]*\]);/);
   if (!match) {
     throw new Error('Could not parse BUILTIN_LEVEL_DEFS from js/builtinLevels.js on GitHub.');
@@ -88,7 +95,7 @@ export async function commitLevelsToGitHub(
     '// Synced via Category Sort Cloud MCP Worker\n' +
     `export const BUILTIN_LEVELS_UPDATED_AT = ${JSON.stringify(updatedAt)};\n` +
     'export const BUILTIN_LEVEL_DEFS = ' +
-    JSON.stringify(normalized, null, 2) +
+    JSON.stringify(normalized) +
     ';\n';
 
   // 1. Get current branch HEAD commit & base tree
