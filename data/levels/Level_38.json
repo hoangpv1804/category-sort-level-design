@@ -48,27 +48,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Board Games",
       "itemSprites": [
         "Item_1",
@@ -154,6 +133,27 @@
     },
     {
       "displayName": "Snacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Spaceships",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -292,8 +292,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "Spaceships",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -436,8 +436,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 9
+              "category": "Spaceships",
+              "spriteIndex": 15
             }
           ]
         },
@@ -473,12 +473,12 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 7
+              "category": "Spaceships",
+              "spriteIndex": 3
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 3
+              "category": "Spaceships",
+              "spriteIndex": 4
             }
           ]
         },
@@ -547,8 +547,8 @@
               "spriteIndex": 1
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Spaceships",
+              "spriteIndex": 7
             }
           ]
         },
@@ -621,8 +621,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 1
+              "category": "Spaceships",
+              "spriteIndex": 5
             }
           ]
         },
@@ -646,8 +646,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Spaceships",
+              "spriteIndex": 2
             }
           ]
         },
@@ -658,8 +658,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
+              "category": "Spaceships",
+              "spriteIndex": 11
             }
           ]
         },
@@ -737,7 +737,7 @@
       "capacity": 6
     },
     {
-      "category": "Beach Toys",
+      "category": "Spaceships",
       "capacity": 8
     }
   ],
