@@ -1,12 +1,12 @@
 {
   "levelName": "Level_30",
-  "moveLimit": 101,
+  "moveLimit": 109,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Bells",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +27,91 @@
       ]
     },
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Board Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candle",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Christmas",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Coffee Drinks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +153,7 @@
       ]
     },
     {
-      "displayName": "Fast Food",
+      "displayName": "Drinks",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -87,6 +171,27 @@
         "item_14",
         "item_15",
         "item_16"
+      ]
+    },
+    {
+      "displayName": "Firework",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -111,49 +216,7 @@
       ]
     },
     {
-      "displayName": "Fruits",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Ice Cream",
+      "displayName": "Gifts",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -174,91 +237,28 @@
       ]
     },
     {
-      "displayName": "Mushroom",
+      "displayName": "Halloween",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
       "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Snacks",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Vegetables",
       "itemSprites": [
         "1",
         "2",
@@ -286,159 +286,23 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 9
-            },
-            {
               "category": "Flower",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
+              "spriteIndex": 6
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
+              "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 5
             },
             {
-              "category": "Fast Food",
+              "category": "Cupcakes",
               "spriteIndex": 8
             }
           ]
@@ -446,81 +310,11 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 1
+              "category": "Bells",
+              "spriteIndex": 5
             },
             {
-              "category": "Flower",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Fast Food",
+              "category": "Gifts",
               "spriteIndex": 5
             }
           ]
@@ -533,145 +327,38 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Firework",
               "spriteIndex": 3
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 6
+              "category": "Drinks",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Christmas",
               "spriteIndex": 14
             },
             {
-              "category": "Animals",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Seashells",
+              "category": "Halloween",
               "spriteIndex": 13
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 8
+            }
+          ]
         }
       ]
     },
@@ -681,23 +368,52 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 5
+              "category": "Christmas",
+              "spriteIndex": 13
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 1
+              "category": "Candle",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 7
+              "category": "Halloween",
+              "spriteIndex": 11
             },
             {
-              "category": "Garden Tools",
+              "category": "Drinks",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cupcakes",
               "spriteIndex": 12
             }
           ]
@@ -705,12 +421,24 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 3
+              "category": "Candy",
+              "spriteIndex": 2
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 10
+              "category": "Coffee Drinks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 8
             }
           ]
         }
@@ -722,12 +450,12 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
+              "category": "Flower",
+              "spriteIndex": 11
             },
             {
-              "category": "Flower",
-              "spriteIndex": 0
+              "category": "Coffee Drinks",
+              "spriteIndex": 7
             }
           ]
         },
@@ -735,51 +463,22 @@
           "items": [
             {
               "category": "Nuts",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
               "spriteIndex": 14
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Halloween",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Nuts",
               "spriteIndex": 2
             }
           ]
@@ -792,23 +491,11 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 10
+              "category": "Bells",
+              "spriteIndex": 14
             },
             {
-              "category": "Flower",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Flower",
+              "category": "Coffee Drinks",
               "spriteIndex": 6
             }
           ]
@@ -816,69 +503,11 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 14
+              "category": "Candy",
+              "spriteIndex": 3
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Ice Cream",
+              "category": "Candle",
               "spriteIndex": 7
             }
           ]
@@ -886,12 +515,53 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 10
+              "category": "Gifts",
+              "spriteIndex": 8
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 4
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 3
             }
           ]
         }
@@ -906,28 +576,24 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Nuts",
+              "category": "Cupcakes",
               "spriteIndex": 0
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 5
+              "category": "Gifts",
+              "spriteIndex": 6
             },
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Bells",
+              "spriteIndex": 12
             },
             {
-              "category": "Animals",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Seashells",
+              "category": "Drinks",
               "spriteIndex": 10
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 8
             }
           ]
         },
@@ -935,72 +601,464 @@
           "items": []
         }
       ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Christmas",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Christmas",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Christmas",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Christmas",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
     }
   ],
   "boxQueue": [
     {
-      "category": "Cupcakes",
-      "capacity": 7
-    },
-    {
-      "category": "Baby Bibs",
-      "capacity": 7
-    },
-    {
-      "category": "Fruits",
-      "capacity": 8
-    },
-    {
-      "category": "Nuts",
-      "capacity": 5
-    },
-    {
-      "category": "Vegetables",
+      "category": "Firework",
       "capacity": 6
-    },
-    {
-      "category": "Mushroom",
-      "capacity": 5
-    },
-    {
-      "category": "Snacks",
-      "capacity": 8
-    },
-    {
-      "category": "Animals",
-      "capacity": 8
-    },
-    {
-      "category": "Seashells",
-      "capacity": 7
-    },
-    {
-      "category": "Garden Tools",
-      "capacity": 5
-    },
-    {
-      "category": "Fast Food",
-      "capacity": 6
-    },
-    {
-      "category": "Ice Cream",
-      "capacity": 8
     },
     {
       "category": "Flower",
+      "capacity": 6
+    },
+    {
+      "category": "Christmas",
+      "capacity": 6
+    },
+    {
+      "category": "Candy",
+      "capacity": 7
+    },
+    {
+      "category": "Board Games",
+      "capacity": 8
+    },
+    {
+      "category": "Cupcakes",
+      "capacity": 8
+    },
+    {
+      "category": "Halloween",
+      "capacity": 8
+    },
+    {
+      "category": "Bells",
+      "capacity": 9
+    },
+    {
+      "category": "Candle",
+      "capacity": 6
+    },
+    {
+      "category": "Gifts",
+      "capacity": 9
+    },
+    {
+      "category": "Nuts",
+      "capacity": 7
+    },
+    {
+      "category": "Coffee Drinks",
+      "capacity": 9
+    },
+    {
+      "category": "Drinks",
       "capacity": 8
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 0,
-      "count": 12,
+      "cabinet": 3,
+      "count": 10,
       "category": null
     },
     {
-      "cabinet": 13,
-      "count": 0,
-      "category": "Snacks"
+      "cabinet": 10,
+      "count": 12,
+      "category": null
     }
   ]
 }

@@ -1,0 +1,637 @@
+{
+  "levelName": "Level_53",
+  "moveLimit": 78,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Bathroom",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candle",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Hair Dryer",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Handbag",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Makeup",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Nail Polish",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Perfume Bottles",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Handbag",
+      "capacity": 9
+    },
+    {
+      "category": "Nail Polish",
+      "capacity": 7
+    },
+    {
+      "category": "Candle",
+      "capacity": 9
+    },
+    {
+      "category": "Flower",
+      "capacity": 6
+    },
+    {
+      "category": "Hair Dryer",
+      "capacity": 9
+    },
+    {
+      "category": "Makeup",
+      "capacity": 9
+    },
+    {
+      "category": "Bathroom",
+      "capacity": 7
+    },
+    {
+      "category": "Perfume Bottles",
+      "capacity": 8
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 7,
+      "count": 0,
+      "category": "Nail Polish"
+    }
+  ]
+}

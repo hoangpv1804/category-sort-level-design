@@ -1,0 +1,643 @@
+{
+  "levelName": "Level_55",
+  "moveLimit": 80,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Backpacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Beach Toys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Corals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Seashells",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Ships",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Submarines",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Keys",
+      "capacity": 7
+    },
+    {
+      "category": "Backpacks",
+      "capacity": 9
+    },
+    {
+      "category": "Submarines",
+      "capacity": 9
+    },
+    {
+      "category": "Corals",
+      "capacity": 9
+    },
+    {
+      "category": "Seashells",
+      "capacity": 6
+    },
+    {
+      "category": "Beach Toys",
+      "capacity": 9
+    },
+    {
+      "category": "Ships",
+      "capacity": 9
+    },
+    {
+      "category": "Fish",
+      "capacity": 7
+    }
+  ],
+  "cabinetLocks": []
+}

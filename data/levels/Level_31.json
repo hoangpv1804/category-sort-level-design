@@ -1,50 +1,71 @@
 {
   "levelName": "Level_31",
-  "moveLimit": 71,
+  "moveLimit": 65,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Breakfast",
+      "displayName": "Bathroom",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Drinks",
+      "displayName": "Candle",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "First Aid",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -69,7 +90,7 @@
       ]
     },
     {
-      "displayName": "Jam Jars",
+      "displayName": "Hair Dryer",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,49 +111,7 @@
       ]
     },
     {
-      "displayName": "Juice",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Noodle",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Snacks",
+      "displayName": "Makeup Kit",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +132,28 @@
       ]
     },
     {
-      "displayName": "Sushi",
+      "displayName": "Nail Polish",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Perfume Bottles",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,35 +181,245 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
+              "category": "Nail Polish",
               "spriteIndex": 10
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Flower",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Makeup Kit",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
               "spriteIndex": 9
             },
             {
-              "category": "Sushi",
+              "category": "First Aid",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Makeup Kit",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
               "spriteIndex": 14
             }
           ]
@@ -222,114 +432,15 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 15
+              "category": "First Aid",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Bathroom",
               "spriteIndex": 9
             }
           ]
@@ -337,7 +448,49 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Candle",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Makeup Kit",
               "spriteIndex": 8
             }
           ]
@@ -345,164 +498,7 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Sushi",
+              "category": "Nail Polish",
               "spriteIndex": 3
             }
           ]
@@ -510,23 +506,36 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 5
-            },
+              "category": "Nail Polish",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 9
+              "category": "Candle",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 11
-            },
+              "category": "Hair Dryer",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Noodle",
+              "category": "Hair Dryer",
               "spriteIndex": 0
             }
           ]
@@ -539,32 +548,36 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 10
+              "category": "Hair Dryer",
+              "spriteIndex": 6
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 10
+              "category": "First Aid",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 11
+              "category": "Candle",
+              "spriteIndex": 15
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 10
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 11
+              "category": "Perfume Bottles",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -576,36 +589,94 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
+              "category": "Makeup Kit",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 15
+              "category": "Bathroom",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
+              "category": "Hair Dryer",
               "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup Kit",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 6
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 1
+              "category": "Nail Polish",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -614,36 +685,36 @@
   ],
   "boxQueue": [
     {
-      "category": "Jam Jars",
-      "capacity": 7
-    },
-    {
-      "category": "Breakfast",
-      "capacity": 5
+      "category": "Hair Dryer",
+      "capacity": 8
     },
     {
       "category": "Flower",
+      "capacity": 5
+    },
+    {
+      "category": "Bathroom",
+      "capacity": 5
+    },
+    {
+      "category": "Perfume Bottles",
+      "capacity": 5
+    },
+    {
+      "category": "Candle",
+      "capacity": 8
+    },
+    {
+      "category": "Nail Polish",
       "capacity": 9
     },
     {
-      "category": "Juice",
-      "capacity": 8
-    },
-    {
-      "category": "Noodle",
+      "category": "First Aid",
       "capacity": 7
     },
     {
-      "category": "Drinks",
-      "capacity": 7
-    },
-    {
-      "category": "Sushi",
-      "capacity": 8
-    },
-    {
-      "category": "Snacks",
-      "capacity": 7
+      "category": "Makeup Kit",
+      "capacity": 5
     }
   ],
   "cabinetLocks": []

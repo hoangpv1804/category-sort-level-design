@@ -1,12 +1,12 @@
 {
   "levelName": "Level_49",
-  "moveLimit": 89,
+  "moveLimit": 68,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Animals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,91 +27,7 @@
       ]
     },
     {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fast Food",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Ice Cream",
+      "displayName": "Birds",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +48,7 @@
       ]
     },
     {
-      "displayName": "Jam Jars",
+      "displayName": "Cats",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +69,91 @@
       ]
     },
     {
-      "displayName": "Juice",
+      "displayName": "Corals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Mushroom",
       "itemSprites": [
         "1",
         "2",
@@ -193,27 +193,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Snacks",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     }
   ],
   "cabinets": [
@@ -223,44 +202,11 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 10
+              "category": "Dogs",
+              "spriteIndex": 3
             },
             {
-              "category": "Juice",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
+              "category": "Dogs",
               "spriteIndex": 9
             }
           ]
@@ -268,94 +214,12 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
+              "category": "Birds",
               "spriteIndex": 4
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
+              "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 15
             }
           ]
         },
@@ -363,11 +227,11 @@
           "items": [
             {
               "category": "Seashells",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Juice",
               "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -379,8 +243,12 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Cats",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -388,60 +256,35 @@
           "items": [
             {
               "category": "Seashells",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
               "spriteIndex": 5
             },
             {
-              "category": "Baby Bibs",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
               "spriteIndex": 3
             }
           ]
@@ -449,20 +292,16 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 0
+              "category": "Cats",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 7
+              "category": "Dogs",
+              "spriteIndex": 10
             }
           ]
         }
@@ -474,23 +313,7 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Cupcakes",
+              "category": "Cats",
               "spriteIndex": 12
             }
           ]
@@ -498,12 +321,16 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 11
-            },
+              "category": "Seashells",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 5
+              "category": "Dogs",
+              "spriteIndex": 11
             }
           ]
         }
@@ -515,7 +342,81 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
+              "category": "Corals",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Dogs",
               "spriteIndex": 1
             }
           ]
@@ -523,116 +424,23 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Ice Cream",
+              "category": "Mushroom",
               "spriteIndex": 10
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
             },
             {
-              "category": "Juice",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -645,23 +453,93 @@
         {
           "items": [
             {
-              "category": "Fast Food",
+              "category": "Fish",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
               "spriteIndex": 14
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 2
+              "category": "Dogs",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
+              "category": "Fish",
               "spriteIndex": 7
             },
             {
-              "category": "Cupcakes",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -669,12 +547,12 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 5
+              "category": "Cats",
+              "spriteIndex": 1
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 9
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -686,23 +564,65 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 3
+              "category": "Fish",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Seashells",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
               "spriteIndex": 1
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Baby Bibs",
+              "category": "Flower",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
               "spriteIndex": 8
             }
           ]
@@ -710,11 +630,15 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 8
-            },
+              "category": "Animals",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Garden Tools",
+              "category": "Birds",
               "spriteIndex": 10
             }
           ]
@@ -727,23 +651,11 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 8
+              "category": "Flower",
+              "spriteIndex": 15
             },
             {
-              "category": "Juice",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Juice",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -751,12 +663,65 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 3
+              "category": "Corals",
+              "spriteIndex": 2
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -765,45 +730,47 @@
   ],
   "boxQueue": [
     {
-      "category": "Snacks",
-      "capacity": 8
+      "category": "Cats",
+      "capacity": 7
     },
     {
-      "category": "Fast Food",
-      "capacity": 6
+      "category": "Birds",
+      "capacity": 5
     },
     {
-      "category": "Jam Jars",
+      "category": "Animals",
+      "capacity": 5
+    },
+    {
+      "category": "Flower",
+      "capacity": 5
+    },
+    {
+      "category": "Corals",
       "capacity": 9
     },
     {
-      "category": "Ice Cream",
-      "capacity": 8
+      "category": "Fish",
+      "capacity": 5
+    },
+    {
+      "category": "Mushroom",
+      "capacity": 5
     },
     {
       "category": "Seashells",
-      "capacity": 7
-    },
-    {
-      "category": "Drinks",
-      "capacity": 8
-    },
-    {
-      "category": "Cupcakes",
-      "capacity": 8
-    },
-    {
-      "category": "Baby Bibs",
       "capacity": 6
     },
     {
-      "category": "Garden Tools",
-      "capacity": 6
-    },
-    {
-      "category": "Juice",
+      "category": "Dogs",
       "capacity": 7
     }
   ],
-  "cabinetLocks": []
+  "cabinetLocks": [
+    {
+      "cabinet": 6,
+      "count": 0,
+      "category": "Flower"
+    }
+  ]
 }

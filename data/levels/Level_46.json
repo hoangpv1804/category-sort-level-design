@@ -1,33 +1,75 @@
 {
   "levelName": "Level_46",
-  "moveLimit": 85,
+  "moveLimit": 72,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Breakfast",
+      "displayName": "Backpacks",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Cupcakes",
+      "displayName": "Beach Toys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Birds",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -69,6 +111,27 @@
       ]
     },
     {
+      "displayName": "Flower",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
       "displayName": "Fruits",
       "itemSprites": [
         "item_1",
@@ -90,28 +153,7 @@
       ]
     },
     {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Ice Cream",
+      "displayName": "Snacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,70 +174,7 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Noodle",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Sushi",
+      "displayName": "Tote Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -223,23 +202,64 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 6
+              "category": "Birds",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Fruits",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
               "spriteIndex": 12
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Birds",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
               "spriteIndex": 10
             }
           ]
@@ -252,23 +272,35 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 11
+              "category": "Tote Bags",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 7
+              "category": "Fruits",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Birds",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Flower",
               "spriteIndex": 0
             }
           ]
@@ -281,19 +313,219 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 14
+              "category": "Fast Food",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 0
+              "category": "Fast Food",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 4
             },
             {
-              "category": "Nuts",
+              "category": "Flower",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fast Food",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
               "spriteIndex": 4
             }
           ]
@@ -301,55 +533,10 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Cupcakes",
+              "category": "Fruits",
               "spriteIndex": 12
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 3
-            }
-          ]
         }
       ]
     },
@@ -359,19 +546,11 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 2
+              "category": "Beach Toys",
+              "spriteIndex": 8
             },
             {
-              "category": "Nuts",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -379,14 +558,67 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 2
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
-              "category": "Mushroom",
+              "category": "Snacks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Fast Food",
               "spriteIndex": 4
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         }
       ]
     },
@@ -396,11 +628,23 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Snacks",
               "spriteIndex": 5
             },
             {
-              "category": "Cupcakes",
+              "category": "Flower",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Snacks",
               "spriteIndex": 15
             }
           ]
@@ -408,142 +652,11 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Noodle",
+              "category": "Birds",
               "spriteIndex": 9
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Mushroom",
+              "category": "Drinks",
               "spriteIndex": 2
             }
           ]
@@ -556,151 +669,23 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Beach Toys",
               "spriteIndex": 3
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
+              "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 9
+              "category": "Drinks",
+              "spriteIndex": 7
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nuts",
+              "category": "Snacks",
               "spriteIndex": 12
             }
           ]
@@ -708,16 +693,12 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Backpacks",
+              "spriteIndex": 7
+            },
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -729,15 +710,11 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Tote Bags",
+              "spriteIndex": 7
+            },
             {
-              "category": "Noodle",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -745,8 +722,24 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 7
+              "category": "Backpacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -755,51 +748,47 @@
   ],
   "boxQueue": [
     {
-      "category": "Sushi",
-      "capacity": 8
-    },
-    {
-      "category": "Breakfast",
+      "category": "Tote Bags",
       "capacity": 6
     },
     {
-      "category": "Fast Food",
+      "category": "Beach Toys",
       "capacity": 5
-    },
-    {
-      "category": "Garden Tools",
-      "capacity": 6
-    },
-    {
-      "category": "Noodle",
-      "capacity": 9
     },
     {
       "category": "Fruits",
       "capacity": 5
     },
     {
-      "category": "Ice Cream",
+      "category": "Birds",
+      "capacity": 8
+    },
+    {
+      "category": "Backpacks",
+      "capacity": 5
+    },
+    {
+      "category": "Flower",
       "capacity": 7
     },
     {
-      "category": "Nuts",
-      "capacity": 9
+      "category": "Fast Food",
+      "capacity": 7
     },
     {
-      "category": "Cupcakes",
-      "capacity": 6
+      "category": "Snacks",
+      "capacity": 8
     },
     {
-      "category": "Mushroom",
-      "capacity": 9
+      "category": "Drinks",
+      "capacity": 7
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 6,
+      "cabinet": 3,
       "count": 0,
-      "category": "Breakfast"
+      "category": "Tote Bags"
     }
   ]
 }

@@ -1,10 +1,31 @@
 {
   "levelName": "Level_38",
-  "moveLimit": 77,
+  "moveLimit": 70,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
+    {
+      "displayName": "Animals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
     {
       "displayName": "Baby Bibs",
       "itemSprites": [
@@ -27,70 +48,7 @@
       ]
     },
     {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fast Food",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Flower",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Jam Jars",
+      "displayName": "Beach Toys",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,49 +69,7 @@
       ]
     },
     {
-      "displayName": "Noodle",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Sushi",
+      "displayName": "Board Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -174,24 +90,87 @@
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Candy",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cats",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -202,73 +181,15 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 6
+              "category": "Candy",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Board Games",
               "spriteIndex": 11
             }
           ]
@@ -276,65 +197,20 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
+              "category": "Cats",
               "spriteIndex": 6
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Candy",
               "spriteIndex": 13
             }
           ]
@@ -342,88 +218,59 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Cats",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 6
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 5
+              "category": "Candy",
+              "spriteIndex": 0
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Sushi",
+              "category": "Candy",
               "spriteIndex": 14
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         }
       ]
     },
@@ -433,24 +280,36 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 9
+              "category": "Board Games",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Animals",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Beach Toys",
+              "spriteIndex": 8
+            },
             {
-              "category": "Fast Food",
+              "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 8
             }
           ]
         }
@@ -464,13 +323,21 @@
             {
               "category": "Baby Bibs",
               "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
+              "category": "Baby Bibs",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Candy",
               "spriteIndex": 15
             }
           ]
@@ -478,74 +345,53 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
+              "category": "Ice Cream",
               "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 2
             },
             {
-              "category": "Cupcakes",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
               "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 0
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -557,7 +403,7 @@
         {
           "items": [
             {
-              "category": "Flower",
+              "category": "Animals",
               "spriteIndex": 15
             }
           ]
@@ -565,16 +411,16 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 8
+              "category": "Candy",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 5
+              "category": "Board Games",
+              "spriteIndex": 0
             }
           ]
         }
@@ -586,23 +432,23 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Candy",
               "spriteIndex": 1
             },
             {
-              "category": "Vegetables",
+              "category": "Beach Toys",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -610,12 +456,12 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 8
+              "category": "Baby Bibs",
+              "spriteIndex": 11
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 7
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -627,35 +473,163 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 5
+              "category": "Beach Toys",
+              "spriteIndex": 7
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 13
+              "category": "Beach Toys",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Animals",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Animals",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
               "spriteIndex": 9
             },
             {
-              "category": "Vegetables",
+              "category": "Beach Toys",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
               "spriteIndex": 10
             }
           ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 9
+            }
+          ]
         },
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 11
-            },
+              "category": "Beach Toys",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Cupcakes",
+              "category": "Dogs",
               "spriteIndex": 6
             }
           ]
@@ -668,36 +642,65 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
+              "category": "Cats",
               "spriteIndex": 14
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 4
+              "category": "Beach Toys",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 5
             }
           ]
         }
@@ -706,40 +709,36 @@
   ],
   "boxQueue": [
     {
-      "category": "Nuts",
+      "category": "Cats",
+      "capacity": 8
+    },
+    {
+      "category": "Ice Cream",
+      "capacity": 7
+    },
+    {
+      "category": "Board Games",
+      "capacity": 8
+    },
+    {
+      "category": "Dogs",
       "capacity": 5
     },
     {
-      "category": "Jam Jars",
-      "capacity": 9
-    },
-    {
-      "category": "Noodle",
-      "capacity": 7
-    },
-    {
-      "category": "Fast Food",
-      "capacity": 7
-    },
-    {
-      "category": "Flower",
-      "capacity": 9
-    },
-    {
       "category": "Baby Bibs",
+      "capacity": 5
+    },
+    {
+      "category": "Candy",
+      "capacity": 9
+    },
+    {
+      "category": "Animals",
       "capacity": 6
     },
     {
-      "category": "Sushi",
-      "capacity": 7
-    },
-    {
-      "category": "Cupcakes",
-      "capacity": 6
-    },
-    {
-      "category": "Vegetables",
-      "capacity": 7
+      "category": "Beach Toys",
+      "capacity": 8
     }
   ],
   "cabinetLocks": []
