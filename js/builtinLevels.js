@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:31.184Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:34.259Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -44150,6 +44150,464 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 8,
         "count": 8,
         "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_82",
+    "levelName": "Level_82",
+    "moveLimit": 72,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_birds",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_flower",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_board_games",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_beach_toys",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_drinks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_first_aid",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_backpacks",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_snacks",
+        "capacity": 7
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 7,
+        "count": 0,
+        "categoryId": "cat_flower"
       }
     ]
   }
