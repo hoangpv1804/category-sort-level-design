@@ -1,6 +1,6 @@
 {
   "levelName": "Level_18",
-  "moveLimit": 80,
+  "moveLimit": 60,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
@@ -27,112 +27,7 @@
       ]
     },
     {
-      "displayName": "Breakfast",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Juice",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Noodle",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Snacks",
+      "displayName": "Birds",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +48,91 @@
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Cats",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Mushroom",
       "itemSprites": [
         "1",
         "2",
@@ -181,27 +160,52 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Dogs",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 9
+              "category": "Cats",
+              "spriteIndex": 4
             },
             {
-              "category": "Fruits",
+              "category": "Fish",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Mushroom",
               "spriteIndex": 7
             }
           ]
@@ -209,16 +213,24 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 10
+              "category": "Fish",
+              "spriteIndex": 4
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 13
+              "category": "Mushroom",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 8
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 1
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -231,14 +243,227 @@
           "items": [
             {
               "category": "Animals",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Breakfast",
               "spriteIndex": 9
             },
             {
-              "category": "Juice",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fish",
               "spriteIndex": 11
             }
           ]
@@ -246,281 +471,28 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
+              "category": "Mushroom",
               "spriteIndex": 14
             },
             {
-              "category": "Breakfast",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
-              "category": "Nuts",
+              "category": "Birds",
               "spriteIndex": 7
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Breakfast",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -528,24 +500,24 @@
         {
           "items": [
             {
-              "category": "Nuts",
+              "category": "Dogs",
               "spriteIndex": 5
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 4
+              "category": "Fish",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 14
+              "category": "Fish",
+              "spriteIndex": 6
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -557,31 +529,15 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 14
+              "category": "Flower",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Juice",
+              "category": "Flower",
               "spriteIndex": 15
             }
           ]
@@ -589,12 +545,78 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 4
+              "category": "Animals",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 2
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 1
+              "category": "Fish",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -603,36 +625,32 @@
   ],
   "boxQueue": [
     {
-      "category": "Nuts",
-      "capacity": 7
+      "category": "Birds",
+      "capacity": 6
     },
     {
-      "category": "Snacks",
-      "capacity": 8
+      "category": "Flower",
+      "capacity": 5
     },
     {
-      "category": "Fruits",
-      "capacity": 9
+      "category": "Dogs",
+      "capacity": 6
     },
     {
       "category": "Animals",
       "capacity": 9
     },
     {
-      "category": "Noodle",
+      "category": "Mushroom",
+      "capacity": 5
+    },
+    {
+      "category": "Cats",
+      "capacity": 7
+    },
+    {
+      "category": "Fish",
       "capacity": 9
-    },
-    {
-      "category": "Breakfast",
-      "capacity": 8
-    },
-    {
-      "category": "Vegetables",
-      "capacity": 10
-    },
-    {
-      "category": "Juice",
-      "capacity": 8
     }
   ],
   "cabinetLocks": []
