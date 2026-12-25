@@ -615,19 +615,21 @@ export class PlaytestSession {
           empty.textContent = `Col #${col + 1} cleared`;
           colWrap.appendChild(empty);
         } else {
-          cabIds.forEach((ci, rowIdx) => {
-            if (rowIdx === this.visibleRowsWhenFalling) {
-              const cutoff = document.createElement('div');
-              cutoff.className = 'pt-falling-cutoff';
-              cutoff.textContent = `▲ Waiting above (${this.visibleRowsWhenFalling} visible)`;
-              colWrap.appendChild(cutoff);
-            }
+          const visibleCabIds = cabIds.slice(0, this.visibleRowsWhenFalling);
+          const hiddenCount = Math.max(0, cabIds.length - visibleCabIds.length);
+          visibleCabIds.forEach((ci, rowIdx) => {
             const card = buildCabinetCard(this.cabinets[ci], ci, {
-              isOutOfReach: rowIdx >= this.visibleRowsWhenFalling,
+              isOutOfReach: false,
               rowIdx
             });
             colWrap.appendChild(card);
           });
+          if (hiddenCount > 0) {
+            const cutoff = document.createElement('div');
+            cutoff.className = 'pt-falling-cutoff';
+            cutoff.textContent = `▲ +${hiddenCount} hidden`;
+            colWrap.appendChild(cutoff);
+          }
         }
         cabinetsEl.appendChild(colWrap);
       }
