@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Birds",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Flower",
       "itemSprites": [
         "item_1",
@@ -69,49 +90,28 @@
       ]
     },
     {
+      "displayName": "Jam Jars",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Mushroom",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Vegetables",
       "itemSprites": [
         "1",
         "2",
@@ -139,8 +139,8 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 4
+              "category": "Jam Jars",
+              "spriteIndex": 9
             },
             {
               "category": "Garden Tools",
@@ -151,8 +151,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 9
+              "category": "Birds",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -221,8 +221,8 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 7
+              "category": "Jam Jars",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -266,8 +266,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 1
+              "category": "Birds",
+              "spriteIndex": 2
             }
           ]
         }
@@ -336,8 +336,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 12
+              "category": "Jam Jars",
+              "spriteIndex": 0
             }
           ]
         }
@@ -349,8 +349,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 11
+              "category": "Birds",
+              "spriteIndex": 8
             },
             {
               "category": "Fruits",
@@ -394,16 +394,16 @@
               "spriteIndex": 7
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 10
+              "category": "Jam Jars",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 3
+              "category": "Birds",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -431,8 +431,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 15
+              "category": "Birds",
+              "spriteIndex": 6
             },
             {
               "category": "Fruits",
@@ -447,8 +447,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 1
+              "category": "Jam Jars",
+              "spriteIndex": 8
             }
           ]
         },
@@ -484,8 +484,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 8
+              "category": "Birds",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -521,8 +521,8 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 9
+              "category": "Jam Jars",
+              "spriteIndex": 2
             }
           ]
         },
@@ -576,7 +576,7 @@
       "capacity": 7
     },
     {
-      "category": "Vegetables",
+      "category": "Birds",
       "capacity": 6
     },
     {
@@ -588,7 +588,7 @@
       "capacity": 9
     },
     {
-      "category": "Nuts",
+      "category": "Jam Jars",
       "capacity": 6
     }
   ],
