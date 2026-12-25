@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:05:19.313Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:05:22.833Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -35859,5 +35859,660 @@ export const BUILTIN_LEVEL_DEFS = [
       }
     ],
     "cabinetLocks": []
+  },
+  {
+    "id": "level_67",
+    "levelName": "Level_67",
+    "moveLimit": 110,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_bathroom",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_hair_dryer",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_baby_bibs",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_backpacks",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_apron",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_tote_bags",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_makeup",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_nail_polish",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_perfume_bottles",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_handbag",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_candle",
+        "capacity": 7
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 1,
+        "count": 0,
+        "categoryId": "cat_hair_dryer"
+      }
+    ]
   }
 ];
