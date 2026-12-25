@@ -6,6 +6,48 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Candle",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
       "displayName": "Hair Dryer",
       "itemSprites": [
         "Item_1",
@@ -88,48 +130,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Perfume Bottles",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Tote Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     }
   ],
   "cabinets": [
@@ -155,8 +155,8 @@
               "spriteIndex": 6
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 15
+              "category": "Candle",
+              "spriteIndex": 4
             }
           ]
         },
@@ -208,8 +208,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 0
+              "category": "Candle",
+              "spriteIndex": 13
             }
           ]
         }
@@ -245,8 +245,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 4
+              "category": "Flower",
+              "spriteIndex": 14
             },
             {
               "category": "Handbag",
@@ -278,48 +278,36 @@
               "spriteIndex": 6
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
+              "category": "Candle",
               "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 1
             },
             {
-              "category": "Tote Bags",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Handbag",
               "spriteIndex": 2
             }
           ]
@@ -327,8 +315,20 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 6
+              "category": "Flower",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -344,8 +344,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 7
+              "category": "Flower",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -368,7 +368,7 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
+              "category": "Flower",
               "spriteIndex": 8
             },
             {
@@ -397,12 +397,12 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 9
+              "category": "Flower",
+              "spriteIndex": 4
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 3
+              "category": "Candle",
+              "spriteIndex": 2
             }
           ]
         },
@@ -450,8 +450,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 10
+              "category": "Flower",
+              "spriteIndex": 3
             },
             {
               "category": "Handbag",
@@ -471,8 +471,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 4
+              "category": "Candle",
+              "spriteIndex": 10
             }
           ]
         },
@@ -495,8 +495,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 5
+              "category": "Candle",
+              "spriteIndex": 12
             }
           ]
         }
@@ -513,7 +513,7 @@
       "capacity": 8
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Flower",
       "capacity": 7
     },
     {
@@ -525,7 +525,7 @@
       "capacity": 8
     },
     {
-      "category": "Tote Bags",
+      "category": "Candle",
       "capacity": 7
     }
   ],
