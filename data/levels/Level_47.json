@@ -27,27 +27,6 @@
       ]
     },
     {
-      "displayName": "Baby Bibs",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
@@ -91,6 +70,27 @@
     },
     {
       "displayName": "Candle",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Clock",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -174,6 +174,27 @@
       ]
     },
     {
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Makeup Kit",
       "itemSprites": [
         "Item_1",
@@ -216,28 +237,7 @@
       ]
     },
     {
-      "displayName": "Perfume Bottles",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Tote Bags",
+      "displayName": "Smartphones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -265,8 +265,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 11
+              "category": "Smartphones",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -310,8 +310,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 7
+              "category": "Clock",
+              "spriteIndex": 14
             }
           ]
         },
@@ -360,19 +360,19 @@
           "items": [
             {
               "category": "Makeup Kit",
-              "spriteIndex": 5
+              "spriteIndex": 0
             },
             {
-              "category": "Apron",
-              "spriteIndex": 13
+              "category": "Smartphones",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 8
+              "category": "Smartphones",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -405,7 +405,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 0
+              "spriteIndex": 11
             }
           ]
         }
@@ -424,8 +424,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 7
+              "category": "Keys",
+              "spriteIndex": 3
             },
             {
               "category": "Nail Polish",
@@ -452,12 +452,12 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 5
+              "category": "Makeup Kit",
+              "spriteIndex": 3
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 8
+              "category": "Keys",
+              "spriteIndex": 7
             }
           ]
         },
@@ -465,7 +465,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 8
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -502,7 +502,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 4
+              "spriteIndex": 0
             }
           ]
         },
@@ -526,8 +526,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 4
+              "category": "Clock",
+              "spriteIndex": 10
             }
           ]
         },
@@ -538,16 +538,16 @@
               "spriteIndex": 8
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 12
+              "category": "Smartphones",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Makeup Kit",
-              "spriteIndex": 3
+              "category": "Nail Polish",
+              "spriteIndex": 5
             },
             {
               "category": "Flower",
@@ -563,12 +563,12 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 10
+              "category": "Keys",
+              "spriteIndex": 2
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 6
+              "category": "Clock",
+              "spriteIndex": 9
             }
           ]
         },
@@ -587,8 +587,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 14
+              "category": "Smartphones",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -604,8 +604,8 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 9
+              "category": "Keys",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -620,8 +620,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 5
+              "category": "Clock",
+              "spriteIndex": 4
             }
           ]
         },
@@ -646,7 +646,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 3
+              "spriteIndex": 13
             },
             {
               "category": "Flower",
@@ -662,7 +662,7 @@
             },
             {
               "category": "Handbag",
-              "spriteIndex": 5
+              "spriteIndex": 1
             }
           ]
         },
@@ -673,8 +673,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 0
+              "category": "Smartphones",
+              "spriteIndex": 2
             }
           ]
         }
@@ -710,8 +710,8 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 11
+              "category": "Keys",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -813,8 +813,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 3
+              "category": "Clock",
+              "spriteIndex": 13
             }
           ]
         },
@@ -833,8 +833,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 15
+              "category": "Apron",
+              "spriteIndex": 13
             },
             {
               "category": "Flower",
@@ -892,7 +892,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 7
+              "spriteIndex": 15
             },
             {
               "category": "Flower",
@@ -933,19 +933,19 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 1
+              "spriteIndex": 8
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
+              "category": "Keys",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 13
+              "category": "Flower",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -960,8 +960,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 8
+              "category": "Clock",
+              "spriteIndex": 5
             }
           ]
         }
@@ -998,7 +998,7 @@
       "capacity": 7
     },
     {
-      "category": "Baby Bibs",
+      "category": "Keys",
       "capacity": 6
     },
     {
@@ -1006,7 +1006,7 @@
       "capacity": 9
     },
     {
-      "category": "Tote Bags",
+      "category": "Smartphones",
       "capacity": 6
     },
     {
@@ -1014,7 +1014,7 @@
       "capacity": 8
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Clock",
       "capacity": 6
     }
   ],
