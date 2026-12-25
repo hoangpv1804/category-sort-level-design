@@ -111,7 +111,7 @@
       ]
     },
     {
-      "displayName": "Coffee Drinks",
+      "displayName": "Clock",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -129,27 +129,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
       ]
     },
     {
@@ -216,7 +195,7 @@
       ]
     },
     {
-      "displayName": "Gifts",
+      "displayName": "Halloween",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -237,24 +216,45 @@
       ]
     },
     {
-      "displayName": "Halloween",
+      "displayName": "Juice",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Noodle",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
@@ -289,24 +289,24 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 8
+              "category": "Juice",
+              "spriteIndex": 13
             },
             {
-              "category": "Bells",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Christmas",
+              "category": "Juice",
               "spriteIndex": 9
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 15
+              "category": "Drinks",
+              "spriteIndex": 13
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 2
+              "category": "Clock",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 4
             }
           ]
         },
@@ -333,8 +333,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 0
+              "category": "Nuts",
+              "spriteIndex": 3
             },
             {
               "category": "Christmas",
@@ -349,8 +349,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 10
+              "category": "Halloween",
+              "spriteIndex": 11
             }
           ]
         }
@@ -362,12 +362,12 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 3
+              "category": "Board Games",
+              "spriteIndex": 0
             },
             {
               "category": "Drinks",
-              "spriteIndex": 7
+              "spriteIndex": 15
             }
           ]
         },
@@ -390,7 +390,7 @@
               "spriteIndex": 8
             },
             {
-              "category": "Bells",
+              "category": "Candy",
               "spriteIndex": 6
             }
           ]
@@ -419,7 +419,7 @@
               "spriteIndex": 14
             },
             {
-              "category": "Drinks",
+              "category": "Clock",
               "spriteIndex": 8
             }
           ]
@@ -431,8 +431,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 3
+              "category": "Bells",
+              "spriteIndex": 5
             }
           ]
         }
@@ -444,118 +444,241 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 13
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
-              "category": "Cupcakes",
+              "category": "Clock",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Firework",
               "spriteIndex": 15
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
               "category": "Bells",
-              "spriteIndex": 2
+              "spriteIndex": 0
             },
             {
-              "category": "Bells",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 13
+            },
             {
               "category": "Christmas",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Halloween",
+              "category": "Board Games",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Bells",
               "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 4
+              "category": "Juice",
+              "spriteIndex": 2
             },
             {
-              "category": "Firework",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Noodle",
               "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 0
             }
           ]
         }
@@ -567,131 +690,8 @@
         {
           "items": [
             {
-              "category": "Halloween",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Halloween",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
+              "category": "Juice",
               "spriteIndex": 0
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 15
             },
             {
               "category": "Drinks",
@@ -718,8 +718,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 3
+              "category": "Clock",
+              "spriteIndex": 4
             }
           ]
         }
@@ -735,8 +735,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 14
+              "category": "Noodle",
+              "spriteIndex": 8
             }
           ]
         },
@@ -759,8 +759,8 @@
               "spriteIndex": 1
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 0
+              "category": "Noodle",
+              "spriteIndex": 15
             }
           ]
         }
@@ -775,24 +775,24 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 12
+              "category": "Board Games",
+              "spriteIndex": 4
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 2
+              "category": "Halloween",
+              "spriteIndex": 13
             },
             {
               "category": "Christmas",
-              "spriteIndex": 8
+              "spriteIndex": 0
             },
             {
               "category": "Candle",
-              "spriteIndex": 15
+              "spriteIndex": 4
             },
             {
               "category": "Candle",
-              "spriteIndex": 14
+              "spriteIndex": 12
             }
           ]
         },
@@ -807,12 +807,12 @@
         {
           "items": [
             {
-              "category": "Halloween",
-              "spriteIndex": 11
+              "category": "Juice",
+              "spriteIndex": 12
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 12
+              "category": "Bells",
+              "spriteIndex": 3
             }
           ]
         },
@@ -835,8 +835,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Halloween",
-              "spriteIndex": 10
+              "category": "Drinks",
+              "spriteIndex": 12
             }
           ]
         }
@@ -849,7 +849,7 @@
           "items": [
             {
               "category": "Christmas",
-              "spriteIndex": 12
+              "spriteIndex": 4
             },
             {
               "category": "Drinks",
@@ -864,8 +864,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Bells",
-              "spriteIndex": 3
+              "category": "Christmas",
+              "spriteIndex": 10
             }
           ]
         },
@@ -889,8 +889,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 11
+              "category": "Juice",
+              "spriteIndex": 4
             },
             {
               "category": "Firework",
@@ -942,11 +942,11 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 2
+              "category": "Clock",
+              "spriteIndex": 10
             },
             {
-              "category": "Gifts",
+              "category": "Clock",
               "spriteIndex": 13
             }
           ]
@@ -954,8 +954,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 1
+              "category": "Nuts",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -975,8 +975,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 0
+              "category": "Clock",
+              "spriteIndex": 2
             }
           ]
         },
@@ -987,20 +987,20 @@
               "spriteIndex": 2
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 4
+              "category": "Firework",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 13
+              "category": "Candy",
+              "spriteIndex": 9
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 13
+              "category": "Juice",
+              "spriteIndex": 3
             }
           ]
         }
@@ -1029,7 +1029,7 @@
       "capacity": 8
     },
     {
-      "category": "Coffee Drinks",
+      "category": "Juice",
       "capacity": 9
     },
     {
@@ -1045,11 +1045,11 @@
       "capacity": 6
     },
     {
-      "category": "Gifts",
+      "category": "Clock",
       "capacity": 9
     },
     {
-      "category": "Cupcakes",
+      "category": "Noodle",
       "capacity": 8
     },
     {
