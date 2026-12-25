@@ -27,27 +27,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Board Games",
       "itemSprites": [
         "Item_1",
@@ -91,6 +70,27 @@
     },
     {
       "displayName": "Firework",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pens",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,8 +181,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 1
+              "category": "Pens",
+              "spriteIndex": 10
             },
             {
               "category": "Firework",
@@ -222,8 +222,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Pens",
+              "spriteIndex": 1
             },
             {
               "category": "Firework",
@@ -234,8 +234,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 5
+              "category": "Pens",
+              "spriteIndex": 13
             },
             {
               "category": "Spaceships",
@@ -304,8 +304,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Pens",
+              "spriteIndex": 9
             },
             {
               "category": "Board Games",
@@ -377,8 +377,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 10
+              "category": "Pens",
+              "spriteIndex": 6
             },
             {
               "category": "Ships",
@@ -451,8 +451,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 9
+              "category": "Pens",
+              "spriteIndex": 11
             },
             {
               "category": "Animals",
@@ -496,8 +496,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 15
+              "category": "Pens",
+              "spriteIndex": 3
             },
             {
               "category": "Ships",
@@ -587,7 +587,7 @@
       "capacity": 9
     },
     {
-      "category": "Beach Toys",
+      "category": "Pens",
       "capacity": 7
     },
     {
