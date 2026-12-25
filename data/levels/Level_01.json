@@ -6,28 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Candy",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cupcakes",
+      "displayName": "Fruits",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -38,13 +17,13 @@
         "item_7",
         "item_8",
         "item_9",
-        "item_10",
         "item_11",
         "item_12",
         "item_13",
         "item_14",
         "item_15",
-        "item_16"
+        "item_16",
+        "item_110"
       ]
     },
     {
@@ -67,6 +46,27 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Juice",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
     }
   ],
   "cabinets": [
@@ -76,8 +76,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 13
             }
           ]
         },
@@ -113,18 +113,18 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
+              "category": "Fruits",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
               "spriteIndex": 3
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            }
-          ]
         }
       ]
     },
@@ -138,8 +138,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Candy",
-              "spriteIndex": 5
+              "category": "Juice",
+              "spriteIndex": 0
             }
           ]
         },
@@ -158,49 +158,49 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
+              "category": "Fruits",
               "spriteIndex": 6
             },
             {
-              "category": "Candy",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 9
+              "category": "Fruits",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -213,7 +213,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Cupcakes",
+      "category": "Fruits",
       "capacity": 4
     },
     {
@@ -221,7 +221,7 @@
       "capacity": 5
     },
     {
-      "category": "Candy",
+      "category": "Juice",
       "capacity": 5
     }
   ],
