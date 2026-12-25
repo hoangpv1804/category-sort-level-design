@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:09:10.100Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:09:12.988Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -4512,7 +4512,7 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_13",
     "levelName": "Level_13",
-    "moveLimit": 60,
+    "moveLimit": 53,
     "columns": 3,
     "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
@@ -4523,36 +4523,24 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
+                "categoryId": "cat_beach_toys",
                 "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 6
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 4
-              },
+                "categoryId": "cat_fish",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
               {
-                "categoryId": null,
-                "spriteIndex": 0
+                "categoryId": "cat_submarines",
+                "spriteIndex": 13
               }
             ]
           }
@@ -4564,7 +4552,60 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_breakfast",
+                "categoryId": "cat_ships",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
                 "spriteIndex": 7
               },
               {
@@ -4572,30 +4613,6 @@ export const BUILTIN_LEVEL_DEFS = [
                 "spriteIndex": 0
               }
             ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 1
-              }
-            ]
           }
         ]
       },
@@ -4605,49 +4622,8 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 11
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 8
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 11
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 12
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 4
               },
               {
                 "categoryId": null,
@@ -4658,36 +4634,7 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
+                "categoryId": "cat_fish",
                 "spriteIndex": 2
               },
               {
@@ -4699,123 +4646,12 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 3
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 4
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_breakfast",
+                "categoryId": "cat_corals",
                 "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 0
               }
             ]
           }
@@ -4827,36 +4663,123 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 8
+                "categoryId": "cat_corals",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 13
               },
               {
-                "categoryId": "cat_fruits",
+                "categoryId": "cat_submarines",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
                 "spriteIndex": 2
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 6
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 9
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 12
-              },
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
               {
-                "categoryId": null,
-                "spriteIndex": 0
+                "categoryId": "cat_seashells",
+                "spriteIndex": 6
               }
             ]
           }
@@ -4868,7 +4791,7 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_ice_cream",
+                "categoryId": "cat_fish",
                 "spriteIndex": 8
               }
             ]
@@ -4876,7 +4799,90 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_juice",
+                "categoryId": "cat_ships",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_beach_toys",
                 "spriteIndex": 11
               }
             ]
@@ -4884,21 +4890,8 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 10
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 9
+                "categoryId": "cat_corals",
+                "spriteIndex": 7
               },
               {
                 "categoryId": null,
@@ -4909,61 +4902,8 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": null,
+                "categoryId": "cat_ships",
                 "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 14
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 1
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_noodle",
-                "spriteIndex": 8
               },
               {
                 "categoryId": null,
@@ -4976,28 +4916,28 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_ice_cream",
-        "capacity": 8
-      },
-      {
-        "categoryId": "cat_noodle",
+        "categoryId": "cat_corals",
         "capacity": 6
       },
       {
-        "categoryId": "cat_juice",
-        "capacity": 10
-      },
-      {
-        "categoryId": "cat_breakfast",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_jam_jars",
+        "categoryId": "cat_fish",
         "capacity": 7
       },
       {
-        "categoryId": "cat_fruits",
+        "categoryId": "cat_ships",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_beach_toys",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_seashells",
         "capacity": 7
+      },
+      {
+        "categoryId": "cat_submarines",
+        "capacity": 6
       }
     ],
     "cabinetLocks": []
