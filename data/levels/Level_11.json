@@ -6,48 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Apron",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Baby Bibs",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
@@ -69,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Beach Toys",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,7 +48,49 @@
       ]
     },
     {
-      "displayName": "Tote Bags",
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Ships",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Spaceships",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -118,7 +118,7 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
+              "category": "Ships",
               "spriteIndex": 7
             },
             {
@@ -130,8 +130,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 11
+              "category": "Ships",
+              "spriteIndex": 10
             },
             {
               "category": "Backpacks",
@@ -142,162 +142,10 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Apron",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
+              "category": "Spaceships",
               "spriteIndex": 6
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Apron",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 3
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -311,37 +159,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
+              "category": "Beach Toys",
               "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 0
             },
             {
               "category": null,
@@ -352,19 +171,7 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
+              "category": "Ships",
               "spriteIndex": 1
             },
             {
@@ -372,47 +179,240 @@
               "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Apron",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 11
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
+              "category": "Spaceships",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Keys",
               "spriteIndex": 13
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 6
+              "category": "Spaceships",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 6
+              "category": "Ships",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 3
             },
             {
-              "category": "Apron",
+              "category": "Backpacks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Beach Toys",
               "spriteIndex": 10
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 1
+            }
+          ]
         }
       ]
     },
@@ -434,8 +434,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 15
+              "category": "Beach Toys",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -446,12 +446,12 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 8
+              "category": "Ships",
+              "spriteIndex": 0
             },
             {
-              "category": "Handbag",
-              "spriteIndex": 9
+              "category": "Keys",
+              "spriteIndex": 2
             }
           ]
         }
@@ -460,19 +460,19 @@
   ],
   "boxQueue": [
     {
-      "category": "Baby Bibs",
+      "category": "Spaceships",
       "capacity": 8
     },
     {
-      "category": "Tote Bags",
+      "category": "Ships",
       "capacity": 9
     },
     {
-      "category": "Apron",
+      "category": "Beach Toys",
       "capacity": 9
     },
     {
-      "category": "Handbag",
+      "category": "Keys",
       "capacity": 5
     },
     {
