@@ -48,27 +48,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Board Games",
       "itemSprites": [
         "Item_1",
@@ -172,6 +151,27 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Juice",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
     }
   ],
   "cabinets": [
@@ -234,8 +234,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Juice",
+              "spriteIndex": 12
             },
             {
               "category": "Ice Cream",
@@ -246,8 +246,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "Juice",
+              "spriteIndex": 14
             },
             {
               "category": "Baby Bibs",
@@ -275,8 +275,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 13
             },
             {
               "category": "Baby Bibs",
@@ -287,8 +287,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
               "category": "Baby Bibs",
@@ -316,8 +316,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 14
+              "category": "Juice",
+              "spriteIndex": 2
             },
             {
               "category": "Baby Bibs",
@@ -357,8 +357,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 2
+              "category": "Juice",
+              "spriteIndex": 0
             },
             {
               "category": "Ice Cream",
@@ -422,8 +422,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 9
+              "category": "Juice",
+              "spriteIndex": 3
             },
             {
               "category": "Board Games",
@@ -583,7 +583,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Beach Toys",
+      "category": "Juice",
       "capacity": 7
     },
     {
