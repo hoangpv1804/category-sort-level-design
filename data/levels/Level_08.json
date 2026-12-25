@@ -1,12 +1,12 @@
 {
   "levelName": "Level_08",
-  "moveLimit": 60,
+  "moveLimit": 56,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Clock",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,91 +27,7 @@
       ]
     },
     {
-      "displayName": "Breakfast",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Flower",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Ice Cream",
+      "displayName": "Hair Dryer",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +48,70 @@
       ]
     },
     {
-      "displayName": "Sushi",
+      "displayName": "Lamps",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Radio",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Smartphones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -160,7 +139,7 @@
         {
           "items": [
             {
-              "category": "Breakfast",
+              "category": "Smartphones",
               "spriteIndex": 15
             },
             {
@@ -172,106 +151,65 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
+              "category": "Lamps",
               "spriteIndex": 9
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Radio",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
               "spriteIndex": 5
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 1
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 9
+              "category": "Smartphones",
+              "spriteIndex": 2
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 14
+              "category": "Rotary Phones",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -283,23 +221,15 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 13
+              "category": "Smartphones",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
+              "category": "Clock",
               "spriteIndex": 6
             }
           ]
@@ -307,11 +237,159 @@
         {
           "items": [
             {
-              "category": "Breakfast",
+              "category": "Hair Dryer",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
               "spriteIndex": 0
             },
             {
-              "category": "Animals",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Hair Dryer",
               "spriteIndex": 12
             }
           ]
@@ -324,38 +402,55 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 13
+              "category": "Clock",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 7
+              "category": "Smartphones",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 8
-            },
+              "category": "Lamps",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Animals",
+              "category": "Radio",
               "spriteIndex": 15
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 1
+            }
+          ]
         }
       ]
     },
@@ -365,52 +460,44 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 2
+              "category": "Hair Dryer",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 11
+              "category": "Rotary Phones",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 8
-            },
+              "category": "Smartphones",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": null,
+              "category": "Clock",
               "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Ice Cream",
+              "category": "Hair Dryer",
               "spriteIndex": 4
             }
           ]
@@ -418,24 +505,8 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Clock",
+              "spriteIndex": 13
             }
           ]
         }
@@ -447,145 +518,22 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
+              "category": "Lamps",
               "spriteIndex": 11
             },
             {
-              "category": "Animals",
-              "spriteIndex": 9
+              "category": "Radio",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
+              "category": "Rotary Phones",
               "spriteIndex": 8
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 7
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -594,53 +542,12 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 7
+              "category": "Clock",
+              "spriteIndex": 9
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 5
             }
           ]
         }
@@ -649,42 +556,38 @@
   ],
   "boxQueue": [
     {
-      "category": "Breakfast",
-      "capacity": 7
-    },
-    {
-      "category": "Flower",
-      "capacity": 7
-    },
-    {
-      "category": "Sushi",
-      "capacity": 8
-    },
-    {
-      "category": "Drinks",
+      "category": "Smartphones",
       "capacity": 9
     },
     {
-      "category": "Cupcakes",
-      "capacity": 10
-    },
-    {
-      "category": "Ice Cream",
-      "capacity": 8
-    },
-    {
-      "category": "Animals",
+      "category": "Clock",
       "capacity": 9
+    },
+    {
+      "category": "Lamps",
+      "capacity": 6
+    },
+    {
+      "category": "Rotary Phones",
+      "capacity": 7
+    },
+    {
+      "category": "Hair Dryer",
+      "capacity": 6
+    },
+    {
+      "category": "Radio",
+      "capacity": 6
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 5,
+      "cabinet": 1,
       "count": 10,
       "category": null
     },
     {
-      "cabinet": 3,
+      "cabinet": 11,
       "count": 10,
       "category": null
     }
