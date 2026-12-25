@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Beach Toys",
+      "displayName": "Board Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Board Games",
+      "displayName": "Candy",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -230,8 +230,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 3
+              "category": "Candy",
+              "spriteIndex": 13
             }
           ]
         },
@@ -321,8 +321,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 5
+              "category": "Candy",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -345,8 +345,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 7
+              "category": "Candy",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -403,8 +403,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Candy",
+              "spriteIndex": 8
             }
           ]
         },
@@ -477,8 +477,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 2
+              "category": "Candy",
+              "spriteIndex": 15
             }
           ]
         }
@@ -535,37 +535,37 @@
               "spriteIndex": 13
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "Candy",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Beach Toys",
+              "category": "Candy",
               "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 1
             }
           ]
         },
@@ -683,8 +683,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 10
+              "category": "Candy",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -721,7 +721,7 @@
       "capacity": 9
     },
     {
-      "category": "Beach Toys",
+      "category": "Candy",
       "capacity": 9
     },
     {
