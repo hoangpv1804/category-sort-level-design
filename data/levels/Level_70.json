@@ -307,503 +307,60 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 10
+              "category": "Snacks",
+              "spriteIndex": 9
             },
             {
-              "category": "Candy",
+              "category": "Halloween",
               "spriteIndex": 11
             },
             {
-              "category": "Halloween",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 3
+              "category": "Christmas",
+              "spriteIndex": 11
             },
             {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 13
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candy",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Drinks",
               "spriteIndex": 6
             },
             {
-              "category": "Candy",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Christmas",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Christmas",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Christmas",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Christmas",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Christmas",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Christmas",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Drinks",
               "spriteIndex": 10
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 1
             }
           ]
         }
@@ -818,25 +375,94 @@
         {
           "items": [
             {
-              "category": "Christmas",
-              "spriteIndex": 4
+              "category": "Candy",
+              "spriteIndex": 8
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 14
+              "category": "Candle",
+              "spriteIndex": 13
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 5
+              "category": "Candle",
+              "spriteIndex": 9
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 15
+              "category": "Candle",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         }
       ]
     },
@@ -849,20 +475,24 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Ice Cream",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Firework",
               "spriteIndex": 4
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Halloween",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 10
+              "category": "Candle",
+              "spriteIndex": 8
             }
           ]
         },
@@ -877,60 +507,60 @@
         {
           "items": [
             {
+              "category": "Snacks",
+              "spriteIndex": 10
+            },
+            {
               "category": "Firework",
-              "spriteIndex": 8
+              "spriteIndex": 1
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 13
+              "category": "Board Games",
+              "spriteIndex": 1
             },
             {
-              "category": "Flower",
+              "category": "Gifts",
               "spriteIndex": 5
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Christmas",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Board Games",
+              "category": "Flower",
               "spriteIndex": 8
             },
             {
               "category": "Halloween",
-              "spriteIndex": 8
+              "spriteIndex": 2
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Ice Cream",
               "spriteIndex": 5
             },
             {
-              "category": "Candy",
+              "category": "Board Games",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Gifts",
               "spriteIndex": 3
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 2
+              "category": "Lamps",
+              "spriteIndex": 8
             }
           ]
         }
@@ -942,19 +572,429 @@
         {
           "items": [
             {
+              "category": "Snacks",
+              "spriteIndex": 15
+            },
+            {
               "category": "Firework",
-              "spriteIndex": 10
+              "spriteIndex": 2
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 12
             },
             {
               "category": "Christmas",
-              "spriteIndex": 6
+              "spriteIndex": 13
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 2
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 11
             },
             {
               "category": "Bells",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Christmas",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Gifts",
               "spriteIndex": 8
             }
           ]
@@ -962,40 +1002,20 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Ice Cream",
               "spriteIndex": 6
             },
             {
-              "category": "Christmas",
+              "category": "Halloween",
               "spriteIndex": 3
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 5
-            },
-            {
               "category": "Bells",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Board Games",
               "spriteIndex": 10
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 4
+              "category": "Lamps",
+              "spriteIndex": 10
             }
           ]
         }
@@ -1003,6 +1023,26 @@
     }
   ],
   "boxQueue": [
+    {
+      "category": "Ice Cream",
+      "capacity": 9
+    },
+    {
+      "category": "Snacks",
+      "capacity": 8
+    },
+    {
+      "category": "Flower",
+      "capacity": 8
+    },
+    {
+      "category": "Cupcakes",
+      "capacity": 7
+    },
+    {
+      "category": "Candy",
+      "capacity": 7
+    },
     {
       "category": "Firework",
       "capacity": 10
@@ -1012,40 +1052,12 @@
       "capacity": 7
     },
     {
-      "category": "Drinks",
-      "capacity": 8
-    },
-    {
-      "category": "Christmas",
-      "capacity": 10
-    },
-    {
-      "category": "Snacks",
-      "capacity": 8
-    },
-    {
-      "category": "Candy",
-      "capacity": 7
-    },
-    {
-      "category": "Lamps",
-      "capacity": 7
-    },
-    {
       "category": "Board Games",
       "capacity": 10
     },
     {
-      "category": "Gifts",
-      "capacity": 8
-    },
-    {
-      "category": "Ice Cream",
-      "capacity": 9
-    },
-    {
-      "category": "Cupcakes",
-      "capacity": 7
+      "category": "Christmas",
+      "capacity": 10
     },
     {
       "category": "Halloween",
@@ -1056,25 +1068,33 @@
       "capacity": 8
     },
     {
-      "category": "Flower",
+      "category": "Gifts",
       "capacity": 8
+    },
+    {
+      "category": "Drinks",
+      "capacity": 8
+    },
+    {
+      "category": "Lamps",
+      "capacity": 7
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 4,
-      "count": 0,
-      "category": "Candle"
-    },
-    {
-      "cabinet": 10,
-      "count": 10,
-      "category": null
-    },
-    {
       "cabinet": 11,
       "count": 10,
       "category": null
+    },
+    {
+      "cabinet": 9,
+      "count": 10,
+      "category": null
+    },
+    {
+      "cabinet": 5,
+      "count": 0,
+      "category": "Ice Cream"
     }
   ]
 }
