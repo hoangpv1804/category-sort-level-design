@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:01:34.812Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:01:37.911Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -28787,6 +28787,712 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 7,
         "count": 0,
         "categoryId": "cat_nail_polish"
+      }
+    ]
+  },
+  {
+    "id": "level_54",
+    "levelName": "Level_54",
+    "moveLimit": 113,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_nuts",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_mushroom",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_snacks",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_nuts",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_noodle",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_sauces",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_mushroom",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_tote_bags",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_jam_jars",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_juice",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_vegetables",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_fruits",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_flower",
+        "capacity": 10
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 0,
+        "count": 0,
+        "categoryId": "cat_snacks"
+      },
+      {
+        "cabinet": 5,
+        "count": 8,
+        "categoryId": null
       }
     ]
   }
