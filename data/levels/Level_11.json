@@ -27,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
+      "displayName": "Keys",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "displayName": "Keys",
+      "displayName": "Repair",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -159,8 +159,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
+              "category": "Repair",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -245,8 +245,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 10
+              "category": "Repair",
+              "spriteIndex": 13
             }
           ]
         },
@@ -282,7 +282,7 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
+              "category": "Repair",
               "spriteIndex": 9
             },
             {
@@ -311,7 +311,7 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
+              "category": "Repair",
               "spriteIndex": 0
             }
           ]
@@ -356,8 +356,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 6
+              "category": "Repair",
+              "spriteIndex": 3
             }
           ]
         },
@@ -381,12 +381,12 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 3
+              "category": "Repair",
+              "spriteIndex": 7
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 14
+              "category": "Repair",
+              "spriteIndex": 1
             }
           ]
         },
@@ -409,8 +409,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 1
+              "category": "Repair",
+              "spriteIndex": 5
             }
           ]
         }
@@ -434,7 +434,7 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
+              "category": "Repair",
               "spriteIndex": 11
             },
             {
@@ -468,7 +468,7 @@
       "capacity": 9
     },
     {
-      "category": "Beach Toys",
+      "category": "Repair",
       "capacity": 9
     },
     {
