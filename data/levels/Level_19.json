@@ -6,27 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Board Games",
       "itemSprites": [
         "Item_1",
@@ -66,6 +45,27 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -155,8 +155,8 @@
               "spriteIndex": 6
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Drinks",
+              "spriteIndex": 7
             }
           ]
         },
@@ -180,8 +180,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 14
+              "category": "Drinks",
+              "spriteIndex": 5
             }
           ]
         },
@@ -369,8 +369,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         },
@@ -398,7 +398,7 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
+              "category": "Drinks",
               "spriteIndex": 11
             }
           ]
@@ -431,8 +431,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 13
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -443,8 +443,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 2
+              "category": "Drinks",
+              "spriteIndex": 12
             },
             {
               "category": "Smartphones",
@@ -501,8 +501,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Drinks",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -525,8 +525,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 9
+              "category": "Drinks",
+              "spriteIndex": 1
             },
             {
               "category": "Firework",
@@ -584,7 +584,7 @@
       "capacity": 9
     },
     {
-      "category": "Beach Toys",
+      "category": "Drinks",
       "capacity": 8
     },
     {
