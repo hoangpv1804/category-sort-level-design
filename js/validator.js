@@ -7,6 +7,7 @@ import {
   DISPENSER_SLOT,
   MAX_DISPENSER_ITEMS
 } from './schema.js';
+import { analyzeLevelVisualRisk } from './visualSimilarity.js';
 
 function countLayers(cabinet) {
   let layerCount = 0;
@@ -279,6 +280,23 @@ export function validateLevel(level, categories) {
     });
   }
 
+  const visualRisk = analyzeLevelVisualRisk(level, categories);
+  if (
+    visualRisk &&
+    visualRisk.riskLevel === 'high' &&
+    Array.isArray(visualRisk.topPairs) &&
+    visualRisk.topPairs.length > 0
+  ) {
+    const topSummary = visualRisk.topPairs
+      .slice(0, 3)
+      .map((p) => `${p.nameA} ↔ ${p.nameB} (${Math.round((p.confusion || 0) * 100)}%)`)
+      .join(', ');
+    issues.push({
+      severity: 'warn',
+      message: `High visual confusion risk (${visualRisk.score}/100): ${topSummary}. Players may misclick visually similar items.`
+    });
+  }
+
   const hasErrors = issues.some((i) => i.severity === 'err');
   const hasWarnings = issues.some((i) => i.severity === 'warn');
 
@@ -287,6 +305,7 @@ export function validateLevel(level, categories) {
     totalCapacity,
     balance,
     issues,
+    visualRisk,
     info: {
       cabinets: (level.cabinets || []).length,
       boxes: (level.boxQueue || []).length,

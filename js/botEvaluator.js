@@ -9,6 +9,11 @@ import {
   DEFAULT_VISIBLE_BOX_COUNT
 } from './schema.js';
 import { validateLevel, syncBoxQueueWithItems } from './validator.js';
+import {
+  getCategoryConfusion,
+  getSpriteAmbiguity,
+  analyzeLevelVisualRisk
+} from './visualSimilarity.js';
 
 function advanceCabinetLayers(cab) {
   let safety = 0;
@@ -143,10 +148,13 @@ function softmaxPick(candidates, temperature = 3.0) {
  * Human-like Bot decision engine:
  * 1. Fog of War: only sees active boxes + 1 preview box, and only Shelf queue[0..1] (never peeks inside Dispenser).
  * 2. Visual Scan Bias: top-to-bottom preference + clustering bonus when multiple matching items share a cabinet.
- * 3. Softmax + Tunnel Vision: probabilistic choice with realistic ~10% tunnel vision when buffer is safe.
- * 4. Buffer Caution: plays defensively (low temperature, zero tunnel vision) when buffer is nearly full (3/4).
+ * 3. Softmax + Tunnel Vision: probabilistic choice with realistic ~12% tunnel vision when buffer is safe.
+ * 4. Buffer Caution: plays defensively (low temperature, zero tunnel vision) when buffer is nearly full.
+ * 5. Visual Perception Errors (when visualErrors !== false):
+ *    a) Visual Misclick (false positive): confuses a visually similar non-matching item with an active box.
+ *    b) Visual Blindness / Clutter Miss: temporarily overlooks a matching item on a cluttered board.
  */
-function pickHumanBotMove(simState) {
+function pickHumanBotMove(simState, { visualErrors = true } = {}) {
   const {
     cabinets,
     boxQueue,
@@ -158,6 +166,7 @@ function pickHumanBotMove(simState) {
     fallingColumns
   } = simState;
 
+  const useVisualErrors = visualErrors !== false && simState.visualErrors !== false;
   const canReach = (ci) => (!isCabinetReachable || isCabinetReachable(ci));
 
   const visible = boxQueue.slice(0, visibleBoxCount);
@@ -187,13 +196,22 @@ function pickHumanBotMove(simState) {
     holdMoves.push({ type: 'holding', index: i, score });
   }
 
-  // Gather matching direct cabinet moves
+  // Gather matching direct cabinet moves, visible clutter count, and visually confusing non-matching candidates
   const directMoves = [];
+  const confusingCandidates = [];
+  let visibleReachableItems = 0;
+  const activeBoxes = visible.filter((b) => b.filled < b.capacity);
+
   for (let ci = 0; ci < cabinets.length; ci++) {
     if (!canReach(ci) || isCabinetLocked(ci)) continue;
     const cab = cabinets[ci];
     const isDisp = cab.kind === CABINET_KIND.DISPENSER;
-    const frontCount = cab.slots.filter((s) => s.items.length > 0 && s.items[0].categoryId != null).length;
+    const frontItems = cab.slots
+      .map((s) => (s.items.length > 0 && s.items[0].categoryId != null ? s.items[0] : null))
+      .filter(Boolean);
+    const frontCount = frontItems.length;
+    visibleReachableItems += frontCount;
+
     // Fog of War: player can see Shelf queue[1] dimly, but Dispenser hides back items
     const visibleBack = !isDisp && cab.slots.some((s) => s.items.length > 1 && s.items[1].categoryId != null);
     const nextFallCab = fallingColumns ? fallingColumns.nextToFallForCabinet(ci) : -1;
@@ -201,8 +219,8 @@ function pickHumanBotMove(simState) {
 
     // Count matching items in this cabinet (humans notice clusters first!)
     let clusterMatches = 0;
-    for (const s of cab.slots) {
-      if (s.items.length > 0 && s.items[0].categoryId != null && findBox(s.items[0].categoryId) !== -1) {
+    for (const it of frontItems) {
+      if (findBox(it.categoryId) !== -1) {
         clusterMatches++;
       }
     }
@@ -211,7 +229,29 @@ function pickHumanBotMove(simState) {
       const top = cab.slots[si].items[0];
       if (!top || top.categoryId == null) continue;
       const bIdx = findBox(top.categoryId);
-      if (bIdx === -1) continue;
+
+      if (bIdx === -1) {
+        // Non-matching item: check if visually confusable with an active visible box
+        if (useVisualErrors && freeBuffer > 0 && activeBoxes.length > 0) {
+          let maxConf = 0;
+          for (const box of activeBoxes) {
+            const c = getCategoryConfusion(top.categoryId, box.categoryId);
+            if (c > maxConf) maxConf = c;
+          }
+          if (maxConf >= 0.42) {
+            const amb = getSpriteAmbiguity(top.categoryId, top.spriteIndex ?? 0);
+            confusingCandidates.push({
+              type: 'cabinet',
+              cabIdx: ci,
+              slotIdx: si,
+              confusion: maxConf,
+              ambiguity: amb,
+              score: maxConf * 10 + amb * 3 - ci * 0.15
+            });
+          }
+        }
+        continue;
+      }
 
       const box = visible[bIdx];
       let score = 10 - ci * 0.25 - si * 0.1; // Visual top-to-bottom scan bias
@@ -220,23 +260,106 @@ function pickHumanBotMove(simState) {
       if (visibleBack && frontCount === 1) score += 5.5; // Obvious 1-step layer reveal
       if (willDropNewCab) score += 5.5; // Clearing cabinet drops next falling cabinet into reach
       if (isDisp) score += 2.5;
-      directMoves.push({ type: 'cabinet', cabIdx: ci, slotIdx: si, score });
+
+      // Measure local visual similarity in the same cabinet for clutter blindness
+      let localSimCount = 0;
+      if (useVisualErrors && frontCount > 1) {
+        for (let oi = 0; oi < cab.slots.length; oi++) {
+          if (oi === si) continue;
+          const other = cab.slots[oi].items[0];
+          if (other && other.categoryId != null && other.categoryId !== top.categoryId) {
+            if (getCategoryConfusion(top.categoryId, other.categoryId) >= 0.35) {
+              localSimCount++;
+            }
+          }
+        }
+      }
+
+      directMoves.push({
+        type: 'cabinet',
+        cabIdx: ci,
+        slotIdx: si,
+        score,
+        catId: top.categoryId,
+        spriteIndex: top.spriteIndex ?? 0,
+        localSimRatio: frontCount > 1 ? localSimCount / (frontCount - 1) : 0
+      });
     }
   }
+
+  // Helper: evaluate whether a visual misclick (false positive) occurs on this turn
+  const maybeTriggerVisualMisclick = () => {
+    if (!useVisualErrors || freeBuffer <= 0 || confusingCandidates.length === 0) return null;
+    let bestCand = confusingCandidates[0];
+    for (let i = 1; i < confusingCandidates.length; i++) {
+      if (confusingCandidates[i].confusion > bestCand.confusion) {
+        bestCand = confusingCandidates[i];
+      }
+    }
+    const confFactor = Math.max(0, (bestCand.confusion - 0.36) / 0.64);
+    const ambFactor = 0.65 + 0.7 * bestCand.ambiguity;
+    const clutterFactor = Math.min(1.4, 0.65 + (visibleReachableItems / 24) * 0.75);
+    const distractorFactor = Math.min(1.35, 1 + (confusingCandidates.length - 1) * 0.08);
+    const bufferFactor = bufferCritical ? 0.22 : freeBuffer === 2 ? 0.7 : 1.0;
+
+    const misclickProb = Math.min(
+      0.24,
+      0.14 * confFactor * ambFactor * clutterFactor * distractorFactor * bufferFactor
+    );
+    if (Math.random() < misclickProb) {
+      const picked = softmaxPick(confusingCandidates, temperature);
+      return {
+        type: 'cabinet',
+        cabIdx: picked.cabIdx,
+        slotIdx: picked.slotIdx,
+        isVisualMistake: true
+      };
+    }
+    return null;
+  };
 
   // 1. If matching buffer moves exist:
   // When buffer is critical, humans almost always clear buffer first.
   // When buffer is safe, ~12% tunnel vision: may click a matching cabinet item instead.
   if (holdMoves.length > 0) {
     if (!bufferCritical && directMoves.length > 0 && Math.random() < 0.12) {
-      return softmaxPick(directMoves, temperature);
+      const misclick = maybeTriggerVisualMisclick();
+      if (misclick) return misclick;
+      const picked = softmaxPick(directMoves, temperature);
+      return { type: 'cabinet', cabIdx: picked.cabIdx, slotIdx: picked.slotIdx };
     }
     return softmaxPick(holdMoves, temperature);
   }
 
-  // 2. If direct matching cabinet moves exist:
-  if (directMoves.length > 0) {
-    return softmaxPick(directMoves, temperature);
+  // 2a. Visual Misclick check when scanning the board for a matching cabinet item
+  const boardMisclick = maybeTriggerVisualMisclick();
+  if (boardMisclick) return boardMisclick;
+
+  // 2b. Visual Blindness / Clutter Miss: matching items on a cluttered board can be temporarily overlooked
+  let perceivedDirectMoves = directMoves;
+  if (useVisualErrors && directMoves.length > 0 && visibleReachableItems >= 6) {
+    const clutterScale = Math.min(1, (visibleReachableItems - 5) / 20);
+    const cautionScale = bufferCritical ? 0.25 : 1.0;
+    const cabSpan = Math.max(1, cabinets.length - 1);
+    const spotted = directMoves.filter((m) => {
+      const rowPos = m.cabIdx / cabSpan;
+      const amb = getSpriteAmbiguity(m.catId, m.spriteIndex);
+      const overlookProb = Math.min(
+        0.28,
+        (0.03 + 0.06 * clutterScale + 0.05 * m.localSimRatio + 0.04 * rowPos + 0.04 * amb) * cautionScale
+      );
+      return Math.random() >= overlookProb;
+    });
+    // If all matches were overlooked and buffer has no room, fall back to directMoves to avoid fake deadlocks
+    if (spotted.length > 0 || freeBuffer > 0) {
+      perceivedDirectMoves = spotted;
+    }
+  }
+
+  // 2c. If perceived direct matching cabinet moves exist:
+  if (perceivedDirectMoves.length > 0) {
+    const picked = softmaxPick(perceivedDirectMoves, temperature);
+    return { type: 'cabinet', cabIdx: picked.cabIdx, slotIdx: picked.slotIdx };
   }
 
   // 3. No direct match -> must buffer a front item (if free buffer exists)
@@ -296,11 +419,11 @@ function pickHumanBotMove(simState) {
 /**
  * Pick the next move for either a live PlaytestSession or headless bot state.
  * State shape: { cabinets, boxQueue, visibleBoxCount, holdingSlots, holdingOpenCount, isCabinetLocked(ci) }
- * Returns: { type: 'holding', index } | { type: 'cabinet', cabIdx, slotIdx } | null
+ * Returns: { type: 'holding', index } | { type: 'cabinet', cabIdx, slotIdx, isVisualMistake? } | null
  */
-export function pickNextBotMove(simState, strategy = 'human') {
+export function pickNextBotMove(simState, strategy = 'human', { visualErrors = true } = {}) {
   if (strategy === 'human') {
-    return pickHumanBotMove(simState);
+    return pickHumanBotMove(simState, { visualErrors });
   }
   const {
     cabinets,
@@ -448,10 +571,11 @@ export function pickNextBotMove(simState, strategy = 'human') {
   return { type: 'cabinet', cabIdx: pick.ci, slotIdx: pick.si };
 }
 
-function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3 } = {}) {
+function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErrors = true } = {}) {
   let movesLeft = level.moveLimit;
   let movesUsed = 0;
   let bufferPeak = 0;
+  let visualMistakes = 0;
   const visibleBoxCount = level.visibleBoxCount;
 
   const cabinets = level.cabinets.map((cab) => {
@@ -536,15 +660,18 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3 } = {}) {
   let safety = 0;
   while (safety++ < 1000) {
     if (remainingItems() === 0 && boxQueue.length === 0) {
-      return { status: 'won', movesUsed, bufferPeak };
+      return { status: 'won', movesUsed, bufferPeak, visualMistakes };
     }
     if (movesLeft <= 0) {
-      return { status: 'lost', reason: 'out_of_moves', movesUsed, bufferPeak };
+      return { status: 'lost', reason: 'out_of_moves', movesUsed, bufferPeak, visualMistakes };
     }
 
-    const move = pickNextBotMove(simState, strategy);
+    const move = pickNextBotMove(simState, strategy, { visualErrors });
     if (!move) {
-      return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak };
+      return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak, visualMistakes };
+    }
+    if (move.isVisualMistake) {
+      visualMistakes++;
     }
 
     const visible = boxQueue.slice(0, visibleBoxCount);
@@ -599,17 +726,18 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3 } = {}) {
     }
   }
 
-  return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak };
+  return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak, visualMistakes };
 }
 
 export function evaluateLevelWinrate(
   level,
   categories,
-  { trials = 100, strategy = 'human', holdingOpen = 3 } = {}
+  { trials = 100, strategy = 'human', holdingOpen = 3, visualErrors = true } = {}
 ) {
   const numTrials = Math.min(500, Math.max(1, Number(trials) || 100));
   const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 3));
   const strat = strategy === 'casual' ? 'casual' : strategy === 'smart' ? 'smart' : 'human';
+  const useVisualErrors = strat === 'human' && visualErrors !== false;
 
   let wins = 0;
   let deadlocks = 0;
@@ -618,10 +746,16 @@ export function evaluateLevelWinrate(
   let minWinMoves = Infinity;
   let maxWinMoves = 0;
   let totalBufferPeak = 0;
+  let totalVisualMistakes = 0;
 
   for (let i = 0; i < numTrials; i++) {
-    const res = runSingleTrial(level, { strategy: strat, holdingOpen: openSlots });
+    const res = runSingleTrial(level, {
+      strategy: strat,
+      holdingOpen: openSlots,
+      visualErrors: useVisualErrors
+    });
     totalBufferPeak += res.bufferPeak;
+    totalVisualMistakes += res.visualMistakes || 0;
     if (res.status === 'won') {
       wins++;
       totalWinMoves += res.movesUsed;
@@ -637,6 +771,7 @@ export function evaluateLevelWinrate(
   const winRate = Number(((wins / numTrials) * 100).toFixed(1));
   const difficulty = getDifficultyBadge(winRate);
   const validation = validateLevel(level, categories);
+  const visualRisk = validation.visualRisk || analyzeLevelVisualRisk(level, categories);
 
   return {
     levelId: level.id,
@@ -644,6 +779,7 @@ export function evaluateLevelWinrate(
     strategy: strat,
     trials: numTrials,
     holdingOpen: openSlots,
+    visualErrors: useVisualErrors,
     winRate,
     difficulty,
     wins,
@@ -653,6 +789,8 @@ export function evaluateLevelWinrate(
     minMovesOnWin: wins > 0 ? minWinMoves : null,
     maxMovesOnWin: wins > 0 ? maxWinMoves : null,
     avgBufferPeak: Number((totalBufferPeak / numTrials).toFixed(1)),
+    avgVisualMistakes: Number((totalVisualMistakes / numTrials).toFixed(1)),
+    visualRisk,
     moveLimit: level.moveLimit,
     totalItems: validation.totalItems,
     validationStatus: validation.status
@@ -979,6 +1117,7 @@ export async function smartAutoFillLevel(
     strategy = 'smart',
     trials = 100,
     holdingOpen = 3,
+    visualErrors = true,
     maxCandidates = 28,
     dispenserCount = null,
     dispenserItems = 5,
@@ -1026,7 +1165,8 @@ export async function smartAutoFillLevel(
     const screenRep = evaluateLevelWinrate(cand, categories, {
       trials: screenTrials,
       strategy,
-      holdingOpen
+      holdingOpen,
+      visualErrors
     });
 
     // Adapt bracket toward target winrate band
@@ -1053,7 +1193,8 @@ export async function smartAutoFillLevel(
       const fullRep = evaluateLevelWinrate(cand, categories, {
         trials: finalTrials,
         strategy,
-        holdingOpen
+        holdingOpen,
+        visualErrors
       });
       if (inDifficultyBand(fullRep.winRate, tier)) {
         matchedCandidate = cand;
@@ -1084,7 +1225,8 @@ export async function smartAutoFillLevel(
   const finalRep = evaluateLevelWinrate(finalCand, categories, {
     trials: finalTrials,
     strategy,
-    holdingOpen
+    holdingOpen,
+    visualErrors
   });
 
   return {
@@ -1121,6 +1263,7 @@ export async function generateLevelBySpec(allCategories, spec = {}) {
   const strategy = spec.strategy === 'casual' ? 'casual' : spec.strategy === 'smart' ? 'smart' : 'human';
   const trials = [100, 300, 500].includes(Number(spec.trials)) ? Number(spec.trials) : 100;
   const holdingOpen = Math.min(5, Math.max(1, Number(spec.holdingOpen) || 3));
+  const visualErrors = spec.visualErrors !== false;
   const visibleBoxCount = Math.max(1, Number(spec.visibleBoxCount) || DEFAULT_VISIBLE_BOX_COUNT);
   const visibleRowsWhenFalling = Math.max(0, Number(spec.visibleRowsWhenFalling) || 0);
 
@@ -1271,6 +1414,7 @@ export async function generateLevelBySpec(allCategories, spec = {}) {
     strategy,
     trials,
     holdingOpen,
+    visualErrors,
     maxCandidates: Number(spec.maxCandidates) || 30,
     dispenserCount,
     dispenserItems,

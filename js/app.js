@@ -25,7 +25,7 @@ import {
   evaluateLevelWinrate,
   evaluateAllLevels,
   smartAutoFillLevel
-} from './botEvaluator.js?v=4';
+} from './botEvaluator.js?v=5';
 
 const STORAGE_KEY = 'category_sort_editor_state_v4';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
@@ -137,6 +137,8 @@ const els = {
   winrateDiffBadge: document.getElementById('winrateDiffBadge'),
   botStrategySelect: document.getElementById('botStrategySelect'),
   botTrialsInput: document.getElementById('botTrialsInput'),
+  botVisualErrors: document.getElementById('botVisualErrors'),
+  botVisualErrorsWrap: document.getElementById('botVisualErrorsWrap'),
   btnRunWinrate: document.getElementById('btnRunWinrate'),
   winrateResultCard: document.getElementById('winrateResultCard'),
   btnBenchmarkAll: document.getElementById('btnBenchmarkAll'),
@@ -204,6 +206,8 @@ const els = {
   autoFillLockSteps: document.getElementById('autoFillLockSteps'),
   autoFillCatLocks: document.getElementById('autoFillCatLocks'),
   autoFillOrderBoxes: document.getElementById('autoFillOrderBoxes'),
+  autoFillVisualErrors: document.getElementById('autoFillVisualErrors'),
+  autoFillVisualErrorsWrap: document.getElementById('autoFillVisualErrorsWrap'),
   autoFillResultBox: document.getElementById('autoFillResultBox'),
   btnAutoFillRun: document.getElementById('btnAutoFillRun'),
   btnAutoFillApply: document.getElementById('btnAutoFillApply'),
@@ -743,11 +747,58 @@ function resetWinrateCard() {
     '<p class="empty-hint">Click <strong>▶ Run</strong> to simulate this level with the autoplay bot.</p>';
 }
 
+function getVisualRiskMeta(riskLevel) {
+  if (riskLevel === 'high') return { cls: 'badge-err', label: 'High' };
+  if (riskLevel === 'medium') return { cls: 'badge-warn', label: 'Medium' };
+  return { cls: 'badge-ok', label: 'Low' };
+}
+
+function buildVisualRiskHtml(visualRisk, avgVisualMistakes) {
+  if (!visualRisk && !(typeof avgVisualMistakes === 'number' && avgVisualMistakes > 0)) {
+    return '';
+  }
+  const meta = getVisualRiskMeta(visualRisk?.riskLevel);
+  const score = typeof visualRisk?.score === 'number' ? Math.round(visualRisk.score) : 0;
+  const topPairs = Array.isArray(visualRisk?.topPairs) ? visualRisk.topPairs.slice(0, 3) : [];
+  const hasMisclicks = typeof avgVisualMistakes === 'number' && avgVisualMistakes > 0;
+
+  const pairsHtml = topPairs.length
+    ? `<div class="visual-risk-pairs">${topPairs
+        .map((p) => {
+          const nameA = escapeHtml(p.nameA || p.catA || '?');
+          const nameB = escapeHtml(p.nameB || p.catB || '?');
+          const pct = Math.round((Number(p.confusion) || 0) * 100);
+          return `<div class="visual-pair-row"><span class="visual-pair-names">${nameA} ↔ ${nameB}</span><span class="visual-pair-pct">(${pct}%)</span></div>`;
+        })
+        .join('')}</div>`
+    : '';
+
+  return `
+    <div class="visual-risk-block">
+      <div class="visual-risk-header">
+        <span class="badge ${meta.cls}">👁 Visual Risk: ${meta.label} (${score})</span>
+        ${hasMisclicks ? `<span class="visual-misclicks-stat">Avg Misclicks: <strong>${avgVisualMistakes.toFixed(1)}</strong> / game</span>` : ''}
+      </div>
+      ${pairsHtml}
+    </div>
+  `;
+}
+
+function updateVisualErrorsToggleStates() {
+  if (els.botVisualErrorsWrap && els.botStrategySelect) {
+    els.botVisualErrorsWrap.classList.toggle('is-inactive', els.botStrategySelect.value !== 'human');
+  }
+  if (els.autoFillVisualErrorsWrap && els.autoFillBotSelect) {
+    els.autoFillVisualErrorsWrap.classList.toggle('is-inactive', els.autoFillBotSelect.value !== 'human');
+  }
+}
+
 function renderWinrateReportIntoCard(rep) {
   els.winrateDiffBadge.className = `badge ${rep.difficulty.cls}`;
   els.winrateDiffBadge.textContent = rep.difficulty.label;
 
   const barColor = getWinrateColor(rep.winRate);
+  const visualHtml = buildVisualRiskHtml(rep.visualRisk, rep.avgVisualMistakes);
   els.winrateResultCard.innerHTML = `
     <div class="winrate-big-row">
       <strong class="winrate-pct" style="color:${barColor}">${rep.winRate}%</strong>
@@ -774,6 +825,7 @@ function renderWinrateReportIntoCard(rep) {
         <strong>${rep.outOfMoves}</strong>
       </div>
     </div>
+    ${visualHtml}
   `;
 }
 
@@ -781,7 +833,8 @@ function runCurrentLevelWinrate() {
   const level = getActiveLevel();
   const strategy = els.botStrategySelect?.value || 'smart';
   const trials = Math.min(500, Math.max(10, Number(els.botTrialsInput?.value) || 100));
-  const rep = evaluateLevelWinrate(level, state.categories, { trials, strategy });
+  const visualErrors = els.botVisualErrors ? els.botVisualErrors.checked : true;
+  const rep = evaluateLevelWinrate(level, state.categories, { trials, strategy, visualErrors });
   renderWinrateReportIntoCard(rep);
 }
 
@@ -802,6 +855,10 @@ function openAutoFillModal() {
   if (els.autoFillBotSelect && els.botStrategySelect) {
     els.autoFillBotSelect.value = els.botStrategySelect.value;
   }
+  if (els.autoFillVisualErrors && els.botVisualErrors) {
+    els.autoFillVisualErrors.checked = els.botVisualErrors.checked;
+  }
+  updateVisualErrorsToggleStates();
   if (els.btnAutoFillApply) els.btnAutoFillApply.disabled = true;
   if (els.btnAutoFillRun) {
     els.btnAutoFillRun.disabled = false;
@@ -831,12 +888,14 @@ async function runSmartAutoFillSearch() {
   const lockSteps = Math.max(1, Number(els.autoFillLockSteps?.value) || 8);
   const categoryLockCount = Math.max(0, Number(els.autoFillCatLocks?.value) || 0);
   const autoOrderBoxes = els.autoFillOrderBoxes ? els.autoFillOrderBoxes.checked : true;
+  const visualErrors = els.autoFillVisualErrors ? els.autoFillVisualErrors.checked : true;
 
   try {
     const res = await smartAutoFillLevel(getActiveLevel(), state.categories, {
       difficulty,
       strategy,
       trials,
+      visualErrors,
       dispenserCount,
       dispenserItems,
       stepLockCount,
@@ -891,6 +950,7 @@ async function runSmartAutoFillSearch() {
           <strong>${res.testedCandidates} · Buf Peak ${rep.avgBufferPeak}</strong>
         </div>
       </div>
+      ${buildVisualRiskHtml(rep.visualRisk, rep.avgVisualMistakes)}
     `;
     els.btnAutoFillApply.disabled = !res.solvable;
   } catch (err) {
@@ -905,15 +965,17 @@ async function runSmartAutoFillSearch() {
 function runAllLevelsBenchmark() {
   const strategy = els.botStrategySelect?.value || 'smart';
   const trials = Math.min(200, Math.max(10, Number(els.botTrialsInput?.value) || 50));
-  const results = evaluateAllLevels(state.levels, state.categories, { trials, strategy });
+  const visualErrors = els.botVisualErrors ? els.botVisualErrors.checked : true;
+  const results = evaluateAllLevels(state.levels, state.categories, { trials, strategy, visualErrors });
 
   const avgWin =
     results.length > 0
       ? (results.reduce((s, r) => s + r.winRate, 0) / results.length).toFixed(1)
       : '0.0';
+  const visualTag = strategy === 'human' ? (visualErrors ? ' · 👁 Visual On' : ' · 👁 Visual Off') : '';
   els.benchmarkSummaryLabel.textContent = `${results.length} levels · ${trials} trials each · ${
     strategy === 'human' ? 'Human Bot' : strategy === 'smart' ? 'Smart Bot' : 'Casual Bot'
-  } · Avg Winrate: ${avgWin}%`;
+  }${visualTag} · Avg Winrate: ${avgWin}%`;
 
   els.benchmarkTableBody.innerHTML = '';
   results.forEach((r) => {
@@ -2147,6 +2209,24 @@ function renderValidation() {
     infoDiv.textContent = `ℹ ${report.info.cabinets} cabinets · ${report.totalItems} items · ${report.info.boxes} boxes · +${report.info.bufferMoves} buffer moves`;
     els.validationList.appendChild(infoDiv);
   }
+  if (report.visualRisk) {
+    const vr = report.visualRisk;
+    const meta = getVisualRiskMeta(vr.riskLevel);
+    const vrDiv = document.createElement('div');
+    vrDiv.className = 'val-visual-risk';
+    vrDiv.id = 'validationVisualRisk';
+    const pairs = Array.isArray(vr.topPairs) ? vr.topPairs.slice(0, 2) : [];
+    const pairsText = pairs.length
+      ? pairs
+          .map((p) => `${escapeHtml(p.nameA || p.catA || '?')} ↔ ${escapeHtml(p.nameB || p.catB || '?')} (${Math.round((Number(p.confusion) || 0) * 100)}%)`)
+          .join(' · ')
+      : '';
+    vrDiv.innerHTML = `
+      <div><span class="badge ${meta.cls}">👁 Visual Risk: ${meta.label} (${Math.round(vr.score || 0)})</span></div>
+      ${pairsText ? `<div class="val-visual-risk-pairs">${pairsText}</div>` : ''}
+    `;
+    els.validationList.appendChild(vrDiv);
+  }
   if (report.issues.length === 0) {
     const okDiv = document.createElement('div');
     okDiv.className = 'val-item ok';
@@ -2906,6 +2986,8 @@ function bindEvents() {
   });
 
   // Bot Winrate & Benchmark
+  els.botStrategySelect?.addEventListener('change', updateVisualErrorsToggleStates);
+  els.autoFillBotSelect?.addEventListener('change', updateVisualErrorsToggleStates);
   els.btnRunWinrate?.addEventListener('click', runCurrentLevelWinrate);
   els.btnBenchmarkAll?.addEventListener('click', () => {
     els.benchmarkModal.classList.remove('hidden');
@@ -2954,6 +3036,7 @@ function bindEvents() {
 loadCloudConfig();
 loadState();
 bindEvents();
+updateVisualErrorsToggleStates();
 renderAll();
 if (cloudConfig.workerUrl) {
   syncLevelsFromCloud(true);

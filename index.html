@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=26" />
+  <link rel="stylesheet" href="./styles.css?v=27" />
 </head>
 <body>
   <div class="app-shell">
@@ -223,6 +223,11 @@
             </select>
             <button id="btnRunWinrate" class="btn btn-primary btn-xs" title="Evaluate current level winrate">▶ Run</button>
           </div>
+          <label id="botVisualErrorsWrap" class="visual-toggle-row" for="botVisualErrors" title="Simulate human visual confusion between similar-looking categories (active for Human Bot)">
+            <input id="botVisualErrors" type="checkbox" checked />
+            <span>👁 Visual Confusion</span>
+            <span class="visual-toggle-hint">Human Bot</span>
+          </label>
           <div id="winrateResultCard" class="winrate-result-card">
             <p class="empty-hint">Click <strong>▶ Run</strong> to simulate this level with the autoplay bot.</p>
           </div>
@@ -515,10 +520,16 @@
           </div>
         </div>
 
-        <label class="inline-check" style="margin-bottom:10px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:12px;color:var(--text-secondary)">
-          <input id="autoFillOrderBoxes" type="checkbox" checked />
-          <span>Auto-arrange <code>boxQueue</code> order to find solvable layout</span>
-        </label>
+        <div class="autofill-checks-row">
+          <label class="inline-check" for="autoFillOrderBoxes">
+            <input id="autoFillOrderBoxes" type="checkbox" checked />
+            <span>Auto-arrange <code>boxQueue</code> order</span>
+          </label>
+          <label id="autoFillVisualErrorsWrap" class="inline-check" for="autoFillVisualErrors" title="Simulate human visual confusion between similar-looking categories (active for Human Bot)">
+            <input id="autoFillVisualErrors" type="checkbox" checked />
+            <span>👁 Visual Confusion</span>
+          </label>
+        </div>
 
         <div id="autoFillResultBox" class="autofill-result-box">
           <p class="empty-hint">Choose difficulty, bot mode, and trial count, then click <strong>✦ Generate</strong> to search for a solvable layout matching your target winrate.</p>
@@ -544,6 +555,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=30"></script>
+  <script type="module" src="./js/app.js?v=31"></script>
 </body>
 </html>
