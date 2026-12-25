@@ -1,12 +1,12 @@
 {
   "levelName": "Level_21",
-  "moveLimit": 57,
+  "moveLimit": 64,
   "columns": 3,
   "visibleBoxCount": 2,
-  "visibleRowsWhenFalling": 10,
+  "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Candle",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,24 +27,24 @@
       ]
     },
     {
-      "displayName": "Cupcakes",
+      "displayName": "Clock",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -69,28 +69,7 @@
       ]
     },
     {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Ice Cream",
+      "displayName": "Keys",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,28 +90,7 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
+      "displayName": "Lamps",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +111,7 @@
       ]
     },
     {
-      "displayName": "Snacks",
+      "displayName": "Radio",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -174,7 +132,7 @@
       ]
     },
     {
-      "displayName": "Sushi",
+      "displayName": "Rotary Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -202,89 +160,35 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 14
+              "category": "Radio",
+              "spriteIndex": 4
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 5
+              "category": "Candle",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 14
+              "category": "Radio",
+              "spriteIndex": 2
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Lamps",
+              "spriteIndex": 15
+            },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -297,24 +201,36 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 4
+              "category": "Rotary Phones",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 15
+              "category": "Lamps",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 11
             }
           ]
         }
@@ -326,30 +242,79 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 11
+              "category": "Rotary Phones",
+              "spriteIndex": 6
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Radio",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Flower",
               "spriteIndex": 10
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         }
       ]
     },
@@ -357,34 +322,110 @@
       "kind": 0,
       "slots": [
         {
-          "items": []
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
+              "category": "Rotary Phones",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
               "spriteIndex": 5
             },
             {
-              "category": "Sushi",
+              "category": "Clock",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
               "spriteIndex": 4
             },
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Baby Bibs",
+              "category": "Keys",
               "spriteIndex": 15
             }
           ]
         },
         {
-          "items": []
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 15
+            }
+          ]
         }
       ]
     },
@@ -395,72 +436,22 @@
           "items": [
             {
               "category": "Flower",
-              "spriteIndex": 13
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Candle",
               "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
+            },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Keys",
               "spriteIndex": 1
             }
           ]
@@ -468,8 +459,12 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 1
+              "category": "Radio",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -481,21 +476,33 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 5
+              "category": "Rotary Phones",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 13
+              "category": "Candle",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
             {
               "category": "Flower",
               "spriteIndex": 14
@@ -510,36 +517,36 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Radio",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
               "spriteIndex": 11
             },
             {
-              "category": "Sushi",
+              "category": "Candle",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
               "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Ice Cream",
+              "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 9
             }
           ]
         }
@@ -551,11 +558,64 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
+              "category": "Rotary Phones",
               "spriteIndex": 2
             },
             {
-              "category": "Mushroom",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Keys",
               "spriteIndex": 4
             }
           ]
@@ -563,20 +623,12 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 9
+              "category": "Flower",
+              "spriteIndex": 4
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -585,39 +637,39 @@
   ],
   "boxQueue": [
     {
-      "category": "Baby Bibs",
+      "category": "Radio",
+      "capacity": 6
+    },
+    {
+      "category": "Lamps",
+      "capacity": 7
+    },
+    {
+      "category": "Rotary Phones",
       "capacity": 8
     },
     {
-      "category": "Seashells",
-      "capacity": 9
-    },
-    {
-      "category": "Ice Cream",
-      "capacity": 13
+      "category": "Candle",
+      "capacity": 8
     },
     {
       "category": "Flower",
       "capacity": 9
     },
     {
-      "category": "Cupcakes",
-      "capacity": 13
+      "category": "Clock",
+      "capacity": 8
     },
     {
-      "category": "Mushroom",
-      "capacity": 9
-    },
-    {
-      "category": "Snacks",
-      "capacity": 9
+      "category": "Keys",
+      "capacity": 5
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 7,
+      "cabinet": 3,
       "count": 0,
-      "category": "Garden Tools"
+      "category": "Radio"
     }
   ]
 }

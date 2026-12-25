@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:11:04.784Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:11:07.862Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -8516,10 +8516,10 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_21",
     "levelName": "Level_21",
-    "moveLimit": 57,
+    "moveLimit": 64,
     "columns": 3,
     "visibleBoxCount": 2,
-    "visibleRowsWhenFalling": 10,
+    "visibleRowsWhenFalling": 0,
     "cabinets": [
       {
         "kind": 0,
@@ -8527,89 +8527,35 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 14
+                "categoryId": "cat_radio",
+                "spriteIndex": 4
               },
               {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 5
+                "categoryId": "cat_candle",
+                "spriteIndex": 7
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 14
+                "categoryId": "cat_radio",
+                "spriteIndex": 2
               },
               {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 7
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 8
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
+                "categoryId": "cat_lamps",
+                "spriteIndex": 15
+              },
               {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 7
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
+                "categoryId": null,
                 "spriteIndex": 0
               }
             ]
@@ -8622,24 +8568,36 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 4
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 13
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_flower",
-                "spriteIndex": 15
+                "categoryId": "cat_lamps",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 12
+                "categoryId": "cat_clock",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 11
               }
             ]
           }
@@ -8651,30 +8609,79 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_mushroom",
-                "spriteIndex": 9
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 11
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 6
               },
               {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 14
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_ice_cream",
+                "categoryId": "cat_radio",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_flower",
                 "spriteIndex": 10
               }
             ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
           }
         ]
       },
@@ -8682,34 +8689,110 @@ export const BUILTIN_LEVEL_DEFS = [
         "kind": 0,
         "slots": [
           {
-            "items": []
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_baby_bibs",
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
                 "spriteIndex": 5
               },
               {
-                "categoryId": "cat_sushi",
+                "categoryId": "cat_clock",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
                 "spriteIndex": 4
               },
               {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_baby_bibs",
+                "categoryId": "cat_keys",
                 "spriteIndex": 15
               }
             ]
           },
           {
-            "items": []
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 15
+              }
+            ]
           }
         ]
       },
@@ -8720,72 +8803,22 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_flower",
-                "spriteIndex": 13
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_mushroom",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
+                "categoryId": "cat_candle",
                 "spriteIndex": 2
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
+              },
               {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 15
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 6
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 12
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 6
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
+                "categoryId": "cat_keys",
                 "spriteIndex": 1
               }
             ]
@@ -8793,8 +8826,12 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 1
+                "categoryId": "cat_radio",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           }
@@ -8806,21 +8843,33 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_flower",
-                "spriteIndex": 5
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 13
+                "categoryId": "cat_candle",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           },
           {
             "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              },
               {
                 "categoryId": "cat_flower",
                 "spriteIndex": 14
@@ -8835,36 +8884,36 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_ice_cream",
+                "categoryId": "cat_radio",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
                 "spriteIndex": 11
               },
               {
-                "categoryId": "cat_sushi",
+                "categoryId": "cat_candle",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
                 "spriteIndex": 1
-              }
-            ]
-          },
-          {
-            "items": [
+              },
               {
-                "categoryId": "cat_ice_cream",
+                "categoryId": null,
                 "spriteIndex": 0
-              },
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 2
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_sushi",
-                "spriteIndex": 9
               }
             ]
           }
@@ -8876,11 +8925,64 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_baby_bibs",
+                "categoryId": "cat_rotary_phones",
                 "spriteIndex": 2
               },
               {
-                "categoryId": "cat_mushroom",
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_keys",
                 "spriteIndex": 4
               }
             ]
@@ -8888,20 +8990,12 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 9
+                "categoryId": "cat_flower",
+                "spriteIndex": 4
               },
               {
-                "categoryId": "cat_mushroom",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_mushroom",
-                "spriteIndex": 8
+                "categoryId": null,
+                "spriteIndex": 0
               }
             ]
           }
@@ -8910,39 +9004,39 @@ export const BUILTIN_LEVEL_DEFS = [
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_baby_bibs",
+        "categoryId": "cat_radio",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_lamps",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_rotary_phones",
         "capacity": 8
       },
       {
-        "categoryId": "cat_seashells",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_ice_cream",
-        "capacity": 13
+        "categoryId": "cat_candle",
+        "capacity": 8
       },
       {
         "categoryId": "cat_flower",
         "capacity": 9
       },
       {
-        "categoryId": "cat_cupcakes",
-        "capacity": 13
+        "categoryId": "cat_clock",
+        "capacity": 8
       },
       {
-        "categoryId": "cat_mushroom",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_snacks",
-        "capacity": 9
+        "categoryId": "cat_keys",
+        "capacity": 5
       }
     ],
     "cabinetLocks": [
       {
-        "cabinet": 7,
+        "cabinet": 3,
         "count": 0,
-        "categoryId": "cat_garden_tools"
+        "categoryId": "cat_radio"
       }
     ]
   },
