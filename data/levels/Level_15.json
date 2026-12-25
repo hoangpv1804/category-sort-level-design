@@ -1,12 +1,12 @@
 {
   "levelName": "Level_15",
-  "moveLimit": 83,
+  "moveLimit": 80,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,150 +27,171 @@
       ]
     },
     {
-      "displayName": "Cupcakes",
+      "displayName": "Bathroom",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Drinks",
+      "displayName": "Candle",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fast Food",
+      "displayName": "Hair Dryer",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Flower",
+      "displayName": "Handbag",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fruits",
+      "displayName": "Makeup",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Noodle",
+      "displayName": "Nail Polish",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Perfume Bottles",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -181,15 +202,64 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 10
+              "category": "Bathroom",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Perfume Bottles",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Makeup",
               "spriteIndex": 13
             }
           ]
@@ -197,7 +267,93 @@
         {
           "items": [
             {
-              "category": "Flower",
+              "category": "Nail Polish",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Nail Polish",
               "spriteIndex": 8
             }
           ]
@@ -210,20 +366,20 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 10
+              "category": "Hair Dryer",
+              "spriteIndex": 13
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 9
+              "category": "Perfume Bottles",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 12
+              "category": "Bathroom",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -234,8 +390,49 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 15
+              "category": "Tote Bags",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -251,26 +448,120 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 15
+              "category": "Makeup",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
+              "category": "Perfume Bottles",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Candle",
               "spriteIndex": 4
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 13
-            }
-          ]
         }
       ]
     },
@@ -280,116 +571,11 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Makeup",
               "spriteIndex": 7
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Drinks",
+              "category": "Candle",
               "spriteIndex": 13
             }
           ]
@@ -397,8 +583,8 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 6
+              "category": "Backpacks",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -409,48 +595,7 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
+              "category": "Backpacks",
               "spriteIndex": 1
             },
             {
@@ -467,147 +612,36 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 9
+              "category": "Hair Dryer",
+              "spriteIndex": 6
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Handbag",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
+              "category": "Handbag",
               "spriteIndex": 7
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
+              "category": "Makeup",
               "spriteIndex": 8
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
+              "category": "Bathroom",
               "spriteIndex": 11
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 6
+              "category": "Candle",
+              "spriteIndex": 10
             }
           ]
         }
@@ -619,67 +653,38 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Backpacks",
               "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Flower",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
+              "category": "Handbag",
               "spriteIndex": 9
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 14
+              "category": "Bathroom",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
             },
             {
               "category": null,
               "spriteIndex": 0
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
-            }
-          ]
         }
       ]
     },
@@ -689,15 +694,11 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Hair Dryer",
               "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Flower",
+              "category": "Nail Polish",
               "spriteIndex": 6
             }
           ]
@@ -705,8 +706,82 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 3
+              "category": "Perfume Bottles",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 8
             }
           ]
         }
@@ -715,48 +790,41 @@
   ],
   "boxQueue": [
     {
-      "category": "Animals",
+      "category": "Backpacks",
+      "capacity": 8
+    },
+    {
+      "category": "Hair Dryer",
       "capacity": 9
     },
     {
-      "category": "Cupcakes",
+      "category": "Bathroom",
       "capacity": 7
     },
     {
-      "category": "Vegetables",
+      "category": "Makeup",
       "capacity": 6
     },
     {
-      "category": "Flower",
-      "capacity": 7
+      "category": "Perfume Bottles",
+      "capacity": 6
     },
     {
-      "category": "Noodle",
+      "category": "Candle",
+      "capacity": 8
+    },
+    {
+      "category": "Handbag",
       "capacity": 9
     },
     {
-      "category": "Fast Food",
-      "capacity": 5
+      "category": "Tote Bags",
+      "capacity": 8
     },
     {
-      "category": "Fruits",
-      "capacity": 9
-    },
-    {
-      "category": "Drinks",
-      "capacity": 5
+      "category": "Nail Polish",
+      "capacity": 6
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 2,
-      "count": 20,
-      "category": null
-    },
-    {
-      "cabinet": 0,
-      "count": 20,
-      "category": null
-    }
-  ]
+  "cabinetLocks": []
 }
