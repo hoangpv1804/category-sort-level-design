@@ -27,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Notebooks",
+      "displayName": "Clock",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -113,8 +113,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 6
+              "category": "Clock",
+              "spriteIndex": 14
             }
           ]
         },
@@ -142,8 +142,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 7
+              "category": "Clock",
+              "spriteIndex": 10
             }
           ]
         },
@@ -170,8 +170,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 8
+              "category": "Clock",
+              "spriteIndex": 9
             }
           ]
         }
@@ -199,8 +199,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 9
+              "category": "Clock",
+              "spriteIndex": 4
             }
           ]
         },
@@ -228,8 +228,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 10
+              "category": "Clock",
+              "spriteIndex": 5
             }
           ]
         },
@@ -244,8 +244,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 11
+              "category": "Clock",
+              "spriteIndex": 13
             }
           ]
         },
@@ -256,8 +256,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 0
             }
           ]
         }
@@ -278,7 +278,7 @@
       "capacity": 7
     },
     {
-      "category": "Notebooks",
+      "category": "Clock",
       "capacity": 7
     }
   ],
