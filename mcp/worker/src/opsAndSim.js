@@ -284,9 +284,9 @@ function advanceCabinetLayers(cab) {
   }
 }
 
-export function simulateLevel(level, categories, { trials = 20, holdingOpen = 4 } = {}) {
+export function simulateLevel(level, categories, { trials = 20, holdingOpen = 3 } = {}) {
   const numTrials = Math.min(200, Math.max(1, Number(trials) || 20));
-  const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 4));
+  const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 3));
 
   let wins = 0;
   let deadlocks = 0;

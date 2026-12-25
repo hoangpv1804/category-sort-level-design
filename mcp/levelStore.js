@@ -450,12 +450,12 @@ export function applyEditOps(level, ops, categories) {
 /**
  * Headless playtest simulator mirroring Unity BoardModel / PlaytestSession:
  * - Cabinet-wide queue[0] -> queue[1] layer sync
- * - 4 open holding buffer slots (optional 5th if holdingOpen=5)
+ * - 3 open holding buffer slots (up to 5 if holdingOpen=5)
  * - Count locks (count down per collected item) & Category locks
  */
-export function simulateLevel(level, categories, { trials = 20, holdingOpen = 4 } = {}) {
+export function simulateLevel(level, categories, { trials = 20, holdingOpen = 3 } = {}) {
   const numTrials = Math.min(200, Math.max(1, Number(trials) || 20));
-  const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 4));
+  const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 3));
 
   let wins = 0;
   let deadlocks = 0;

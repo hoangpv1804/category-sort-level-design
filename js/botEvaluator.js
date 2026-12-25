@@ -1,5 +1,5 @@
 // Bot Winrate Evaluator & Autoplay Decision Engine for Category Sort levels.
-// Mirrors Unity BoardModel rules: 4 open buffer slots, cabinet-wide queue[0] -> queue[1]
+// Mirrors Unity BoardModel rules: 3 open buffer slots, cabinet-wide queue[0] -> queue[1]
 // layer sync, Dispenser cabinets, count locks (per collected item), and category locks.
 
 import {
@@ -448,7 +448,7 @@ export function pickNextBotMove(simState, strategy = 'human') {
   return { type: 'cabinet', cabIdx: pick.ci, slotIdx: pick.si };
 }
 
-function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
+function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3 } = {}) {
   let movesLeft = level.moveLimit;
   let movesUsed = 0;
   let bufferPeak = 0;
@@ -603,10 +603,10 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
 export function evaluateLevelWinrate(
   level,
   categories,
-  { trials = 100, strategy = 'human', holdingOpen = 4 } = {}
+  { trials = 100, strategy = 'human', holdingOpen = 3 } = {}
 ) {
   const numTrials = Math.min(500, Math.max(1, Number(trials) || 100));
-  const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 4));
+  const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 3));
   const strat = strategy === 'casual' ? 'casual' : strategy === 'smart' ? 'smart' : 'human';
 
   let wins = 0;
@@ -976,7 +976,7 @@ export async function smartAutoFillLevel(
     difficulty = 'normal',
     strategy = 'smart',
     trials = 100,
-    holdingOpen = 4,
+    holdingOpen = 3,
     maxCandidates = 28,
     dispenserCount = null,
     dispenserItems = 5,
@@ -1118,7 +1118,7 @@ export async function generateLevelBySpec(allCategories, spec = {}) {
   const difficulty = DIFFICULTY_TIERS[spec.difficulty] ? spec.difficulty : 'normal';
   const strategy = spec.strategy === 'casual' ? 'casual' : spec.strategy === 'smart' ? 'smart' : 'human';
   const trials = [100, 300, 500].includes(Number(spec.trials)) ? Number(spec.trials) : 100;
-  const holdingOpen = Math.min(5, Math.max(1, Number(spec.holdingOpen) || 4));
+  const holdingOpen = Math.min(5, Math.max(1, Number(spec.holdingOpen) || 3));
   const visibleBoxCount = Math.max(1, Number(spec.visibleBoxCount) || DEFAULT_VISIBLE_BOX_COUNT);
   const visibleRowsWhenFalling = Math.max(0, Number(spec.visibleRowsWhenFalling) || 0);
 

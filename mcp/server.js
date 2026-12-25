@@ -615,7 +615,7 @@ async function handleToolCall(name, args = {}) {
       return evaluateLevelWinrate(target, categories, {
         trials: args.trials ?? 100,
         strategy: args.strategy || 'human',
-        holdingOpen: args.holdingOpen ?? 4
+        holdingOpen: args.holdingOpen ?? 3
       });
     }
 

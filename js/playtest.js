@@ -1,5 +1,5 @@
 // Interactive Playtest Simulator for Category Sort levels
-// Mirrors Unity BoardModel, HoldingQueue (4 open + 1 unlockable buffer slots),
+// Mirrors Unity BoardModel, HoldingQueue (3 open + 2 unlockable buffer slots),
 // CabinetLayers, and CabinetLocks.
 
 import {
@@ -11,7 +11,7 @@ import {
 import { pickNextBotMove, createFallingColumns } from './botEvaluator.js';
 
 const DEFAULT_HOLDING_CAPACITY = 5;
-const DEFAULT_HOLDING_OPEN = 4;
+const DEFAULT_HOLDING_OPEN = 3;
 
 export class PlaytestSession {
   constructor(level, categories, els) {

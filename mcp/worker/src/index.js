@@ -223,7 +223,7 @@ const TOOLS = [
         level: { type: 'object' },
         strategy: { type: 'string', enum: ['human', 'smart', 'casual'], description: 'Bot strategy (default: human).' },
         trials: { type: 'integer', description: 'Number of trials (1..500, default: 100).' },
-        holdingOpen: { type: 'integer', description: 'Open buffer slots (1..5, default: 4).' }
+        holdingOpen: { type: 'integer', description: 'Open buffer slots (1..5, default: 3).' }
       }
     }
   },
@@ -511,7 +511,7 @@ async function handleToolCall(env, name, args = {}) {
       return evaluateLevelWinrate(target, categories, {
         trials: args.trials ?? 100,
         strategy: args.strategy || 'human',
-        holdingOpen: args.holdingOpen ?? 4
+        holdingOpen: args.holdingOpen ?? 3
       });
     }
 
