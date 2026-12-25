@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Apron",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Breakfast",
       "itemSprites": [
         "item_1",
@@ -27,7 +48,7 @@
       ]
     },
     {
-      "displayName": "Candy",
+      "displayName": "Candle",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,27 +132,6 @@
       ]
     },
     {
-      "displayName": "Ice Cream",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Jam Jars",
       "itemSprites": [
         "Item_1",
@@ -206,12 +206,12 @@
               "spriteIndex": 0
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 6
+              "category": "Apron",
+              "spriteIndex": 8
             },
             {
-              "category": "Juice",
-              "spriteIndex": 10
+              "category": "Jam Jars",
+              "spriteIndex": 5
             },
             {
               "category": "Snacks",
@@ -223,7 +223,7 @@
           "items": [
             {
               "category": "Cupcakes",
-              "spriteIndex": 15
+              "spriteIndex": 7
             },
             {
               "category": "Coffee Drinks",
@@ -242,8 +242,8 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 13
+              "category": "Apron",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -295,8 +295,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Candy",
-              "spriteIndex": 10
+              "category": "Candle",
+              "spriteIndex": 14
             },
             {
               "category": "Jam Jars",
@@ -308,7 +308,7 @@
           "items": [
             {
               "category": "Cupcakes",
-              "spriteIndex": 7
+              "spriteIndex": 15
             },
             {
               "category": "Drinks",
@@ -336,8 +336,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 10
+              "category": "Breakfast",
+              "spriteIndex": 13
             },
             {
               "category": "Snacks",
@@ -352,8 +352,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 4
+              "category": "Apron",
+              "spriteIndex": 7
             },
             {
               "category": "Drinks",
@@ -372,16 +372,16 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 9
+              "category": "Apron",
+              "spriteIndex": 14
             },
             {
               "category": "Coffee Drinks",
               "spriteIndex": 1
             },
             {
-              "category": "Candy",
-              "spriteIndex": 12
+              "category": "Candle",
+              "spriteIndex": 5
             },
             {
               "category": "Jam Jars",
@@ -401,32 +401,32 @@
               "spriteIndex": 12
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 13
-            },
-            {
               "category": "Jam Jars",
               "spriteIndex": 2
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 7
+              "category": "Apron",
+              "spriteIndex": 12
             },
             {
               "category": "Coffee Drinks",
               "spriteIndex": 6
             },
             {
-              "category": "Candy",
-              "spriteIndex": 3
+              "category": "Candle",
+              "spriteIndex": 4
             },
             {
               "category": "Jam Jars",
@@ -445,12 +445,12 @@
               "spriteIndex": 0
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 5
+              "category": "Apron",
+              "spriteIndex": 0
             },
             {
-              "category": "Candy",
-              "spriteIndex": 14
+              "category": "Candle",
+              "spriteIndex": 2
             }
           ]
         }
@@ -482,16 +482,16 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 5
+              "category": "Apron",
+              "spriteIndex": 15
             },
             {
               "category": "Drinks",
               "spriteIndex": 15
             },
             {
-              "category": "Candy",
-              "spriteIndex": 0
+              "category": "Candle",
+              "spriteIndex": 12
             },
             {
               "category": "Juice",
@@ -502,16 +502,16 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Apron",
               "spriteIndex": 11
             },
             {
               "category": "Coffee Drinks",
-              "spriteIndex": 14
+              "spriteIndex": 2
             },
             {
-              "category": "Candy",
-              "spriteIndex": 2
+              "category": "Candle",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -532,7 +532,7 @@
             },
             {
               "category": "Drinks",
-              "spriteIndex": 0
+              "spriteIndex": 9
             },
             {
               "category": "Snacks",
@@ -551,8 +551,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 8
+              "category": "Apron",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -572,11 +572,11 @@
             },
             {
               "category": "Drinks",
-              "spriteIndex": 9
+              "spriteIndex": 0
             },
             {
-              "category": "Candy",
-              "spriteIndex": 15
+              "category": "Candle",
+              "spriteIndex": 10
             },
             {
               "category": "Juice",
@@ -597,7 +597,7 @@
       "capacity": 8
     },
     {
-      "category": "Ice Cream",
+      "category": "Apron",
       "capacity": 9
     },
     {
@@ -609,7 +609,7 @@
       "capacity": 6
     },
     {
-      "category": "Candy",
+      "category": "Candle",
       "capacity": 8
     },
     {
