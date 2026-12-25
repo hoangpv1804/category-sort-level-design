@@ -8,7 +8,7 @@ import {
   DEFAULT_VISIBLE_BOX_COUNT,
   MAX_EXTRA_ACTIVE_BOXES
 } from './schema.js';
-import { pickNextBotMove } from './botEvaluator.js';
+import { pickNextBotMove, createFallingColumns } from './botEvaluator.js';
 
 const DEFAULT_HOLDING_CAPACITY = 5;
 const DEFAULT_HOLDING_OPEN = 4;
@@ -62,7 +62,9 @@ export class PlaytestSession {
           visibleBoxCount: this.visibleBoxCount,
           holdingSlots: this.holdingSlots,
           holdingOpenCount: this.holdingOpenCount,
-          isCabinetLocked: (ci) => Boolean(this.getCabinetLock(ci))
+          isCabinetLocked: (ci) => Boolean(this.getCabinetLock(ci)),
+          isCabinetReachable: (ci) => this.isCabinetReachable(ci),
+          fallingColumns: this.fallingColumns
         },
         strategy
       );
@@ -121,6 +123,14 @@ export class PlaytestSession {
       categoryId: l.categoryId ?? null,
       unlocked: false
     }));
+    this.visibleRowsWhenFalling = Math.max(0, Number(this.sourceLevel.visibleRowsWhenFalling) || 0);
+    this.fallingColumns =
+      this.visibleRowsWhenFalling > 0
+        ? createFallingColumns(this.cabinets.length, this.columns, this.visibleRowsWhenFalling)
+        : null;
+    if (this.fallingColumns) {
+      this.fallingColumns.dropCleared(this.cabinets);
+    }
     this.completedBoxes = 0;
     this.totalBoxes = this.boxQueue.length;
     this.status = 'playing'; // playing | won | lost
@@ -130,6 +140,10 @@ export class PlaytestSession {
 
   getCabinetLock(cabIdx) {
     return this.locks.find((l) => l.cabinet === cabIdx && !l.unlocked) || null;
+  }
+
+  isCabinetReachable(cabIdx) {
+    return !this.fallingColumns || this.fallingColumns.isReachable(cabIdx);
   }
 
   countDownLocks() {
@@ -179,10 +193,12 @@ export class PlaytestSession {
       while (slot.items.length > 0 && slot.items[0].categoryId == null) {
         slot.items.shift();
       }
+      if (this.fallingColumns) this.fallingColumns.dropCleared(this.cabinets);
       return;
     }
     slot.items[0] = { categoryId: null, spriteIndex: 0 };
     this.advanceCabinetLayers(cab);
+    if (this.fallingColumns) this.fallingColumns.dropCleared(this.cabinets);
   }
 
   getRemainingItems() {
@@ -254,6 +270,7 @@ export class PlaytestSession {
 
   handlePick(cabIdx, slotIdx) {
     if (this.status !== 'playing') return;
+    if (!this.isCabinetReachable(cabIdx)) return;
     if (this.getCabinetLock(cabIdx)) return;
 
     const cab = this.cabinets[cabIdx];
@@ -337,9 +354,10 @@ export class PlaytestSession {
       if (item && visibleCats.has(item.categoryId)) return true;
     }
 
-    // 2. Any unlocked front cabinet item matches a visible box, or can be buffered?
+    // 2. Any unlocked, reachable front cabinet item matches a visible box, or can be buffered?
     const hasFreeBuffer = this.firstFreeHoldingIndex() !== -1;
     for (let ci = 0; ci < this.cabinets.length; ci++) {
+      if (!this.isCabinetReachable(ci)) continue;
       if (this.getCabinetLock(ci)) continue;
       const cab = this.cabinets[ci];
       for (const slot of cab.slots) {
@@ -463,14 +481,16 @@ export class PlaytestSession {
 
     // Cabinets
     cabinetsEl.style.gridTemplateColumns = `repeat(${Math.max(1, this.columns)}, minmax(180px, 1fr))`;
+    cabinetsEl.classList.toggle('is-falling-board', Boolean(this.fallingColumns));
     cabinetsEl.innerHTML = '';
-    this.cabinets.forEach((cab, ci) => {
+
+    const buildCabinetCard = (cab, ci, { isOutOfReach = false, rowIdx = null } = {}) => {
       const lock = this.getCabinetLock(ci);
       const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
       const card = document.createElement('div');
-      card.className = `cabinet-card ${lock ? 'cabinet-locked' : ''} ${isDispenser ? 'cabinet-dispenser' : ''}`;
+      card.className = `cabinet-card ${lock ? 'cabinet-locked' : ''} ${isDispenser ? 'cabinet-dispenser' : ''} ${isOutOfReach ? 'cabinet-out-of-reach' : ''}`;
 
-      if (lock || isDispenser) {
+      if (lock || isDispenser || rowIdx !== null) {
         const meta = document.createElement('div');
         meta.className = 'cabinet-header';
         const lockLabel = lock
@@ -478,9 +498,18 @@ export class PlaytestSession {
               ? `🔒 ${escapeHtml(this.catMap.get(lock.categoryId)?.displayName || '?')}`
               : `🔒 ${Math.max(0, lock.remainingCount)}`)
           : '';
+        const rowBadge =
+          rowIdx !== null
+            ? isOutOfReach
+              ? `<span class="badge badge-muted">Row ${rowIdx + 1} · Waiting</span>`
+              : `<span class="badge badge-ok">Row ${rowIdx + 1}</span>`
+            : '';
         meta.innerHTML = `
           <span class="cabinet-title">Cab #${ci + 1}${isDispenser ? ' · Dispenser' : ''}</span>
-          ${lock ? `<span class="badge badge-warn">${lockLabel}</span>` : ''}
+          <span style="display:flex;gap:4px;align-items:center;">
+            ${rowBadge}
+            ${lock ? `<span class="badge badge-warn">${lockLabel}</span>` : ''}
+          </span>
         `;
         card.appendChild(meta);
       }
@@ -498,7 +527,7 @@ export class PlaytestSession {
         const nextItem = slot.items[1];
         const hasFront = top && top.categoryId != null;
 
-        if (!hasFront || lock || this.status !== 'playing') {
+        if (!hasFront || lock || isOutOfReach || this.status !== 'playing') {
           btn.disabled = true;
         }
         if (!hasFront) {
@@ -543,7 +572,9 @@ export class PlaytestSession {
             </div>
             <div class="slot-item-name">${escapeHtml(cat?.displayName || '?')}</div>
           `;
-          btn.addEventListener('click', () => this.handlePick(ci, si));
+          if (!isOutOfReach) {
+            btn.addEventListener('click', () => this.handlePick(ci, si));
+          }
         }
         slotsDiv.appendChild(btn);
       });
@@ -561,8 +592,41 @@ export class PlaytestSession {
       }
 
       card.appendChild(slotsDiv);
-      cabinetsEl.appendChild(card);
-    });
+      return card;
+    };
+
+    if (this.fallingColumns) {
+      for (let col = 0; col < this.fallingColumns.columnCount; col++) {
+        const colWrap = document.createElement('div');
+        colWrap.className = 'pt-falling-col';
+        const cabIds = this.fallingColumns.cabinetsInColumn(col);
+        if (cabIds.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'pt-falling-col-empty';
+          empty.textContent = `Col #${col + 1} cleared`;
+          colWrap.appendChild(empty);
+        } else {
+          cabIds.forEach((ci, rowIdx) => {
+            if (rowIdx === this.visibleRowsWhenFalling) {
+              const cutoff = document.createElement('div');
+              cutoff.className = 'pt-falling-cutoff';
+              cutoff.textContent = `▲ Waiting above (${this.visibleRowsWhenFalling} visible)`;
+              colWrap.appendChild(cutoff);
+            }
+            const card = buildCabinetCard(this.cabinets[ci], ci, {
+              isOutOfReach: rowIdx >= this.visibleRowsWhenFalling,
+              rowIdx
+            });
+            colWrap.appendChild(card);
+          });
+        }
+        cabinetsEl.appendChild(colWrap);
+      }
+    } else {
+      this.cabinets.forEach((cab, ci) => {
+        cabinetsEl.appendChild(buildCabinetCard(cab, ci));
+      });
+    }
   }
 }
 

@@ -2462,6 +2462,57 @@ kbd {
 .toast.ok { border-left-color: var(--accent); }
 .toast.err { border-left-color: var(--danger); }
 
+/* Falling Rows (Playtest column stack + Editor badges) */
+.is-falling-board {
+  align-items: end;
+}
+
+.pt-falling-col {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 10px;
+  min-width: 0;
+}
+
+.pt-falling-cutoff {
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #fbbf24;
+  border-top: 1px dashed rgba(251, 191, 36, 0.55);
+  border-bottom: 1px dashed rgba(251, 191, 36, 0.55);
+  background: rgba(251, 191, 36, 0.08);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.pt-falling-col-empty {
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  padding: 18px 8px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.cabinet-card.cabinet-out-of-reach {
+  opacity: 0.52;
+  filter: saturate(0.7);
+  border-style: dashed;
+}
+
+.cabinet-card.cabinet-out-of-reach .pt-slot-btn {
+  cursor: not-allowed;
+}
+
+.cab-falling-badge {
+  font-size: 10px;
+  padding: 1px 6px;
+  line-height: 1.4;
+}
+
 @keyframes toastIn {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }

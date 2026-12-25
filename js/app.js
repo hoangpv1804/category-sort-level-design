@@ -1221,11 +1221,21 @@ function renderCabinetGrid() {
     }
     lockControlsHtml += '</div>';
 
+    const fallingRows = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
+    const fallRow = Math.floor(ci / Math.max(1, Number(level.columns) || 2));
+    const fallingBadgeHtml =
+      fallingRows > 0
+        ? fallRow >= fallingRows
+          ? `<span class="badge badge-muted cab-falling-badge" title="Row ${fallRow + 1}: stacked above board — drops into reach when a cabinet below in Column #${(ci % Math.max(1, Number(level.columns) || 2)) + 1} is cleared">R${fallRow + 1} ↑</span>`
+          : `<span class="badge badge-ok cab-falling-badge" title="Row ${fallRow + 1}: starts visible & reachable on the board">R${fallRow + 1}</span>`
+        : '';
+
     const header = document.createElement('div');
     header.className = 'cabinet-header';
     header.innerHTML = `
       <div class="cabinet-title-group">
         <span class="cabinet-title">Cabinet #${ci + 1}</span>
+        ${fallingBadgeHtml}
         <select class="select-input cabinet-kind-select" title="Cabinet kind">
           <option value="0" ${!isDispenser ? 'selected' : ''}>Shelf</option>
           <option value="1" ${isDispenser ? 'selected' : ''}>Dispenser</option>
@@ -2615,6 +2625,7 @@ function bindEvents() {
     pushHistory();
     getActiveLevel().visibleRowsWhenFalling = Math.max(0, Number(e.target.value) || 0);
     saveState();
+    renderCabinetGrid();
     renderValidation();
   });
 

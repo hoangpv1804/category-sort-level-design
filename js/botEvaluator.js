@@ -22,6 +22,67 @@ function advanceCabinetLayers(cab) {
   }
 }
 
+export function isCabinetEmpty(cab) {
+  return !cab.slots.some((s) => s.items.some((it) => it && it.categoryId != null));
+}
+
+/**
+ * Mirrors Unity CategorySort.Gameplay.Model.CabinetColumns.
+ * Cabinets are assigned to vertical columns by `cabIdx % columnCount`.
+ * Row 0 is at the bottom; rows < visibleRows are reachable; rows >= visibleRows wait above.
+ * When a cabinet is cleared (0 items left), it is removed from its column and all cabinets
+ * above it in that column drop down by 1 row.
+ */
+export function createFallingColumns(cabinetCount, columnCount, visibleRows) {
+  const cols = Math.max(1, Number(columnCount) || 1);
+  const vis = Math.max(1, Number(visibleRows) || 1);
+  const columns = Array.from({ length: cols }, () => []);
+  for (let c = 0; c < cabinetCount; c++) {
+    columns[c % cols].push(c);
+  }
+
+  return {
+    columnCount: cols,
+    visibleRows: vis,
+    columnOf(cabIdx) {
+      return cabIdx % cols;
+    },
+    rowOf(cabIdx) {
+      const col = columns[cabIdx % cols];
+      return col ? col.indexOf(cabIdx) : -1;
+    },
+    cabinetsInColumn(col) {
+      return columns[col] || [];
+    },
+    isReachable(cabIdx) {
+      const row = this.rowOf(cabIdx);
+      return row !== -1 && row < vis;
+    },
+    nextToFallForCabinet(cabIdx) {
+      const col = columns[cabIdx % cols];
+      return col && col.length > vis ? col[vis] : -1;
+    },
+    remove(cabIdx) {
+      const col = columns[cabIdx % cols];
+      if (!col) return false;
+      const idx = col.indexOf(cabIdx);
+      if (idx === -1) return false;
+      col.splice(idx, 1);
+      return true;
+    },
+    dropCleared(cabinets) {
+      let dropped = false;
+      for (let c = 0; c < cabinets.length; c++) {
+        if (this.rowOf(c) !== -1 && isCabinetEmpty(cabinets[c])) {
+          this.remove(c);
+          dropped = true;
+        }
+      }
+      return dropped;
+    }
+  };
+}
+
 export const DIFFICULTY_TIERS = {
   normal: {
     id: 'normal',
@@ -92,8 +153,12 @@ function pickHumanBotMove(simState) {
     visibleBoxCount,
     holdingSlots,
     holdingOpenCount,
-    isCabinetLocked
+    isCabinetLocked,
+    isCabinetReachable,
+    fallingColumns
   } = simState;
+
+  const canReach = (ci) => (!isCabinetReachable || isCabinetReachable(ci));
 
   const visible = boxQueue.slice(0, visibleBoxCount);
   const previewBox = boxQueue[visibleBoxCount] || null; // Fog of War: ONLY 1 preview box visible!
@@ -125,12 +190,14 @@ function pickHumanBotMove(simState) {
   // Gather matching direct cabinet moves
   const directMoves = [];
   for (let ci = 0; ci < cabinets.length; ci++) {
-    if (isCabinetLocked(ci)) continue;
+    if (!canReach(ci) || isCabinetLocked(ci)) continue;
     const cab = cabinets[ci];
     const isDisp = cab.kind === CABINET_KIND.DISPENSER;
     const frontCount = cab.slots.filter((s) => s.items.length > 0 && s.items[0].categoryId != null).length;
     // Fog of War: player can see Shelf queue[1] dimly, but Dispenser hides back items
     const visibleBack = !isDisp && cab.slots.some((s) => s.items.length > 1 && s.items[1].categoryId != null);
+    const nextFallCab = fallingColumns ? fallingColumns.nextToFallForCabinet(ci) : -1;
+    const willDropNewCab = nextFallCab !== -1 && !visibleBack && frontCount === 1;
 
     // Count matching items in this cabinet (humans notice clusters first!)
     let clusterMatches = 0;
@@ -151,6 +218,7 @@ function pickHumanBotMove(simState) {
       if (clusterMatches >= 2) score += 3.5; // Cluster salience
       if (box.filled + 1 >= box.capacity) score += 7; // Closing a box feels rewarding
       if (visibleBack && frontCount === 1) score += 5.5; // Obvious 1-step layer reveal
+      if (willDropNewCab) score += 5.5; // Clearing cabinet drops next falling cabinet into reach
       if (isDisp) score += 2.5;
       directMoves.push({ type: 'cabinet', cabIdx: ci, slotIdx: si, score });
     }
@@ -176,7 +244,7 @@ function pickHumanBotMove(simState) {
 
   const bufferMoves = [];
   for (let ci = 0; ci < cabinets.length; ci++) {
-    if (isCabinetLocked(ci)) continue;
+    if (!canReach(ci) || isCabinetLocked(ci)) continue;
     const cab = cabinets[ci];
     const isDisp = cab.kind === CABINET_KIND.DISPENSER;
     const frontCount = cab.slots.filter((s) => s.items.length > 0 && s.items[0].categoryId != null).length;
@@ -187,18 +255,25 @@ function pickHumanBotMove(simState) {
       );
     const hasVisibleBack =
       !isDisp && cab.slots.some((s) => s.items.length > 1 && s.items[1].categoryId != null);
+    const nextFallCabIdx = fallingColumns ? fallingColumns.nextToFallForCabinet(ci) : -1;
+    const nextFallMatchesActive =
+      nextFallCabIdx !== -1 &&
+      !isCabinetLocked(nextFallCabIdx) &&
+      cabinets[nextFallCabIdx].slots.some(
+        (s) => s.items.length > 0 && s.items[0].categoryId != null && findBox(s.items[0].categoryId) !== -1
+      );
 
     for (let si = 0; si < cab.slots.length; si++) {
       const top = cab.slots[si].items[0];
       if (!top || top.categoryId == null) continue;
 
       let score = 5 - ci * 0.2;
-      // 1-step lookahead: if moving this reveals a visibly matching Shelf queue[1]
-      if (visibleBackMatchesActive && frontCount === 1) {
+      // 1-step lookahead: if moving this reveals a visibly matching Shelf queue[1] or drops a peeking falling cabinet
+      if ((visibleBackMatchesActive || (!hasVisibleBack && nextFallMatchesActive)) && frontCount === 1) {
         score += bufferCritical ? 18 : 13;
-      } else if (visibleBackMatchesActive) {
+      } else if (visibleBackMatchesActive || (!hasVisibleBack && nextFallMatchesActive)) {
         score += 7 - frontCount * 1.5;
-      } else if (hasVisibleBack) {
+      } else if (hasVisibleBack || nextFallCabIdx !== -1) {
         score += 3;
       } else if (isDisp) {
         // Dispenser is a mystery box to humans — tempting when nothing else is obvious
@@ -233,8 +308,12 @@ export function pickNextBotMove(simState, strategy = 'human') {
     visibleBoxCount,
     holdingSlots,
     holdingOpenCount,
-    isCabinetLocked
+    isCabinetLocked,
+    isCabinetReachable,
+    fallingColumns
   } = simState;
+
+  const canReach = (ci) => (!isCabinetReachable || isCabinetReachable(ci));
 
   const visible = boxQueue.slice(0, visibleBoxCount);
   const findBox = (catId) =>
@@ -261,13 +340,14 @@ export function pickNextBotMove(simState, strategy = 'human') {
     return { type: 'holding', index: pick.index };
   }
 
-  // 2. Collect matching front item from an unlocked cabinet
+  // 2. Collect matching front item from an unlocked, reachable cabinet
   const directMoves = [];
   for (let ci = 0; ci < cabinets.length; ci++) {
-    if (isCabinetLocked(ci)) continue;
+    if (!canReach(ci) || isCabinetLocked(ci)) continue;
     const cab = cabinets[ci];
     const frontCount = cab.slots.filter((s) => s.items.length > 0 && s.items[0].categoryId != null).length;
     const hasBackLayer = cab.slots.some((s) => s.items.length > 1 && s.items.slice(1).some((it) => it.categoryId != null));
+    const nextFallCabIdx = fallingColumns ? fallingColumns.nextToFallForCabinet(ci) : -1;
 
     for (let si = 0; si < cab.slots.length; si++) {
       const top = cab.slots[si].items[0];
@@ -279,8 +359,8 @@ export function pickNextBotMove(simState, strategy = 'human') {
       if (strategy === 'smart') {
         const box = visible[bIdx];
         if (box.filled + 1 >= box.capacity) score += 12; // Completing a box opens next box / category locks
-        if (hasBackLayer && frontCount === 1) score += 10; // Last item blocking back layer
-        if (hasBackLayer && frontCount === 2) score += 4;
+        if ((hasBackLayer || nextFallCabIdx !== -1) && frontCount === 1) score += 10; // Last item blocking back layer or falling cabinet
+        if ((hasBackLayer || nextFallCabIdx !== -1) && frontCount === 2) score += 4;
         if (cab.kind === CABINET_KIND.DISPENSER) score += 6; // Uncover dispenser queue
       }
       directMoves.push({ ci, si, score });
@@ -317,7 +397,7 @@ export function pickNextBotMove(simState, strategy = 'human') {
 
   const bufferMoves = [];
   for (let ci = 0; ci < cabinets.length; ci++) {
-    if (isCabinetLocked(ci)) continue;
+    if (!canReach(ci) || isCabinetLocked(ci)) continue;
     const cab = cabinets[ci];
     const frontCount = cab.slots.filter((s) => s.items.length > 0 && s.items[0].categoryId != null).length;
     const hasBackLayer = cab.slots.some((s) => s.items.length > 1 && s.items.slice(1).some((it) => it.categoryId != null));
@@ -326,6 +406,13 @@ export function pickNextBotMove(simState, strategy = 'human') {
       cab.slots.some(
         (s) => s.items.length > 1 && s.items[1].categoryId != null && findBox(s.items[1].categoryId) !== -1
       );
+    const nextFallCabIdx = fallingColumns ? fallingColumns.nextToFallForCabinet(ci) : -1;
+    const nextFallMatchesVisible =
+      nextFallCabIdx !== -1 &&
+      !isCabinetLocked(nextFallCabIdx) &&
+      cabinets[nextFallCabIdx].slots.some(
+        (s) => s.items.length > 0 && s.items[0].categoryId != null && findBox(s.items[0].categoryId) !== -1
+      );
 
     for (let si = 0; si < cab.slots.length; si++) {
       const top = cab.slots[si].items[0];
@@ -333,9 +420,9 @@ export function pickNextBotMove(simState, strategy = 'human') {
 
       let score = Math.random() * 2.5;
       if (strategy === 'smart') {
-        if (backMatchesVisible && frontCount === 1) score += 25; // Immediately reveals a matching item!
-        else if (backMatchesVisible) score += 14 - frontCount * 2;
-        else if (hasBackLayer) score += 8 - frontCount;
+        if ((backMatchesVisible || (!hasBackLayer && nextFallMatchesVisible)) && frontCount === 1) score += 25; // Immediately reveals a matching item!
+        else if (backMatchesVisible || (!hasBackLayer && nextFallMatchesVisible)) score += 14 - frontCount * 2;
+        else if (hasBackLayer || nextFallCabIdx !== -1) score += 8 - frontCount;
         if (cab.kind === CABINET_KIND.DISPENSER) {
           const next = cab.slots[si].items[1];
           score += next && findBox(next.categoryId) !== -1 ? 24 : 7;
@@ -343,7 +430,7 @@ export function pickNextBotMove(simState, strategy = 'human') {
         const dist = boxDist.has(top.categoryId) ? boxDist.get(top.categoryId) : 20;
         score += Math.max(0, 6 - dist); // Prefer buffering items whose box arrives sooner
       } else {
-        if (hasBackLayer) score += 4;
+        if (hasBackLayer || nextFallCabIdx !== -1) score += 4;
       }
       bufferMoves.push({ ci, si, score });
     }
@@ -398,6 +485,13 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
   }));
 
   const isCabinetLocked = (ci) => locks.some((l) => l.cabinet === ci && !l.unlocked);
+  const fallingRows = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
+  const fallingColumns =
+    fallingRows > 0
+      ? createFallingColumns(cabinets.length, Math.max(1, Number(level.columns) || 2), fallingRows)
+      : null;
+  if (fallingColumns) fallingColumns.dropCleared(cabinets);
+  const isCabinetReachable = (ci) => !fallingColumns || fallingColumns.isReachable(ci);
 
   const countDownLocks = () => {
     for (const l of locks) {
@@ -432,7 +526,9 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
     visibleBoxCount,
     holdingSlots,
     holdingOpenCount: holdingOpen,
-    isCabinetLocked
+    isCabinetLocked,
+    isCabinetReachable,
+    fallingColumns
   };
 
   let safety = 0;
@@ -479,6 +575,7 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 4 } = {}) {
         slot.items[0] = { categoryId: null, spriteIndex: 0 };
         advanceCabinetLayers(cab);
       }
+      if (fallingColumns) fallingColumns.dropCleared(cabinets);
 
       movesLeft--;
       movesUsed++;
@@ -675,16 +772,41 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   }
 
   // 3. Collect active slots (respecting Dispenser slot 1)
+  const hasFalling = (Number(candidate.visibleRowsWhenFalling) || 0) > 0;
+  const colCount = Math.max(1, Number(candidate.columns) || 2);
+  const targetDispItems = Math.min(
+    MAX_DISPENSER_ITEMS,
+    Math.max(1, Number(objectCfg.dispenserItems) || 5)
+  );
+
+  // If Falling Rows mode is active (single-layer shelf cabinets), ensure enough cabinets exist to hold all boxQueue items
+  if (hasFalling && candidate.boxQueue.length > 0) {
+    const requiredItems = candidate.boxQueue.reduce((sum, b) => sum + (b.capacity || 0), 0);
+    const dispCabs = candidate.cabinets.filter((c) => c.kind === CABINET_KIND.DISPENSER).length;
+    const shelfCabs = candidate.cabinets.length - dispCabs;
+    const maxCapacity = shelfCabs * 3 + dispCabs * MAX_DISPENSER_ITEMS;
+    if (maxCapacity < requiredItems) {
+      const extraShelfCabs = Math.ceil((requiredItems - maxCapacity) / 3);
+      for (let e = 0; e < extraShelfCabs; e++) {
+        candidate.cabinets.push({
+          kind: CABINET_KIND.SHELF,
+          slots: [{ items: [] }, { items: [] }, { items: [] }]
+        });
+      }
+    }
+  }
+
   const shelfSlotRefs = [];
   const dispenserSlotRefs = [];
   candidate.cabinets.forEach((cab, ci) => {
     const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
+    const row = Math.floor(ci / colCount);
     cab.slots.forEach((slot, si) => {
       slot.items = [];
       if (isDispenser) {
-        if (si === DISPENSER_SLOT) dispenserSlotRefs.push({ ci, si, slot, isDispenser: true });
+        if (si === DISPENSER_SLOT) dispenserSlotRefs.push({ ci, si, row, slot, isDispenser: true });
       } else {
-        shelfSlotRefs.push({ ci, si, slot, isDispenser: false });
+        shelfSlotRefs.push({ ci, si, row, slot, isDispenser: false });
       }
     });
   });
@@ -755,17 +877,17 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   };
 
   // 5. Fill Layer 0 on every active slot first (so no slot starts empty)
-  for (const ref of shuffleInPlace([...activeSlotRefs])) {
+  // In Falling Rows mode, fill row-by-row from bottom (row 0 = reachable) upwards so burialBias works!
+  const layer0Order = hasFalling
+    ? shuffleInPlace([...activeSlotRefs]).sort((a, b) => a.row - b.row)
+    : shuffleInPlace([...activeSlotRefs]);
+  for (const ref of layer0Order) {
     if (remaining.length === 0) break;
     const chosen = pickForCabinet(ref.ci);
     ref.slot.items.push({ categoryId: chosen.categoryId, spriteIndex: chosen.spriteIndex });
   }
 
   // 6. Fill Dispenser queues up to configured `dispenserItems` (while reserving items if needed)
-  const targetDispItems = Math.min(
-    MAX_DISPENSER_ITEMS,
-    Math.max(1, Number(objectCfg.dispenserItems) || 5)
-  );
   if (dispenserSlotRefs.length > 0 && remaining.length > 0) {
     for (let depth = 1; depth < targetDispItems && remaining.length > 0; depth++) {
       for (const ref of shuffleInPlace([...dispenserSlotRefs])) {
@@ -778,7 +900,6 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   }
 
   // 7. Distribute any remaining items across back layers (respecting falling cabinets single-layer rule)
-  const hasFalling = (Number(candidate.visibleRowsWhenFalling) || 0) > 0;
   const maxSlotDepth = (ref) => {
     if (ref.isDispenser) return MAX_DISPENSER_ITEMS;
     if (hasFalling) return 1;
