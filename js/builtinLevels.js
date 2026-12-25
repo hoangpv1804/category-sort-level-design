@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:11:35.607Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:11:39.567Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -47816,5 +47816,483 @@ export const BUILTIN_LEVEL_DEFS = [
         "categoryId": "cat_flower"
       }
     ]
+  },
+  {
+    "id": "level_89",
+    "levelName": "Level_89",
+    "moveLimit": 81,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_corals",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_backpacks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_submarines",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_keys",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_egypt",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_ships",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_corals",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_fish",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_seashells",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_first_aid",
+        "capacity": 7
+      }
+    ],
+    "cabinetLocks": []
   }
 ];
