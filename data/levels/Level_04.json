@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Drinks",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
       "displayName": "Fast Food",
       "itemSprites": [
         "item_1",
@@ -48,27 +69,6 @@
       ]
     },
     {
-      "displayName": "Sauces",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Snacks",
       "itemSprites": [
         "Item_1",
@@ -90,24 +90,24 @@
       ]
     },
     {
-      "displayName": "Sushi",
+      "displayName": "Vegetables",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -122,8 +122,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 12
+              "category": "Vegetables",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -142,8 +142,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 13
+              "category": "Vegetables",
+              "spriteIndex": 10
             }
           ]
         },
@@ -171,20 +171,20 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 12
+              "category": "Drinks",
+              "spriteIndex": 7
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 14
+              "category": "Vegetables",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 13
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
               "category": "Snacks",
@@ -228,16 +228,16 @@
               "spriteIndex": 0
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 14
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 15
+              "category": "Drinks",
+              "spriteIndex": 5
             },
             {
               "category": "Noodle",
@@ -253,8 +253,8 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 0
+              "category": "Drinks",
+              "spriteIndex": 11
             },
             {
               "category": "Noodle",
@@ -282,7 +282,7 @@
             },
             {
               "category": "Noodle",
-              "spriteIndex": 0
+              "spriteIndex": 4
             }
           ]
         }
@@ -299,7 +299,7 @@
             },
             {
               "category": "Noodle",
-              "spriteIndex": 1
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -310,16 +310,16 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 1
+              "category": "Drinks",
+              "spriteIndex": 3
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 15
+              "category": "Vegetables",
+              "spriteIndex": 8
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 0
+              "category": "Vegetables",
+              "spriteIndex": 11
             }
           ]
         },
@@ -334,8 +334,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 1
+              "category": "Vegetables",
+              "spriteIndex": 7
             }
           ]
         }
@@ -363,32 +363,32 @@
         {
           "items": [
             {
-              "category": "Sushi",
+              "category": "Drinks",
               "spriteIndex": 2
             },
             {
               "category": "Noodle",
-              "spriteIndex": 2
+              "spriteIndex": 10
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 2
+              "category": "Vegetables",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 3
+              "category": "Drinks",
+              "spriteIndex": 12
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Sauces",
+              "category": "Vegetables",
               "spriteIndex": 4
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 13
             }
           ]
         }
@@ -401,7 +401,7 @@
       "capacity": 9
     },
     {
-      "category": "Sushi",
+      "category": "Drinks",
       "capacity": 8
     },
     {
@@ -413,7 +413,7 @@
       "capacity": 8
     },
     {
-      "category": "Sauces",
+      "category": "Vegetables",
       "capacity": 9
     }
   ],
