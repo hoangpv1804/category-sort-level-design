@@ -27,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
+      "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -242,12 +242,12 @@
               "spriteIndex": 2
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Backpacks",
+              "spriteIndex": 10
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
+              "category": "Backpacks",
+              "spriteIndex": 2
             }
           ]
         },
@@ -258,8 +258,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Backpacks",
+              "spriteIndex": 6
             },
             {
               "category": "Submarines",
@@ -291,8 +291,8 @@
               "spriteIndex": 1
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "Backpacks",
+              "spriteIndex": 1
             }
           ]
         },
@@ -428,8 +428,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 14
+              "category": "Backpacks",
+              "spriteIndex": 9
             }
           ]
         }
@@ -498,8 +498,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 1
+              "category": "Backpacks",
+              "spriteIndex": 8
             }
           ]
         },
@@ -510,8 +510,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 2
+              "category": "Backpacks",
+              "spriteIndex": 4
             }
           ]
         }
@@ -585,7 +585,7 @@
       "capacity": 7
     },
     {
-      "category": "Beach Toys",
+      "category": "Backpacks",
       "capacity": 7
     },
     {
