@@ -1,0 +1,625 @@
+{
+  "levelName": "Level_76",
+  "moveLimit": 72,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Bathroom",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Clock",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "First Aid",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Garden Tools",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Radio",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 5
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 10
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 12
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 12
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 14
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Keys",
+      "capacity": 7
+    },
+    {
+      "category": "Radio",
+      "capacity": 6
+    },
+    {
+      "category": "Bathroom",
+      "capacity": 8
+    },
+    {
+      "category": "Garden Tools",
+      "capacity": 8
+    },
+    {
+      "category": "Repair",
+      "capacity": 8
+    },
+    {
+      "category": "First Aid",
+      "capacity": 6
+    },
+    {
+      "category": "Clock",
+      "capacity": 9
+    },
+    {
+      "category": "Lamps",
+      "capacity": 6
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 3,
+      "count": 0,
+      "category": "Bathroom"
+    }
+  ]
+}

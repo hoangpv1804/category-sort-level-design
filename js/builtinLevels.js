@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:07:26.413Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:07:29.670Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -40789,6 +40789,462 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 7,
         "count": 12,
         "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_76",
+    "levelName": "Level_76",
+    "moveLimit": 72,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_first_aid",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_keys",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_radio",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_bathroom",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_garden_tools",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_repair",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_first_aid",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_clock",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_lamps",
+        "capacity": 6
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 3,
+        "count": 0,
+        "categoryId": "cat_bathroom"
       }
     ]
   }
