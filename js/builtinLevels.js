@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:01:47.835Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:21.177Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -31091,6 +31091,467 @@ export const BUILTIN_LEVEL_DEFS = [
       {
         "cabinet": 5,
         "count": 15,
+        "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_58",
+    "levelName": "Level_58",
+    "moveLimit": 76,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_noodle",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_sushi",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_fast_food",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_ice_cream",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_snacks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_sauces",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_drinks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_noodle",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_sushi",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_juice",
+        "capacity": 8
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 1,
+        "count": 8,
+        "categoryId": null
+      },
+      {
+        "cabinet": 4,
+        "count": 8,
         "categoryId": null
       }
     ]
