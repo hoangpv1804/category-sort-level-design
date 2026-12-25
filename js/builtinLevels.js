@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:19:30.744Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T02:19:33.917Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -24651,7 +24651,7 @@ export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_47",
     "levelName": "Level_47",
-    "moveLimit": 122,
+    "moveLimit": 97,
     "columns": 3,
     "visibleBoxCount": 2,
     "visibleRowsWhenFalling": 0,
@@ -24662,23 +24662,64 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 6
+                "categoryId": "cat_flower",
+                "spriteIndex": 1
               },
               {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 2
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 3
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 13
+                "categoryId": "cat_flower",
+                "spriteIndex": 6
               },
               {
-                "categoryId": "cat_seashells",
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_makeup_kit",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": null,
                 "spriteIndex": 0
               }
             ]
@@ -24686,12 +24727,94 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_juice",
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_apron",
                 "spriteIndex": 2
               },
               {
-                "categoryId": "cat_fruits",
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_nail_polish",
                 "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 12
               }
             ]
           }
@@ -24704,6 +24827,22 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": [
               {
                 "categoryId": "cat_baby_bibs",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_candle",
                 "spriteIndex": 7
               }
             ]
@@ -24711,23 +24850,479 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_flower",
-                "spriteIndex": 13
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 7
               },
               {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 1
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 2
               }
             ]
           },
           {
             "items": [
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 5
+                "categoryId": "cat_handbag",
+                "spriteIndex": 15
               },
               {
-                "categoryId": "cat_ice_cream",
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_makeup_kit",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_makeup_kit",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_makeup_kit",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_makeup_kit",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_makeup_kit",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bathroom",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_apron",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
                 "spriteIndex": 12
               }
             ]
@@ -24743,24 +25338,24 @@ export const BUILTIN_LEVEL_DEFS = [
           {
             "items": [
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 10
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 1
               },
               {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 12
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 14
               },
               {
-                "categoryId": "cat_juice",
-                "spriteIndex": 11
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 8
               },
               {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 5
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 13
               },
               {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 2
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 15
               }
             ]
           },
@@ -24768,715 +25363,68 @@ export const BUILTIN_LEVEL_DEFS = [
             "items": []
           }
         ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 4
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 9
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 12
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 11
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 7
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 15
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 0
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 11
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 15
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 6
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 15
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 14
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 11
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 14
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 0
-              },
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 2
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": "cat_seashells",
-                "spriteIndex": 2
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 5
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 15
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 14
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 1
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 0
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 2
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 1
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 13
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 8
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 9
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 11
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 10
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 13
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 6
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 15
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 12
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 12
-              },
-              {
-                "categoryId": "cat_cupcakes",
-                "spriteIndex": 4
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_baby_bibs",
-                "spriteIndex": 1
-              },
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 12
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 4
-              },
-              {
-                "categoryId": "cat_nuts",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 15
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_ice_cream",
-                "spriteIndex": 2
-              },
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 6
-              },
-              {
-                "categoryId": "cat_drinks",
-                "spriteIndex": 11
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 3
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_vegetables",
-                "spriteIndex": 7
-              },
-              {
-                "categoryId": null,
-                "spriteIndex": 0
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 0
-              },
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 13
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 1
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_garden_tools",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_fruits",
-                "spriteIndex": 8
-              },
-              {
-                "categoryId": "cat_fast_food",
-                "spriteIndex": 4
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "kind": 0,
-        "slots": [
-          {
-            "items": [
-              {
-                "categoryId": "cat_juice",
-                "spriteIndex": 3
-              },
-              {
-                "categoryId": "cat_snacks",
-                "spriteIndex": 3
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_animals",
-                "spriteIndex": 10
-              }
-            ]
-          },
-          {
-            "items": [
-              {
-                "categoryId": "cat_flower",
-                "spriteIndex": 5
-              },
-              {
-                "categoryId": "cat_jam_jars",
-                "spriteIndex": 1
-              }
-            ]
-          }
-        ]
       }
     ],
     "boxQueue": [
       {
-        "categoryId": "cat_juice",
-        "capacity": 8
+        "categoryId": "cat_flower",
+        "capacity": 9
       },
       {
-        "categoryId": "cat_vegetables",
+        "categoryId": "cat_makeup_kit",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_handbag",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_tote_bags",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_backpacks",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_bathroom",
         "capacity": 8
       },
       {
         "categoryId": "cat_baby_bibs",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_garden_tools",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_flower",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_animals",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_nuts",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_snacks",
-        "capacity": 7
-      },
-      {
-        "categoryId": "cat_ice_cream",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_cupcakes",
-        "capacity": 7
-      },
-      {
-        "categoryId": "cat_fruits",
-        "capacity": 7
-      },
-      {
-        "categoryId": "cat_jam_jars",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_drinks",
-        "capacity": 9
-      },
-      {
-        "categoryId": "cat_fast_food",
-        "capacity": 5
-      },
-      {
-        "categoryId": "cat_seashells",
         "capacity": 6
+      },
+      {
+        "categoryId": "cat_perfume_bottles",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_hair_dryer",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_apron",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_nail_polish",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_candle",
+        "capacity": 7
       }
     ],
     "cabinetLocks": [
       {
-        "cabinet": 0,
+        "cabinet": 14,
         "count": 0,
-        "categoryId": "cat_garden_tools"
+        "categoryId": "cat_flower"
       },
       {
-        "cabinet": 13,
+        "cabinet": 16,
         "count": 0,
-        "categoryId": "cat_baby_bibs"
+        "categoryId": "cat_backpacks"
       }
     ]
   },
