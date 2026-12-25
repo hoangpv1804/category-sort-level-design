@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:40.871Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:11:25.208Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -45742,5 +45742,457 @@ export const BUILTIN_LEVEL_DEFS = [
         "categoryId": null
       }
     ]
+  },
+  {
+    "id": "level_85",
+    "levelName": "Level_85",
+    "moveLimit": 75,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_candy",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_seashells",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_keys",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_candle",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_candy",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_bells",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_egypt",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_tote_bags",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_seashells",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_gifts",
+        "capacity": 9
+      }
+    ],
+    "cabinetLocks": []
   }
 ];
