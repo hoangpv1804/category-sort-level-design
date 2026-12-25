@@ -6,70 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fast Food",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Ice Cream",
+      "displayName": "Hair Dryer",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,45 +27,108 @@
       ]
     },
     {
-      "displayName": "Juice",
+      "displayName": "Handbag",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Makeup",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Nail Polish",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Perfume Bottles",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -139,196 +139,32 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Fast Food",
+              "category": "Nail Polish",
               "spriteIndex": 3
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
+              "category": "Nail Polish",
               "spriteIndex": 6
             },
             {
-              "category": "Juice",
-              "spriteIndex": 11
+              "category": "Tote Bags",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 9
+              "category": "Makeup",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -344,8 +180,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 7
+              "category": "Hair Dryer",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -356,11 +192,11 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "category": "Handbag",
+              "spriteIndex": 0
             },
             {
-              "category": "Fast Food",
+              "category": "Makeup",
               "spriteIndex": 4
             }
           ]
@@ -368,11 +204,11 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 11
+              "category": "Nail Polish",
+              "spriteIndex": 7
             },
             {
-              "category": null,
+              "category": "Tote Bags",
               "spriteIndex": 0
             }
           ]
@@ -385,36 +221,36 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Hair Dryer",
+              "spriteIndex": 0
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 7
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Nail Polish",
               "spriteIndex": 8
             },
             {
-              "category": "Juice",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 9
+              "category": "Perfume Bottles",
+              "spriteIndex": 4
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 10
+              "category": "Handbag",
+              "spriteIndex": 1
             }
           ]
         }
@@ -426,8 +262,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 0
+              "category": "Makeup",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -438,40 +274,11 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Fast Food",
+              "category": "Makeup",
               "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 9
             },
             {
-              "category": "Juice",
+              "category": "Tote Bags",
               "spriteIndex": 1
             }
           ]
@@ -479,24 +286,217 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 15
+              "category": "Hair Dryer",
+              "spriteIndex": 1
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 5
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Perfume Bottles",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
               "spriteIndex": 6
             },
             {
-              "category": "Juice",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 5
             }
           ]
         }
@@ -505,27 +505,27 @@
   ],
   "boxQueue": [
     {
-      "category": "Cupcakes",
+      "category": "Hair Dryer",
       "capacity": 6
     },
     {
-      "category": "Drinks",
+      "category": "Nail Polish",
       "capacity": 8
     },
     {
-      "category": "Ice Cream",
+      "category": "Perfume Bottles",
       "capacity": 7
     },
     {
-      "category": "Vegetables",
+      "category": "Makeup",
       "capacity": 7
     },
     {
-      "category": "Fast Food",
+      "category": "Handbag",
       "capacity": 8
     },
     {
-      "category": "Juice",
+      "category": "Tote Bags",
       "capacity": 7
     }
   ],
