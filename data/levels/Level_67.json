@@ -245,418 +245,47 @@
           "items": [
             {
               "category": "Makeup",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup",
               "spriteIndex": 4
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 10
-            },
-            {
               "category": "Baby Bibs",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
+              "spriteIndex": 10
+            },
             {
               "category": "Backpacks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 14
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Perfume Bottles",
+              "category": "Nail Polish",
               "spriteIndex": 1
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 15
             },
             {
               "category": "Bathroom",
               "spriteIndex": 13
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 9
             }
           ]
         }
@@ -668,28 +297,12 @@
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 15
+              "category": "Apron",
+              "spriteIndex": 1
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
+              "category": "Candle",
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 3
             },
             {
               "category": null,
@@ -701,15 +314,31 @@
           "items": [
             {
               "category": "Makeup",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 15
+              "spriteIndex": 5
             },
             {
               "category": "Bathroom",
-              "spriteIndex": 10
+              "spriteIndex": 11
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
             }
           ]
         }
@@ -724,59 +353,24 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 4
-            },
-            {
               "category": "Hair Dryer",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
               "spriteIndex": 1
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 13
+              "category": "Makeup",
+              "spriteIndex": 15
             },
             {
-              "category": "Nail Polish",
-              "spriteIndex": 11
+              "category": "Makeup",
+              "spriteIndex": 3
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 11
+              "category": "Perfume Bottles",
+              "spriteIndex": 9
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 7
+              "category": "Handbag",
+              "spriteIndex": 1
             }
           ]
         },
@@ -791,12 +385,134 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 13
+              "category": "Candle",
+              "spriteIndex": 6
             },
             {
               "category": "Tote Bags",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
               "spriteIndex": 3
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 5
             },
             {
               "category": "Baby Bibs",
@@ -807,19 +523,24 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 7
+              "category": "Hair Dryer",
+              "spriteIndex": 3
             },
             {
-              "category": "Candle",
-              "spriteIndex": 11
+              "category": "Tote Bags",
+              "spriteIndex": 1
             },
             {
-              "category": "Bathroom",
-              "spriteIndex": 7
+              "category": "Backpacks",
+              "spriteIndex": 14
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
@@ -827,12 +548,291 @@
               "spriteIndex": 0
             },
             {
+              "category": "Tote Bags",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 2
+            },
+            {
               "category": "Handbag",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Apron",
               "spriteIndex": 9
             },
             {
+              "category": "Handbag",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Apron",
               "spriteIndex": 13
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
             }
           ]
         }
@@ -840,6 +840,14 @@
     }
   ],
   "boxQueue": [
+    {
+      "category": "Apron",
+      "capacity": 9
+    },
+    {
+      "category": "Nail Polish",
+      "capacity": 8
+    },
     {
       "category": "Makeup",
       "capacity": 7
@@ -849,7 +857,15 @@
       "capacity": 9
     },
     {
-      "category": "Backpacks",
+      "category": "Candle",
+      "capacity": 7
+    },
+    {
+      "category": "Tote Bags",
+      "capacity": 9
+    },
+    {
+      "category": "Perfume Bottles",
       "capacity": 10
     },
     {
@@ -857,28 +873,12 @@
       "capacity": 8
     },
     {
-      "category": "Nail Polish",
-      "capacity": 8
-    },
-    {
-      "category": "Perfume Bottles",
-      "capacity": 10
-    },
-    {
-      "category": "Tote Bags",
-      "capacity": 9
-    },
-    {
-      "category": "Candle",
-      "capacity": 7
-    },
-    {
-      "category": "Apron",
-      "capacity": 9
-    },
-    {
       "category": "Baby Bibs",
       "capacity": 8
+    },
+    {
+      "category": "Backpacks",
+      "capacity": 10
     },
     {
       "category": "Bathroom",
@@ -887,9 +887,9 @@
   ],
   "cabinetLocks": [
     {
-      "cabinet": 6,
+      "cabinet": 0,
       "count": 0,
-      "category": "Makeup"
+      "category": "Apron"
     }
   ]
 }
