@@ -90,7 +90,7 @@
       ]
     },
     {
-      "displayName": "Rotary Phones",
+      "displayName": "Repair",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -196,8 +196,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 6
+              "category": "Repair",
+              "spriteIndex": 13
             }
           ]
         },
@@ -250,8 +250,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 0
+              "category": "Repair",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -262,7 +262,7 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
+              "category": "Repair",
               "spriteIndex": 3
             },
             {
@@ -291,8 +291,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 10
+              "category": "Repair",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -332,8 +332,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 12
+              "category": "Repair",
+              "spriteIndex": 10
             }
           ]
         },
@@ -468,8 +468,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 13
+              "category": "Repair",
+              "spriteIndex": 0
             }
           ]
         },
@@ -530,8 +530,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 8
+              "category": "Repair",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -568,7 +568,7 @@
       "capacity": 6
     },
     {
-      "category": "Rotary Phones",
+      "category": "Repair",
       "capacity": 7
     },
     {
