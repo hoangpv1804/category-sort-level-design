@@ -244,12 +244,65 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 1
+              "category": "Candle",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 8
             },
             {
               "category": "Textbooks",
-              "spriteIndex": 11
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -261,31 +314,31 @@
           "items": [
             {
               "category": "Lamps",
-              "spriteIndex": 12
+              "spriteIndex": 10
             },
             {
-              "category": "Textbooks",
-              "spriteIndex": 0
+              "category": "Smartphones",
+              "spriteIndex": 7
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 2
+              "category": "Tote Bags",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
+              "category": "Candle",
               "spriteIndex": 11
             },
             {
               "category": "Perfume Bottles",
-              "spriteIndex": 11
+              "spriteIndex": 2
             },
             {
-              "category": "Clock",
-              "spriteIndex": 14
+              "category": "Textbooks",
+              "spriteIndex": 8
             }
           ]
         }
@@ -300,20 +353,24 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
+              "category": "Makeup",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Lamps",
               "spriteIndex": 8
             },
             {
-              "category": "Textbooks",
-              "spriteIndex": 12
+              "category": "Gifts",
+              "spriteIndex": 11
             },
             {
               "category": "Makeup",
-              "spriteIndex": 10
+              "spriteIndex": 2
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 1
+              "category": "Makeup",
+              "spriteIndex": 9
             }
           ]
         },
@@ -328,48 +385,48 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 4
+              "category": "Candle",
+              "spriteIndex": 13
             },
             {
-              "category": "Candle",
+              "category": "Makeup",
               "spriteIndex": 5
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 4
+              "category": "Handbag",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 13
+              "category": "Candle",
+              "spriteIndex": 9
             },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Candle",
               "spriteIndex": 7
             },
             {
               "category": "Clock",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
+              "spriteIndex": 9
+            },
             {
               "category": "Handbag",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
+              "spriteIndex": 4
             }
           ]
         }
@@ -381,47 +438,47 @@
         {
           "items": [
             {
+              "category": "Lamps",
+              "spriteIndex": 11
+            },
+            {
               "category": "Handbag",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Makeup",
               "spriteIndex": 7
             },
             {
               "category": "Textbooks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
               "spriteIndex": 4
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Gifts",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Makeup",
+              "category": "Clock",
               "spriteIndex": 8
             },
             {
-              "category": "Clock",
+              "category": "Textbooks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Tote Bags",
               "spriteIndex": 11
             }
           ]
@@ -434,28 +491,65 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 15
+              "category": "Gifts",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 9
             },
             {
               "category": "Textbooks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 15
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Gifts",
-              "spriteIndex": 8
+              "category": "Clock",
+              "spriteIndex": 13
             },
             {
-              "category": "Makeup",
+              "category": "Textbooks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Perfume Bottles",
               "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -466,15 +560,190 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 2
+              "category": "Clock",
+              "spriteIndex": 11
             },
             {
               "category": "Makeup",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Perfume Bottles",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Gifts",
               "spriteIndex": 12
             }
           ]
@@ -487,16 +756,16 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 13
+              "category": "Clock",
+              "spriteIndex": 5
             },
             {
-              "category": "Textbooks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Perfume Bottles",
+              "category": "Smartphones",
               "spriteIndex": 3
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 13
             }
           ]
         },
@@ -504,14 +773,14 @@
           "items": [
             {
               "category": "Lamps",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "spriteIndex": 1
             },
             {
               "category": "Perfume Bottles",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Textbooks",
               "spriteIndex": 6
             }
           ]
@@ -519,16 +788,16 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 4
-            },
-            {
               "category": "Board Games",
-              "spriteIndex": 2
+              "spriteIndex": 13
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 3
+              "category": "Tote Bags",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 10
             }
           ]
         }
@@ -541,336 +810,47 @@
           "items": [
             {
               "category": "Lamps",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
               "spriteIndex": 12
             },
             {
-              "category": "Candle",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Gifts",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Gifts",
+              "category": "Perfume Bottles",
               "spriteIndex": 3
             },
             {
-              "category": "Candle",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 2
+              "category": "Handbag",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 0
-            },
             {
               "category": "Board Games",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
               "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
             },
             {
-              "category": "Candle",
-              "spriteIndex": 10
+              "category": "Makeup",
+              "spriteIndex": 8
             },
             {
               "category": "Perfume Bottles",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Board Games",
               "spriteIndex": 13
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 1
-            },
             {
               "category": "Candle",
-              "spriteIndex": 8
+              "spriteIndex": 5
             },
             {
               "category": "Board Games",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Textbooks",
               "spriteIndex": 1
             },
             {
-              "category": "Makeup",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
+              "category": "Handbag",
               "spriteIndex": 2
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 3
             }
           ]
         }
@@ -879,28 +859,28 @@
   ],
   "boxQueue": [
     {
-      "category": "Gifts",
-      "capacity": 7
+      "category": "Candle",
+      "capacity": 10
     },
     {
       "category": "Lamps",
       "capacity": 10
     },
     {
-      "category": "Tote Bags",
-      "capacity": 9
+      "category": "Clock",
+      "capacity": 10
     },
     {
-      "category": "Handbag",
+      "category": "Board Games",
       "capacity": 8
     },
     {
-      "category": "Textbooks",
+      "category": "Makeup",
       "capacity": 10
     },
     {
-      "category": "Candle",
-      "capacity": 10
+      "category": "Gifts",
+      "capacity": 7
     },
     {
       "category": "Smartphones",
@@ -911,28 +891,28 @@
       "capacity": 9
     },
     {
-      "category": "Makeup",
+      "category": "Textbooks",
       "capacity": 10
     },
     {
-      "category": "Board Games",
+      "category": "Tote Bags",
+      "capacity": 9
+    },
+    {
+      "category": "Handbag",
       "capacity": 8
-    },
-    {
-      "category": "Clock",
-      "capacity": 10
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 5,
-      "count": 0,
-      "category": "Tote Bags"
-    },
-    {
-      "cabinet": 6,
+      "cabinet": 0,
       "count": 12,
       "category": null
+    },
+    {
+      "cabinet": 10,
+      "count": 0,
+      "category": "Candle"
     }
   ]
 }
