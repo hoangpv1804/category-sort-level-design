@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:41.560Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:05:16.107Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -34899,6 +34899,502 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 9,
         "count": 15,
         "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_65",
+    "levelName": "Level_65",
+    "moveLimit": 82,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_coffee_drinks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_handbag",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_tote_bags",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_keys",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_smartphones",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_backpacks",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_snacks",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_clock",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_perfume_bottles",
+        "capacity": 6
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 7,
+        "count": 0,
+        "categoryId": "cat_handbag"
       }
     ]
   }
