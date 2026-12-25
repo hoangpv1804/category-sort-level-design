@@ -1184,17 +1184,26 @@ function renderCabinetGrid() {
       ),
     0
   );
-  els.cabinetSummary.textContent = `${level.cabinets.length} cabinets · ${totalItems} items`;
-  els.cabinetGrid.style.gridTemplateColumns = `repeat(${Math.max(1, level.columns)}, minmax(220px, 1fr))`;
+  const cols = Math.max(1, Number(level.columns) || 1);
+  const fallingRows = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
+  els.cabinetSummary.textContent =
+    fallingRows > 0
+      ? `${level.cabinets.length} cabinets · ${totalItems} items · Falling (${fallingRows} visible)`
+      : `${level.cabinets.length} cabinets · ${totalItems} items`;
+  els.cabinetGrid.style.gridTemplateColumns = `repeat(${cols}, minmax(220px, 1fr))`;
+  els.cabinetGrid.classList.toggle('is-falling-editor', fallingRows > 0);
 
   els.cabinetGrid.innerHTML = '';
+  const cardsByIndex = [];
   level.cabinets.forEach((cab, ci) => {
     const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
     const lockIdx = locks.findIndex((l) => l.cabinet === ci);
     const lock = lockIdx !== -1 ? locks[lockIdx] : null;
     const isByCategory = lock && lock.categoryId != null;
+    const fallRow = Math.floor(ci / cols);
+    const isWaitingAbove = fallingRows > 0 && fallRow >= fallingRows;
     const card = document.createElement('div');
-    card.className = `cabinet-card ${isDispenser ? 'cabinet-dispenser' : ''} ${lock ? 'cabinet-locked' : ''}`;
+    card.className = `cabinet-card ${isDispenser ? 'cabinet-dispenser' : ''} ${lock ? 'cabinet-locked' : ''} ${isWaitingAbove ? 'cabinet-waiting-above' : ''}`;
 
     let lockControlsHtml = `
       <div class="cab-lock-controls ${lock ? 'is-locked' : ''}">
@@ -1221,12 +1230,10 @@ function renderCabinetGrid() {
     }
     lockControlsHtml += '</div>';
 
-    const fallingRows = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
-    const fallRow = Math.floor(ci / Math.max(1, Number(level.columns) || 2));
     const fallingBadgeHtml =
       fallingRows > 0
-        ? fallRow >= fallingRows
-          ? `<span class="badge badge-muted cab-falling-badge" title="Row ${fallRow + 1}: stacked above board — drops into reach when a cabinet below in Column #${(ci % Math.max(1, Number(level.columns) || 2)) + 1} is cleared">R${fallRow + 1} ↑</span>`
+        ? isWaitingAbove
+          ? `<span class="badge badge-muted cab-falling-badge" title="Row ${fallRow + 1}: stacked above board — drops into reach when a cabinet below in Column #${(ci % cols) + 1} is cleared">R${fallRow + 1} ↑</span>`
           : `<span class="badge badge-ok cab-falling-badge" title="Row ${fallRow + 1}: starts visible & reachable on the board">R${fallRow + 1}</span>`
         : '';
 
@@ -1842,8 +1849,35 @@ function renderCabinetGrid() {
 
     card.appendChild(slotsEl);
     card.dataset.cabIdx = String(ci);
-    els.cabinetGrid.appendChild(card);
+    cardsByIndex.push(card);
   });
+
+  if (fallingRows > 0 && cardsByIndex.length > 0) {
+    // Mirror Unity BoardView.PlaceInStack: Row 1 (#1..#cols) at the BOTTOM, higher rows stacked ABOVE
+    const totalRows = Math.ceil(cardsByIndex.length / cols);
+    const hiddenRows = Math.max(0, totalRows - fallingRows);
+
+    for (let r = totalRows - 1; r >= 0; r--) {
+      for (let c = 0; c < cols; c++) {
+        const idx = r * cols + c;
+        if (idx < cardsByIndex.length) {
+          els.cabinetGrid.appendChild(cardsByIndex[idx]);
+        } else {
+          const spacer = document.createElement('div');
+          spacer.className = 'cabinet-falling-spacer';
+          els.cabinetGrid.appendChild(spacer);
+        }
+      }
+      if (r === fallingRows) {
+        const cutoff = document.createElement('div');
+        cutoff.className = 'editor-falling-cutoff';
+        cutoff.textContent = `▲ Waiting above (${hiddenRows} hidden row${hiddenRows > 1 ? 's' : ''}) · ▼ Visible on board (${fallingRows} row${fallingRows > 1 ? 's' : ''})`;
+        els.cabinetGrid.appendChild(cutoff);
+      }
+    }
+  } else {
+    cardsByIndex.forEach((card) => els.cabinetGrid.appendChild(card));
+  }
 
   renderSelectionToolbar();
   applyCanvasZoom();
