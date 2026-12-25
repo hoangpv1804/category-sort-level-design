@@ -583,6 +583,11 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   const totalCabs = candidate.cabinets.length;
   if (totalCabs === 0) return candidate;
 
+  const hasDispenserCfg = objectCfg.dispenserCount !== undefined && objectCfg.dispenserCount !== null;
+  const hasLockCfg =
+    (objectCfg.stepLockCount !== undefined && objectCfg.stepLockCount !== null) ||
+    (objectCfg.categoryLockCount !== undefined && objectCfg.categoryLockCount !== null);
+
   // 0. Optionally auto-order boxQueue so the solver explores both box arrival orders & item placements
   if (objectCfg.autoOrderBoxes !== false && Array.isArray(candidate.boxQueue) && candidate.boxQueue.length > 1) {
     const existingCatLockCats = new Set(
@@ -607,7 +612,6 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   }
 
   // 1. Configure cabinet kinds (Dispensers vs Shelves) if specified
-  const hasDispenserCfg = objectCfg.dispenserCount !== undefined && objectCfg.dispenserCount !== null;
   if (hasDispenserCfg) {
     const targetDisp = Math.max(0, Math.min(totalCabs - 1, Number(objectCfg.dispenserCount) || 0));
     const cabIndices = shuffleInPlace(Array.from({ length: totalCabs }, (_, i) => i));
@@ -621,10 +625,6 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   }
 
   // 2. Configure cabinet locks (Step Locks & Category Locks) if specified
-  const hasLockCfg =
-    (objectCfg.stepLockCount !== undefined && objectCfg.stepLockCount !== null) ||
-    (objectCfg.categoryLockCount !== undefined && objectCfg.categoryLockCount !== null);
-
   if (hasLockCfg) {
     const maxLockable = Math.max(0, totalCabs - 1);
     const reqStep = Math.max(0, Number(objectCfg.stepLockCount) || 0);
