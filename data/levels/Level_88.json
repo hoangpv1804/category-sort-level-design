@@ -1,0 +1,625 @@
+{
+  "levelName": "Level_88",
+  "moveLimit": 75,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Animals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Baby Bibs",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Beach Toys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Birds",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cats",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Baby Bibs",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Flower",
+      "capacity": 6
+    },
+    {
+      "category": "Animals",
+      "capacity": 9
+    },
+    {
+      "category": "Baby Bibs",
+      "capacity": 8
+    },
+    {
+      "category": "Cats",
+      "capacity": 6
+    },
+    {
+      "category": "Dogs",
+      "capacity": 6
+    },
+    {
+      "category": "Fish",
+      "capacity": 9
+    },
+    {
+      "category": "Beach Toys",
+      "capacity": 9
+    },
+    {
+      "category": "Birds",
+      "capacity": 8
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 2,
+      "count": 0,
+      "category": "Flower"
+    }
+  ]
+}

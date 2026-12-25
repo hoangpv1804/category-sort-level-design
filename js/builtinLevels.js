@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:11:31.969Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:11:35.607Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -47358,6 +47358,462 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 9,
         "count": 15,
         "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_88",
+    "levelName": "Level_88",
+    "moveLimit": 75,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_baby_bibs",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_flower",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_animals",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_baby_bibs",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_cats",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_dogs",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_fish",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_beach_toys",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_birds",
+        "capacity": 8
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 2,
+        "count": 0,
+        "categoryId": "cat_flower"
       }
     ]
   }
