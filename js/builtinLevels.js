@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:01:28.325Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:01:31.614Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -27865,5 +27865,461 @@ export const BUILTIN_LEVEL_DEFS = [
       }
     ],
     "cabinetLocks": []
+  },
+  {
+    "id": "level_52",
+    "levelName": "Level_52",
+    "moveLimit": 74,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_fish",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_cats",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_dogs",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_dogs",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_birds",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_cats",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_garden_tools",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_lamps",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_fish",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_keys",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_flower",
+        "capacity": 7
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 7,
+        "count": 15,
+        "categoryId": null
+      }
+    ]
   }
 ];
