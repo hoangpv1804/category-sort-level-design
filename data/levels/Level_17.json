@@ -1,12 +1,12 @@
 {
   "levelName": "Level_17",
-  "moveLimit": 70,
+  "moveLimit": 53,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Bathroom",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,70 +27,7 @@
       ]
     },
     {
-      "displayName": "Drinks",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fast Food",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Flower",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Ice Cream",
+      "displayName": "First Aid",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +48,70 @@
       ]
     },
     {
-      "displayName": "Sushi",
+      "displayName": "Garden Tools",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -139,7 +139,7 @@
         {
           "items": [
             {
-              "category": "Fast Food",
+              "category": "Lamps",
               "spriteIndex": 5
             }
           ]
@@ -147,86 +147,16 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
+              "category": "Repair",
               "spriteIndex": 6
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Sushi",
+              "category": "Repair",
               "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         }
@@ -238,187 +168,23 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
+              "category": "Keys",
               "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
+              "category": "Lamps",
               "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
+              "category": "Keys",
               "spriteIndex": 9
             }
           ]
@@ -431,7 +197,15 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
+              "category": "Repair",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
               "spriteIndex": 10
             }
           ]
@@ -439,85 +213,7 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Flower",
+              "category": "Bathroom",
               "spriteIndex": 4
             }
           ]
@@ -533,24 +229,24 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Keys",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Lamps",
               "spriteIndex": 8
             },
             {
-              "category": "Flower",
-              "spriteIndex": 8
+              "category": "First Aid",
+              "spriteIndex": 13
             },
             {
-              "category": "Flower",
+              "category": "First Aid",
               "spriteIndex": 2
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 4
+              "category": "Bathroom",
+              "spriteIndex": 10
             }
           ]
         },
@@ -565,11 +261,131 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 1
-            },
+              "category": "Garden Tools",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Flower",
+              "category": "Keys",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
               "spriteIndex": 5
             }
           ]
@@ -577,24 +393,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 8
+              "category": "Garden Tools",
+              "spriteIndex": 7
             }
           ]
         }
@@ -606,56 +406,44 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 10
+              "category": "Repair",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "First Aid",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
+              "category": "Garden Tools",
               "spriteIndex": 1
             }
           ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 11
+            }
+          ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
+              "category": "Bathroom",
               "spriteIndex": 15
             }
           ]
@@ -663,8 +451,49 @@
         {
           "items": [
             {
-              "category": "Fast Food",
+              "category": "Bathroom",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
               "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -673,29 +502,40 @@
   ],
   "boxQueue": [
     {
-      "category": "Fast Food",
-      "capacity": 10
-    },
-    {
-      "category": "Baby Bibs",
-      "capacity": 9
-    },
-    {
-      "category": "Drinks",
-      "capacity": 11
-    },
-    {
-      "category": "Ice Cream",
+      "category": "Keys",
       "capacity": 8
     },
     {
-      "category": "Flower",
-      "capacity": 12
+      "category": "Repair",
+      "capacity": 7
     },
     {
-      "category": "Sushi",
-      "capacity": 9
+      "category": "Garden Tools",
+      "capacity": 8
+    },
+    {
+      "category": "Bathroom",
+      "capacity": 6
+    },
+    {
+      "category": "First Aid",
+      "capacity": 5
+    },
+    {
+      "category": "Lamps",
+      "capacity": 5
     }
   ],
-  "cabinetLocks": []
+  "cabinetLocks": [
+    {
+      "cabinet": 1,
+      "count": 10,
+      "category": null
+    },
+    {
+      "cabinet": 2,
+      "count": 10,
+      "category": null
+    }
+  ]
 }
