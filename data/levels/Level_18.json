@@ -48,48 +48,6 @@
       ]
     },
     {
-      "displayName": "Cats",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Dogs",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Fish",
       "itemSprites": [
         "Item_1",
@@ -132,6 +90,27 @@
       ]
     },
     {
+      "displayName": "Fruits",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
       "displayName": "Mushroom",
       "itemSprites": [
         "1",
@@ -150,6 +129,27 @@
         "14",
         "15",
         "16"
+      ]
+    },
+    {
+      "displayName": "Seashells",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -234,8 +234,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 6
+              "category": "Seashells",
+              "spriteIndex": 9
             }
           ]
         }
@@ -284,16 +284,16 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 7
+              "category": "Seashells",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 4
+              "category": "Seashells",
+              "spriteIndex": 6
             }
           ]
         }
@@ -305,16 +305,16 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 10
+              "category": "Seashells",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 5
+              "category": "Seashells",
+              "spriteIndex": 3
             }
           ]
         },
@@ -350,8 +350,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 14
+              "category": "Seashells",
+              "spriteIndex": 15
             }
           ]
         }
@@ -392,8 +392,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 0
+              "category": "Fruits",
+              "spriteIndex": 13
             }
           ]
         },
@@ -450,8 +450,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 6
+              "category": "Fruits",
+              "spriteIndex": 0
             }
           ]
         },
@@ -466,8 +466,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 10
+              "category": "Fruits",
+              "spriteIndex": 3
             }
           ]
         }
@@ -487,8 +487,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 8
+              "category": "Fruits",
+              "spriteIndex": 11
             }
           ]
         },
@@ -566,16 +566,16 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 4
+              "category": "Fruits",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 13
+              "category": "Fruits",
+              "spriteIndex": 4
             }
           ]
         },
@@ -603,8 +603,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 15
+              "category": "Fruits",
+              "spriteIndex": 6
             }
           ]
         },
@@ -629,7 +629,7 @@
       "capacity": 5
     },
     {
-      "category": "Dogs",
+      "category": "Seashells",
       "capacity": 6
     },
     {
@@ -641,7 +641,7 @@
       "capacity": 6
     },
     {
-      "category": "Cats",
+      "category": "Fruits",
       "capacity": 7
     },
     {
