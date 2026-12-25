@@ -265,12 +265,24 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 3
+              "category": "Repair",
+              "spriteIndex": 15
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 2
+              "category": "Keys",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 11
             }
           ]
         },
@@ -278,10 +290,39 @@
           "items": [
             {
               "category": "Garden Tools",
-              "spriteIndex": 1
+              "spriteIndex": 6
             },
             {
+              "category": "Radio",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Smartphones",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Candle",
               "spriteIndex": 8
             }
           ]
@@ -289,8 +330,8 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 12
+              "category": "Smartphones",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -305,73 +346,8 @@
       "slots": [
         {
           "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            },
             {
               "category": "Bathroom",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
               "spriteIndex": 14
             },
             {
@@ -379,6 +355,30 @@
               "spriteIndex": 9
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         }
       ]
     },
@@ -388,24 +388,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Repair",
-              "spriteIndex": 4
+              "category": "Bathroom",
+              "spriteIndex": 12
             }
           ]
         },
@@ -413,57 +397,7 @@
           "items": [
             {
               "category": "Hair Dryer",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "spriteIndex": 13
             }
           ]
         },
@@ -471,23 +405,7 @@
           "items": [
             {
               "category": "First Aid",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
               "spriteIndex": 9
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 6
             }
           ]
         }
@@ -503,23 +421,23 @@
           "items": [
             {
               "category": "Repair",
-              "spriteIndex": 0
+              "spriteIndex": 3
             },
             {
               "category": "Candle",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Clock",
               "spriteIndex": 11
             },
             {
-              "category": "Bathroom",
-              "spriteIndex": 0
+              "category": "Rotary Phones",
+              "spriteIndex": 14
             },
             {
-              "category": "Keys",
+              "category": "Clock",
               "spriteIndex": 15
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 5
             }
           ]
         },
@@ -534,161 +452,38 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 7
+              "category": "Lamps",
+              "spriteIndex": 12
             },
             {
-              "category": "Bathroom",
-              "spriteIndex": 12
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 11
+              "category": "Rotary Phones",
+              "spriteIndex": 12
             },
             {
               "category": "Candle",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
               "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
+              "category": "Repair",
               "spriteIndex": 4
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 15
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 6
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            }
-          ]
         }
       ]
     },
@@ -698,20 +493,8 @@
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 15
+              "category": "Bathroom",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -723,47 +506,18 @@
           "items": [
             {
               "category": "Garden Tools",
-              "spriteIndex": 15
+              "spriteIndex": 5
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 12
+              "category": "Keys",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
+              "category": "Garden Tools",
               "spriteIndex": 10
             },
             {
@@ -780,36 +534,36 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "First Aid",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
               "spriteIndex": 14
             },
             {
-              "category": "Keys",
-              "spriteIndex": 9
+              "category": "Radio",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -818,35 +572,35 @@
     {
       "kind": 0,
       "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 0
-            }
-          ]
-        },
         {
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 7
+              "spriteIndex": 1
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Garden Tools",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 9
+              "category": "Hair Dryer",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -862,19 +616,19 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Bathroom",
               "spriteIndex": 3
             },
             {
-              "category": "Clock",
-              "spriteIndex": 6
+              "category": "Radio",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
+              "category": "Hair Dryer",
               "spriteIndex": 12
             },
             {
@@ -886,12 +640,94 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Smartphones",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
               "spriteIndex": 4
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 5
             }
           ]
         }
@@ -906,24 +742,24 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 8
+              "category": "Rotary Phones",
+              "spriteIndex": 13
             },
             {
-              "category": "Bathroom",
+              "category": "First Aid",
               "spriteIndex": 11
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 15
+              "category": "First Aid",
+              "spriteIndex": 7
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 0
+              "category": "Garden Tools",
+              "spriteIndex": 7
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 0
+              "category": "Candle",
+              "spriteIndex": 6
             }
           ]
         },
@@ -938,8 +774,49 @@
         {
           "items": [
             {
+              "category": "Repair",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Bathroom",
-              "spriteIndex": 8
+              "spriteIndex": 2
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -950,11 +827,40 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 4
+              "category": "Bathroom",
+              "spriteIndex": 0
             },
             {
-              "category": "Candle",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Clock",
               "spriteIndex": 10
             }
           ]
@@ -962,12 +868,106 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 3
+              "category": "Rotary Phones",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 10
             },
             {
               "category": "Radio",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Keys",
               "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -976,43 +976,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Garden Tools",
-      "capacity": 7
-    },
-    {
-      "category": "Rotary Phones",
-      "capacity": 6
-    },
-    {
       "category": "Lamps",
-      "capacity": 6
-    },
-    {
-      "category": "Hair Dryer",
-      "capacity": 7
-    },
-    {
-      "category": "Repair",
-      "capacity": 6
-    },
-    {
-      "category": "Radio",
-      "capacity": 8
-    },
-    {
-      "category": "Clock",
-      "capacity": 6
-    },
-    {
-      "category": "Smartphones",
-      "capacity": 9
-    },
-    {
-      "category": "First Aid",
-      "capacity": 6
-    },
-    {
-      "category": "Keys",
       "capacity": 6
     },
     {
@@ -1020,7 +984,43 @@
       "capacity": 9
     },
     {
+      "category": "Hair Dryer",
+      "capacity": 7
+    },
+    {
+      "category": "Smartphones",
+      "capacity": 9
+    },
+    {
+      "category": "Repair",
+      "capacity": 6
+    },
+    {
+      "category": "Rotary Phones",
+      "capacity": 6
+    },
+    {
+      "category": "First Aid",
+      "capacity": 6
+    },
+    {
+      "category": "Garden Tools",
+      "capacity": 7
+    },
+    {
+      "category": "Clock",
+      "capacity": 6
+    },
+    {
       "category": "Candle",
+      "capacity": 6
+    },
+    {
+      "category": "Radio",
+      "capacity": 8
+    },
+    {
+      "category": "Keys",
       "capacity": 6
     }
   ],
