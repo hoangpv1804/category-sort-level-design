@@ -1,0 +1,651 @@
+{
+  "levelName": "Level_68",
+  "moveLimit": 77,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Birds",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Garden Tools",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Jam Jars",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Juice",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Garden Tools",
+      "capacity": 8
+    },
+    {
+      "category": "Jam Jars",
+      "capacity": 9
+    },
+    {
+      "category": "Tote Bags",
+      "capacity": 6
+    },
+    {
+      "category": "Flower",
+      "capacity": 9
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 7
+    },
+    {
+      "category": "Juice",
+      "capacity": 7
+    },
+    {
+      "category": "Fruits",
+      "capacity": 9
+    },
+    {
+      "category": "Birds",
+      "capacity": 8
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 2,
+      "count": 12,
+      "category": null
+    }
+  ]
+}
