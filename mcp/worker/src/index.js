@@ -3,12 +3,12 @@
 
 import { exportLevelToJson, generateCSharpStructs } from '../../../js/schema.js';
 import { validateLevel } from '../../../js/validator.js';
+import { evaluateLevelWinrate, generateLevelBySpec } from '../../../js/botEvaluator.js';
 import {
   getCategories,
   findLevelIndex,
   normalizeExternalLevelInput,
-  applyEditOps,
-  simulateLevel
+  applyEditOps
 } from './opsAndSim.js';
 import {
   getRepoConfig,
@@ -157,15 +157,73 @@ const TOOLS = [
     }
   },
   {
+    name: 'generate_level',
+    description: 'Auto-generate a valid, solvable level by target difficulty (normal >95%, hard >65%, super_hard >40%), exact boxCount (= distinct categories, 1 box per category), optional specific categories, and optional trap config (dispensers, step locks, category locks). Any omitted parameter is chosen automatically. Saves & commits to the GitHub "deploy" branch by default.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        levelName: { type: 'string', description: 'Optional level name (defaults to next Level_XX).' },
+        difficulty: {
+          type: 'string',
+          enum: ['normal', 'hard', 'super_hard'],
+          description: 'Target winrate tier: normal (>95%), hard (>65%), super_hard (>40%). Default: normal.'
+        },
+        boxCount: {
+          type: 'integer',
+          description: 'Number of boxes (= number of distinct categories; 1 box per category). Optional.'
+        },
+        categories: {
+          type: 'array',
+          items: { type: 'string' },
+          description: 'Optional list of specific category displayNames or IDs to include (remaining boxes filled with random distinct categories).'
+        },
+        boxCapacity: {
+          description: 'Optional items per box: integer (e.g. 4) or [min, max] array (e.g. [3, 4]). Default: 3..4.'
+        },
+        columns: { type: 'integer', description: 'Optional grid columns (1..8).' },
+        cabinetCount: { type: 'integer', description: 'Optional total cabinet count.' },
+        visibleBoxCount: { type: 'integer', description: 'Optional visible active boxes (default: 2).' },
+        visibleRowsWhenFalling: { type: 'integer', description: 'Optional falling rows (0 = static cabinets).' },
+        moveLimit: { type: 'integer', description: 'Optional move limit (auto-calculated if omitted).' },
+        traps: {
+          type: 'object',
+          description: 'Optional trap configuration.',
+          properties: {
+            dispenserCount: { type: 'integer', description: 'Number of Dispenser cabinets (1 slot queue each).' },
+            dispenserItems: { type: 'integer', description: 'Queue length per Dispenser (2..10, default 5).' },
+            stepLockCount: { type: 'integer', description: 'Number of step-locked cabinets.' },
+            lockSteps: { type: 'integer', description: 'Steps to unlock each step lock (default auto/8).' },
+            categoryLockCount: { type: 'integer', description: 'Number of category-locked cabinets.' }
+          }
+        },
+        strategy: {
+          type: 'string',
+          enum: ['smart', 'casual'],
+          description: 'Bot mode used to evaluate winrate (default: smart).'
+        },
+        trials: {
+          type: 'integer',
+          enum: [100, 300, 500],
+          description: 'Number of autoplay evaluation trials (default: 100).'
+        },
+        autoOrderBoxes: { type: 'boolean', description: 'Auto-arrange boxQueue order to find solvable layout (default: true).' },
+        save: { type: 'boolean', description: 'Save and commit to GitHub deploy branch (default: true). Set false for dry-run.' },
+        overwrite: { type: 'boolean', description: 'Overwrite if levelName already exists (default: false).' },
+        commitMessage: { type: 'string', description: 'Optional custom commit message.' }
+      }
+    }
+  },
+  {
     name: 'simulate_level',
-    description: 'Run headless playtest bot trials on a saved or draft level to measure win rate, deadlocks, and average moves.',
+    description: 'Run headless playtest bot trials (Smart Bot or Casual Bot) on a saved or draft level to measure win rate, difficulty tier (Normal >95% / Hard >65% / Super Hard >40%), deadlocks, avg moves, and buffer peak.',
     inputSchema: {
       type: 'object',
       properties: {
         levelName: { type: 'string' },
         level: { type: 'object' },
-        trials: { type: 'integer' },
-        holdingOpen: { type: 'integer' }
+        strategy: { type: 'string', enum: ['smart', 'casual'], description: 'Bot strategy (default: smart).' },
+        trials: { type: 'integer', description: 'Number of trials (1..500, default: 100).' },
+        holdingOpen: { type: 'integer', description: 'Open buffer slots (1..5, default: 4).' }
       }
     }
   },
@@ -396,6 +454,48 @@ async function handleToolCall(env, name, args = {}) {
       };
     }
 
+    case 'generate_level': {
+      const { levels } = await loadLevelsFromGitHub(env);
+      const nextNum = String(levels.length + 1).padStart(2, '0');
+      const levelName = String(args.levelName || `Level_${nextNum}`).trim();
+
+      const existingIdx = findLevelIndex(levels, levelName);
+      if (args.save !== false && existingIdx !== -1 && !args.overwrite) {
+        throw new Error(`Level "${levelName}" already exists. Pass overwrite: true or choose another levelName.`);
+      }
+
+      const genRes = await generateLevelBySpec(categories, {
+        ...args,
+        levelName
+      });
+
+      let git = { committed: false };
+      const shouldSave = args.save !== false;
+      if (shouldSave) {
+        if (existingIdx !== -1) levels[existingIdx] = genRes.level;
+        else levels.push(genRes.level);
+
+        git = await commitLevelsToGitHub(env, levels, categories, {
+          message:
+            args.commitMessage ||
+            `feat(levels): generate ${genRes.level.levelName} (${genRes.tier.label}, ${genRes.report.winRate}% winrate)`,
+          changedLevelNames: [genRes.level.levelName]
+        });
+      }
+
+      return {
+        saved: shouldSave,
+        git,
+        matchedDifficulty: genRes.matched,
+        solvable: genRes.solvable,
+        testedCandidates: genRes.testedCandidates,
+        targetDifficulty: genRes.tier.label,
+        evaluation: genRes.report,
+        validation: validateLevel(genRes.level, categories),
+        level: exportLevelToJson(genRes.level, categories, 'normalized')
+      };
+    }
+
     case 'simulate_level': {
       let target;
       if (args.level) {
@@ -408,9 +508,10 @@ async function handleToolCall(env, name, args = {}) {
       } else {
         throw new Error('Provide either "levelName" or "level".');
       }
-      return simulateLevel(target, categories, {
-        trials: args.trials,
-        holdingOpen: args.holdingOpen
+      return evaluateLevelWinrate(target, categories, {
+        trials: args.trials ?? 100,
+        strategy: args.strategy || 'smart',
+        holdingOpen: args.holdingOpen ?? 4
       });
     }
 

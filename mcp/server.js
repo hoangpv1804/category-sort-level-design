@@ -7,6 +7,7 @@ import path from 'path';
 import readline from 'readline';
 import { exportLevelToJson, generateCSharpStructs } from '../js/schema.js';
 import { validateLevel } from '../js/validator.js';
+import { evaluateLevelWinrate, generateLevelBySpec } from '../js/botEvaluator.js';
 import {
   REPO_ROOT,
   DATA_LEVELS_DIR,
@@ -17,8 +18,7 @@ import {
   commitLevelsToDeployBranch,
   findLevelIndex,
   normalizeExternalLevelInput,
-  applyEditOps,
-  simulateLevel
+  applyEditOps
 } from './levelStore.js';
 
 const SERVER_INFO = {
@@ -267,27 +267,53 @@ const TOOLS = [
     }
   },
   {
-    name: 'simulate_level',
-    description: 'Run headless playtest bot trials on a saved level or draft level to check solvability, win rate, deadlocks, and average moves used.',
+    name: 'generate_level',
+    description: 'Auto-generate a valid, solvable level by target difficulty (normal >95%, hard >65%, super_hard >40%), exact boxCount (= distinct categories, 1 box per category), optional specific categories, and optional trap config (dispensers, step locks, category locks). Any omitted parameter is chosen automatically. Saves & auto-commits to "deploy" branch by default.',
     inputSchema: {
       type: 'object',
       properties: {
-        levelName: {
-          type: 'string',
-          description: 'Saved levelName or id to simulate.'
-        },
-        level: {
+        levelName: { type: 'string' },
+        difficulty: { type: 'string', enum: ['normal', 'hard', 'super_hard'] },
+        boxCount: { type: 'integer' },
+        categories: { type: 'array', items: { type: 'string' } },
+        boxCapacity: { description: 'Integer or [min, max] range.' },
+        columns: { type: 'integer' },
+        cabinetCount: { type: 'integer' },
+        visibleBoxCount: { type: 'integer' },
+        visibleRowsWhenFalling: { type: 'integer' },
+        moveLimit: { type: 'integer' },
+        traps: {
           type: 'object',
-          description: 'Optional draft level JSON object to simulate without saving.'
+          properties: {
+            dispenserCount: { type: 'integer' },
+            dispenserItems: { type: 'integer' },
+            stepLockCount: { type: 'integer' },
+            lockSteps: { type: 'integer' },
+            categoryLockCount: { type: 'integer' }
+          }
         },
-        trials: {
-          type: 'integer',
-          description: 'Number of bot trials (1..200, default 20).'
-        },
-        holdingOpen: {
-          type: 'integer',
-          description: 'Number of open buffer slots (default 4, max 5).'
-        }
+        strategy: { type: 'string', enum: ['smart', 'casual'] },
+        trials: { type: 'integer', enum: [100, 300, 500] },
+        autoOrderBoxes: { type: 'boolean' },
+        save: { type: 'boolean' },
+        overwrite: { type: 'boolean' },
+        autoCommit: { type: 'boolean' },
+        commitMessage: { type: 'string' },
+        push: { type: 'boolean' }
+      }
+    }
+  },
+  {
+    name: 'simulate_level',
+    description: 'Run headless playtest bot trials (Smart Bot or Casual Bot) on a saved or draft level to check win rate, difficulty tier, deadlocks, avg moves, and buffer peak.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        levelName: { type: 'string' },
+        level: { type: 'object' },
+        strategy: { type: 'string', enum: ['smart', 'casual'] },
+        trials: { type: 'integer' },
+        holdingOpen: { type: 'integer' }
       }
     }
   },
@@ -316,7 +342,7 @@ const TOOLS = [
   }
 ];
 
-function handleToolCall(name, args = {}) {
+async function handleToolCall(name, args = {}) {
   const categories = getCategories();
 
   switch (name) {
@@ -531,6 +557,49 @@ function handleToolCall(name, args = {}) {
       };
     }
 
+    case 'generate_level': {
+      const levels = loadAllLevels();
+      const nextNum = String(levels.length + 1).padStart(2, '0');
+      const levelName = String(args.levelName || `Level_${nextNum}`).trim();
+      const existingIdx = findLevelIndex(levels, levelName);
+      if (args.save !== false && existingIdx !== -1 && !args.overwrite) {
+        throw new Error(`Level "${levelName}" already exists. Pass overwrite: true or choose another levelName.`);
+      }
+
+      const genRes = await generateLevelBySpec(categories, {
+        ...args,
+        levelName
+      });
+
+      let gitResult = { branch: DEPLOY_BRANCH, committed: false };
+      const shouldSave = args.save !== false;
+      if (shouldSave) {
+        if (existingIdx !== -1) levels[existingIdx] = genRes.level;
+        else levels.push(genRes.level);
+        saveAllLevels(levels, categories);
+        if (args.autoCommit !== false) {
+          gitResult = commitLevelsToDeployBranch({
+            message:
+              args.commitMessage ||
+              `feat(levels): generate ${genRes.level.levelName} (${genRes.tier.label}, ${genRes.report.winRate}% winrate)`,
+            push: Boolean(args.push)
+          });
+        }
+      }
+
+      return {
+        saved: shouldSave,
+        git: gitResult,
+        matchedDifficulty: genRes.matched,
+        solvable: genRes.solvable,
+        testedCandidates: genRes.testedCandidates,
+        targetDifficulty: genRes.tier.label,
+        evaluation: genRes.report,
+        validation: validateLevel(genRes.level, categories),
+        level: exportLevelToJson(genRes.level, categories, 'normalized')
+      };
+    }
+
     case 'simulate_level': {
       let target;
       if (args.level) {
@@ -543,9 +612,10 @@ function handleToolCall(name, args = {}) {
       } else {
         throw new Error('Provide either "levelName" or "level".');
       }
-      return simulateLevel(target, categories, {
-        trials: args.trials,
-        holdingOpen: args.holdingOpen
+      return evaluateLevelWinrate(target, categories, {
+        trials: args.trials ?? 100,
+        strategy: args.strategy || 'smart',
+        holdingOpen: args.holdingOpen ?? 4
       });
     }
 
@@ -584,7 +654,7 @@ function send(msg) {
   process.stdout.write(JSON.stringify(msg) + '\n');
 }
 
-function handleMessage(msg) {
+async function handleMessage(msg) {
   if (!msg || typeof msg !== 'object') return;
   const { id, method, params } = msg;
 
@@ -628,7 +698,7 @@ function handleMessage(msg) {
       const toolName = params?.name;
       const toolArgs = params?.arguments || {};
       try {
-        const data = handleToolCall(toolName, toolArgs);
+        const data = await handleToolCall(toolName, toolArgs);
         send({
           jsonrpc: '2.0',
           id,

@@ -2,7 +2,12 @@
 // Mirrors Unity BoardModel rules: 4 open buffer slots, cabinet-wide queue[0] -> queue[1]
 // layer sync, Dispenser cabinets, count locks (per collected item), and category locks.
 
-import { CABINET_KIND, DISPENSER_SLOT, MAX_DISPENSER_ITEMS } from './schema.js';
+import {
+  CABINET_KIND,
+  DISPENSER_SLOT,
+  MAX_DISPENSER_ITEMS,
+  DEFAULT_VISIBLE_BOX_COUNT
+} from './schema.js';
 import { validateLevel, syncBoxQueueWithItems } from './validator.js';
 
 function advanceCabinetLayers(cab) {
@@ -805,4 +810,188 @@ export async function smartAutoFillLevel(
     level: finalCand,
     report: finalRep
   };
+}
+
+function resolveCatFromList(ref, allCategories) {
+  const key = String(ref || '').trim().toLowerCase();
+  const found = allCategories.find(
+    (c) =>
+      c.id.toLowerCase() === key ||
+      c.displayName.toLowerCase() === key ||
+      (c.guid && c.guid.toLowerCase() === key)
+  );
+  if (!found) {
+    throw new Error(`Unknown category "${ref}". Call list_categories to see valid category names/IDs.`);
+  }
+  return found;
+}
+
+/**
+ * Generate a complete, balanced, solvable level from high-level design specs.
+ * Rule: each category has exactly 1 box in boxQueue (boxCount === distinct categories used).
+ * Any unspecified parameter is automatically chosen based on difficulty & boxCount.
+ */
+export async function generateLevelBySpec(allCategories, spec = {}) {
+  const difficulty = DIFFICULTY_TIERS[spec.difficulty] ? spec.difficulty : 'normal';
+  const strategy = spec.strategy === 'casual' ? 'casual' : 'smart';
+  const trials = [100, 300, 500].includes(Number(spec.trials)) ? Number(spec.trials) : 100;
+  const holdingOpen = Math.min(5, Math.max(1, Number(spec.holdingOpen) || 4));
+  const visibleBoxCount = Math.max(1, Number(spec.visibleBoxCount) || DEFAULT_VISIBLE_BOX_COUNT);
+  const visibleRowsWhenFalling = Math.max(0, Number(spec.visibleRowsWhenFalling) || 0);
+
+  // 1. Resolve explicit categories (deduplicated: 1 box per category)
+  const chosenCats = [];
+  const chosenIds = new Set();
+  if (Array.isArray(spec.categories)) {
+    for (const ref of spec.categories) {
+      const cat = resolveCatFromList(ref, allCategories);
+      if (!chosenIds.has(cat.id)) {
+        chosenIds.add(cat.id);
+        chosenCats.push(cat);
+      }
+    }
+  }
+
+  // 2. Determine boxCount (= distinct category count)
+  const defaultBoxCount =
+    difficulty === 'normal' ? 7 : difficulty === 'hard' ? 10 : 12;
+  const requestedBoxCount = spec.boxCount !== undefined && spec.boxCount !== null
+    ? Math.max(2, Math.min(allCategories.length, Number(spec.boxCount)))
+    : Math.max(chosenCats.length, defaultBoxCount);
+  const targetBoxCount = Math.max(chosenCats.length, requestedBoxCount);
+
+  if (chosenCats.length < targetBoxCount) {
+    const remainingPool = shuffleInPlace(
+      allCategories.filter((c) => !chosenIds.has(c.id))
+    );
+    for (const c of remainingPool) {
+      if (chosenCats.length >= targetBoxCount) break;
+      chosenIds.add(c.id);
+      chosenCats.push(c);
+    }
+  }
+
+  // 3. Build boxQueue (1 box per category)
+  const boxQueue = chosenCats.map((cat) => {
+    let cap;
+    if (Array.isArray(spec.boxCapacity) && spec.boxCapacity.length >= 2) {
+      const lo = Math.max(2, Number(spec.boxCapacity[0]) || 3);
+      const hi = Math.max(lo, Number(spec.boxCapacity[1]) || 4);
+      cap = lo + Math.floor(Math.random() * (hi - lo + 1));
+    } else if (typeof spec.boxCapacity === 'number' && spec.boxCapacity >= 2) {
+      cap = Math.floor(spec.boxCapacity);
+    } else {
+      cap = Math.random() < 0.55 ? 4 : 3;
+    }
+    return { categoryId: cat.id, capacity: cap };
+  });
+
+  const totalItems = boxQueue.reduce((s, b) => s + b.capacity, 0);
+
+  // 4. Resolve traps configuration (dispensers, step locks, category locks)
+  const traps = spec.traps && typeof spec.traps === 'object' ? spec.traps : {};
+  const dispenserCount =
+    traps.dispenserCount !== undefined && traps.dispenserCount !== null
+      ? Math.max(0, Number(traps.dispenserCount))
+      : difficulty === 'normal'
+        ? 0
+        : difficulty === 'hard'
+          ? (totalItems >= 30 ? 1 : 0)
+          : (totalItems >= 36 ? 2 : 1);
+
+  const dispenserItems =
+    traps.dispenserItems !== undefined && traps.dispenserItems !== null
+      ? Math.min(MAX_DISPENSER_ITEMS, Math.max(2, Number(traps.dispenserItems)))
+      : 5;
+
+  const stepLockCount =
+    traps.stepLockCount !== undefined && traps.stepLockCount !== null
+      ? Math.max(0, Number(traps.stepLockCount))
+      : difficulty === 'normal'
+        ? 0
+        : 1;
+
+  const lockSteps =
+    traps.lockSteps !== undefined && traps.lockSteps !== null
+      ? Math.max(1, Number(traps.lockSteps))
+      : Math.max(4, Math.min(12, Math.round(totalItems * 0.2)));
+
+  const categoryLockCount =
+    traps.categoryLockCount !== undefined && traps.categoryLockCount !== null
+      ? Math.max(0, Number(traps.categoryLockCount))
+      : difficulty === 'super_hard'
+        ? 1
+        : 0;
+
+  // 5. Auto-size cabinetCount & columns if omitted
+  const hasFalling = visibleRowsWhenFalling > 0;
+  let cabinetCount;
+  if (spec.cabinetCount !== undefined && spec.cabinetCount !== null) {
+    cabinetCount = Math.max(dispenserCount + 1, Number(spec.cabinetCount));
+  } else if (hasFalling) {
+    const shelfItems = Math.max(0, totalItems - dispenserCount * dispenserItems);
+    cabinetCount = dispenserCount + Math.max(2, Math.ceil(shelfItems / 3));
+  } else {
+    // Target ~1.25 - 1.55 average layers on Shelf cabinets for interesting depth
+    const shelfItems = Math.max(0, totalItems - dispenserCount * dispenserItems);
+    const layerFactor = difficulty === 'normal' ? 1.15 : difficulty === 'hard' ? 1.35 : 1.5;
+    const shelfCabs = Math.max(2, Math.ceil(shelfItems / (3 * layerFactor)));
+    cabinetCount = dispenserCount + shelfCabs;
+  }
+
+  // Ensure enough cabinets for locks
+  const totalLocks = stepLockCount + categoryLockCount;
+  if (cabinetCount <= totalLocks) {
+    cabinetCount = totalLocks + 2;
+  }
+
+  const columns =
+    spec.columns !== undefined && spec.columns !== null
+      ? Math.min(8, Math.max(1, Number(spec.columns)))
+      : cabinetCount <= 6
+        ? 2
+        : 3;
+
+  // 6. Auto-size moveLimit if omitted
+  const defaultBuffer =
+    difficulty === 'normal' ? 10 : difficulty === 'hard' ? 8 : 7;
+  const moveLimit =
+    spec.moveLimit !== undefined && spec.moveLimit !== null
+      ? Math.max(totalItems, Number(spec.moveLimit))
+      : totalItems + defaultBuffer;
+
+  const levelName = String(spec.levelName || 'Generated_Level').trim();
+  const id =
+    levelName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '') ||
+    `lvl_${Date.now()}`;
+
+  const skeleton = {
+    id,
+    levelName,
+    moveLimit,
+    columns,
+    visibleBoxCount,
+    visibleRowsWhenFalling,
+    cabinets: Array.from({ length: cabinetCount }, () => ({
+      kind: CABINET_KIND.SHELF,
+      slots: [{ items: [] }, { items: [] }, { items: [] }]
+    })),
+    boxQueue,
+    cabinetLocks: []
+  };
+
+  // 7. Run Smart Auto-Fill solver with all constraints & traps
+  return smartAutoFillLevel(skeleton, allCategories, {
+    difficulty,
+    strategy,
+    trials,
+    holdingOpen,
+    maxCandidates: Number(spec.maxCandidates) || 30,
+    dispenserCount,
+    dispenserItems,
+    stepLockCount,
+    lockSteps,
+    categoryLockCount,
+    autoOrderBoxes: spec.autoOrderBoxes !== false
+  });
 }
