@@ -48,7 +48,28 @@
       ]
     },
     {
-      "displayName": "Dogs",
+      "displayName": "Drinks",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fish",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -87,27 +108,6 @@
         "item_14",
         "item_15",
         "item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
       ]
     },
     {
@@ -174,28 +174,28 @@
       ]
     },
     {
-      "displayName": "Mushroom",
+      "displayName": "Lamps",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Nuts",
+      "displayName": "Mushroom",
       "itemSprites": [
         "1",
         "2",
@@ -244,8 +244,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 6
+              "category": "Fish",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -268,8 +268,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 5
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
               "category": "Apron",
@@ -289,8 +289,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 8
+              "category": "Garden Tools",
+              "spriteIndex": 4
             }
           ]
         },
@@ -301,8 +301,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         },
@@ -342,8 +342,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 9
+              "category": "Lamps",
+              "spriteIndex": 10
             }
           ]
         },
@@ -367,8 +367,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 14
+              "category": "Fish",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -391,203 +391,10 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
+              "category": "Lamps",
               "spriteIndex": 5
             },
             {
-              "category": "Apron",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 6
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -601,269 +408,7 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Fruits",
+              "category": "Fish",
               "spriteIndex": 1
             }
           ]
@@ -871,8 +416,463 @@
         {
           "items": [
             {
-              "category": "Dogs",
+              "category": "Vegetables",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
               "spriteIndex": 10
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Apron",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Apron",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Apron",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Apron",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Apron",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 6
             },
             {
               "category": "Garden Tools",
@@ -888,8 +888,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 10
+              "category": "Juice",
+              "spriteIndex": 6
             },
             {
               "category": "Garden Tools",
@@ -945,8 +945,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 6
+              "category": "Drinks",
+              "spriteIndex": 12
             }
           ]
         },
@@ -975,7 +975,7 @@
       "capacity": 8
     },
     {
-      "category": "Dogs",
+      "category": "Fish",
       "capacity": 9
     },
     {
@@ -987,11 +987,11 @@
       "capacity": 6
     },
     {
-      "category": "Nuts",
+      "category": "Lamps",
       "capacity": 8
     },
     {
-      "category": "Fruits",
+      "category": "Drinks",
       "capacity": 7
     },
     {
