@@ -529,12 +529,12 @@
   "cabinetLocks": [
     {
       "cabinet": 1,
-      "count": 10,
+      "count": 5,
       "category": null
     },
     {
       "cabinet": 2,
-      "count": 10,
+      "count": 5,
       "category": null
     }
   ]
