@@ -244,15 +244,31 @@
         {
           "items": [
             {
-              "category": "Seashells",
+              "category": "Animals",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Corals",
               "spriteIndex": 7
             },
             {
               "category": "Beach Toys",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Birds",
               "spriteIndex": 3
             }
           ]
@@ -260,31 +276,15 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 15
-            },
-            {
               "category": "Submarines",
-              "spriteIndex": 0
+              "spriteIndex": 11
             },
             {
-              "category": "Animals",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 9
+              "category": "Birds",
+              "spriteIndex": 12
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Animals",
+              "category": "Seashells",
               "spriteIndex": 12
             }
           ]
@@ -298,120 +298,30 @@
           "items": [
             {
               "category": "Corals",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Beach Toys",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Flower",
               "spriteIndex": 4
             },
             {
-              "category": "Animals",
+              "category": "Dogs",
               "spriteIndex": 11
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 15
+            },
             {
               "category": "Dogs",
               "spriteIndex": 12
             },
             {
-              "category": "Birds",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Cats",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Dogs",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Animals",
               "spriteIndex": 8
             }
           ]
@@ -419,32 +329,16 @@
         {
           "items": [
             {
-              "category": "Dogs",
+              "category": "Animals",
               "spriteIndex": 11
             },
             {
-              "category": "Dogs",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 1
+              "category": "Mushroom",
+              "spriteIndex": 11
             },
             {
               "category": "Seashells",
               "spriteIndex": 0
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 11
             }
           ]
         }
@@ -459,24 +353,24 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Corals",
+              "category": "Submarines",
               "spriteIndex": 12
             },
             {
-              "category": "Corals",
-              "spriteIndex": 14
+              "category": "Dogs",
+              "spriteIndex": 15
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
+              "category": "Dogs",
+              "spriteIndex": 1
             },
             {
               "category": "Mushroom",
-              "spriteIndex": 12
+              "spriteIndex": 5
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 0
             }
           ]
         },
@@ -491,207 +385,48 @@
         {
           "items": [
             {
-              "category": "Cats",
+              "category": "Dogs",
               "spriteIndex": 14
             },
             {
-              "category": "Birds",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Dogs",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Corals",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
               "spriteIndex": 8
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 0
+              "category": "Seashells",
+              "spriteIndex": 3
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
-              "category": "Corals",
+              "category": "Submarines",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
               "spriteIndex": 13
             },
             {
-              "category": "Dogs",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Fish",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
               "spriteIndex": 9
             },
             {
-              "category": "Flower",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Cats",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Mushroom",
               "spriteIndex": 10
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 0
             }
           ]
         }
@@ -703,84 +438,15 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 7
+              "category": "Birds",
+              "spriteIndex": 5
             },
             {
               "category": "Flower",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Dogs",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
               "spriteIndex": 12
             },
             {
-              "category": "Flower",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Animals",
+              "category": "Cats",
               "spriteIndex": 14
             }
           ]
@@ -788,15 +454,190 @@
         {
           "items": [
             {
+              "category": "Submarines",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 9
+            },
+            {
               "category": "Beach Toys",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
               "spriteIndex": 14
             },
             {
               "category": "Flower",
-              "spriteIndex": 3
+              "spriteIndex": 15
             },
             {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Dogs",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Submarines",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Cats",
               "spriteIndex": 13
             }
           ]
@@ -809,15 +650,190 @@
         {
           "items": [
             {
-              "category": "Dogs",
+              "category": "Flower",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Beach Toys",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
               "spriteIndex": 6
             },
             {
-              "category": "Submarines",
-              "spriteIndex": 14
+              "category": "Dogs",
+              "spriteIndex": 9
             },
             {
-              "category": "Submarines",
+              "category": "Beach Toys",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Mushroom",
               "spriteIndex": 10
             }
           ]
@@ -825,32 +841,16 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 1
-            },
-            {
               "category": "Animals",
-              "spriteIndex": 7
+              "spriteIndex": 0
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 9
             }
           ]
         }
@@ -859,20 +859,24 @@
   ],
   "boxQueue": [
     {
-      "category": "Fish",
-      "capacity": 7
+      "category": "Submarines",
+      "capacity": 10
     },
     {
-      "category": "Cats",
-      "capacity": 10
+      "category": "Animals",
+      "capacity": 9
+    },
+    {
+      "category": "Birds",
+      "capacity": 9
     },
     {
       "category": "Corals",
       "capacity": 7
     },
     {
-      "category": "Beach Toys",
-      "capacity": 7
+      "category": "Flower",
+      "capacity": 9
     },
     {
       "category": "Dogs",
@@ -883,36 +887,32 @@
       "capacity": 8
     },
     {
+      "category": "Fish",
+      "capacity": 7
+    },
+    {
+      "category": "Cats",
+      "capacity": 10
+    },
+    {
+      "category": "Beach Toys",
+      "capacity": 7
+    },
+    {
       "category": "Seashells",
       "capacity": 10
-    },
-    {
-      "category": "Flower",
-      "capacity": 9
-    },
-    {
-      "category": "Birds",
-      "capacity": 9
-    },
-    {
-      "category": "Submarines",
-      "capacity": 10
-    },
-    {
-      "category": "Animals",
-      "capacity": 9
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 0,
+      "cabinet": 9,
       "count": 15,
       "category": null
     },
     {
-      "cabinet": 6,
+      "cabinet": 5,
       "count": 0,
-      "category": "Fish"
+      "category": "Submarines"
     }
   ]
 }
