@@ -6,108 +6,108 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Breakfast",
+      "displayName": "Corals",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Cupcakes",
+      "displayName": "Fish",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Drinks",
+      "displayName": "Seashells",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fast Food",
+      "displayName": "Ships",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fruits",
+      "displayName": "Submarines",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -118,32 +118,32 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
+              "category": "Seashells",
               "spriteIndex": 9
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 14
+              "category": "Ships",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 8
+              "category": "Fish",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 10
             }
           ]
         }
@@ -155,48 +155,11 @@
         {
           "items": [
             {
-              "category": "Breakfast",
+              "category": "Fish",
               "spriteIndex": 11
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Fast Food",
+              "category": "Ships",
               "spriteIndex": 10
             }
           ]
@@ -204,24 +167,20 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 8
+              "category": "Seashells",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 0
+              "category": "Seashells",
+              "spriteIndex": 12
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 13
+              "category": "Submarines",
+              "spriteIndex": 10
             }
           ]
         }
@@ -233,23 +192,11 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Fast Food",
+              "category": "Corals",
               "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
             },
             {
-              "category": "Fast Food",
+              "category": "Submarines",
               "spriteIndex": 11
             }
           ]
@@ -257,12 +204,94 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Fish",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
               "spriteIndex": 15
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
             }
           ]
         }
@@ -274,57 +303,28 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 9
+              "category": "Corals",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Fish",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
               "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 11
             }
           ]
         }
@@ -333,23 +333,23 @@
   ],
   "boxQueue": [
     {
-      "category": "Breakfast",
+      "category": "Fish",
       "capacity": 6
     },
     {
-      "category": "Fruits",
+      "category": "Corals",
       "capacity": 5
     },
     {
-      "category": "Drinks",
+      "category": "Seashells",
       "capacity": 6
     },
     {
-      "category": "Cupcakes",
+      "category": "Ships",
       "capacity": 5
     },
     {
-      "category": "Fast Food",
+      "category": "Submarines",
       "capacity": 7
     }
   ],
