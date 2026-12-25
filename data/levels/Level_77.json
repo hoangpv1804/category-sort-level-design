@@ -27,27 +27,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Birds",
       "itemSprites": [
         "Item_1",
@@ -216,6 +195,27 @@
       ]
     },
     {
+      "displayName": "Snacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Submarines",
       "itemSprites": [
         "Item_1",
@@ -252,8 +252,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 9
             }
           ]
         },
@@ -268,8 +268,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 3
+              "category": "Snacks",
+              "spriteIndex": 10
             }
           ]
         },
@@ -511,8 +511,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 6
+              "category": "Snacks",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -584,8 +584,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Snacks",
+              "spriteIndex": 7
             }
           ]
         }
@@ -633,7 +633,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Beach Toys",
+              "category": "Snacks",
               "spriteIndex": 2
             },
             {
@@ -658,8 +658,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 5
+              "category": "Snacks",
+              "spriteIndex": 6
             }
           ]
         },
@@ -780,8 +780,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Snacks",
+              "spriteIndex": 14
             }
           ]
         },
@@ -895,7 +895,7 @@
       "capacity": 10
     },
     {
-      "category": "Beach Toys",
+      "category": "Snacks",
       "capacity": 7
     },
     {
