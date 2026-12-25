@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:20.823Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:24.310Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -42379,5 +42379,503 @@ export const BUILTIN_LEVEL_DEFS = [
       }
     ],
     "cabinetLocks": []
+  },
+  {
+    "id": "level_79",
+    "levelName": "Level_79",
+    "moveLimit": 84,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_egypt",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_bells",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_egypt",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_bells",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_clock",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_lamps",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_keys",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_ships",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_chess",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_rotary_phones",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_candle",
+        "capacity": 7
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 3,
+        "count": 8,
+        "categoryId": null
+      }
+    ]
   }
 ];
