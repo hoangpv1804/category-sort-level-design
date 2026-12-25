@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Backpacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Bathroom",
       "itemSprites": [
         "Item_1",
@@ -90,24 +111,24 @@
       ]
     },
     {
-      "displayName": "Garden Tools",
+      "displayName": "Flower",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -216,27 +237,6 @@
       ]
     },
     {
-      "displayName": "Rotary Phones",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Smartphones",
       "itemSprites": [
         "Item_1",
@@ -266,7 +266,7 @@
           "items": [
             {
               "category": "Repair",
-              "spriteIndex": 15
+              "spriteIndex": 13
             },
             {
               "category": "Keys",
@@ -281,16 +281,16 @@
               "spriteIndex": 9
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 11
+              "category": "Flower",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 6
+              "category": "Flower",
+              "spriteIndex": 7
             },
             {
               "category": "Radio",
@@ -307,11 +307,11 @@
           "items": [
             {
               "category": "Smartphones",
-              "spriteIndex": 13
+              "spriteIndex": 9
             },
             {
               "category": "Radio",
-              "spriteIndex": 11
+              "spriteIndex": 15
             }
           ]
         },
@@ -319,7 +319,7 @@
           "items": [
             {
               "category": "Lamps",
-              "spriteIndex": 7
+              "spriteIndex": 5
             },
             {
               "category": "Candle",
@@ -348,7 +348,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 14
+              "spriteIndex": 7
             },
             {
               "category": "Radio",
@@ -359,8 +359,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 15
+              "category": "Backpacks",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -371,8 +371,8 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 9
+              "category": "Flower",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -432,8 +432,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 14
+              "category": "Backpacks",
+              "spriteIndex": 10
             },
             {
               "category": "Clock",
@@ -464,8 +464,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 12
+              "category": "Backpacks",
+              "spriteIndex": 13
             },
             {
               "category": "Candle",
@@ -505,8 +505,8 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 5
+              "category": "Flower",
+              "spriteIndex": 11
             },
             {
               "category": "Keys",
@@ -517,8 +517,8 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 10
+              "category": "Flower",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -551,7 +551,7 @@
             },
             {
               "category": "Radio",
-              "spriteIndex": 12
+              "spriteIndex": 2
             }
           ]
         },
@@ -559,7 +559,7 @@
           "items": [
             {
               "category": "First Aid",
-              "spriteIndex": 8
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -576,11 +576,11 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 1
+              "spriteIndex": 6
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 8
+              "category": "Flower",
+              "spriteIndex": 6
             }
           ]
         },
@@ -617,7 +617,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 3
+              "spriteIndex": 9
             },
             {
               "category": "Radio",
@@ -674,7 +674,7 @@
             },
             {
               "category": "Candle",
-              "spriteIndex": 9
+              "spriteIndex": 11
             }
           ]
         },
@@ -682,7 +682,7 @@
           "items": [
             {
               "category": "Lamps",
-              "spriteIndex": 9
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -710,8 +710,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 10
+              "category": "Backpacks",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -723,7 +723,7 @@
           "items": [
             {
               "category": "Repair",
-              "spriteIndex": 2
+              "spriteIndex": 9
             },
             {
               "category": "Keys",
@@ -742,8 +742,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 13
+              "category": "Backpacks",
+              "spriteIndex": 4
             },
             {
               "category": "First Aid",
@@ -751,11 +751,11 @@
             },
             {
               "category": "First Aid",
-              "spriteIndex": 7
+              "spriteIndex": 15
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 7
+              "category": "Flower",
+              "spriteIndex": 5
             },
             {
               "category": "Candle",
@@ -787,7 +787,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 2
+              "spriteIndex": 5
             },
             {
               "category": "Clock",
@@ -868,8 +868,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 11
+              "category": "Backpacks",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -996,7 +996,7 @@
       "capacity": 6
     },
     {
-      "category": "Rotary Phones",
+      "category": "Backpacks",
       "capacity": 6
     },
     {
@@ -1004,7 +1004,7 @@
       "capacity": 6
     },
     {
-      "category": "Garden Tools",
+      "category": "Flower",
       "capacity": 7
     },
     {
