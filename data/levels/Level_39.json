@@ -48,6 +48,48 @@
       ]
     },
     {
+      "displayName": "Drinks",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fast Food",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
       "displayName": "Gifts",
       "itemSprites": [
         "Item_1",
@@ -111,49 +153,7 @@
       ]
     },
     {
-      "displayName": "Perfume Bottles",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Smartphones",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Tote Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,8 +181,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 5
+              "category": "Fast Food",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -193,8 +193,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 14
+              "category": "Fast Food",
+              "spriteIndex": 1
             },
             {
               "category": "Clock",
@@ -205,8 +205,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 12
+              "category": "Drinks",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -333,8 +333,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 1
+              "category": "Drinks",
+              "spriteIndex": 10
             }
           ]
         },
@@ -349,8 +349,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 2
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         }
@@ -370,8 +370,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 9
+              "category": "Fast Food",
+              "spriteIndex": 14
             }
           ]
         },
@@ -391,16 +391,16 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 8
+              "category": "Drinks",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 9
+              "category": "Drinks",
+              "spriteIndex": 11
             }
           ]
         },
@@ -486,7 +486,7 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
+              "category": "Drinks",
               "spriteIndex": 3
             }
           ]
@@ -494,8 +494,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 3
+              "category": "Fast Food",
+              "spriteIndex": 6
             }
           ]
         }
@@ -613,8 +613,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 10
+              "category": "Fast Food",
+              "spriteIndex": 11
             },
             {
               "category": "Gifts",
@@ -685,7 +685,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Tote Bags",
+      "category": "Drinks",
       "capacity": 6
     },
     {
@@ -697,7 +697,7 @@
       "capacity": 7
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Fast Food",
       "capacity": 5
     },
     {
@@ -721,7 +721,7 @@
     {
       "cabinet": 11,
       "count": 0,
-      "category": "Perfume Bottles"
+      "category": "Fast Food"
     }
   ]
 }
