@@ -69,6 +69,27 @@
       ]
     },
     {
+      "displayName": "Clock",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Hair Dryer",
       "itemSprites": [
         "Item_1",
@@ -111,7 +132,7 @@
       ]
     },
     {
-      "displayName": "Makeup",
+      "displayName": "Keys",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +153,7 @@
       ]
     },
     {
-      "displayName": "Nail Polish",
+      "displayName": "Lamps",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,28 +174,7 @@
       ]
     },
     {
-      "displayName": "Perfume Bottles",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Tote Bags",
+      "displayName": "Smartphones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -206,16 +206,16 @@
               "spriteIndex": 3
             },
             {
-              "category": "Makeup",
-              "spriteIndex": 15
+              "category": "Lamps",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 1
+              "category": "Clock",
+              "spriteIndex": 14
             },
             {
               "category": "Backpacks",
@@ -230,8 +230,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Nail Polish",
-              "spriteIndex": 9
+              "category": "Keys",
+              "spriteIndex": 2
             }
           ]
         }
@@ -244,7 +244,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 0
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -267,8 +267,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 5
+              "category": "Clock",
+              "spriteIndex": 9
             },
             {
               "category": "Backpacks",
@@ -297,7 +297,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 3
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -309,11 +309,11 @@
           "items": [
             {
               "category": "Handbag",
-              "spriteIndex": 5
+              "spriteIndex": 1
             },
             {
-              "category": "Nail Polish",
-              "spriteIndex": 8
+              "category": "Keys",
+              "spriteIndex": 13
             }
           ]
         }
@@ -329,8 +329,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Nail Polish",
-              "spriteIndex": 5
+              "category": "Keys",
+              "spriteIndex": 3
             }
           ]
         },
@@ -353,8 +353,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 13
+              "category": "Smartphones",
+              "spriteIndex": 9
             }
           ]
         }
@@ -366,12 +366,12 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 0
+              "category": "Clock",
+              "spriteIndex": 4
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 10
+              "category": "Smartphones",
+              "spriteIndex": 5
             }
           ]
         },
@@ -391,7 +391,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 4
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -408,7 +408,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 1
+              "spriteIndex": 8
             }
           ]
         },
@@ -448,8 +448,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 9
+              "category": "Smartphones",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -464,130 +464,7 @@
               "spriteIndex": 10
             },
             {
-              "category": "Makeup",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Backpacks",
+              "category": "Lamps",
               "spriteIndex": 11
             }
           ]
@@ -600,7 +477,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Candle",
               "spriteIndex": 2
             },
             {
@@ -612,90 +489,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 4
+              "category": "Clock",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -706,12 +501,217 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
+              "category": "Candle",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Smartphones",
               "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 10
             },
             {
-              "category": "Makeup",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Backpacks",
               "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Bathroom",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
             }
           ]
         }
@@ -780,7 +780,7 @@
         {
           "items": [
             {
-              "category": "Makeup",
+              "category": "Lamps",
               "spriteIndex": 12
             }
           ]
@@ -802,7 +802,7 @@
       "capacity": 8
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Clock",
       "capacity": 6
     },
     {
@@ -810,11 +810,11 @@
       "capacity": 7
     },
     {
-      "category": "Makeup",
+      "category": "Lamps",
       "capacity": 6
     },
     {
-      "category": "Tote Bags",
+      "category": "Smartphones",
       "capacity": 8
     },
     {
@@ -822,7 +822,7 @@
       "capacity": 8
     },
     {
-      "category": "Nail Polish",
+      "category": "Keys",
       "capacity": 6
     }
   ],
