@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:24.310Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:28.054Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -42874,6 +42874,784 @@ export const BUILTIN_LEVEL_DEFS = [
       {
         "cabinet": 3,
         "count": 8,
+        "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_80",
+    "levelName": "Level_80",
+    "moveLimit": 134,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_nail_polish",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_coffee_drinks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_makeup",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_perfume_bottles",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_backpacks",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_textbooks",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_handbag",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_gifts",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_perfume_bottles",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_clock",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_tote_bags",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_board_games",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_handbag",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_hair_dryer",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_cupcakes",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_backpacks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_nail_polish",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_coffee_drinks",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_gifts",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_makeup",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_smartphones",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_textbooks",
+        "capacity": 9
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 1,
+        "count": 8,
+        "categoryId": null
+      },
+      {
+        "cabinet": 8,
+        "count": 0,
+        "categoryId": "cat_clock"
+      },
+      {
+        "cabinet": 9,
+        "count": 0,
+        "categoryId": "cat_perfume_bottles"
+      },
+      {
+        "cabinet": 11,
+        "count": 12,
         "categoryId": null
       }
     ]
