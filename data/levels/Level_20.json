@@ -1,12 +1,12 @@
 {
   "levelName": "Level_20",
-  "moveLimit": 90,
+  "moveLimit": 88,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Coffee Drinks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +27,28 @@
       ]
     },
     {
-      "displayName": "Breakfast",
+      "displayName": "Cupcakes",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -69,28 +90,7 @@
       ]
     },
     {
-      "displayName": "Fruits",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Jam Jars",
+      "displayName": "Ice Cream",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,28 +153,7 @@
       ]
     },
     {
-      "displayName": "Nuts",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
+      "displayName": "Sauces",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -216,24 +195,24 @@
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Sushi",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -244,79 +223,38 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Juice",
               "spriteIndex": 7
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 11
+              "category": "Noodle",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 0
+              "category": "Noodle",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 4
             },
             {
               "category": null,
               "spriteIndex": 0
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 4
-            }
-          ]
         }
       ]
     },
@@ -326,86 +264,63 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
+              "category": "Ice Cream",
               "spriteIndex": 12
             },
             {
-              "category": "Noodle",
+              "category": "Coffee Drinks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Drinks",
               "spriteIndex": 4
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Jam Jars",
+              "category": "Juice",
               "spriteIndex": 8
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 6
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -414,64 +329,11 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Animals",
+              "category": "Sushi",
               "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 14
             },
             {
-              "category": "Breakfast",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
+              "category": "Noodle",
               "spriteIndex": 0
             }
           ]
@@ -487,24 +349,24 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 15
+              "category": "Ice Cream",
+              "spriteIndex": 8
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 0
+              "category": "Fast Food",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 1
             },
             {
               "category": "Noodle",
-              "spriteIndex": 3
+              "spriteIndex": 9
             },
             {
-              "category": "Animals",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 1
+              "category": "Fast Food",
+              "spriteIndex": 4
             }
           ]
         },
@@ -519,34 +381,198 @@
         {
           "items": [
             {
+              "category": "Juice",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Snacks",
               "spriteIndex": 8
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -561,21 +587,21 @@
           "items": [
             {
               "category": "Snacks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
               "spriteIndex": 7
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 13
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -584,55 +610,14 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
+              "category": "Cupcakes",
               "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 15
             },
             {
-              "category": "Seashells",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Noodle",
+              "category": "Coffee Drinks",
               "spriteIndex": 6
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 4
-            }
-          ]
         }
       ]
     },
@@ -643,146 +628,23 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 5
+              "spriteIndex": 1
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 3
+              "category": "Coffee Drinks",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Jam Jars",
+              "category": "Ice Cream",
               "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 3
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Jam Jars",
+              "category": "Cupcakes",
               "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Noodle",
-              "spriteIndex": 5
             }
           ]
         },
@@ -790,11 +652,11 @@
           "items": [
             {
               "category": "Snacks",
-              "spriteIndex": 10
+              "spriteIndex": 12
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 6
+              "category": "Cupcakes",
+              "spriteIndex": 0
             }
           ]
         }
@@ -806,38 +668,155 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 1
+              "category": "Drinks",
+              "spriteIndex": 14
             },
             {
               "category": null,
               "spriteIndex": 0
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": []
         }
       ]
     }
@@ -845,10 +824,6 @@
   "boxQueue": [
     {
       "category": "Juice",
-      "capacity": 6
-    },
-    {
-      "category": "Fruits",
       "capacity": 9
     },
     {
@@ -856,42 +831,47 @@
       "capacity": 7
     },
     {
-      "category": "Fast Food",
-      "capacity": 9
-    },
-    {
-      "category": "Breakfast",
+      "category": "Ice Cream",
       "capacity": 7
     },
     {
-      "category": "Seashells",
-      "capacity": 9
-    },
-    {
-      "category": "Animals",
-      "capacity": 7
-    },
-    {
-      "category": "Noodle",
-      "capacity": 5
-    },
-    {
-      "category": "Jam Jars",
+      "category": "Sushi",
       "capacity": 6
     },
     {
-      "category": "Vegetables",
+      "category": "Noodle",
+      "capacity": 9
+    },
+    {
+      "category": "Drinks",
+      "capacity": 6
+    },
+    {
+      "category": "Sauces",
+      "capacity": 6
+    },
+    {
+      "category": "Cupcakes",
+      "capacity": 7
+    },
+    {
+      "category": "Coffee Drinks",
       "capacity": 8
     },
     {
-      "category": "Nuts",
-      "capacity": 8
+      "category": "Fast Food",
+      "capacity": 9
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 14,
-      "count": 25,
+      "cabinet": 0,
+      "count": 10,
+      "category": null
+    },
+    {
+      "cabinet": 10,
+      "count": 8,
       "category": null
     }
   ]
