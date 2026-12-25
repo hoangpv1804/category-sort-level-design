@@ -48,6 +48,27 @@
       ]
     },
     {
+      "displayName": "Clock",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Hair Dryer",
       "itemSprites": [
         "Item_1",
@@ -132,28 +153,7 @@
       ]
     },
     {
-      "displayName": "Perfume Bottles",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Tote Bags",
+      "displayName": "Smartphones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -230,16 +230,16 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 4
+              "category": "Clock",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 9
+              "category": "Clock",
+              "spriteIndex": 4
             }
           ]
         }
@@ -292,20 +292,20 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
+              "category": "Smartphones",
               "spriteIndex": 5
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 14
+              "category": "Smartphones",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -316,8 +316,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 15
+              "category": "Clock",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -362,8 +362,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 10
+              "category": "Clock",
+              "spriteIndex": 13
             }
           ]
         },
@@ -456,7 +456,7 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
+              "category": "Clock",
               "spriteIndex": 0
             },
             {
@@ -481,8 +481,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 1
+              "category": "Smartphones",
+              "spriteIndex": 10
             }
           ]
         },
@@ -502,16 +502,16 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 3
+              "category": "Smartphones",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 14
+              "category": "Clock",
+              "spriteIndex": 5
             }
           ]
         },
@@ -531,8 +531,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 11
+              "category": "Clock",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -543,8 +543,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 2
+              "category": "Smartphones",
+              "spriteIndex": 12
             },
             {
               "category": "Nail Polish",
@@ -555,8 +555,8 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 7
+              "category": "Clock",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -637,8 +637,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 12
+              "category": "Smartphones",
+              "spriteIndex": 2
             },
             {
               "category": "Handbag",
@@ -679,7 +679,7 @@
           "items": [
             {
               "category": "Handbag",
-              "spriteIndex": 5
+              "spriteIndex": 1
             },
             {
               "category": "Nail Polish",
@@ -725,7 +725,7 @@
       "capacity": 6
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Clock",
       "capacity": 9
     },
     {
@@ -737,7 +737,7 @@
       "capacity": 9
     },
     {
-      "category": "Tote Bags",
+      "category": "Smartphones",
       "capacity": 6
     },
     {
