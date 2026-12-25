@@ -48,27 +48,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Birds",
       "itemSprites": [
         "Item_1",
@@ -171,6 +150,27 @@
         "item_14",
         "item_15",
         "item_16"
+      ]
+    },
+    {
+      "displayName": "Garden Tools",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -279,8 +279,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "Garden Tools",
+              "spriteIndex": 2
             }
           ]
         },
@@ -291,8 +291,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Garden Tools",
+              "spriteIndex": 11
             }
           ]
         }
@@ -328,8 +328,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Garden Tools",
+              "spriteIndex": 12
             }
           ]
         },
@@ -393,8 +393,8 @@
               "spriteIndex": 1
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 13
+              "category": "Garden Tools",
+              "spriteIndex": 1
             },
             {
               "category": "Fish",
@@ -471,8 +471,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 14
+              "category": "Garden Tools",
+              "spriteIndex": 8
             },
             {
               "category": "Dogs",
@@ -487,8 +487,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Garden Tools",
+              "spriteIndex": 9
             },
             {
               "category": "Birds",
@@ -508,8 +508,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 15
+              "category": "Garden Tools",
+              "spriteIndex": 5
             }
           ]
         },
@@ -532,8 +532,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 7
+              "category": "Garden Tools",
+              "spriteIndex": 0
             }
           ]
         }
@@ -561,8 +561,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 2
+              "category": "Garden Tools",
+              "spriteIndex": 13
             }
           ]
         },
@@ -607,7 +607,7 @@
       "capacity": 9
     },
     {
-      "category": "Beach Toys",
+      "category": "Garden Tools",
       "capacity": 9
     },
     {
