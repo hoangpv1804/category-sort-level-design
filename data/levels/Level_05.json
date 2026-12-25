@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Candle",
+      "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,24 +27,24 @@
       ]
     },
     {
-      "displayName": "Flower",
+      "displayName": "Bathroom",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -155,8 +155,8 @@
               "spriteIndex": 6
             },
             {
-              "category": "Candle",
-              "spriteIndex": 4
+              "category": "Backpacks",
+              "spriteIndex": 1
             }
           ]
         },
@@ -164,7 +164,7 @@
           "items": [
             {
               "category": "Makeup",
-              "spriteIndex": 2
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -208,8 +208,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Candle",
-              "spriteIndex": 13
+              "category": "Backpacks",
+              "spriteIndex": 0
             }
           ]
         }
@@ -245,8 +245,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 14
+              "category": "Bathroom",
+              "spriteIndex": 5
             },
             {
               "category": "Handbag",
@@ -278,8 +278,8 @@
               "spriteIndex": 6
             },
             {
-              "category": "Candle",
-              "spriteIndex": 5
+              "category": "Backpacks",
+              "spriteIndex": 14
             }
           ]
         },
@@ -315,20 +315,20 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 0
+              "category": "Bathroom",
+              "spriteIndex": 15
             },
             {
-              "category": "Candle",
-              "spriteIndex": 15
+              "category": "Backpacks",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 7
+              "category": "Bathroom",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -344,8 +344,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 13
+              "category": "Bathroom",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -368,8 +368,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 8
+              "category": "Bathroom",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -397,12 +397,12 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 4
+              "category": "Bathroom",
+              "spriteIndex": 12
             },
             {
-              "category": "Candle",
-              "spriteIndex": 2
+              "category": "Backpacks",
+              "spriteIndex": 5
             }
           ]
         },
@@ -450,8 +450,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 3
+              "category": "Bathroom",
+              "spriteIndex": 14
             },
             {
               "category": "Handbag",
@@ -471,8 +471,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Candle",
-              "spriteIndex": 10
+              "category": "Backpacks",
+              "spriteIndex": 15
             }
           ]
         },
@@ -495,8 +495,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Candle",
-              "spriteIndex": 12
+              "category": "Backpacks",
+              "spriteIndex": 8
             }
           ]
         }
@@ -513,7 +513,7 @@
       "capacity": 8
     },
     {
-      "category": "Flower",
+      "category": "Bathroom",
       "capacity": 7
     },
     {
@@ -525,7 +525,7 @@
       "capacity": 8
     },
     {
-      "category": "Candle",
+      "category": "Backpacks",
       "capacity": 7
     }
   ],
