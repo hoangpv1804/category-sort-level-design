@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Board Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Candle",
       "itemSprites": [
         "Item_1",
@@ -130,27 +151,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Rotary Phones",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     }
   ],
   "cabinets": [
@@ -201,8 +201,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 13
+              "category": "Board Games",
+              "spriteIndex": 4
             },
             {
               "category": "Candle",
@@ -242,8 +242,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 6
+              "category": "Board Games",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -336,8 +336,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 3
+              "category": "Board Games",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -476,8 +476,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 10
+              "category": "Board Games",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -529,7 +529,7 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
+              "category": "Board Games",
               "spriteIndex": 11
             },
             {
@@ -541,8 +541,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 1
+              "category": "Board Games",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -558,8 +558,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 2
+              "category": "Board Games",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -599,8 +599,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 15
+              "category": "Board Games",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -645,7 +645,7 @@
       "capacity": 7
     },
     {
-      "category": "Rotary Phones",
+      "category": "Board Games",
       "capacity": 8
     },
     {
