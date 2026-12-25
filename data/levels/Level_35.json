@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Beach Toys",
+      "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -234,8 +234,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 9
+              "category": "Backpacks",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -333,8 +333,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Backpacks",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -472,8 +472,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Backpacks",
+              "spriteIndex": 6
             }
           ]
         },
@@ -546,8 +546,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 5
+              "category": "Backpacks",
+              "spriteIndex": 13
             }
           ]
         },
@@ -596,8 +596,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 15
+              "category": "Backpacks",
+              "spriteIndex": 1
             },
             {
               "category": "Corals",
@@ -769,7 +769,7 @@
       "capacity": 6
     },
     {
-      "category": "Beach Toys",
+      "category": "Backpacks",
       "capacity": 5
     },
     {
