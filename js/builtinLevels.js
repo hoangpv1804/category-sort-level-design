@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:05:22.833Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:05:26.133Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -36512,6 +36512,488 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 1,
         "count": 0,
         "categoryId": "cat_hair_dryer"
+      }
+    ]
+  },
+  {
+    "id": "level_68",
+    "levelName": "Level_68",
+    "moveLimit": 77,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_vegetables",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_jam_jars",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_tote_bags",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_birds",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_garden_tools",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_jam_jars",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_tote_bags",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_flower",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_vegetables",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_juice",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_fruits",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_birds",
+        "capacity": 8
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 2,
+        "count": 12,
+        "categoryId": null
       }
     ]
   }
