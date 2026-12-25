@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Coffee Drinks",
+      "displayName": "Apron",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -24,27 +24,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
       ]
     },
     {
@@ -132,6 +111,27 @@
       ]
     },
     {
+      "displayName": "Mushroom",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Noodle",
       "itemSprites": [
         "1",
@@ -195,24 +195,24 @@
       ]
     },
     {
-      "displayName": "Sushi",
+      "displayName": "Vegetables",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -236,7 +236,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 8
+              "spriteIndex": 10
             },
             {
               "category": "Snacks",
@@ -277,7 +277,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 12
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -289,7 +289,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 9
+              "spriteIndex": 5
             },
             {
               "category": "Snacks",
@@ -305,8 +305,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 7
+              "category": "Vegetables",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -317,8 +317,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 13
+              "category": "Apron",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -346,8 +346,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 10
+              "category": "Apron",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -362,8 +362,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 14
+              "category": "Mushroom",
+              "spriteIndex": 1
             }
           ]
         },
@@ -374,8 +374,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 14
+              "category": "Apron",
+              "spriteIndex": 8
             }
           ]
         }
@@ -387,8 +387,8 @@
         {
           "items": [
             {
-              "category": "Sauces",
-              "spriteIndex": 9
+              "category": "Apron",
+              "spriteIndex": 10
             },
             {
               "category": "Fast Food",
@@ -432,7 +432,7 @@
           "items": [
             {
               "category": "Sauces",
-              "spriteIndex": 8
+              "spriteIndex": 0
             },
             {
               "category": "Ice Cream",
@@ -447,8 +447,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 9
+              "category": "Apron",
+              "spriteIndex": 4
             }
           ]
         },
@@ -475,8 +475,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 4
+              "category": "Vegetables",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -487,8 +487,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 5
+              "category": "Vegetables",
+              "spriteIndex": 8
             },
             {
               "category": "Fast Food",
@@ -516,8 +516,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 9
+              "category": "Vegetables",
+              "spriteIndex": 10
             },
             {
               "category": "Ice Cream",
@@ -569,12 +569,12 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 11
+              "category": "Noodle",
+              "spriteIndex": 9
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 15
+              "category": "Mushroom",
+              "spriteIndex": 3
             }
           ]
         }
@@ -610,12 +610,12 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 9
+              "category": "Drinks",
+              "spriteIndex": 11
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 13
+              "category": "Mushroom",
+              "spriteIndex": 5
             }
           ]
         }
@@ -631,20 +631,20 @@
               "spriteIndex": 13
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 0
+              "category": "Mushroom",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 3
+              "category": "Vegetables",
+              "spriteIndex": 5
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 1
+              "category": "Sauces",
+              "spriteIndex": 9
             }
           ]
         },
@@ -652,7 +652,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 7
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -710,7 +710,7 @@
           "items": [
             {
               "category": "Noodle",
-              "spriteIndex": 0
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -721,8 +721,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 8
+              "category": "Vegetables",
+              "spriteIndex": 7
             },
             {
               "category": "Fast Food",
@@ -734,7 +734,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 10
+              "spriteIndex": 12
             },
             {
               "category": "Sauces",
@@ -757,16 +757,16 @@
               "spriteIndex": 10
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 12
+              "category": "Apron",
+              "spriteIndex": 14
             },
             {
-              "category": "Coffee Drinks",
+              "category": "Apron",
               "spriteIndex": 7
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 8
+              "category": "Apron",
+              "spriteIndex": 11
             },
             {
               "category": "Fast Food",
@@ -785,8 +785,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 11
+              "category": "Mushroom",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -797,8 +797,8 @@
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 6
+              "category": "Vegetables",
+              "spriteIndex": 13
             },
             {
               "category": "Snacks",
@@ -813,8 +813,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Sushi",
-              "spriteIndex": 2
+              "category": "Mushroom",
+              "spriteIndex": 6
             }
           ]
         }
@@ -835,11 +835,11 @@
       "capacity": 6
     },
     {
-      "category": "Cupcakes",
+      "category": "Vegetables",
       "capacity": 7
     },
     {
-      "category": "Coffee Drinks",
+      "category": "Apron",
       "capacity": 8
     },
     {
@@ -859,7 +859,7 @@
       "capacity": 7
     },
     {
-      "category": "Sushi",
+      "category": "Mushroom",
       "capacity": 6
     }
   ],
