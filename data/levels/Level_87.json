@@ -1,0 +1,914 @@
+{
+  "levelName": "Level_87",
+  "moveLimit": 108,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Backpacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Breakfast",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Clock",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Coffee Drinks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Notebooks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pens",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Smartphones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Textbooks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Lamps",
+      "capacity": 10
+    },
+    {
+      "category": "Breakfast",
+      "capacity": 7
+    },
+    {
+      "category": "Clock",
+      "capacity": 9
+    },
+    {
+      "category": "Smartphones",
+      "capacity": 10
+    },
+    {
+      "category": "Textbooks",
+      "capacity": 7
+    },
+    {
+      "category": "Rotary Phones",
+      "capacity": 7
+    },
+    {
+      "category": "Coffee Drinks",
+      "capacity": 10
+    },
+    {
+      "category": "Backpacks",
+      "capacity": 10
+    },
+    {
+      "category": "Keys",
+      "capacity": 7
+    },
+    {
+      "category": "Notebooks",
+      "capacity": 9
+    },
+    {
+      "category": "Pens",
+      "capacity": 7
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 4,
+      "count": 12,
+      "category": null
+    },
+    {
+      "cabinet": 9,
+      "count": 15,
+      "category": null
+    }
+  ]
+}
