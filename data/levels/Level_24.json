@@ -1,12 +1,33 @@
 {
   "levelName": "Level_24",
-  "moveLimit": 70,
-  "columns": 2,
+  "moveLimit": 61,
+  "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Fruits",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Jam Jars",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -24,69 +45,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Baby Bibs",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fast Food",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
       ]
     },
     {
@@ -111,28 +69,49 @@
       ]
     },
     {
-      "displayName": "Seashells",
+      "displayName": "Mushroom",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Snacks",
+      "displayName": "Nuts",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Sauces",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -176,60 +155,133 @@
   ],
   "cabinets": [
     {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
       "kind": 0,
       "slots": [
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 4
+              "category": "Mushroom",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 2
-            },
+              "category": "Sauces",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 11
+              "spriteIndex": 9
             },
             {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 7
+              "category": "Sauces",
+              "spriteIndex": 0
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 9
             },
             {
-              "category": "Cupcakes",
+              "category": "Jam Jars",
               "spriteIndex": 15
             }
           ]
@@ -242,68 +294,135 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 1
-            },
+              "category": "Vegetables",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Vegetables",
               "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 13
             },
             {
-              "category": "Seashells",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
               "spriteIndex": 12
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 3
-            },
-            {
               "category": "Vegetables",
-              "spriteIndex": 6
+              "spriteIndex": 14
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 7
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -315,56 +434,36 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 2
+              "category": "Sauces",
+              "spriteIndex": 12
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
+              "category": "Nuts",
               "spriteIndex": 13
             },
             {
-              "category": "Snacks",
+              "category": "Mushroom",
               "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 9
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 1
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -376,62 +475,38 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 4
+              "category": "Sauces",
+              "spriteIndex": 9
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 4
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
+              "category": "Nuts",
+              "spriteIndex": 9
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Juice",
+              "category": "Fruits",
               "spriteIndex": 2
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 5
+            }
+          ]
         }
       ]
     },
@@ -441,72 +516,77 @@
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 10
+              "category": "Vegetables",
+              "spriteIndex": 12
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 4
+              "category": "Jam Jars",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 11
+              "category": "Vegetables",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Mushroom",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 0
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 15
             },
             {
-              "category": "Cupcakes",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
               "spriteIndex": 7
             },
             {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 5
             }
           ]
         }
@@ -515,36 +595,32 @@
   ],
   "boxQueue": [
     {
-      "category": "Animals",
-      "capacity": 8
-    },
-    {
-      "category": "Baby Bibs",
-      "capacity": 8
-    },
-    {
-      "category": "Snacks",
-      "capacity": 6
-    },
-    {
-      "category": "Vegetables",
-      "capacity": 7
-    },
-    {
-      "category": "Cupcakes",
-      "capacity": 6
-    },
-    {
-      "category": "Seashells",
-      "capacity": 6
-    },
-    {
-      "category": "Fast Food",
-      "capacity": 9
+      "category": "Sauces",
+      "capacity": 5
     },
     {
       "category": "Juice",
-      "capacity": 7
+      "capacity": 5
+    },
+    {
+      "category": "Nuts",
+      "capacity": 9
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 9
+    },
+    {
+      "category": "Mushroom",
+      "capacity": 9
+    },
+    {
+      "category": "Fruits",
+      "capacity": 5
+    },
+    {
+      "category": "Jam Jars",
+      "capacity": 6
     }
   ],
   "cabinetLocks": []
