@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Beach Toys",
+      "displayName": "Fish",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,24 +27,24 @@
       ]
     },
     {
-      "displayName": "Fish",
+      "displayName": "Juice",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
@@ -192,8 +192,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 10
+              "category": "Juice",
+              "spriteIndex": 12
             },
             {
               "category": "Submarines",
@@ -245,8 +245,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Juice",
+              "spriteIndex": 14
             },
             {
               "category": "Submarines",
@@ -282,8 +282,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 14
+              "category": "Juice",
+              "spriteIndex": 13
             }
           ]
         },
@@ -303,8 +303,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
               "category": "Submarines",
@@ -323,8 +323,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 9
+              "category": "Juice",
+              "spriteIndex": 2
             }
           ]
         }
@@ -337,7 +337,7 @@
       "capacity": 6
     },
     {
-      "category": "Beach Toys",
+      "category": "Juice",
       "capacity": 5
     },
     {
