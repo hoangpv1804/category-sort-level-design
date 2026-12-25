@@ -27,6 +27,27 @@
       ]
     },
     {
+      "displayName": "Board Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Clock",
       "itemSprites": [
         "Item_1",
@@ -49,27 +70,6 @@
     },
     {
       "displayName": "Lamps",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Notebooks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -155,8 +155,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 5
+              "category": "Pens",
+              "spriteIndex": 12
             }
           ]
         }
@@ -180,8 +180,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 0
+              "category": "Board Games",
+              "spriteIndex": 4
             },
             {
               "category": "Lamps",
@@ -192,8 +192,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 5
+              "category": "Board Games",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -209,16 +209,16 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 10
+              "category": "Backpacks",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 8
+              "category": "Board Games",
+              "spriteIndex": 12
             }
           ]
         },
@@ -254,8 +254,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 2
+              "category": "Board Games",
+              "spriteIndex": 3
             }
           ]
         }
@@ -283,8 +283,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 12
+              "category": "Board Games",
+              "spriteIndex": 15
             }
           ]
         }
@@ -304,16 +304,16 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 3
+              "category": "Backpacks",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 9
+              "category": "Textbooks",
+              "spriteIndex": 3
             }
           ]
         }
@@ -354,8 +354,8 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 1
+              "category": "Board Games",
+              "spriteIndex": 11
             }
           ]
         },
@@ -370,8 +370,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 11
+              "category": "Board Games",
+              "spriteIndex": 8
             }
           ]
         }
@@ -391,16 +391,16 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 9
+              "category": "Pens",
+              "spriteIndex": 1
             }
           ]
         }
@@ -420,8 +420,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 4
+              "category": "Pens",
+              "spriteIndex": 10
             }
           ]
         },
@@ -481,12 +481,12 @@
               "spriteIndex": 13
             },
             {
-              "category": "Pens",
-              "spriteIndex": 10
-            },
-            {
               "category": "Lamps",
               "spriteIndex": 2
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 4
             },
             {
               "category": "Pens",
@@ -510,7 +510,7 @@
       "capacity": 8
     },
     {
-      "category": "Notebooks",
+      "category": "Board Games",
       "capacity": 7
     },
     {
