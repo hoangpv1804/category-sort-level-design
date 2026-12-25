@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:21.177Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:24.291Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -31553,6 +31553,464 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 4,
         "count": 8,
         "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_59",
+    "levelName": "Level_59",
+    "moveLimit": 74,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 8
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_garden_tools",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_repair",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_keys",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_chess",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_repair",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_clock",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_garden_tools",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_rotary_phones",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_keys",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_radio",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_lamps",
+        "capacity": 9
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 7,
+        "count": 0,
+        "categoryId": "cat_chess"
       }
     ]
   }
