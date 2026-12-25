@@ -48,6 +48,27 @@
       ]
     },
     {
+      "displayName": "Clock",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Hair Dryer",
       "itemSprites": [
         "Item_1",
@@ -90,28 +111,7 @@
       ]
     },
     {
-      "displayName": "Makeup",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Nail Polish",
+      "displayName": "Lamps",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -139,8 +139,8 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 3
+              "category": "Clock",
+              "spriteIndex": 14
             },
             {
               "category": "Handbag",
@@ -151,8 +151,8 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 6
+              "category": "Clock",
+              "spriteIndex": 9
             },
             {
               "category": "Backpacks",
@@ -163,8 +163,8 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 12
+              "category": "Lamps",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -196,16 +196,16 @@
               "spriteIndex": 0
             },
             {
-              "category": "Makeup",
-              "spriteIndex": 4
+              "category": "Lamps",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 7
+              "category": "Clock",
+              "spriteIndex": 10
             },
             {
               "category": "Backpacks",
@@ -233,8 +233,8 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 8
+              "category": "Clock",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -262,8 +262,8 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 5
+              "category": "Lamps",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -274,8 +274,8 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 6
+              "category": "Lamps",
+              "spriteIndex": 10
             },
             {
               "category": "Backpacks",
@@ -356,8 +356,8 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 9
+              "category": "Clock",
+              "spriteIndex": 4
             },
             {
               "category": "Handbag",
@@ -385,8 +385,8 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 10
+              "category": "Clock",
+              "spriteIndex": 2
             },
             {
               "category": "Handbag",
@@ -409,12 +409,12 @@
         {
           "items": [
             {
-              "category": "Makeup",
+              "category": "Lamps",
               "spriteIndex": 7
             },
             {
-              "category": "Makeup",
-              "spriteIndex": 8
+              "category": "Lamps",
+              "spriteIndex": 15
             }
           ]
         }
@@ -455,7 +455,7 @@
             },
             {
               "category": "Handbag",
-              "spriteIndex": 5
+              "spriteIndex": 9
             }
           ]
         }
@@ -467,8 +467,8 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 11
+              "category": "Clock",
+              "spriteIndex": 0
             },
             {
               "category": "Backpacks",
@@ -479,8 +479,8 @@
         {
           "items": [
             {
-              "category": "Nail Polish",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 5
             },
             {
               "category": "Handbag",
@@ -491,8 +491,8 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 9
+              "category": "Lamps",
+              "spriteIndex": 12
             },
             {
               "category": "Backpacks",
@@ -509,7 +509,7 @@
       "capacity": 6
     },
     {
-      "category": "Nail Polish",
+      "category": "Clock",
       "capacity": 8
     },
     {
@@ -517,7 +517,7 @@
       "capacity": 7
     },
     {
-      "category": "Makeup",
+      "category": "Lamps",
       "capacity": 7
     },
     {
