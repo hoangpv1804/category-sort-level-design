@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:38.403Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:41.560Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -34188,6 +34188,716 @@ export const BUILTIN_LEVEL_DEFS = [
       {
         "cabinet": 5,
         "count": 12,
+        "categoryId": null
+      }
+    ]
+  },
+  {
+    "id": "level_64",
+    "levelName": "Level_64",
+    "moveLimit": 115,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 13
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 1,
+        "slots": [
+          {
+            "items": []
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": []
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 4
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_snacks",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_cupcakes",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_fast_food",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_drinks",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_sauces",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_juice",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_flower",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_fruits",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_candle",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_ice_cream",
+                "spriteIndex": 12
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_snacks",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_firework",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_flower",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_juice",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_drinks",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_cupcakes",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_fast_food",
+        "capacity": 10
+      },
+      {
+        "categoryId": "cat_ice_cream",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_sauces",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_board_games",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_candle",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_fruits",
+        "capacity": 9
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 5,
+        "count": 12,
+        "categoryId": null
+      },
+      {
+        "cabinet": 9,
+        "count": 15,
         "categoryId": null
       }
     ]
