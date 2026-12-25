@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Baby Bibs",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,49 +90,7 @@
       ]
     },
     {
-      "displayName": "Candy",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Cats",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Dogs",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -172,6 +130,48 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Juice",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Snacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
     }
   ],
   "cabinets": [
@@ -181,8 +181,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 3
+              "category": "Snacks",
+              "spriteIndex": 7
             }
           ]
         },
@@ -210,8 +210,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 13
+              "category": "Snacks",
+              "spriteIndex": 15
             }
           ]
         },
@@ -251,11 +251,11 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 0
+              "category": "Snacks",
+              "spriteIndex": 9
             },
             {
-              "category": "Candy",
+              "category": "Snacks",
               "spriteIndex": 14
             }
           ]
@@ -284,8 +284,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Juice",
+              "spriteIndex": 13
             }
           ]
         },
@@ -308,8 +308,8 @@
               "spriteIndex": 1
             },
             {
-              "category": "Candy",
-              "spriteIndex": 8
+              "category": "Snacks",
+              "spriteIndex": 6
             }
           ]
         }
@@ -337,8 +337,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Candy",
-              "spriteIndex": 15
+              "category": "Snacks",
+              "spriteIndex": 4
             }
           ]
         },
@@ -366,16 +366,16 @@
               "spriteIndex": 15
             },
             {
-              "category": "Dogs",
-              "spriteIndex": 12
+              "category": "Backpacks",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 10
+              "category": "Backpacks",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -403,15 +403,15 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 15
+              "category": "Juice",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candy",
+              "category": "Snacks",
               "spriteIndex": 2
             }
           ]
@@ -432,8 +432,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 10
             },
             {
               "category": "Beach Toys",
@@ -444,8 +444,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 13
+              "category": "Juice",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -485,12 +485,12 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
-              "category": "Animals",
-              "spriteIndex": 5
+              "category": "Juice",
+              "spriteIndex": 2
             }
           ]
         },
@@ -543,8 +543,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 9
+              "category": "Juice",
+              "spriteIndex": 1
             },
             {
               "category": "Beach Toys",
@@ -592,8 +592,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 14
+              "category": "Backpacks",
+              "spriteIndex": 6
             }
           ]
         },
@@ -629,8 +629,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 6
+              "category": "Backpacks",
+              "spriteIndex": 10
             }
           ]
         }
@@ -666,8 +666,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 11
+              "category": "Backpacks",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -699,8 +699,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 5
+              "category": "Snacks",
+              "spriteIndex": 0
             }
           ]
         }
@@ -721,7 +721,7 @@
       "capacity": 8
     },
     {
-      "category": "Dogs",
+      "category": "Backpacks",
       "capacity": 5
     },
     {
@@ -729,11 +729,11 @@
       "capacity": 5
     },
     {
-      "category": "Candy",
+      "category": "Snacks",
       "capacity": 9
     },
     {
-      "category": "Animals",
+      "category": "Juice",
       "capacity": 6
     },
     {
