@@ -27,27 +27,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Egypt",
       "itemSprites": [
         "Item_1",
@@ -174,6 +153,27 @@
       ]
     },
     {
+      "displayName": "Snacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Spaceships",
       "itemSprites": [
         "Item_1",
@@ -243,8 +243,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 5
+              "category": "Snacks",
+              "spriteIndex": 9
             },
             {
               "category": "Backpacks",
@@ -308,8 +308,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "Snacks",
+              "spriteIndex": 10
             },
             {
               "category": "Backpacks",
@@ -378,8 +378,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Snacks",
+              "spriteIndex": 15
             },
             {
               "category": "Backpacks",
@@ -423,8 +423,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Snacks",
+              "spriteIndex": 7
             }
           ]
         }
@@ -448,8 +448,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 7
+              "category": "Snacks",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -559,8 +559,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Snacks",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -790,7 +790,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Beach Toys",
+      "category": "Snacks",
       "capacity": 6
     },
     {
