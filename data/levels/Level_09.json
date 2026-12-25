@@ -1,29 +1,29 @@
 {
   "levelName": "Level_09",
-  "moveLimit": 70,
+  "moveLimit": 58,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Flower",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -48,28 +48,7 @@
       ]
     },
     {
-      "displayName": "Jam Jars",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Juice",
+      "displayName": "Garden Tools",
       "itemSprites": [
         "1",
         "2",
@@ -90,24 +69,45 @@
       ]
     },
     {
-      "displayName": "Snacks",
+      "displayName": "Mushroom",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Nuts",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
@@ -139,16 +139,119 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 12
+              "category": "Nuts",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Vegetables",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
               "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 13
             }
           ]
         },
@@ -156,6 +259,14 @@
           "items": [
             {
               "category": "Fruits",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
               "spriteIndex": 1
             }
           ]
@@ -168,31 +279,101 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
+              "category": "Mushroom",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 12
-            },
+              "category": "Mushroom",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Snacks",
+              "category": "Garden Tools",
               "spriteIndex": 9
             }
           ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         },
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Garden Tools",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
               "spriteIndex": 7
             },
             {
@@ -209,8 +390,20 @@
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Mushroom",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Nuts",
               "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -221,24 +414,12 @@
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Flower",
               "spriteIndex": 11
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 4
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -250,7 +431,60 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Vegetables",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
               "spriteIndex": 8
             },
             {
@@ -262,81 +496,32 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 11
+              "category": "Flower",
+              "spriteIndex": 0
             },
             {
               "category": null,
               "spriteIndex": 0
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Jam Jars",
+              "category": "Garden Tools",
               "spriteIndex": 2
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Vegetables",
+              "category": "Nuts",
               "spriteIndex": 9
             }
           ]
@@ -344,24 +529,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
+              "category": "Garden Tools",
+              "spriteIndex": 1
             }
           ]
         }
@@ -373,23 +542,7 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Vegetables",
+              "category": "Flower",
               "spriteIndex": 7
             }
           ]
@@ -397,69 +550,7 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Jam Jars",
+              "category": "Mushroom",
               "spriteIndex": 1
             }
           ]
@@ -468,146 +559,7 @@
           "items": [
             {
               "category": "Fruits",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Jam Jars",
               "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 15
             }
           ]
         }
@@ -616,28 +568,28 @@
   ],
   "boxQueue": [
     {
-      "category": "Juice",
-      "capacity": 11
+      "category": "Mushroom",
+      "capacity": 8
     },
     {
-      "category": "Animals",
+      "category": "Flower",
+      "capacity": 7
+    },
+    {
+      "category": "Vegetables",
+      "capacity": 6
+    },
+    {
+      "category": "Garden Tools",
       "capacity": 9
     },
     {
       "category": "Fruits",
-      "capacity": 12
-    },
-    {
-      "category": "Snacks",
       "capacity": 9
     },
     {
-      "category": "Vegetables",
-      "capacity": 11
-    },
-    {
-      "category": "Jam Jars",
-      "capacity": 9
+      "category": "Nuts",
+      "capacity": 6
     }
   ],
   "cabinetLocks": []
