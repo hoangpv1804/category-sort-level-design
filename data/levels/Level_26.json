@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Backpacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Clock",
       "itemSprites": [
         "Item_1",
@@ -48,6 +69,27 @@
       ]
     },
     {
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Lamps",
       "itemSprites": [
         "Item_1",
@@ -69,49 +111,7 @@
       ]
     },
     {
-      "displayName": "Notebooks",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Pens",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Rotary Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -193,8 +193,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 5
+              "category": "Keys",
+              "spriteIndex": 3
             },
             {
               "category": "Smartphones",
@@ -230,8 +230,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 4
+              "category": "Keys",
+              "spriteIndex": 13
             }
           ]
         },
@@ -275,8 +275,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 11
+              "category": "Keys",
+              "spriteIndex": 7
             },
             {
               "category": "Smartphones",
@@ -337,8 +337,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 14
+              "category": "Backpacks",
+              "spriteIndex": 10
             }
           ]
         }
@@ -350,8 +350,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 0
+              "category": "Backpacks",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -391,8 +391,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 8
+              "category": "Keys",
+              "spriteIndex": 11
             },
             {
               "category": "Textbooks",
@@ -403,8 +403,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 10
+              "category": "Backpacks",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -440,8 +440,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 7
+              "category": "Backpacks",
+              "spriteIndex": 9
             }
           ]
         },
@@ -473,8 +473,8 @@
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 6
+              "category": "Backpacks",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -510,8 +510,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 9
+              "category": "Keys",
+              "spriteIndex": 10
             }
           ]
         },
@@ -658,7 +658,7 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
+              "category": "Keys",
               "spriteIndex": 2
             }
           ]
@@ -695,8 +695,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 3
+              "category": "Keys",
+              "spriteIndex": 14
             },
             {
               "category": "Smartphones",
@@ -713,7 +713,7 @@
       "capacity": 9
     },
     {
-      "category": "Rotary Phones",
+      "category": "Keys",
       "capacity": 7
     },
     {
@@ -729,7 +729,7 @@
       "capacity": 7
     },
     {
-      "category": "Notebooks",
+      "category": "Backpacks",
       "capacity": 5
     },
     {
