@@ -1,0 +1,642 @@
+{
+  "levelName": "Level_83",
+  "moveLimit": 76,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Clock",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Hair Dryer",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Radio",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Smartphones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Spaceships",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Submarines",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "boxQueue": [
+    {
+      "category": "Radio",
+      "capacity": 9
+    },
+    {
+      "category": "Rotary Phones",
+      "capacity": 9
+    },
+    {
+      "category": "Hair Dryer",
+      "capacity": 9
+    },
+    {
+      "category": "Lamps",
+      "capacity": 7
+    },
+    {
+      "category": "Spaceships",
+      "capacity": 8
+    },
+    {
+      "category": "Submarines",
+      "capacity": 6
+    },
+    {
+      "category": "Smartphones",
+      "capacity": 7
+    },
+    {
+      "category": "Clock",
+      "capacity": 7
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 0,
+      "count": 10,
+      "category": null
+    },
+    {
+      "cabinet": 2,
+      "count": 0,
+      "category": "Radio"
+    }
+  ]
+}

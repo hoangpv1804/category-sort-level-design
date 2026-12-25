@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:34.259Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:09:37.619Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -44608,6 +44608,479 @@ export const BUILTIN_LEVEL_DEFS = [
         "cabinet": 7,
         "count": 0,
         "categoryId": "cat_flower"
+      }
+    ]
+  },
+  {
+    "id": "level_83",
+    "levelName": "Level_83",
+    "moveLimit": 76,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 15
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 11
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 13
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_clock",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_hair_dryer",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_smartphones",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 9
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_radio",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_rotary_phones",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_lamps",
+                "spriteIndex": 9
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_radio",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_rotary_phones",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_hair_dryer",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_lamps",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_spaceships",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_submarines",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_smartphones",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_clock",
+        "capacity": 7
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 0,
+        "count": 10,
+        "categoryId": null
+      },
+      {
+        "cabinet": 2,
+        "count": 0,
+        "categoryId": "cat_radio"
       }
     ]
   }
