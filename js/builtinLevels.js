@@ -1,5 +1,5 @@
 // Synced via Category Sort Cloud MCP Worker
-export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:34.585Z";
+export const BUILTIN_LEVELS_UPDATED_AT = "2026-12-25T04:03:38.403Z";
 export const BUILTIN_LEVEL_DEFS = [
   {
     "id": "level_01",
@@ -33735,5 +33735,461 @@ export const BUILTIN_LEVEL_DEFS = [
       }
     ],
     "cabinetLocks": []
+  },
+  {
+    "id": "level_63",
+    "levelName": "Level_63",
+    "moveLimit": 73,
+    "columns": 3,
+    "visibleBoxCount": 2,
+    "visibleRowsWhenFalling": 0,
+    "cabinets": [
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 11
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 14
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 4
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 2
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 10
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 6
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 12
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 14
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 13
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 1
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 5
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 7
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 10
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 6
+              },
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 1
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 12
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 11
+              },
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_beach_toys",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": null,
+                "spriteIndex": 0
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": 0,
+        "slots": [
+          {
+            "items": [
+              {
+                "categoryId": "cat_chess",
+                "spriteIndex": 8
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 5
+              },
+              {
+                "categoryId": "cat_board_games",
+                "spriteIndex": 2
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_spaceships",
+                "spriteIndex": 3
+              },
+              {
+                "categoryId": "cat_ships",
+                "spriteIndex": 7
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 3
+              }
+            ]
+          },
+          {
+            "items": [
+              {
+                "categoryId": "cat_submarines",
+                "spriteIndex": 15
+              },
+              {
+                "categoryId": "cat_firework",
+                "spriteIndex": 9
+              },
+              {
+                "categoryId": "cat_animals",
+                "spriteIndex": 10
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "boxQueue": [
+      {
+        "categoryId": "cat_chess",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_beach_toys",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_submarines",
+        "capacity": 8
+      },
+      {
+        "categoryId": "cat_spaceships",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_ships",
+        "capacity": 9
+      },
+      {
+        "categoryId": "cat_animals",
+        "capacity": 6
+      },
+      {
+        "categoryId": "cat_firework",
+        "capacity": 7
+      },
+      {
+        "categoryId": "cat_board_games",
+        "capacity": 6
+      }
+    ],
+    "cabinetLocks": [
+      {
+        "cabinet": 5,
+        "count": 12,
+        "categoryId": null
+      }
+    ]
   }
 ];
