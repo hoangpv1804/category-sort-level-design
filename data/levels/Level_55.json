@@ -27,27 +27,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Corals",
       "itemSprites": [
         "Item_1",
@@ -91,6 +70,27 @@
     },
     {
       "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -185,8 +185,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 11
+              "category": "Repair",
+              "spriteIndex": 10
             },
             {
               "category": "Fish",
@@ -217,8 +217,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 0
+              "category": "Repair",
+              "spriteIndex": 13
             },
             {
               "category": "Seashells",
@@ -364,8 +364,8 @@
               "spriteIndex": 6
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 1
+              "category": "Repair",
+              "spriteIndex": 9
             },
             {
               "category": "Seashells",
@@ -409,8 +409,8 @@
               "spriteIndex": 6
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 4
+              "category": "Repair",
+              "spriteIndex": 0
             }
           ]
         }
@@ -446,8 +446,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 15
+              "category": "Repair",
+              "spriteIndex": 3
             }
           ]
         },
@@ -520,8 +520,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 14
+              "category": "Repair",
+              "spriteIndex": 7
             }
           ]
         },
@@ -544,8 +544,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 8
+              "category": "Repair",
+              "spriteIndex": 1
             }
           ]
         }
@@ -561,7 +561,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Beach Toys",
+              "category": "Repair",
               "spriteIndex": 5
             },
             {
@@ -577,8 +577,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 2
+              "category": "Repair",
+              "spriteIndex": 11
             },
             {
               "category": "Fish",
@@ -627,7 +627,7 @@
       "capacity": 6
     },
     {
-      "category": "Beach Toys",
+      "category": "Repair",
       "capacity": 9
     },
     {
