@@ -260,6 +260,430 @@
   ],
   "cabinets": [
     {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
       "kind": 1,
       "slots": [
         {
@@ -268,24 +692,24 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 8
-            },
-            {
               "category": "Ice Cream",
               "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 3
             }
           ]
         },
@@ -300,31 +724,15 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Firework",
+              "category": "Board Games",
               "spriteIndex": 13
             },
             {
-              "category": "Flower",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Candle",
+              "spriteIndex": 1
+            },
             {
               "category": "Sauces",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Drinks",
               "spriteIndex": 4
             }
           ]
@@ -332,175 +740,85 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sauces",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Snacks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 5
+              "spriteIndex": 8
             },
             {
               "category": "Cupcakes",
-              "spriteIndex": 5
+              "spriteIndex": 4
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Fast Food",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Sauces",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
-            },
             {
               "category": "Ice Cream",
-              "spriteIndex": 3
+              "spriteIndex": 8
             },
-            {
-              "category": "Board Games",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
             {
               "category": "Sauces",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 6
+              "spriteIndex": 14
             },
             {
               "category": "Juice",
               "spriteIndex": 15
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 8
-            },
             {
               "category": "Candle",
               "spriteIndex": 4
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 11
-            },
             {
               "category": "Board Games",
-              "spriteIndex": 3
+              "spriteIndex": 0
+            },
+            {
+              "category": "Fast Food",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 0
             }
           ]
         }
@@ -511,69 +829,16 @@
       "slots": [
         {
           "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 10
-            },
             {
               "category": "Drinks",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 5
+              "spriteIndex": 0
             },
             {
               "category": "Candle",
-              "spriteIndex": 6
+              "spriteIndex": 7
             },
             {
-              "category": "Juice",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
+              "category": "Flower",
               "spriteIndex": 12
             }
           ]
@@ -581,297 +846,32 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 4
+              "category": "Ice Cream",
+              "spriteIndex": 11
             },
             {
               "category": "Fast Food",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sauces",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sauces",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sauces",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 5
+              "spriteIndex": 12
             },
             {
               "category": "Sauces",
               "spriteIndex": 1
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 2
+              "category": "Ice Cream",
+              "spriteIndex": 12
             },
             {
-              "category": "Candle",
-              "spriteIndex": 9
+              "category": "Sauces",
+              "spriteIndex": 15
             },
-            {
-              "category": "Board Games",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
             {
               "category": "Sauces",
               "spriteIndex": 0
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Fast Food",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 9
             }
           ]
         }
@@ -880,7 +880,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Fruits",
+      "category": "Board Games",
       "capacity": 9
     },
     {
@@ -888,31 +888,11 @@
       "capacity": 8
     },
     {
-      "category": "Sauces",
-      "capacity": 9
-    },
-    {
-      "category": "Cupcakes",
-      "capacity": 7
-    },
-    {
-      "category": "Firework",
-      "capacity": 9
-    },
-    {
-      "category": "Fast Food",
-      "capacity": 10
-    },
-    {
       "category": "Ice Cream",
       "capacity": 9
     },
     {
-      "category": "Flower",
-      "capacity": 7
-    },
-    {
-      "category": "Candle",
+      "category": "Fruits",
       "capacity": 9
     },
     {
@@ -920,22 +900,42 @@
       "capacity": 7
     },
     {
-      "category": "Juice",
+      "category": "Candle",
+      "capacity": 9
+    },
+    {
+      "category": "Firework",
+      "capacity": 9
+    },
+    {
+      "category": "Sauces",
+      "capacity": 9
+    },
+    {
+      "category": "Fast Food",
+      "capacity": 10
+    },
+    {
+      "category": "Cupcakes",
       "capacity": 7
     },
     {
-      "category": "Board Games",
-      "capacity": 9
+      "category": "Flower",
+      "capacity": 7
+    },
+    {
+      "category": "Juice",
+      "capacity": 7
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 11,
+      "cabinet": 2,
       "count": 12,
       "category": null
     },
     {
-      "cabinet": 1,
+      "cabinet": 4,
       "count": 12,
       "category": null
     }
