@@ -1,96 +1,12 @@
 {
   "levelName": "Level_27",
-  "moveLimit": 67,
+  "moveLimit": 62,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Breakfast",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Jam Jars",
+      "displayName": "Backpacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,49 +27,112 @@
       ]
     },
     {
-      "displayName": "Mushroom",
+      "displayName": "Egypt",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Nuts",
+      "displayName": "First Aid",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Sushi",
+      "displayName": "Keys",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Ships",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Spaceships",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,116 +160,108 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 12
+              "category": "Spaceships",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Keys",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Egypt",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Egypt",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
               "spriteIndex": 14
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Mushroom",
+              "category": "Backpacks",
               "spriteIndex": 1
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 0
-            }
-          ]
         }
       ]
     },
@@ -300,53 +271,36 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
+              "category": "Backpacks",
               "spriteIndex": 12
+            },
+            {
+              "category": "Egypt",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
+              "category": "Repair",
               "spriteIndex": 10
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 1
+              "category": "Ships",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -358,11 +312,7 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Nuts",
+              "category": "Repair",
               "spriteIndex": 11
             }
           ]
@@ -370,180 +320,237 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Backpacks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Egypt",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
               "spriteIndex": 13
             },
             {
-              "category": "Mushroom",
+              "category": "Egypt",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 3
+            },
+            {
+              "category": "First Aid",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Egypt",
               "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 1
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Mushroom",
+              "category": "First Aid",
               "spriteIndex": 11
             }
           ]
@@ -551,20 +558,24 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 8
+              "category": "Ships",
+              "spriteIndex": 3
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 6
+              "category": "First Aid",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Egypt",
               "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -576,15 +587,15 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 15
+              "category": "Repair",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
+              "category": "Egypt",
               "spriteIndex": 3
             }
           ]
@@ -592,8 +603,8 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 8
+              "category": "Keys",
+              "spriteIndex": 10
             }
           ]
         }
@@ -602,36 +613,32 @@
   ],
   "boxQueue": [
     {
-      "category": "Breakfast",
-      "capacity": 8
+      "category": "Ships",
+      "capacity": 7
     },
     {
-      "category": "Sushi",
-      "capacity": 6
-    },
-    {
-      "category": "Jam Jars",
-      "capacity": 5
-    },
-    {
-      "category": "Garden Tools",
-      "capacity": 6
-    },
-    {
-      "category": "Drinks",
-      "capacity": 5
-    },
-    {
-      "category": "Fruits",
-      "capacity": 8
-    },
-    {
-      "category": "Mushroom",
+      "category": "Repair",
       "capacity": 9
     },
     {
-      "category": "Nuts",
+      "category": "Spaceships",
+      "capacity": 6
+    },
+    {
+      "category": "Keys",
+      "capacity": 6
+    },
+    {
+      "category": "Backpacks",
       "capacity": 8
+    },
+    {
+      "category": "Egypt",
+      "capacity": 8
+    },
+    {
+      "category": "First Aid",
+      "capacity": 5
     }
   ],
   "cabinetLocks": []
