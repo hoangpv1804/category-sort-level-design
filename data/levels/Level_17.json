@@ -6,6 +6,27 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Backpacks",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Bathroom",
       "itemSprites": [
         "Item_1",
@@ -27,7 +48,7 @@
       ]
     },
     {
-      "displayName": "First Aid",
+      "displayName": "Clock",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -45,27 +66,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
       ]
     },
     {
@@ -139,8 +139,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 5
+              "category": "Backpacks",
+              "spriteIndex": 9
             }
           ]
         },
@@ -148,7 +148,7 @@
           "items": [
             {
               "category": "Repair",
-              "spriteIndex": 6
+              "spriteIndex": 10
             }
           ]
         },
@@ -176,8 +176,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 1
+              "category": "Clock",
+              "spriteIndex": 9
             }
           ]
         },
@@ -214,7 +214,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 4
+              "spriteIndex": 7
             }
           ]
         }
@@ -230,23 +230,23 @@
           "items": [
             {
               "category": "Keys",
-              "spriteIndex": 5
+              "spriteIndex": 14
             },
             {
               "category": "Lamps",
               "spriteIndex": 8
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 13
+              "category": "Bathroom",
+              "spriteIndex": 15
             },
             {
-              "category": "First Aid",
+              "category": "Clock",
               "spriteIndex": 2
             },
             {
               "category": "Bathroom",
-              "spriteIndex": 10
+              "spriteIndex": 14
             }
           ]
         },
@@ -261,7 +261,36 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Backpacks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
               "spriteIndex": 0
             }
           ]
@@ -270,46 +299,17 @@
           "items": [
             {
               "category": "Keys",
-              "spriteIndex": 11
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
+              "category": "Clock",
               "spriteIndex": 14
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 15
-            }
-          ]
         }
       ]
     },
@@ -319,16 +319,16 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 11
+              "category": "Backpacks",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 12
+              "category": "Backpacks",
+              "spriteIndex": 2
             }
           ]
         },
@@ -378,14 +378,6 @@
           "items": [
             {
               "category": "Keys",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
               "spriteIndex": 5
             }
           ]
@@ -393,8 +385,16 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 7
+              "category": "Backpacks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
             }
           ]
         }
@@ -414,16 +414,16 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 6
+              "category": "Clock",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 1
+              "category": "Lamps",
+              "spriteIndex": 5
             }
           ]
         }
@@ -435,16 +435,16 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 11
+              "category": "Lamps",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 15
+              "category": "Repair",
+              "spriteIndex": 13
             }
           ]
         },
@@ -469,7 +469,7 @@
             },
             {
               "category": "Lamps",
-              "spriteIndex": 15
+              "spriteIndex": 1
             }
           ]
         },
@@ -488,8 +488,8 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 6
+              "category": "Backpacks",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -510,7 +510,7 @@
       "capacity": 7
     },
     {
-      "category": "Garden Tools",
+      "category": "Backpacks",
       "capacity": 8
     },
     {
@@ -518,7 +518,7 @@
       "capacity": 6
     },
     {
-      "category": "First Aid",
+      "category": "Clock",
       "capacity": 5
     },
     {
