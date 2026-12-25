@@ -27,27 +27,6 @@
       ]
     },
     {
-      "displayName": "Beach Toys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Birds",
       "itemSprites": [
         "Item_1",
@@ -150,6 +129,27 @@
         "item_14",
         "item_15",
         "item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -291,8 +291,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 12
+              "category": "Lamps",
+              "spriteIndex": 5
             },
             {
               "category": "Drinks",
@@ -369,8 +369,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 3
+              "category": "Lamps",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -414,8 +414,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 1
+              "category": "Lamps",
+              "spriteIndex": 10
             },
             {
               "category": "First Aid",
@@ -494,8 +494,8 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
-              "spriteIndex": 13
+              "category": "Lamps",
+              "spriteIndex": 2
             },
             {
               "category": "Drinks",
@@ -506,12 +506,12 @@
         {
           "items": [
             {
-              "category": "Beach Toys",
+              "category": "Lamps",
               "spriteIndex": 7
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 10
+              "category": "Lamps",
+              "spriteIndex": 15
             }
           ]
         },
@@ -522,8 +522,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Beach Toys",
-              "spriteIndex": 6
+              "category": "Lamps",
+              "spriteIndex": 12
             }
           ]
         }
@@ -597,7 +597,7 @@
       "capacity": 7
     },
     {
-      "category": "Beach Toys",
+      "category": "Lamps",
       "capacity": 7
     },
     {
