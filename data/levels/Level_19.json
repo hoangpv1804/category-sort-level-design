@@ -90,7 +90,7 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Smartphones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "displayName": "Smartphones",
+      "displayName": "Snacks",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -139,8 +139,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 3
+              "category": "Snacks",
+              "spriteIndex": 14
             },
             {
               "category": "Smartphones",
@@ -156,7 +156,7 @@
             },
             {
               "category": "Beach Toys",
-              "spriteIndex": 1
+              "spriteIndex": 0
             }
           ]
         },
@@ -164,7 +164,7 @@
           "items": [
             {
               "category": "Firework",
-              "spriteIndex": 14
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -196,8 +196,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 10
+              "category": "Snacks",
+              "spriteIndex": 15
             }
           ]
         }
@@ -262,8 +262,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 11
+              "category": "Snacks",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -307,8 +307,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 14
+              "category": "Snacks",
+              "spriteIndex": 10
             }
           ]
         }
@@ -320,8 +320,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 0
+              "category": "Snacks",
+              "spriteIndex": 7
             },
             {
               "category": "Chess",
@@ -344,8 +344,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -419,8 +419,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 15
+              "category": "Snacks",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -460,8 +460,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 8
+              "category": "Snacks",
+              "spriteIndex": 6
             },
             {
               "category": "Smartphones",
@@ -513,8 +513,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 9
+              "category": "Snacks",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -567,7 +567,7 @@
           "items": [
             {
               "category": "Firework",
-              "spriteIndex": 13
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -580,7 +580,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Radio",
+      "category": "Snacks",
       "capacity": 9
     },
     {
