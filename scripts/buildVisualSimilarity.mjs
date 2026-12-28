@@ -520,7 +520,10 @@ function clamp01(x) {
 // ---------------------------------------------------------------------------
 
 function main() {
-  const categories = createDefaultCategories();
+  // Only analyze categories that have sprite images (skip 0-sprite Level-2 parent group categories)
+  const categories = createDefaultCategories().filter(
+    (c) => Object.keys(c.spritePreviews || {}).length > 0
+  );
   const catFeatures = new Map();
   const catPrototypes = new Map();
 
