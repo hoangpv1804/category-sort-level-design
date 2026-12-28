@@ -6,7 +6,80 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Apron",
+      "parent": "Kitchen",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Bells",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +101,7 @@
     },
     {
       "displayName": "Candle",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +123,7 @@
     },
     {
       "displayName": "Coffee Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +145,7 @@
     },
     {
       "displayName": "Cupcakes",
+      "parent": "Sweets",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -91,6 +167,7 @@
     },
     {
       "displayName": "Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +189,29 @@
     },
     {
       "displayName": "Fast Food",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -133,6 +233,7 @@
     },
     {
       "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -153,7 +254,30 @@
       ]
     },
     {
+      "displayName": "Gifts",
+      "parent": "Festivals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +299,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -195,7 +320,30 @@
       ]
     },
     {
+      "displayName": "Lamps",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -217,6 +365,7 @@
     },
     {
       "displayName": "Noodle",
+      "parent": "Meals",
       "itemSprites": [
         "1",
         "2",
@@ -238,6 +387,7 @@
     },
     {
       "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -258,7 +408,30 @@
       ]
     },
     {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -280,6 +453,7 @@
     },
     {
       "displayName": "Sushi",
+      "parent": "Meals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -335,8 +509,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Apron",
-              "spriteIndex": 3
+              "category": "Flower",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -347,8 +521,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 6
+              "category": "Sauces",
+              "spriteIndex": 13
             },
             {
               "category": "Noodle",
@@ -359,7 +533,7 @@
               "spriteIndex": 14
             },
             {
-              "category": "Mushroom",
+              "category": "Apron",
               "spriteIndex": 3
             }
           ]
@@ -380,12 +554,12 @@
               "spriteIndex": 10
             },
             {
-              "category": "Candle",
-              "spriteIndex": 2
+              "category": "Lamps",
+              "spriteIndex": 11
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 1
+              "category": "Flower",
+              "spriteIndex": 11
             }
           ]
         },
@@ -404,8 +578,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 9
+              "category": "Gifts",
+              "spriteIndex": 13
             }
           ]
         },
@@ -420,8 +594,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 11
+              "category": "Flower",
+              "spriteIndex": 1
             },
             {
               "category": "Juice",
@@ -441,12 +615,12 @@
               "spriteIndex": 15
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 10
+              "category": "Fruits",
+              "spriteIndex": 13
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 5
+              "category": "Flower",
+              "spriteIndex": 6
             },
             {
               "category": "Coffee Drinks",
@@ -465,20 +639,20 @@
               "spriteIndex": 0
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 2
+              "category": "Gifts",
+              "spriteIndex": 3
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": "Gifts",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 3
+              "category": "Sauces",
+              "spriteIndex": 14
             },
             {
               "category": "Fast Food",
@@ -526,12 +700,12 @@
               "spriteIndex": 5
             },
             {
-              "category": "Candle",
-              "spriteIndex": 5
+              "category": "Bells",
+              "spriteIndex": 14
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 5
+              "category": "Mushroom",
+              "spriteIndex": 1
             },
             {
               "category": "Juice",
@@ -542,8 +716,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 0
+              "category": "Sauces",
+              "spriteIndex": 1
             },
             {
               "category": "Fast Food",
@@ -622,32 +796,32 @@
               "spriteIndex": 13
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 1
+              "category": "Mushroom",
+              "spriteIndex": 11
             },
             {
               "category": "Fruits",
-              "spriteIndex": 13
+              "spriteIndex": 0
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 8
+              "category": "Sauces",
+              "spriteIndex": 0
             },
             {
               "category": "Apron",
               "spriteIndex": 14
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 4
+              "category": "Fruits",
+              "spriteIndex": 3
             },
             {
               "category": "Snacks",
@@ -688,11 +862,11 @@
             },
             {
               "category": "Candle",
-              "spriteIndex": 12
+              "spriteIndex": 5
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 13
+              "category": "Flower",
+              "spriteIndex": 10
             },
             {
               "category": "Snacks",
@@ -753,11 +927,11 @@
             },
             {
               "category": "Candle",
-              "spriteIndex": 14
+              "spriteIndex": 4
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 6
+              "category": "Flower",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -776,8 +950,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 0
+              "category": "Flower",
+              "spriteIndex": 13
             },
             {
               "category": "Coffee Drinks",
@@ -817,8 +991,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Candle",
-              "spriteIndex": 4
+              "category": "Lamps",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -837,12 +1011,12 @@
               "spriteIndex": 15
             },
             {
-              "category": "Candle",
-              "spriteIndex": 15
+              "category": "Bells",
+              "spriteIndex": 5
             },
             {
-              "category": "Apron",
-              "spriteIndex": 12
+              "category": "Drinks",
+              "spriteIndex": 5
             },
             {
               "category": "Nuts",
@@ -870,8 +1044,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 1
+              "category": "Gifts",
+              "spriteIndex": 10
             }
           ]
         },
@@ -886,8 +1060,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 11
+              "category": "Mushroom",
+              "spriteIndex": 3
             },
             {
               "category": "Coffee Drinks",
@@ -902,16 +1076,16 @@
               "spriteIndex": 12
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 5
+              "category": "Apron",
+              "spriteIndex": 12
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fruits",
+              "category": "Gifts",
               "spriteIndex": 6
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 15
             }
           ]
         }
@@ -966,8 +1140,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 4
+              "category": "Flower",
+              "spriteIndex": 9
             }
           ]
         },
@@ -1014,6 +1188,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Sushi",
@@ -1024,7 +1199,7 @@
       "capacity": 10
     },
     {
-      "category": "Jam Jars",
+      "category": "Toppings",
       "capacity": 8
     },
     {
@@ -1032,7 +1207,7 @@
       "capacity": 8
     },
     {
-      "category": "Candle",
+      "category": "Home Decor",
       "capacity": 7
     },
     {
@@ -1044,7 +1219,7 @@
       "capacity": 8
     },
     {
-      "category": "Nuts",
+      "category": "Fruits & Veggies",
       "capacity": 9
     },
     {
@@ -1052,7 +1227,7 @@
       "capacity": 9
     },
     {
-      "category": "Mushroom",
+      "category": "Flower",
       "capacity": 8
     },
     {
@@ -1064,7 +1239,7 @@
       "capacity": 9
     },
     {
-      "category": "Fruits",
+      "category": "Gifts",
       "capacity": 7
     },
     {
