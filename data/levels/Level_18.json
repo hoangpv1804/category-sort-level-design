@@ -1,12 +1,13 @@
 {
   "levelName": "Level_18",
   "moveLimit": 62,
-  "columns": 2,
+  "columns": 3,
   "visibleBoxCount": 2,
-  "visibleRowsWhenFalling": 4,
+  "visibleRowsWhenFalling": 3,
   "categories": [
     {
       "displayName": "Animals",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +29,7 @@
     },
     {
       "displayName": "Birds",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +51,7 @@
     },
     {
       "displayName": "Fish",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +73,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -91,6 +95,7 @@
     },
     {
       "displayName": "Fruits",
+      "parent": "",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +117,7 @@
     },
     {
       "displayName": "Mushroom",
+      "parent": "",
       "itemSprites": [
         "1",
         "2",
@@ -133,6 +139,7 @@
     },
     {
       "displayName": "Seashells",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -334,8 +341,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 0
+              "category": "Fish",
+              "spriteIndex": 1
             }
           ]
         },
@@ -553,8 +560,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 1
+              "category": "Animals",
+              "spriteIndex": 0
             }
           ]
         }
@@ -619,6 +626,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Birds",
