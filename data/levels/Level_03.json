@@ -6,55 +6,23 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Meals",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Fruits & Veggies",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Sweets",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Beverages",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Toppings",
+      "displayName": "Sea Life",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Breakfast",
-      "parent": "Meals",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
+      "displayName": "Water",
+      "parent": "",
+      "itemSprites": []
     },
     {
-      "displayName": "Coffee Drinks",
-      "parent": "Beverages",
+      "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -75,52 +43,74 @@
       ]
     },
     {
-      "displayName": "Cupcakes",
-      "parent": "Sweets",
+      "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Jam Jars",
-      "parent": "Toppings",
+      "displayName": "Ships",
+      "parent": "Water",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Submarines",
+      "parent": "Water",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -148,69 +138,32 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 3
+              "category": "Seashells",
+              "spriteIndex": 9
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Breakfast",
+              "category": "Ships",
               "spriteIndex": 9
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 3
+              "category": "Fish",
+              "spriteIndex": 9
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 2
+              "category": "Submarines",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 0
+              "category": "Fish",
+              "spriteIndex": 10
             }
           ]
         }
@@ -222,23 +175,19 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 1
+              "category": "Fish",
+              "spriteIndex": 11
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 2
+              "category": "Ships",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Cupcakes",
+              "category": "Seashells",
               "spriteIndex": 11
             }
           ]
@@ -246,11 +195,52 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 10
+              "category": "Seashells",
+              "spriteIndex": 12
             },
             {
-              "category": "Fruits",
+              "category": "Submarines",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Submarines",
               "spriteIndex": 12
             }
           ]
@@ -263,67 +253,38 @@
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 5
+              "category": "Fish",
+              "spriteIndex": 13
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
+              "category": "Submarines",
               "spriteIndex": 13
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Ships",
+              "spriteIndex": 12
+            }
+          ]
         }
       ]
     },
@@ -333,28 +294,57 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 9
+              "category": "Ships",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 4
+              "category": "Submarines",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 1
+              "category": "Fish",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 6
+              "category": "Juice",
+              "spriteIndex": 2
             }
           ]
         }
@@ -368,23 +358,23 @@
   ],
   "boxQueue": [
     {
-      "category": "Meals",
+      "category": "Fish",
       "capacity": 6
     },
     {
-      "category": "Beverages",
+      "category": "Juice",
       "capacity": 5
     },
     {
-      "category": "Toppings",
+      "category": "Seashells",
       "capacity": 6
     },
     {
-      "category": "Sweets",
+      "category": "Ships",
       "capacity": 5
     },
     {
-      "category": "Fruits & Veggies",
+      "category": "Submarines",
       "capacity": 7
     }
   ],
