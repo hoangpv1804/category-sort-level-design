@@ -6,8 +6,65 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Apron",
+      "displayName": "Meals",
       "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Apron",
+      "parent": "Kitchen",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Bells",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -29,7 +86,7 @@
     },
     {
       "displayName": "Breakfast",
-      "parent": "",
+      "parent": "Meals",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -51,7 +108,7 @@
     },
     {
       "displayName": "Candle",
-      "parent": "",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -73,7 +130,7 @@
     },
     {
       "displayName": "Coffee Drinks",
-      "parent": "",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -95,7 +152,7 @@
     },
     {
       "displayName": "Cupcakes",
-      "parent": "",
+      "parent": "Sweets",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -117,7 +174,29 @@
     },
     {
       "displayName": "Drinks",
-      "parent": "",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fast Food",
+      "parent": "Meals",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -139,7 +218,7 @@
     },
     {
       "displayName": "Jam Jars",
-      "parent": "",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -161,7 +240,7 @@
     },
     {
       "displayName": "Juice",
-      "parent": "",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -182,8 +261,52 @@
       ]
     },
     {
+      "displayName": "Lamps",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Snacks",
-      "parent": "",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -260,7 +383,7 @@
             },
             {
               "category": "Snacks",
-              "spriteIndex": 6
+              "spriteIndex": 2
             },
             {
               "category": "Jam Jars",
@@ -288,24 +411,24 @@
               "spriteIndex": 10
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 14
+              "category": "Sauces",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Breakfast",
-              "spriteIndex": 9
+              "category": "Fast Food",
+              "spriteIndex": 12
             },
             {
               "category": "Coffee Drinks",
               "spriteIndex": 11
             },
             {
-              "category": "Candle",
-              "spriteIndex": 14
+              "category": "Bells",
+              "spriteIndex": 5
             },
             {
               "category": "Jam Jars",
@@ -345,8 +468,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Breakfast",
-              "spriteIndex": 13
+              "category": "Fast Food",
+              "spriteIndex": 5
             },
             {
               "category": "Snacks",
@@ -389,12 +512,12 @@
               "spriteIndex": 1
             },
             {
-              "category": "Candle",
+              "category": "Lamps",
               "spriteIndex": 5
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 6
+              "category": "Sauces",
+              "spriteIndex": 14
             }
           ]
         }
@@ -410,12 +533,12 @@
               "spriteIndex": 12
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 2
+              "category": "Sauces",
+              "spriteIndex": 0
             },
             {
-              "category": "Candle",
-              "spriteIndex": 15
+              "category": "Lamps",
+              "spriteIndex": 10
             },
             {
               "category": "Juice",
@@ -483,8 +606,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 4
+              "category": "Sauces",
+              "spriteIndex": 13
             }
           ]
         },
@@ -499,8 +622,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Candle",
-              "spriteIndex": 12
+              "category": "Lamps",
+              "spriteIndex": 11
             },
             {
               "category": "Juice",
@@ -519,8 +642,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Candle",
-              "spriteIndex": 13
+              "category": "Bells",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -603,7 +726,7 @@
   ],
   "boxQueue": [
     {
-      "category": "Breakfast",
+      "category": "Meals",
       "capacity": 5
     },
     {
@@ -623,7 +746,7 @@
       "capacity": 6
     },
     {
-      "category": "Candle",
+      "category": "Home Decor",
       "capacity": 8
     },
     {
@@ -635,7 +758,7 @@
       "capacity": 5
     },
     {
-      "category": "Jam Jars",
+      "category": "Toppings",
       "capacity": 9
     }
   ],
