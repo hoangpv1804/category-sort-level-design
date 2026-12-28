@@ -7,6 +7,7 @@
   "categories": [
     {
       "displayName": "Drinks",
+      "parent": "",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -28,6 +29,7 @@
     },
     {
       "displayName": "Fast Food",
+      "parent": "",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -49,6 +51,7 @@
     },
     {
       "displayName": "Noodle",
+      "parent": "",
       "itemSprites": [
         "1",
         "2",
@@ -70,6 +73,7 @@
     },
     {
       "displayName": "Snacks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +95,7 @@
     },
     {
       "displayName": "Vegetables",
+      "parent": "",
       "itemSprites": [
         "1",
         "2",
@@ -394,6 +399,11 @@
         }
       ]
     }
+  ],
+  "emptyCells": [
+    1,
+    4,
+    7
   ],
   "boxQueue": [
     {
