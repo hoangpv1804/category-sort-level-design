@@ -6,7 +6,43 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beauty",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Apron",
+      "parent": "Kitchen",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +64,29 @@
     },
     {
       "displayName": "Backpacks",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Bells",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +108,29 @@
     },
     {
       "displayName": "Clock",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Gifts",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +152,7 @@
     },
     {
       "displayName": "Hair Dryer",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +174,29 @@
     },
     {
       "displayName": "Handbag",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +218,7 @@
     },
     {
       "displayName": "Makeup",
+      "parent": "Beauty",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +240,29 @@
     },
     {
       "displayName": "Nail Polish",
+      "parent": "Beauty",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +284,29 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -193,8 +346,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 0
+              "category": "Backpacks",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -205,8 +358,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 9
+              "category": "Gifts",
+              "spriteIndex": 1
             },
             {
               "category": "Nail Polish",
@@ -222,16 +375,16 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 6
+              "category": "Gifts",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 14
+              "category": "Bells",
+              "spriteIndex": 5
             }
           ]
         },
@@ -279,8 +432,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 15
+              "category": "Gifts",
+              "spriteIndex": 6
             }
           ]
         }
@@ -292,20 +445,20 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 5
+              "category": "Rotary Phones",
+              "spriteIndex": 4
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 9
+              "category": "Rotary Phones",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 9
+              "category": "Lamps",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -316,8 +469,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 10
+              "category": "Lamps",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -370,8 +523,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 7
+              "category": "Gifts",
+              "spriteIndex": 8
             }
           ]
         },
@@ -391,8 +544,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 11
+              "category": "Gifts",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -415,8 +568,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 6
+              "category": "Tote Bags",
+              "spriteIndex": 9
             },
             {
               "category": "Makeup",
@@ -448,7 +601,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Backpacks",
+              "category": "Gifts",
               "spriteIndex": 0
             }
           ]
@@ -510,16 +663,16 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 5
+              "category": "Lamps",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 8
+              "category": "Gifts",
+              "spriteIndex": 15
             }
           ]
         }
@@ -531,8 +684,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 15
+              "category": "Bells",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -555,8 +708,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 11
+              "category": "Bells",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -572,8 +725,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 3
+              "category": "Tote Bags",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -596,8 +749,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 1
+              "category": "Gifts",
+              "spriteIndex": 13
             },
             {
               "category": "Makeup",
@@ -617,8 +770,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 3
+              "category": "Gifts",
+              "spriteIndex": 4
             }
           ]
         },
@@ -637,12 +790,12 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 2
+              "category": "Rotary Phones",
+              "spriteIndex": 5
             },
             {
-              "category": "Handbag",
-              "spriteIndex": 8
+              "category": "Backpacks",
+              "spriteIndex": 2
             }
           ]
         }
@@ -678,8 +831,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 1
+              "category": "Tote Bags",
+              "spriteIndex": 6
             },
             {
               "category": "Nail Polish",
@@ -695,8 +848,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 13
+              "category": "Backpacks",
+              "spriteIndex": 1
             }
           ]
         },
@@ -719,13 +872,14 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Hair Dryer",
       "capacity": 6
     },
     {
-      "category": "Clock",
+      "category": "Home Decor",
       "capacity": 9
     },
     {
@@ -733,11 +887,11 @@
       "capacity": 5
     },
     {
-      "category": "Handbag",
+      "category": "Bags",
       "capacity": 9
     },
     {
-      "category": "Smartphones",
+      "category": "Phones",
       "capacity": 6
     },
     {
@@ -749,7 +903,7 @@
       "capacity": 7
     },
     {
-      "category": "Backpacks",
+      "category": "Gifts",
       "capacity": 9
     }
   ],
