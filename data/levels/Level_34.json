@@ -6,7 +6,92 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Animals",
+      "parent": "Wildlife",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Apron",
+      "parent": "Kitchen",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Bells",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +113,51 @@
     },
     {
       "displayName": "Birds",
+      "parent": "Wildlife",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candle",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Corals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +179,7 @@
     },
     {
       "displayName": "Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -70,6 +201,7 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +223,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +245,7 @@
     },
     {
       "displayName": "Garden Tools",
+      "parent": "Garden",
       "itemSprites": [
         "1",
         "2",
@@ -133,6 +267,7 @@
     },
     {
       "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +289,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -175,6 +311,7 @@
     },
     {
       "displayName": "Lamps",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -196,6 +333,7 @@
     },
     {
       "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -216,7 +354,52 @@
       ]
     },
     {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Seashells",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -244,7 +427,7 @@
         {
           "items": [
             {
-              "category": "Fish",
+              "category": "Seashells",
               "spriteIndex": 15
             },
             {
@@ -313,8 +496,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Birds",
-              "spriteIndex": 15
+              "category": "Animals",
+              "spriteIndex": 1
             }
           ]
         }
@@ -342,8 +525,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 10
+              "category": "Bells",
+              "spriteIndex": 5
             }
           ]
         },
@@ -367,8 +550,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 7
+              "category": "Corals",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -424,8 +607,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 11
+              "category": "Candle",
+              "spriteIndex": 15
             }
           ]
         }
@@ -453,8 +636,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Birds",
-              "spriteIndex": 2
+              "category": "Animals",
+              "spriteIndex": 6
             }
           ]
         },
@@ -478,8 +661,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 2
+              "category": "Seashells",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -531,8 +714,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 2
+              "category": "Candle",
+              "spriteIndex": 3
             },
             {
               "category": "Apron",
@@ -572,8 +755,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 7
+              "category": "Bells",
+              "spriteIndex": 14
             },
             {
               "category": "Apron",
@@ -585,7 +768,7 @@
           "items": [
             {
               "category": "Lamps",
-              "spriteIndex": 9
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -617,8 +800,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Birds",
-              "spriteIndex": 4
+              "category": "Animals",
+              "spriteIndex": 0
             }
           ]
         },
@@ -646,8 +829,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 11
+              "category": "Sauces",
+              "spriteIndex": 14
             }
           ]
         },
@@ -683,8 +866,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 11
+              "category": "Corals",
+              "spriteIndex": 12
             },
             {
               "category": "Flower",
@@ -736,12 +919,12 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 12
+              "category": "Bells",
+              "spriteIndex": 10
             },
             {
               "category": "Birds",
-              "spriteIndex": 5
+              "spriteIndex": 2
             }
           ]
         },
@@ -769,8 +952,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 14
+              "category": "Sauces",
+              "spriteIndex": 13
             }
           ]
         },
@@ -806,12 +989,12 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 14
+              "category": "Corals",
+              "spriteIndex": 1
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 12
+              "category": "Sauces",
+              "spriteIndex": 0
             }
           ]
         },
@@ -871,8 +1054,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 6
+              "category": "Seashells",
+              "spriteIndex": 2
             },
             {
               "category": "Garden Tools",
@@ -904,8 +1087,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 13
+              "category": "Sauces",
+              "spriteIndex": 1
             }
           ]
         },
@@ -946,7 +1129,7 @@
             },
             {
               "category": "Drinks",
-              "spriteIndex": 12
+              "spriteIndex": 0
             }
           ]
         },
@@ -965,6 +1148,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Vegetables",
@@ -975,7 +1159,7 @@
       "capacity": 8
     },
     {
-      "category": "Fish",
+      "category": "Sea Life",
       "capacity": 9
     },
     {
@@ -987,7 +1171,7 @@
       "capacity": 6
     },
     {
-      "category": "Lamps",
+      "category": "Home Decor",
       "capacity": 8
     },
     {
@@ -999,11 +1183,11 @@
       "capacity": 8
     },
     {
-      "category": "Jam Jars",
+      "category": "Toppings",
       "capacity": 8
     },
     {
-      "category": "Birds",
+      "category": "Wildlife",
       "capacity": 7
     },
     {
