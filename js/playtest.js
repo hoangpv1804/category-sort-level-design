@@ -6,7 +6,8 @@ import {
   CABINET_KIND,
   DISPENSER_SLOT,
   DEFAULT_VISIBLE_BOX_COUNT,
-  MAX_EXTRA_ACTIVE_BOXES
+  MAX_EXTRA_ACTIVE_BOXES,
+  categoryIncludes
 } from './schema.js';
 import { pickNextBotMove, createFallingColumns } from './botEvaluator.js';
 
@@ -64,7 +65,8 @@ export class PlaytestSession {
           holdingOpenCount: this.holdingOpenCount,
           isCabinetLocked: (ci) => Boolean(this.getCabinetLock(ci)),
           isCabinetReachable: (ci) => this.isCabinetReachable(ci),
-          fallingColumns: this.fallingColumns
+          fallingColumns: this.fallingColumns,
+          catMap: this.catMap
         },
         strategy
       );
@@ -273,6 +275,17 @@ export class PlaytestSession {
     this.checkOutcome();
   }
 
+  findAcceptingBoxIndex(itemCategoryId) {
+    const visibleBoxes = this.boxQueue.slice(0, this.visibleBoxCount);
+    const exactIdx = visibleBoxes.findIndex(
+      (b) => b.categoryId === itemCategoryId && b.filled < b.capacity
+    );
+    if (exactIdx !== -1) return exactIdx;
+    return visibleBoxes.findIndex(
+      (b) => categoryIncludes(b.categoryId, itemCategoryId, this.catMap) && b.filled < b.capacity
+    );
+  }
+
   handlePick(cabIdx, slotIdx) {
     if (this.status !== 'playing') return;
     if (!this.isCabinetReachable(cabIdx)) return;
@@ -283,10 +296,7 @@ export class PlaytestSession {
     if (!slot || slot.items.length === 0 || slot.items[0].categoryId == null) return;
 
     const topItem = slot.items[0];
-    const visibleBoxes = this.boxQueue.slice(0, this.visibleBoxCount);
-    const matchIdx = visibleBoxes.findIndex(
-      (b) => b.categoryId === topItem.categoryId && b.filled < b.capacity
-    );
+    const matchIdx = this.findAcceptingBoxIndex(topItem.categoryId);
 
     if (matchIdx !== -1) {
       this.takeFrontItem(cab, slot);
@@ -317,10 +327,7 @@ export class PlaytestSession {
     const item = this.holdingSlots[holdingIdx];
     if (!item) return;
 
-    const visibleBoxes = this.boxQueue.slice(0, this.visibleBoxCount);
-    const matchIdx = visibleBoxes.findIndex(
-      (b) => b.categoryId === item.categoryId && b.filled < b.capacity
-    );
+    const matchIdx = this.findAcceptingBoxIndex(item.categoryId);
 
     if (matchIdx === -1) {
       const catName = this.catMap.get(item.categoryId)?.displayName || 'Unknown';
@@ -349,14 +356,10 @@ export class PlaytestSession {
   }
 
   hasAnyValidMove() {
-    const visibleCats = new Set(
-      this.boxQueue.slice(0, this.visibleBoxCount).map((b) => b.categoryId)
-    );
-
-    // 1. Any buffered item matches a visible box?
+    // 1. Any buffered item matches a visible box (including parent boxes)?
     for (let i = 0; i < this.holdingOpenCount; i++) {
       const item = this.holdingSlots[i];
-      if (item && visibleCats.has(item.categoryId)) return true;
+      if (item && this.findAcceptingBoxIndex(item.categoryId) !== -1) return true;
     }
 
     // 2. Any unlocked, reachable front cabinet item matches a visible box, or can be buffered?
@@ -367,7 +370,7 @@ export class PlaytestSession {
       const cab = this.cabinets[ci];
       for (const slot of cab.slots) {
         if (slot.items.length > 0 && slot.items[0].categoryId != null) {
-          if (hasFreeBuffer || visibleCats.has(slot.items[0].categoryId)) {
+          if (hasFreeBuffer || this.findAcceptingBoxIndex(slot.items[0].categoryId) !== -1) {
             return true;
           }
         }

@@ -6,7 +6,9 @@ import {
   CABINET_KIND,
   DISPENSER_SLOT,
   MAX_DISPENSER_ITEMS,
-  DEFAULT_VISIBLE_BOX_COUNT
+  DEFAULT_VISIBLE_BOX_COUNT,
+  categoryIncludes,
+  getCategoryChildren
 } from './schema.js';
 import { validateLevel, syncBoxQueueWithItems } from './validator.js';
 import {
@@ -14,6 +16,15 @@ import {
   getSpriteAmbiguity,
   analyzeLevelVisualRisk
 } from './visualSimilarity.js';
+
+function findAcceptingBoxInVisible(visible, itemCatId, catMap) {
+  const exactIdx = visible.findIndex((b) => b.categoryId === itemCatId && b.filled < b.capacity);
+  if (exactIdx !== -1) return exactIdx;
+  if (!catMap) return -1;
+  return visible.findIndex(
+    (b) => categoryIncludes(b.categoryId, itemCatId, catMap) && b.filled < b.capacity
+  );
+}
 
 function advanceCabinetLayers(cab) {
   let safety = 0;
@@ -163,7 +174,8 @@ function pickHumanBotMove(simState, { visualErrors = true } = {}) {
     holdingOpenCount,
     isCabinetLocked,
     isCabinetReachable,
-    fallingColumns
+    fallingColumns,
+    catMap
   } = simState;
 
   const useVisualErrors = visualErrors !== false && simState.visualErrors !== false;
@@ -171,8 +183,7 @@ function pickHumanBotMove(simState, { visualErrors = true } = {}) {
 
   const visible = boxQueue.slice(0, visibleBoxCount);
   const previewBox = boxQueue[visibleBoxCount] || null; // Fog of War: ONLY 1 preview box visible!
-  const findBox = (catId) =>
-    visible.findIndex((b) => b.categoryId === catId && b.filled < b.capacity);
+  const findBox = (catId) => findAcceptingBoxInVisible(visible, catId, catMap);
 
   let usedBuffer = 0;
   for (let i = 0; i < holdingOpenCount; i++) {
@@ -433,14 +444,14 @@ export function pickNextBotMove(simState, strategy = 'human', { visualErrors = t
     holdingOpenCount,
     isCabinetLocked,
     isCabinetReachable,
-    fallingColumns
+    fallingColumns,
+    catMap
   } = simState;
 
   const canReach = (ci) => (!isCabinetReachable || isCabinetReachable(ci));
 
   const visible = boxQueue.slice(0, visibleBoxCount);
-  const findBox = (catId) =>
-    visible.findIndex((b) => b.categoryId === catId && b.filled < b.capacity);
+  const findBox = (catId) => findAcceptingBoxInVisible(visible, catId, catMap);
 
   // 1. Collect from holding buffer if any buffered item matches an active box
   const holdMatches = [];
@@ -571,7 +582,7 @@ export function pickNextBotMove(simState, strategy = 'human', { visualErrors = t
   return { type: 'cabinet', cabIdx: pick.ci, slotIdx: pick.si };
 }
 
-function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErrors = true } = {}) {
+function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErrors = true, catMap = null } = {}) {
   let movesLeft = level.moveLimit;
   let movesUsed = 0;
   let bufferPeak = 0;
@@ -654,7 +665,8 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErro
     holdingOpenCount: holdingOpen,
     isCabinetLocked,
     isCabinetReachable,
-    fallingColumns
+    fallingColumns,
+    catMap
   };
 
   let safety = 0;
@@ -675,8 +687,7 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErro
     }
 
     const visible = boxQueue.slice(0, visibleBoxCount);
-    const findBox = (catId) =>
-      visible.findIndex((b) => b.categoryId === catId && b.filled < b.capacity);
+    const findBox = (catId) => findAcceptingBoxInVisible(visible, catId, catMap);
 
     if (move.type === 'holding') {
       const item = holdingSlots[move.index];
@@ -748,11 +759,13 @@ export function evaluateLevelWinrate(
   let totalBufferPeak = 0;
   let totalVisualMistakes = 0;
 
+  const catMap = new Map((categories || []).map((c) => [c.id, c]));
   for (let i = 0; i < numTrials; i++) {
     const res = runSingleTrial(level, {
       strategy: strat,
       holdingOpen: openSlots,
-      visualErrors: useVisualErrors
+      visualErrors: useVisualErrors,
+      catMap
     });
     totalBufferPeak += res.bufferPeak;
     totalVisualMistakes += res.visualMistakes || 0;
@@ -967,10 +980,20 @@ function generateCandidateBoard(sourceLevel, categories, burialBias = 0, objectC
   if (candidate.boxQueue.length > 0) {
     candidate.boxQueue.forEach((box, boxOrder) => {
       const cat = catMap.get(box.categoryId) || categories[0];
+      const childrenWithSprites = getCategoryChildren(cat.id, categories).filter(
+        (ch) => (ch.itemSprites?.length || 0) > 0
+      );
+      const itemSourceCats =
+        (cat.itemSprites?.length || 0) > 0
+          ? [cat]
+          : childrenWithSprites.length > 0
+            ? childrenWithSprites
+            : [cat];
       for (let i = 0; i < box.capacity; i++) {
+        const srcCat = itemSourceCats[i % itemSourceCats.length];
         pool.push({
-          categoryId: cat.id,
-          spriteIndex: nextSpriteIdx(cat),
+          categoryId: srcCat.id,
+          spriteIndex: nextSpriteIdx(srcCat),
           boxOrder
         });
       }

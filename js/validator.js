@@ -17,7 +17,24 @@ function countLayers(cabinet) {
   return layerCount;
 }
 
-function findStuckLocks(cabinets, locks) {
+function canFillBoxesForCategory(catId, itemCounts, boxCaps, hiddenCounts, catMap) {
+  const itemsOf = (id) => itemCounts.get(id) || 0;
+  const capOf = (id) => boxCaps.get(id) || 0;
+  const hiddenOf = (id) => hiddenCounts.get(id) || 0;
+  const reachableOf = (id) => itemsOf(id) - hiddenOf(id);
+  const surplusOf = (id) => itemsOf(id) - capOf(id);
+
+  let available = reachableOf(catId);
+  for (const [otherId] of itemCounts.entries()) {
+    const otherCat = catMap.get(otherId);
+    if (otherCat && otherCat.parentId === catId) {
+      available += Math.min(reachableOf(otherId), Math.max(0, surplusOf(otherId)));
+    }
+  }
+  return available >= capOf(catId);
+}
+
+function findStuckLocks(cabinets, locks, itemCounts, boxCaps, catMap) {
   const stuck = [];
   for (let i = 0; i < locks.length; i++) {
     if (locks[i].categoryId != null) stuck.push(i);
@@ -25,19 +42,22 @@ function findStuckLocks(cabinets, locks) {
 
   let opened = true;
   while (opened) {
-    const hidden = new Set();
+    const hiddenCounts = new Map();
     for (const i of stuck) {
       const cab = cabinets[locks[i].cabinet];
       if (!cab) continue;
       for (const slot of cab.slots || []) {
         for (const item of slot.items || []) {
-          if (item.categoryId != null) hidden.add(item.categoryId);
+          if (item.categoryId != null) {
+            hiddenCounts.set(item.categoryId, (hiddenCounts.get(item.categoryId) || 0) + 1);
+          }
         }
       }
     }
     const before = stuck.length;
     for (let idx = stuck.length - 1; idx >= 0; idx--) {
-      if (!hidden.has(locks[stuck[idx]].categoryId)) {
+      const targetCatId = locks[stuck[idx]].categoryId;
+      if (canFillBoxesForCategory(targetCatId, itemCounts, boxCaps, hiddenCounts, catMap)) {
         stuck.splice(idx, 1);
       }
     }
@@ -172,31 +192,101 @@ export function validateLevel(level, categories) {
     }
   });
 
-  // Build per-category balance summary
+  // Build per-category & family balance summary (mirrors Unity CategoryBalance.FindErrors)
   const allCatIds = new Set([...itemCounts.keys(), ...boxCaps.keys()]);
   const balance = [];
+  const families = new Map(); // rootId -> Set<catId>
+  let needsChildItemsInParentBox = false;
 
+  // Validate 2-tier hierarchy on used categories
   allCatIds.forEach((catId) => {
     const cat = catMap.get(catId);
-    const items = itemCounts.get(catId) || 0;
-    const capacity = boxCaps.get(catId) || 0;
-    const delta = items - capacity;
-    balance.push({
-      categoryId: catId,
-      displayName: cat?.displayName || 'Unknown',
-      color: cat?.color || '#64748b',
-      items,
-      capacity,
-      delta
+    if (cat?.parentId) {
+      if (cat.parentId === cat.id) {
+        issues.push({ severity: 'err', message: `Category "${cat.displayName}" is its own parent.` });
+      } else {
+        const parent = catMap.get(cat.parentId);
+        if (!parent) {
+          issues.push({ severity: 'err', message: `Category "${cat.displayName}" references missing parent.` });
+        } else if (parent.parentId) {
+          issues.push({
+            severity: 'err',
+            message: `Category "${cat.displayName}" has parent "${parent.displayName}", which already has a parent (max 2 tiers).`
+          });
+        }
+      }
+    }
+    const rootId = cat?.parentId && catMap.has(cat.parentId) ? cat.parentId : catId;
+    if (!families.has(rootId)) families.set(rootId, new Set());
+    families.get(rootId).add(catId);
+  });
+
+  families.forEach((memberIds, rootId) => {
+    const rootCat = catMap.get(rootId);
+    const rootName = rootCat?.displayName || 'Unknown';
+    let familyItems = 0;
+    let familyCap = 0;
+    const childNames = [];
+
+    memberIds.forEach((cid) => {
+      const c = catMap.get(cid);
+      const it = itemCounts.get(cid) || 0;
+      const cap = boxCaps.get(cid) || 0;
+      familyItems += it;
+      familyCap += cap;
+      if (c?.parentId === rootId) {
+        childNames.push(c.displayName);
+        if (it > cap) needsChildItemsInParentBox = true;
+      }
     });
 
-    if (delta !== 0) {
-      const dir = delta > 0 ? `${delta} extra item(s) without box capacity` : `${Math.abs(delta)} unfilled box slot(s)`;
+    if (familyItems !== familyCap) {
+      const childDesc = childNames.length > 0 ? ` (with children ${childNames.join(', ')})` : '';
+      const dir =
+        familyItems > familyCap
+          ? `${familyItems - familyCap} extra item(s) without box capacity`
+          : `${familyCap - familyItems} unfilled box slot(s)`;
       issues.push({
         severity: 'err',
-        message: `"${cat?.displayName || 'Unknown'}": ${items} items vs ${capacity} box capacity (${dir}).`
+        message: `"${rootName}"${childDesc}: ${familyItems} items vs ${familyCap} box capacity (${dir}).`
+      });
+    } else {
+      memberIds.forEach((cid) => {
+        const c = catMap.get(cid);
+        if (c?.parentId === rootId) {
+          const it = itemCounts.get(cid) || 0;
+          const cap = boxCaps.get(cid) || 0;
+          if (it < cap) {
+            issues.push({
+              severity: 'err',
+              message: `"${c.displayName}": ${it} items cannot fill its boxes that hold ${cap}.`
+            });
+          }
+        }
       });
     }
+
+    // Push per-category balance rows (root first, then children)
+    const orderedIds = Array.from(memberIds).sort((a, b) => (a === rootId ? -1 : b === rootId ? 1 : 0));
+    orderedIds.forEach((cid) => {
+      const cat = catMap.get(cid);
+      const items = itemCounts.get(cid) || 0;
+      const capacity = boxCaps.get(cid) || 0;
+      const isChild = Boolean(cat?.parentId === rootId);
+      const familyBalanced = familyItems === familyCap && !(isChild && items < capacity);
+      balance.push({
+        categoryId: cid,
+        displayName: cat?.displayName || 'Unknown',
+        parentId: cat?.parentId || null,
+        parentName: isChild ? rootName : null,
+        color: cat?.color || '#64748b',
+        items,
+        capacity,
+        delta: items - capacity,
+        familyDelta: familyItems - familyCap,
+        familyBalanced
+      });
+    });
   });
 
   // Validate emptyCells (mirrors Unity LevelData.ReportInvalidEmptyCells)
@@ -287,7 +377,7 @@ export function validateLevel(level, categories) {
   }
 
   if (!lockStructError && locks.length > 0) {
-    const stuck = findStuckLocks(level.cabinets, locks);
+    const stuck = findStuckLocks(level.cabinets, locks, itemCounts, boxCaps, catMap);
     stuck.forEach((li) => {
       const name = catMap.get(locks[li].categoryId)?.displayName || 'Unknown';
       issues.push({
@@ -356,6 +446,7 @@ export function validateLevel(level, categories) {
     balance,
     issues,
     visualRisk,
+    needsChildItemsInParentBox,
     info: {
       cabinets: (level.cabinets || []).length,
       boxes: (level.boxQueue || []).length,

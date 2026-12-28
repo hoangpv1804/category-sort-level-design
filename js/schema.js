@@ -1577,8 +1577,23 @@ const BUILTIN_CATEGORY_DEFS = [
   }
 ];
 
+export function categoryIncludes(boxCatId, itemCatId, catMap) {
+  if (boxCatId == null || itemCatId == null) return false;
+  if (itemCatId === boxCatId) return true;
+  const itemCat = catMap.get(itemCatId);
+  return Boolean(itemCat && itemCat.parentId && itemCat.parentId === boxCatId);
+}
+
+export function getCategoryChildren(parentId, categories) {
+  if (!parentId) return [];
+  return (categories || []).filter((c) => c.parentId === parentId);
+}
+
 export function createDefaultCategories() {
-  return BUILTIN_CATEGORY_DEFS.map(buildCategory);
+  return BUILTIN_CATEGORY_DEFS.map((def) => ({
+    ...buildCategory(def),
+    parentId: def.parentId ?? null
+  }));
 }
 
 /**
@@ -1591,6 +1606,7 @@ export function hydrateCategoryPreviews(categories) {
   const byName = new Map(builtins.map((c) => [c.displayName.toLowerCase(), c]));
 
   categories.forEach((cat) => {
+    if (cat.parentId === undefined) cat.parentId = null;
     const match =
       (cat.guid && byGuid.get(cat.guid)) ||
       byName.get((cat.displayName || '').trim().toLowerCase());
@@ -1689,14 +1705,126 @@ export function normalizeLevel(level) {
   };
 }
 
-function toCategoryStruct(cat) {
+function toCategoryStruct(cat, catMap = null) {
   if (!cat) {
-    return { displayName: 'Unknown', itemSprites: [] };
+    return { displayName: 'Unknown', parent: '', itemSprites: [] };
   }
+  const parentName = cat.parentId && catMap ? (catMap.get(cat.parentId)?.displayName || '') : '';
   return {
     displayName: cat.displayName,
-    itemSprites: [...cat.itemSprites]
+    parent: parentName,
+    itemSprites: [...(cat.itemSprites || [])]
   };
+}
+
+/**
+ * Export all categories in Unity's `CategoryCatalogJson` format (`Docs/CategoryDataFormat.md`)
+ * for `CategorySort/Import Category Parents From JSON`.
+ */
+export function exportCategoriesCatalog(categories) {
+  const catMap = new Map(categories.map((c) => [c.id, c]));
+  return {
+    categories: categories.map((c) => toCategoryStruct(c, catMap))
+  };
+}
+
+/**
+ * Import Unity's `categories.json` (`{ categories: [{ displayName, parent, itemSprites }] }`)
+ * into existing categories, validating the 2-tier parent-child rules.
+ * Returns { categories, updatedCount, createdNames, errors }.
+ */
+export function importCategoriesCatalog(rawJson, existingCategories) {
+  const data = typeof rawJson === 'string' ? JSON.parse(rawJson) : rawJson;
+  if (!data || !Array.isArray(data.categories) || data.categories.length === 0) {
+    throw new Error('Invalid category JSON: missing non-empty categories[] array.');
+  }
+
+  const categories = existingCategories.map((c) => ({
+    ...c,
+    parentId: c.parentId ?? null,
+    itemSprites: [...(c.itemSprites || [])],
+    spritePreviews: { ...(c.spritePreviews || {}) }
+  }));
+  const byName = new Map(categories.map((c) => [c.displayName.toLowerCase(), c]));
+  const listedNames = new Set();
+  const pendingParents = new Map(); // lowerName -> parentDisplayName ('' if none)
+  const createdNames = [];
+  const errors = [];
+
+  for (const src of data.categories) {
+    const name = String(src?.displayName || '').trim();
+    if (!name) {
+      errors.push('A category has no displayName.');
+      continue;
+    }
+    const key = name.toLowerCase();
+    if (listedNames.has(key)) {
+      errors.push(`Category '${name}' is listed again.`);
+      continue;
+    }
+    listedNames.add(key);
+    const parentName = String(src.parent || '').trim();
+    pendingParents.set(key, parentName);
+
+    const existing = byName.get(key);
+    const sprites = Array.isArray(src.itemSprites) ? src.itemSprites.map(String) : [];
+    if (!existing) {
+      const created = {
+        id: uid('cat'),
+        guid: '',
+        displayName: name,
+        parentId: null,
+        color: DEFAULT_COLORS[categories.length % DEFAULT_COLORS.length],
+        itemSprites: sprites,
+        spritePreviews: {}
+      };
+      categories.push(created);
+      byName.set(key, created);
+      createdNames.push(name);
+    }
+  }
+
+  // Validate 2-tier parent rules
+  const parentNameLookup = new Map(
+    categories.map((c) => {
+      const k = c.displayName.toLowerCase();
+      if (pendingParents.has(k)) return [k, pendingParents.get(k)];
+      const existingParent = c.parentId ? categories.find((p) => p.id === c.parentId) : null;
+      return [k, existingParent ? existingParent.displayName : ''];
+    })
+  );
+
+  for (const [key, parentName] of pendingParents.entries()) {
+    if (!parentName) continue;
+    const parentKey = parentName.toLowerCase();
+    const cat = byName.get(key);
+    if (key === parentKey) {
+      errors.push(`Category '${cat?.displayName || key}' is its own parent.`);
+    } else if (!byName.has(parentKey)) {
+      errors.push(`Category '${cat?.displayName || key}' has unknown parent '${parentName}'.`);
+    } else if ((parentNameLookup.get(parentKey) || '').length > 0) {
+      errors.push(
+        `Category '${cat?.displayName || key}' has parent '${parentName}', which already has a parent: only two tiers are allowed.`
+      );
+    }
+  }
+
+  if (errors.length > 0) {
+    throw new Error(errors.join('\n'));
+  }
+
+  let updatedCount = 0;
+  for (const [key, parentName] of pendingParents.entries()) {
+    const cat = byName.get(key);
+    const nextParentId = parentName ? byName.get(parentName.toLowerCase())?.id || null : null;
+    if (cat && cat.parentId !== nextParentId) {
+      cat.parentId = nextParentId;
+      updatedCount++;
+    }
+  }
+
+  hydrateCategoryPreviews(categories);
+  return { categories, updatedCount, createdNames };
 }
 
 /**
@@ -1729,9 +1857,15 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
       if (lock.categoryId != null) usedIds.add(lock.categoryId);
     });
 
+    // Include parent categories of any used child category
+    Array.from(usedIds).forEach((id) => {
+      const cat = catMap.get(id);
+      if (cat?.parentId) usedIds.add(cat.parentId);
+    });
+
     const usedCategories = categories
       .filter((c) => usedIds.has(c.id))
-      .map(toCategoryStruct);
+      .map((c) => toCategoryStruct(c, catMap));
 
     return {
       levelName: level.levelName,
@@ -1773,20 +1907,20 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
       kind: parseCabinetKind(cab.kind),
       slots: cab.slots.map((slot) => ({
         items: slot.items.map((it) => ({
-          category: it.categoryId == null ? null : toCategoryStruct(catMap.get(it.categoryId)),
+          category: it.categoryId == null ? null : toCategoryStruct(catMap.get(it.categoryId), catMap),
           spriteIndex: it.categoryId == null ? 0 : it.spriteIndex
         }))
       }))
     })),
     emptyCells,
     boxQueue: level.boxQueue.map((box) => ({
-      category: toCategoryStruct(catMap.get(box.categoryId)),
+      category: toCategoryStruct(catMap.get(box.categoryId), catMap),
       capacity: box.capacity
     })),
     cabinetLocks: locks.map((lock) => ({
       cabinet: lock.cabinet,
       count: lock.categoryId ? 0 : lock.count,
-      category: lock.categoryId ? toCategoryStruct(catMap.get(lock.categoryId)) : null
+      category: lock.categoryId ? toCategoryStruct(catMap.get(lock.categoryId), catMap) : null
     }))
   };
 }
@@ -1816,8 +1950,9 @@ export function importLevelFromJson(rawJson, existingCategories) {
           id: uid('cat'),
           guid: '',
           displayName: name,
+          parentId: null,
           color: DEFAULT_COLORS[categories.length % DEFAULT_COLORS.length],
-          itemSprites: Array.isArray(catField.itemSprites) && catField.itemSprites.length
+          itemSprites: Array.isArray(catField.itemSprites)
             ? catField.itemSprites.map(String)
             : [`${name.toLowerCase()}_0`],
           spritePreviews: {}
@@ -1837,6 +1972,7 @@ export function importLevelFromJson(rawJson, existingCategories) {
         id: uid('cat'),
         guid: '',
         displayName: name,
+        parentId: null,
         color: DEFAULT_COLORS[categories.length % DEFAULT_COLORS.length],
         itemSprites: Array.from({ length: 6 }, (_, i) => `${name.toLowerCase()}_${i}`),
         spritePreviews: {}
@@ -1847,9 +1983,21 @@ export function importLevelFromJson(rawJson, existingCategories) {
     return found.id;
   };
 
-  // Pre-register normalized categories[] if present
+  // Pre-register normalized categories[] if present, then link parent displayNames
   if (Array.isArray(data.categories)) {
     data.categories.forEach((c) => ensureCategory(c));
+    data.categories.forEach((c) => {
+      if (!c || typeof c !== 'object') return;
+      const cat = byName.get(String(c.displayName || '').trim().toLowerCase());
+      if (!cat) return;
+      const parentName = String(c.parent || '').trim();
+      if (parentName) {
+        const parentCat = byName.get(parentName.toLowerCase());
+        if (parentCat && parentCat.id !== cat.id && !parentCat.parentId) {
+          cat.parentId = parentCat.id;
+        }
+      }
+    });
   }
 
   const level = {

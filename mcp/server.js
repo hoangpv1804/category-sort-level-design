@@ -356,11 +356,14 @@ async function handleToolCall(name, args = {}) {
     }
 
     case 'list_categories': {
+      const catById = new Map(categories.map((c) => [c.id, c]));
       return {
         count: categories.length,
         categories: categories.map((c) => ({
           id: c.id,
           displayName: c.displayName,
+          parentId: c.parentId || null,
+          parent: c.parentId ? (catById.get(c.parentId)?.displayName || '') : '',
           guid: c.guid,
           spriteCount: c.itemSprites.length,
           itemSprites: c.itemSprites

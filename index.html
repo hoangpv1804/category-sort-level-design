@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=28" />
+  <link rel="stylesheet" href="./styles.css?v=29" />
 </head>
 <body>
   <div class="app-shell">
@@ -73,7 +73,10 @@
       <aside class="sidebar sidebar-left">
         <div class="panel-header">
           <h2>Categories (SO Structs)</h2>
-          <button id="btnAddCategory" class="btn btn-primary btn-xs">+ Category</button>
+          <div class="btn-group">
+            <button id="btnExportCategoriesJson" class="btn btn-ghost btn-xs" title="Export categories.json (with parent-child links) for Unity">↓ JSON</button>
+            <button id="btnAddCategory" class="btn btn-primary btn-xs">+ Category</button>
+          </div>
         </div>
 
         <div class="tool-mode-bar">
@@ -257,9 +260,17 @@
           </div>
         </div>
 
+        <div class="form-row">
+          <div class="form-group flex-1">
+            <label for="catParentSelect">Parent Category <span class="muted">(optional, max 2 tiers)</span></label>
+            <select id="catParentSelect" class="select-input"></select>
+            <div id="catParentHint" class="cat-parent-hint"></div>
+          </div>
+        </div>
+
         <div class="form-group">
           <div class="form-label-row">
-            <label>itemSprites <span class="muted">(indexed 0..N-1)</span></label>
+            <label>itemSprites <span class="muted">(indexed 0..N-1; may be empty for parent groups)</span></label>
             <div class="btn-group">
               <button id="btnAddSprite" class="btn btn-secondary btn-xs">+ Add Sprite</button>
               <button id="btnUploadSprites" class="btn btn-ghost btn-xs" title="Upload PNG/WebP previews">↑ Upload Images</button>
@@ -556,6 +567,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=32"></script>
+  <script type="module" src="./js/app.js?v=33"></script>
 </body>
 </html>

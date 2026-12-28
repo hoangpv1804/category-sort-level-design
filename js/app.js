@@ -11,6 +11,9 @@ import {
   createBlankLevel,
   exportLevelToJson,
   importLevelFromJson,
+  exportCategoriesCatalog,
+  importCategoriesCatalog,
+  getCategoryChildren,
   parseUnityAsset,
   generateCSharpStructs
 } from './schema.js';
@@ -95,6 +98,7 @@ const els = {
   btnExportJson: document.getElementById('btnExportJson'),
 
   btnAddCategory: document.getElementById('btnAddCategory'),
+  btnExportCategoriesJson: document.getElementById('btnExportCategoriesJson'),
   toolModeControl: document.getElementById('toolModeControl'),
   activeBrushCard: document.getElementById('activeBrushCard'),
   categorySearchInput: document.getElementById('categorySearchInput'),
@@ -154,6 +158,8 @@ const els = {
   categoryModalTitle: document.getElementById('categoryModalTitle'),
   catDisplayName: document.getElementById('catDisplayName'),
   catColor: document.getElementById('catColor'),
+  catParentSelect: document.getElementById('catParentSelect'),
+  catParentHint: document.getElementById('catParentHint'),
   btnAddSprite: document.getElementById('btnAddSprite'),
   btnUploadSprites: document.getElementById('btnUploadSprites'),
   spriteImageInput: document.getElementById('spriteImageInput'),
@@ -1056,11 +1062,20 @@ function renderCategories() {
     card.className = `category-card ${isSelectedCat ? 'selected' : ''}`;
     card.style.setProperty('--cat-color', cat.color);
 
+    const parentCat = cat.parentId ? getCategory(cat.parentId) : null;
+    const children = getCategoryChildren(cat.id, state.categories);
+    const hierarchyBadge = parentCat
+      ? `<span class="cat-parent-badge is-child" title="Child of ${escapeHtml(parentCat.displayName)} — items also fit ${escapeHtml(parentCat.displayName)} box">↳ ${escapeHtml(parentCat.displayName)}</span>`
+      : children.length > 0
+        ? `<span class="cat-parent-badge is-parent" title="Parent of: ${escapeHtml(children.map((c) => c.displayName).join(', '))}">📁 ${children.length}</span>`
+        : '';
+
     const header = document.createElement('div');
     header.className = 'category-card-header';
     header.innerHTML = `
       <span class="cat-dot" style="background:${cat.color}"></span>
       <span class="cat-name" title="${escapeHtml(cat.displayName)}">${escapeHtml(cat.displayName)}</span>
+      ${hierarchyBadge}
       <span class="cat-count">${cat.itemSprites.length} spr</span>
       <button class="icon-btn" title="Edit category">✎</button>
     `;
@@ -1072,6 +1087,9 @@ function renderCategories() {
 
     const grid = document.createElement('div');
     grid.className = 'sprite-grid';
+    if (cat.itemSprites.length === 0) {
+      grid.innerHTML = `<div class="cat-parent-empty-hint">${children.length > 0 ? `Group box for ${children.map((c) => escapeHtml(c.displayName)).join(', ')}` : 'No sprites (parent group)'}</div>`;
+    }
     cat.itemSprites.forEach((spriteName, idx) => {
       const chip = document.createElement('button');
       const isActive = isSelectedCat && state.brush.spriteIndex === idx;
@@ -2380,16 +2398,29 @@ function renderValidation() {
   els.validationBadge.textContent =
     report.status === 'ok' ? 'Balanced ✓' : report.status === 'warn' ? 'Warnings' : 'Issues Found';
 
-  // Balance rows
+  // Balance rows (family-aware for parent-child categories)
   els.balanceTable.innerHTML = '';
   report.balance.forEach((b) => {
     const row = document.createElement('div');
     row.className = 'balance-row';
-    const badgeClass = b.delta === 0 ? 'badge-ok' : 'badge-err';
-    const deltaLabel = b.delta === 0 ? 'OK' : b.delta > 0 ? `+${b.delta}` : `${b.delta}`;
+    const isOk = b.familyBalanced !== undefined ? b.familyBalanced : b.delta === 0;
+    const badgeClass = isOk ? 'badge-ok' : 'badge-err';
+    const deltaLabel =
+      b.delta === 0
+        ? 'OK'
+        : isOk && b.parentName && b.delta > 0
+          ? `+${b.delta} → ${b.parentName}`
+          : isOk && b.delta < 0
+            ? 'Family OK'
+            : b.delta > 0
+              ? `+${b.delta}`
+              : `${b.delta}`;
+    const parentTag = b.parentName
+      ? `<span class="cat-parent-badge is-child" style="margin-left:4px;">↳ ${escapeHtml(b.parentName)}</span>`
+      : '';
     row.innerHTML = `
       <span class="cat-dot" style="background:${b.color}"></span>
-      <span class="balance-name">${escapeHtml(b.displayName)}</span>
+      <span class="balance-name">${escapeHtml(b.displayName)}${parentTag}</span>
       <span class="balance-nums">${b.items} / ${b.capacity}</span>
       <span class="badge ${badgeClass}">${deltaLabel}</span>
     `;
@@ -2468,6 +2499,7 @@ function openCategoryModal(categoryId = null) {
       id: uid('cat'),
       guid: '',
       displayName: `Category_${nextNum}`,
+      parentId: null,
       color: DEFAULT_COLORS[state.categories.length % DEFAULT_COLORS.length],
       itemSprites: Array.from({ length: 6 }, (_, i) => `${slug}_${i}`),
       spritePreviews: {}
@@ -2478,12 +2510,38 @@ function openCategoryModal(categoryId = null) {
 
   els.catDisplayName.value = editingCategoryDraft.displayName;
   els.catColor.value = editingCategoryDraft.color;
+  if (els.catParentSelect) {
+    const myChildren = editingCategoryId ? getCategoryChildren(editingCategoryId, state.categories) : [];
+    const eligibleParents = state.categories.filter(
+      (c) => c.id !== editingCategoryDraft.id && !c.parentId
+    );
+    els.catParentSelect.innerHTML =
+      `<option value="">— None (Top-level) —</option>` +
+      eligibleParents
+        .map(
+          (c) =>
+            `<option value="${c.id}" ${c.id === (editingCategoryDraft.parentId || '') ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
+        )
+        .join('');
+    els.catParentSelect.disabled = myChildren.length > 0;
+    if (els.catParentHint) {
+      els.catParentHint.textContent =
+        myChildren.length > 0
+          ? `Already a parent of ${myChildren.map((c) => c.displayName).join(', ')} (max 2 tiers).`
+          : 'Items in a child category also fit into its parent category box.';
+    }
+  }
   renderSpriteEditorList();
   els.categoryModal.classList.remove('hidden');
 }
 
 function renderSpriteEditorList() {
   els.spriteEditorList.innerHTML = '';
+  if (editingCategoryDraft.itemSprites.length === 0) {
+    els.spriteEditorList.innerHTML =
+      '<div class="empty-hint">No sprites (valid for parent-only categories that group child categories).</div>';
+    return;
+  }
   editingCategoryDraft.itemSprites.forEach((spriteName, idx) => {
     const row = document.createElement('div');
     row.className = 'sprite-editor-row';
@@ -2491,13 +2549,12 @@ function renderSpriteEditorList() {
     row.innerHTML = `
       <div class="sprite-thumb">${preview ? `<img src="${preview}" alt="" />` : idx}</div>
       <input type="text" class="text-input flex-1 sprite-name-input" value="${escapeHtml(spriteName)}" />
-      <button class="icon-btn btn-rm-sprite" title="Remove sprite" ${editingCategoryDraft.itemSprites.length <= 1 ? 'disabled' : ''}>✕</button>
+      <button class="icon-btn btn-rm-sprite" title="Remove sprite">✕</button>
     `;
     row.querySelector('.sprite-name-input').addEventListener('input', (e) => {
       editingCategoryDraft.itemSprites[idx] = e.target.value;
     });
     row.querySelector('.btn-rm-sprite').addEventListener('click', () => {
-      if (editingCategoryDraft.itemSprites.length <= 1) return;
       editingCategoryDraft.itemSprites.splice(idx, 1);
       // Shift previews
       const newPreviews = {};
@@ -2585,11 +2642,18 @@ async function handleFileImport(files) {
     const text = await file.text();
     try {
       if (file.name.endsWith('.json') || text.trim().startsWith('{')) {
-        const res = importLevelFromJson(text, state.categories);
-        state.categories = res.categories;
-        state.levels.push(res.level);
-        state.activeLevelId = res.level.id;
-        importedLevels++;
+        const parsed = JSON.parse(text);
+        if (Array.isArray(parsed?.categories) && !Array.isArray(parsed?.cabinets)) {
+          const catRes = importCategoriesCatalog(parsed, state.categories);
+          state.categories = catRes.categories;
+          importedCats += Math.max(1, catRes.updatedCount + catRes.createdNames.length);
+        } else {
+          const res = importLevelFromJson(parsed, state.categories);
+          state.categories = res.categories;
+          state.levels.push(res.level);
+          state.activeLevelId = res.level.id;
+          importedLevels++;
+        }
       } else {
         const res = parseUnityAsset(text, state.categories);
         state.categories = res.categories;
@@ -3078,8 +3142,19 @@ function bindEvents() {
     toast('Synced boxQueue capacities with placed items', 'ok');
   });
 
-  // Category Modal
+  // Category Modal & Categories Catalog Export
   els.btnAddCategory.addEventListener('click', () => openCategoryModal(null));
+  els.btnExportCategoriesJson?.addEventListener('click', () => {
+    const catalog = exportCategoriesCatalog(state.categories);
+    const blob = new Blob([JSON.stringify(catalog, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'categories.json';
+    a.click();
+    URL.revokeObjectURL(url);
+    toast('Exported categories.json (Unity Category Parent Import format)', 'ok');
+  });
   els.btnAddSprite.addEventListener('click', () => {
     const idx = editingCategoryDraft.itemSprites.length;
     const base = (els.catDisplayName.value || 'item').trim().toLowerCase().replace(/\s+/g, '_');
@@ -3116,6 +3191,16 @@ function bindEvents() {
     pushHistory();
     editingCategoryDraft.displayName = name;
     editingCategoryDraft.color = els.catColor.value;
+    const chosenParentId = els.catParentSelect ? (els.catParentSelect.value || null) : (editingCategoryDraft.parentId ?? null);
+    if (chosenParentId) {
+      const myChildren = editingCategoryId ? getCategoryChildren(editingCategoryId, state.categories) : [];
+      const parentObj = getCategory(chosenParentId);
+      if (chosenParentId === editingCategoryDraft.id || myChildren.length > 0 || parentObj?.parentId) {
+        toast('Invalid parent category: only 2 tiers are allowed.', 'err');
+        return;
+      }
+    }
+    editingCategoryDraft.parentId = chosenParentId;
     if (editingCategoryId) {
       const idx = state.categories.findIndex((c) => c.id === editingCategoryId);
       if (idx !== -1) state.categories[idx] = editingCategoryDraft;
@@ -3144,7 +3229,9 @@ function bindEvents() {
     ) {
       return;
     }
-    state.categories = state.categories.filter((c) => c.id !== editingCategoryId);
+    state.categories = state.categories
+      .filter((c) => c.id !== editingCategoryId)
+      .map((c) => (c.parentId === editingCategoryId ? { ...c, parentId: null } : c));
     // Clean references across saved levels & working draft
     const targets = workingLevel ? [...state.levels, workingLevel] : state.levels;
     targets.forEach((lvl) => {
