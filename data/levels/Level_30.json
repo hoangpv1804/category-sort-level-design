@@ -6,7 +6,48 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tabletop Games",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Bells",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +69,7 @@
     },
     {
       "displayName": "Board Games",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +91,7 @@
     },
     {
       "displayName": "Candle",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +113,29 @@
     },
     {
       "displayName": "Candy",
+      "parent": "Sweets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Chess",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +157,7 @@
     },
     {
       "displayName": "Christmas",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +179,7 @@
     },
     {
       "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +201,29 @@
     },
     {
       "displayName": "Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fast Food",
+      "parent": "Meals",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -154,6 +245,7 @@
     },
     {
       "displayName": "Firework",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +267,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -195,7 +288,52 @@
       ]
     },
     {
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
       "displayName": "Halloween",
+      "parent": "Festivals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -217,6 +355,29 @@
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -238,6 +399,7 @@
     },
     {
       "displayName": "Noodle",
+      "parent": "Meals",
       "itemSprites": [
         "1",
         "2",
@@ -259,6 +421,7 @@
     },
     {
       "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -276,6 +439,28 @@
         "14",
         "15",
         "16"
+      ]
+    },
+    {
+      "displayName": "Sushi",
+      "parent": "Meals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -321,8 +506,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 5
+              "category": "Ice Cream",
+              "spriteIndex": 8
             },
             {
               "category": "Christmas",
@@ -333,7 +518,7 @@
         {
           "items": [
             {
-              "category": "Nuts",
+              "category": "Fruits",
               "spriteIndex": 3
             },
             {
@@ -374,8 +559,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 13
+              "category": "Chess",
+              "spriteIndex": 15
             },
             {
               "category": "Firework",
@@ -391,7 +576,7 @@
             },
             {
               "category": "Candy",
-              "spriteIndex": 6
+              "spriteIndex": 13
             }
           ]
         }
@@ -415,8 +600,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 14
+              "category": "Chess",
+              "spriteIndex": 1
             },
             {
               "category": "Clock",
@@ -457,11 +642,11 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 3
+              "spriteIndex": 10
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 5
+              "category": "Fast Food",
+              "spriteIndex": 1
             }
           ]
         },
@@ -509,8 +694,8 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 9
+              "category": "Sushi",
+              "spriteIndex": 6
             },
             {
               "category": "Firework",
@@ -567,8 +752,8 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 14
+              "category": "Sushi",
+              "spriteIndex": 9
             },
             {
               "category": "Clock",
@@ -591,8 +776,8 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 0
+              "category": "Fruits",
+              "spriteIndex": 13
             },
             {
               "category": "Clock",
@@ -677,8 +862,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 10
+              "category": "Fast Food",
+              "spriteIndex": 13
             }
           ]
         }
@@ -695,7 +880,7 @@
             },
             {
               "category": "Drinks",
-              "spriteIndex": 6
+              "spriteIndex": 0
             }
           ]
         },
@@ -714,8 +899,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 3
+              "category": "Chess",
+              "spriteIndex": 14
             },
             {
               "category": "Clock",
@@ -735,8 +920,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Noodle",
-              "spriteIndex": 8
+              "category": "Sushi",
+              "spriteIndex": 0
             }
           ]
         },
@@ -755,8 +940,8 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 1
+              "category": "Mushroom",
+              "spriteIndex": 11
             },
             {
               "category": "Noodle",
@@ -775,8 +960,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 4
+              "category": "Chess",
+              "spriteIndex": 3
             },
             {
               "category": "Halloween",
@@ -836,7 +1021,7 @@
             },
             {
               "category": "Drinks",
-              "spriteIndex": 12
+              "spriteIndex": 14
             }
           ]
         }
@@ -861,7 +1046,7 @@
           "items": [
             {
               "category": "Candy",
-              "spriteIndex": 4
+              "spriteIndex": 15
             },
             {
               "category": "Christmas",
@@ -913,8 +1098,8 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 14
+              "category": "Mushroom",
+              "spriteIndex": 1
             },
             {
               "category": "Candle",
@@ -983,8 +1168,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 2
+              "category": "Ice Cream",
+              "spriteIndex": 13
             },
             {
               "category": "Firework",
@@ -995,8 +1180,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 9
+              "category": "Ice Cream",
+              "spriteIndex": 11
             },
             {
               "category": "Juice",
@@ -1007,13 +1192,14 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Nuts",
+      "category": "Fruits & Veggies",
       "capacity": 7
     },
     {
-      "category": "Board Games",
+      "category": "Tabletop Games",
       "capacity": 8
     },
     {
@@ -1021,7 +1207,7 @@
       "capacity": 6
     },
     {
-      "category": "Candy",
+      "category": "Sweets",
       "capacity": 7
     },
     {
@@ -1049,7 +1235,7 @@
       "capacity": 9
     },
     {
-      "category": "Noodle",
+      "category": "Meals",
       "capacity": 8
     },
     {
