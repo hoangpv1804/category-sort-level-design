@@ -6,12 +6,17 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Fruits & Veggies",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Snack Foods",
+      "displayName": "Sweets",
       "parent": "",
       "itemSprites": []
     },
@@ -21,18 +26,57 @@
       "itemSprites": []
     },
     {
-      "displayName": "Books",
+      "displayName": "Toppings",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Office",
-      "parent": "",
-      "itemSprites": []
+      "displayName": "Breakfast",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
     },
     {
-      "displayName": "Drinks",
+      "displayName": "Coffee Drinks",
       "parent": "Beverages",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cupcakes",
+      "parent": "Sweets",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -75,30 +119,8 @@
       ]
     },
     {
-      "displayName": "Juice",
-      "parent": "Beverages",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Notebooks",
-      "parent": "Books",
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -116,94 +138,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Pens",
-      "parent": "Office",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Snacks",
-      "parent": "Snack Foods",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Textbooks",
-      "parent": "Books",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
       ]
     }
   ],
@@ -214,71 +148,34 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 1
+              "category": "Jam Jars",
+              "spriteIndex": 3
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Cupcakes",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Notebooks",
-              "spriteIndex": 0
+              "category": "Breakfast",
+              "spriteIndex": 4
             },
             {
               "category": "Fruits",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Vegetables",
               "spriteIndex": 5
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 9
+            }
+          ]
         }
       ]
     },
@@ -288,31 +185,27 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Drinks",
+              "category": "Breakfast",
               "spriteIndex": 3
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Pens",
+              "category": "Jam Jars",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
               "spriteIndex": 6
             },
             {
@@ -329,48 +222,23 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 14
+              "category": "Coffee Drinks",
+              "spriteIndex": 1
             },
             {
               "category": "Fruits",
-              "spriteIndex": 13
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 11
+              "category": "Breakfast",
+              "spriteIndex": 12
             },
             {
-              "category": "Juice",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
+              "category": "Cupcakes",
               "spriteIndex": 11
             }
           ]
@@ -378,16 +246,12 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Jam Jars",
+              "spriteIndex": 10
+            },
             {
-              "category": "Pens",
-              "spriteIndex": 13
+              "category": "Fruits",
+              "spriteIndex": 12
             }
           ]
         }
@@ -399,11 +263,48 @@
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Breakfast",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
               "spriteIndex": 15
             },
             {
               "category": "Fruits",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
               "spriteIndex": 3
             }
           ]
@@ -411,7 +312,40 @@
         {
           "items": [
             {
-              "category": "Notebooks",
+              "category": "Coffee Drinks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
               "spriteIndex": 1
             }
           ]
@@ -419,8 +353,8 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 7
+              "category": "Coffee Drinks",
+              "spriteIndex": 6
             }
           ]
         }
@@ -434,19 +368,19 @@
   ],
   "boxQueue": [
     {
-      "category": "Books",
-      "capacity": 6
-    },
-    {
-      "category": "Snack Foods",
-      "capacity": 5
-    },
-    {
-      "category": "Office",
+      "category": "Meals",
       "capacity": 6
     },
     {
       "category": "Beverages",
+      "capacity": 5
+    },
+    {
+      "category": "Toppings",
+      "capacity": 6
+    },
+    {
+      "category": "Sweets",
       "capacity": 5
     },
     {
