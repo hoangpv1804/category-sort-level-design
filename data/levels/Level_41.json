@@ -6,7 +6,43 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Office",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Water",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sky",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tabletop Games",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Board Games",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +64,7 @@
     },
     {
       "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +86,7 @@
     },
     {
       "displayName": "Chess",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +108,51 @@
     },
     {
       "displayName": "Firework",
+      "parent": "Festivals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Gifts",
+      "parent": "Festivals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +174,29 @@
     },
     {
       "displayName": "Pens",
+      "parent": "Office",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +218,7 @@
     },
     {
       "displayName": "Ships",
+      "parent": "Water",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +240,7 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +262,7 @@
     },
     {
       "displayName": "Spaceships",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -251,8 +360,8 @@
         {
           "items": [
             {
-              "category": "Firework",
-              "spriteIndex": 9
+              "category": "Gifts",
+              "spriteIndex": 0
             }
           ]
         },
@@ -321,8 +430,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 0
+              "category": "Ice Cream",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -337,16 +446,16 @@
               "spriteIndex": 13
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 2
+              "category": "Rotary Phones",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 9
+              "category": "Ice Cream",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -477,8 +586,8 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 15
+              "category": "Ice Cream",
+              "spriteIndex": 13
             }
           ]
         }
@@ -565,7 +674,7 @@
             },
             {
               "category": "Candy",
-              "spriteIndex": 1
+              "spriteIndex": 9
             }
           ]
         },
@@ -573,7 +682,7 @@
           "items": [
             {
               "category": "Board Games",
-              "spriteIndex": 7
+              "spriteIndex": 15
             },
             {
               "category": "Chess",
@@ -584,8 +693,8 @@
         {
           "items": [
             {
-              "category": "Firework",
-              "spriteIndex": 10
+              "category": "Gifts",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -629,8 +738,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Firework",
-              "spriteIndex": 4
+              "category": "Gifts",
+              "spriteIndex": 1
             }
           ]
         }
@@ -675,16 +784,16 @@
               "spriteIndex": 2
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 0
+              "category": "Rotary Phones",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 3
+              "category": "Ice Cream",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -707,6 +816,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Board Games",
@@ -721,7 +831,7 @@
       "capacity": 9
     },
     {
-      "category": "Candy",
+      "category": "Sweets",
       "capacity": 9
     },
     {
@@ -729,7 +839,7 @@
       "capacity": 7
     },
     {
-      "category": "Firework",
+      "category": "Festivals",
       "capacity": 6
     },
     {
@@ -737,7 +847,7 @@
       "capacity": 5
     },
     {
-      "category": "Smartphones",
+      "category": "Phones",
       "capacity": 5
     }
   ],
