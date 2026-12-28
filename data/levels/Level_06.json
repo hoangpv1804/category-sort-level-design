@@ -6,7 +6,33 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Birds",
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +53,8 @@
       ]
     },
     {
-      "displayName": "Dogs",
+      "displayName": "Corals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -45,10 +72,33 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +119,52 @@
       ]
     },
     {
-      "displayName": "Garden Tools",
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -90,7 +185,52 @@
       ]
     },
     {
+      "displayName": "Seashells",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Snacks",
+      "parent": "Snack Foods",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -118,8 +258,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
+              "category": "Fruits",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -130,7 +270,7 @@
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "Ice Cream",
               "spriteIndex": 13
             },
             {
@@ -142,8 +282,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 0
+              "category": "Seashells",
+              "spriteIndex": 2
             },
             {
               "category": "Vegetables",
@@ -171,7 +311,7 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Snacks",
               "spriteIndex": 2
             },
             {
@@ -187,8 +327,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Fish",
-              "spriteIndex": 5
+              "category": "Seashells",
+              "spriteIndex": 6
             }
           ]
         }
@@ -200,20 +340,20 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 4
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 9
+              "category": "Fruits",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 11
+              "category": "Fruits",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -241,106 +381,15 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
+              "category": "Juice",
               "spriteIndex": 2
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
+              "category": "Drinks",
               "spriteIndex": 3
             }
           ]
@@ -348,15 +397,36 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 7
+              "category": "Corals",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Fish",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
               "spriteIndex": 13
             }
           ]
@@ -369,8 +439,12 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 13
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -378,15 +452,81 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 15
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 1
+              "category": "Candy",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 10
             }
           ]
         }
@@ -402,27 +542,27 @@
               "spriteIndex": 14
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 8
+              "category": "Snacks",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 15
+              "category": "Ice Cream",
+              "spriteIndex": 11
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 11
+              "category": "Snacks",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "Candy",
               "spriteIndex": 0
             },
             {
@@ -434,25 +574,26 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Dogs",
+      "category": "Beverages",
       "capacity": 6
     },
     {
-      "category": "Fish",
+      "category": "Sea Life",
       "capacity": 7
     },
     {
-      "category": "Birds",
+      "category": "Sweets",
       "capacity": 6
     },
     {
-      "category": "Vegetables",
+      "category": "Fruits & Veggies",
       "capacity": 8
     },
     {
-      "category": "Garden Tools",
+      "category": "Snacks",
       "capacity": 6
     }
   ],
