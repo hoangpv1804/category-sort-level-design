@@ -644,19 +644,43 @@ function saveState() {
 function mergeBuiltinCategories(existingCategories) {
   const hydrated = hydrateCategoryPreviews(existingCategories);
   const builtins = createDefaultCategories();
-  const byId = new Set(hydrated.map((c) => c.id));
-  const byGuid = new Set(hydrated.filter((c) => c.guid).map((c) => c.guid));
-  const byName = new Set(hydrated.map((c) => (c.displayName || '').trim().toLowerCase()));
+  const byId = new Map(hydrated.map((c) => [c.id, c]));
+  const byGuid = new Map(hydrated.filter((c) => c.guid).map((c) => [c.guid, c]));
+  const byName = new Map(hydrated.map((c) => [(c.displayName || '').trim().toLowerCase(), c]));
 
   builtins.forEach((b) => {
-    const exists =
-      byId.has(b.id) ||
-      (b.guid && byGuid.has(b.guid)) ||
-      byName.has(b.displayName.toLowerCase());
-    if (!exists) {
+    const existing =
+      byId.get(b.id) ||
+      (b.guid && byGuid.get(b.guid)) ||
+      byName.get(b.displayName.toLowerCase());
+    if (!existing) {
       hydrated.push(b);
+      byId.set(b.id, b);
+      if (b.guid) byGuid.set(b.guid, b);
+      byName.set(b.displayName.toLowerCase(), b);
     }
   });
+
+  // Backfill builtin parentId links for categories that don't yet have a parent assigned
+  const builtinById = new Map(builtins.map((b) => [b.id, b]));
+  builtins.forEach((b) => {
+    if (!b.parentId) return;
+    const target =
+      byId.get(b.id) ||
+      (b.guid && byGuid.get(b.guid)) ||
+      byName.get(b.displayName.toLowerCase());
+    if (!target || target.parentId) return;
+    // Do not assign a parent if this category already has children of its own
+    if (hydrated.some((c) => c.parentId === target.id)) return;
+    const builtinParent = builtinById.get(b.parentId);
+    const resolvedParent =
+      byId.get(b.parentId) ||
+      (builtinParent && byName.get(builtinParent.displayName.toLowerCase()));
+    if (resolvedParent && resolvedParent.id !== target.id && !resolvedParent.parentId) {
+      target.parentId = resolvedParent.id;
+    }
+  });
+
   return hydrated;
 }
 

@@ -33,16 +33,20 @@ export function uid(prefix = 'id') {
   return `${prefix}_${Math.random().toString(36).slice(2, 9)}`;
 }
 
-function buildCategory({ id, guid, displayName, color, folder, files }) {
-  const itemSprites = files.map((file) => file.replace(/\.png$/i, ''));
+function buildCategory({ id, guid = '', displayName, parentId = null, color, folder = null, files = [] }) {
+  const safeFiles = Array.isArray(files) ? files : [];
+  const itemSprites = safeFiles.map((file) => file.replace(/\.png$/i, ''));
   const spritePreviews = {};
-  files.forEach((file, idx) => {
-    spritePreviews[idx] = `./assets/items/${folder}/${encodeURIComponent(file)}`;
-  });
+  if (folder) {
+    safeFiles.forEach((file, idx) => {
+      spritePreviews[idx] = `./assets/items/${folder}/${encodeURIComponent(file)}`;
+    });
+  }
   return {
     id,
     guid,
     displayName,
+    parentId,
     color,
     itemSprites,
     spritePreviews
@@ -51,9 +55,244 @@ function buildCategory({ id, guid, displayName, color, folder, files }) {
 
 const BUILTIN_CATEGORY_DEFS = [
   {
+    "id": "cat_parent_meals",
+    "guid": "",
+    "displayName": "Meals",
+    "parentId": null,
+    "color": "#f97316",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_fruits_veggies",
+    "guid": "",
+    "displayName": "Fruits & Veggies",
+    "parentId": null,
+    "color": "#22c55e",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_sweets",
+    "guid": "",
+    "displayName": "Sweets",
+    "parentId": null,
+    "color": "#ec4899",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_snack_foods",
+    "guid": "",
+    "displayName": "Snack Foods",
+    "parentId": null,
+    "color": "#f59e0b",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_toppings",
+    "guid": "",
+    "displayName": "Toppings",
+    "parentId": null,
+    "color": "#ef4444",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_pets",
+    "guid": "",
+    "displayName": "Pets",
+    "parentId": null,
+    "color": "#fb7185",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_wildlife",
+    "guid": "",
+    "displayName": "Wildlife",
+    "parentId": null,
+    "color": "#84cc16",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_sea_life",
+    "guid": "",
+    "displayName": "Sea Life",
+    "parentId": null,
+    "color": "#06b6d4",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_garden",
+    "guid": "",
+    "displayName": "Garden",
+    "parentId": null,
+    "color": "#10b981",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_kitchen",
+    "guid": "",
+    "displayName": "Kitchen",
+    "parentId": null,
+    "color": "#ea580c",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_home_decor",
+    "guid": "",
+    "displayName": "Home Decor",
+    "parentId": null,
+    "color": "#eab308",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_tools",
+    "guid": "",
+    "displayName": "Tools",
+    "parentId": null,
+    "color": "#64748b",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_bags",
+    "guid": "",
+    "displayName": "Bags",
+    "parentId": null,
+    "color": "#8b5cf6",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_beauty",
+    "guid": "",
+    "displayName": "Beauty",
+    "parentId": null,
+    "color": "#f472b6",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_personal_care",
+    "guid": "",
+    "displayName": "Personal Care",
+    "parentId": null,
+    "color": "#38bdf8",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_books",
+    "guid": "",
+    "displayName": "Books",
+    "parentId": null,
+    "color": "#6366f1",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_office",
+    "guid": "",
+    "displayName": "Office",
+    "parentId": null,
+    "color": "#3b82f6",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_water",
+    "guid": "",
+    "displayName": "Water",
+    "parentId": null,
+    "color": "#0284c7",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_sky",
+    "guid": "",
+    "displayName": "Sky",
+    "parentId": null,
+    "color": "#818cf8",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_phones",
+    "guid": "",
+    "displayName": "Phones",
+    "parentId": null,
+    "color": "#14b8a6",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_audio",
+    "guid": "",
+    "displayName": "Audio",
+    "parentId": null,
+    "color": "#a855f7",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_baby_items",
+    "guid": "",
+    "displayName": "Baby Items",
+    "parentId": null,
+    "color": "#fda4af",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_playthings",
+    "guid": "",
+    "displayName": "Playthings",
+    "parentId": null,
+    "color": "#fb923c",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_tabletop_games",
+    "guid": "",
+    "displayName": "Tabletop Games",
+    "parentId": null,
+    "color": "#c084fc",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_festivals",
+    "guid": "",
+    "displayName": "Festivals",
+    "parentId": null,
+    "color": "#f43f5e",
+    "folder": null,
+    "files": []
+  },
+  {
+    "id": "cat_parent_sightseeing",
+    "guid": "",
+    "displayName": "Sightseeing",
+    "parentId": null,
+    "color": "#d97706",
+    "folder": null,
+    "files": []
+  },
+  {
     "id": "cat_animals",
     "guid": "cf45e910d94fc974f8600e2b5d0c8dc2",
     "displayName": "Animals",
+    "parentId": "cat_parent_wildlife",
     "color": "#f97316",
     "folder": "01_animals",
     "files": [
@@ -79,6 +318,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_apron",
     "guid": "c8081f4b6c086bc49acf327b61153801",
     "displayName": "Apron",
+    "parentId": "cat_parent_kitchen",
     "color": "#f472b6",
     "folder": "02_apron",
     "files": [
@@ -104,6 +344,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_baby_bibs",
     "guid": "ad88502d55ed9c64f802a2a3dc6f2388",
     "displayName": "Baby Bibs",
+    "parentId": "cat_parent_baby_items",
     "color": "#f59e0b",
     "folder": "03_baby_bibs",
     "files": [
@@ -129,6 +370,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_backpacks",
     "guid": "4a3748ddced500747b0221f7e2fd53aa",
     "displayName": "Backpacks",
+    "parentId": "cat_parent_bags",
     "color": "#fb923c",
     "folder": "04_backpacks",
     "files": [
@@ -154,6 +396,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_bathroom",
     "guid": "773f62cc884aafe4190ab84d2ff7c7a1",
     "displayName": "Bathroom",
+    "parentId": "cat_parent_personal_care",
     "color": "#38bdf8",
     "folder": "05_bathroom",
     "files": [
@@ -179,6 +422,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_beach_toys",
     "guid": "913678c698b20234b926d1deb93f749d",
     "displayName": "Beach Toys",
+    "parentId": "cat_parent_playthings",
     "color": "#ef4444",
     "folder": "06_beach_toys",
     "files": [
@@ -204,6 +448,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_bells",
     "guid": "02825bd2955ed9e4682743c37844d861",
     "displayName": "Bells",
+    "parentId": "cat_parent_home_decor",
     "color": "#ec4899",
     "folder": "07_bells",
     "files": [
@@ -229,6 +474,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_birds",
     "guid": "9ffd67a9de0a93c4187e51fdbdd022c0",
     "displayName": "Birds",
+    "parentId": "cat_parent_wildlife",
     "color": "#22c55e",
     "folder": "08_birds",
     "files": [
@@ -254,6 +500,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_board_games",
     "guid": "32d5d85d0a221144aae46f4e72ffb373",
     "displayName": "Board Games",
+    "parentId": "cat_parent_tabletop_games",
     "color": "#10b981",
     "folder": "09_board_games",
     "files": [
@@ -279,6 +526,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_breakfast",
     "guid": "ee3312d142a58bd4381514c7334be68d",
     "displayName": "Breakfast",
+    "parentId": "cat_parent_meals",
     "color": "#a855f7",
     "folder": "10_breakfast",
     "files": [
@@ -304,6 +552,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_candle",
     "guid": "998ccd98e4121e84abdaa5a77a92769c",
     "displayName": "Candle",
+    "parentId": "cat_parent_home_decor",
     "color": "#e11d48",
     "folder": "11_candle",
     "files": [
@@ -329,6 +578,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_candy",
     "guid": "5b35b64c50474d74a8e9b9c9c535d69f",
     "displayName": "Candy",
+    "parentId": "cat_parent_sweets",
     "color": "#facc15",
     "folder": "12_candy",
     "files": [
@@ -354,6 +604,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_cats",
     "guid": "002aa5ab3459109468062639249c5a61",
     "displayName": "Cats",
+    "parentId": "cat_parent_pets",
     "color": "#b45309",
     "folder": "13_cats",
     "files": [
@@ -379,6 +630,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_chess",
     "guid": "9177a395275bb714281f3670a1565cf7",
     "displayName": "Chess",
+    "parentId": "cat_parent_tabletop_games",
     "color": "#eab308",
     "folder": "14_chess",
     "files": [
@@ -404,6 +656,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_christmas",
     "guid": "0e55d10fc3058d748badedc1e0a0ba8a",
     "displayName": "Christmas",
+    "parentId": "cat_parent_festivals",
     "color": "#d97706",
     "folder": "15_christmas",
     "files": [
@@ -429,6 +682,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_clock",
     "guid": "f74db9c77c390e04d9005b119039cf7f",
     "displayName": "Clock",
+    "parentId": "cat_parent_home_decor",
     "color": "#06b6d4",
     "folder": "16_clock",
     "files": [
@@ -454,6 +708,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_coffee_drinks",
     "guid": "a282e8e6d01422443b3a95761a7f0189",
     "displayName": "Coffee Drinks",
+    "parentId": "cat_drinks",
     "color": "#8b5cf6",
     "folder": "17_coffee_drinks",
     "files": [
@@ -479,6 +734,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_corals",
     "guid": "fba64bfcb9f77c847b1371c1aedb46b3",
     "displayName": "Corals",
+    "parentId": "cat_parent_sea_life",
     "color": "#fb7185",
     "folder": "18_corals",
     "files": [
@@ -504,6 +760,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_cupcakes",
     "guid": "b4f8c0799ee7ca047a857c40ccf932c9",
     "displayName": "Cupcakes",
+    "parentId": "cat_parent_sweets",
     "color": "#16a34a",
     "folder": "19_cupcakes",
     "files": [
@@ -529,6 +786,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_dogs",
     "guid": "f78118aa2fc51dc4e8b4a11c188ff20c",
     "displayName": "Dogs",
+    "parentId": "cat_parent_pets",
     "color": "#6366f1",
     "folder": "20_dogs",
     "files": [
@@ -554,6 +812,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_drinks",
     "guid": "dae17135cfb6871489bfcfb195114e3f",
     "displayName": "Drinks",
+    "parentId": null,
     "color": "#14b8a6",
     "folder": "21_drinks",
     "files": [
@@ -579,6 +838,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_egypt",
     "guid": "43e7bc9b3268d944aaf7d6f8fd69c4c3",
     "displayName": "Egypt",
+    "parentId": "cat_parent_sightseeing",
     "color": "#84cc16",
     "folder": "22_egypt",
     "files": [
@@ -604,6 +864,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_fast_food",
     "guid": "704601f2bee9bbd42b15620fc1cb72bb",
     "displayName": "Fast Food",
+    "parentId": "cat_parent_meals",
     "color": "#0ea5e9",
     "folder": "23_fast_food",
     "files": [
@@ -629,6 +890,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_firework",
     "guid": "5b9339817eb9cef40bcddfe07b5496f3",
     "displayName": "Firework",
+    "parentId": "cat_parent_festivals",
     "color": "#d946ef",
     "folder": "24_firework",
     "files": [
@@ -654,6 +916,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_first_aid",
     "guid": "a0d5fc8b6e6419e40a559970a41266c4",
     "displayName": "First Aid",
+    "parentId": "cat_parent_personal_care",
     "color": "#f97316",
     "folder": "25_first_aid",
     "files": [
@@ -679,6 +942,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_fish",
     "guid": "169bfd398caf4f94cb236f6f8a9fe43f",
     "displayName": "Fish",
+    "parentId": "cat_parent_sea_life",
     "color": "#f472b6",
     "folder": "26_fish",
     "files": [
@@ -704,6 +968,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_flower",
     "guid": "c94d494d7411c0e408b65b64334cc7e6",
     "displayName": "Flower",
+    "parentId": "cat_parent_garden",
     "color": "#f59e0b",
     "folder": "27_flower",
     "files": [
@@ -729,6 +994,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_fruits",
     "guid": "a9751b155e89a814cb57f20b89a41ebc",
     "displayName": "Fruits",
+    "parentId": "cat_parent_fruits_veggies",
     "color": "#fb923c",
     "folder": "28_fruits",
     "files": [
@@ -754,6 +1020,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_garden_tools",
     "guid": "886c784aac3a7314f9ed5d7ec3b67eee",
     "displayName": "Garden Tools",
+    "parentId": "cat_parent_garden",
     "color": "#38bdf8",
     "folder": "29_garden_tools",
     "files": [
@@ -779,6 +1046,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_gifts",
     "guid": "98df0570660d2934ab83cbe5b9b269eb",
     "displayName": "Gifts",
+    "parentId": "cat_parent_festivals",
     "color": "#ef4444",
     "folder": "30_gifts",
     "files": [
@@ -804,6 +1072,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_hair_dryer",
     "guid": "eaf57722dcd358b4594d9af15749469c",
     "displayName": "Hair Dryer",
+    "parentId": "cat_parent_personal_care",
     "color": "#ec4899",
     "folder": "31_hair_dryer",
     "files": [
@@ -829,6 +1098,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_halloween",
     "guid": "a5a1849f8c0039b459b90123d8fa5359",
     "displayName": "Halloween",
+    "parentId": "cat_parent_festivals",
     "color": "#22c55e",
     "folder": "32_halloween",
     "files": [
@@ -854,6 +1124,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_handbag",
     "guid": "be67afe46d899b9479928513e833225e",
     "displayName": "Handbag",
+    "parentId": "cat_parent_bags",
     "color": "#10b981",
     "folder": "33_handbag",
     "files": [
@@ -879,6 +1150,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_ice_cream",
     "guid": "9d5ee454fe76e02458322224229fb7ff",
     "displayName": "Ice Cream",
+    "parentId": "cat_parent_sweets",
     "color": "#a855f7",
     "folder": "34_ice_cream",
     "files": [
@@ -904,6 +1176,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_jam_jars",
     "guid": "3fa2cf3063931be4d8f934f22ea0d6ce",
     "displayName": "Jam Jars",
+    "parentId": "cat_parent_toppings",
     "color": "#e11d48",
     "folder": "35_jam_jars",
     "files": [
@@ -929,6 +1202,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_juice",
     "guid": "f31514861a0c438498126d38a8aeffa6",
     "displayName": "Juice",
+    "parentId": "cat_drinks",
     "color": "#facc15",
     "folder": "36_juice",
     "files": [
@@ -954,6 +1228,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_keys",
     "guid": "e3bec7fdc01edd9448a4f5ffce381e2a",
     "displayName": "Keys",
+    "parentId": "cat_parent_tools",
     "color": "#b45309",
     "folder": "37_keys",
     "files": [
@@ -979,6 +1254,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_lamps",
     "guid": "ed454c2083c4cd24d8ac74e3cbbf7795",
     "displayName": "Lamps",
+    "parentId": "cat_parent_home_decor",
     "color": "#eab308",
     "folder": "38_lamps",
     "files": [
@@ -1004,6 +1280,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_makeup",
     "guid": "068783beac0802840928ee16c41f92bc",
     "displayName": "Makeup",
+    "parentId": "cat_parent_beauty",
     "color": "#d97706",
     "folder": "39_makeup",
     "files": [
@@ -1029,6 +1306,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_makeup_kit",
     "guid": "cfcb5b4ef5eefb3448d6e93f895f76b5",
     "displayName": "Makeup Kit",
+    "parentId": "cat_parent_beauty",
     "color": "#06b6d4",
     "folder": "40_makeup_kit",
     "files": [
@@ -1054,6 +1332,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_mushroom",
     "guid": "9083d5bb677c94d418b44b2374d09833",
     "displayName": "Mushroom",
+    "parentId": "cat_parent_fruits_veggies",
     "color": "#8b5cf6",
     "folder": "41_mushroom",
     "files": [
@@ -1079,6 +1358,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_nail_polish",
     "guid": "8e6e1d433747a9f4aac24f872ee6deec",
     "displayName": "Nail Polish",
+    "parentId": "cat_parent_beauty",
     "color": "#fb7185",
     "folder": "42_nail_polish",
     "files": [
@@ -1104,6 +1384,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_noodle",
     "guid": "8e4d0e51afc494f42bc40f2305dac59c",
     "displayName": "Noodle",
+    "parentId": "cat_parent_meals",
     "color": "#16a34a",
     "folder": "43_noodle",
     "files": [
@@ -1129,6 +1410,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_notebooks",
     "guid": "f5b828bfa2976224e8de3ebba0e44c06",
     "displayName": "Notebooks",
+    "parentId": "cat_parent_books",
     "color": "#6366f1",
     "folder": "44_notebooks",
     "files": [
@@ -1154,6 +1436,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_nuts",
     "guid": "70159c9555df9fb439a1a10ade8a5f1a",
     "displayName": "Nuts",
+    "parentId": "cat_parent_fruits_veggies",
     "color": "#14b8a6",
     "folder": "45_nuts",
     "files": [
@@ -1179,6 +1462,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_pens",
     "guid": "7d27b9e084d19f542a32da4bed07b3c9",
     "displayName": "Pens",
+    "parentId": "cat_parent_office",
     "color": "#84cc16",
     "folder": "46_pens",
     "files": [
@@ -1204,6 +1488,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_perfume_bottles",
     "guid": "e2305ed4d0a95dd47aa0dd35199fefdb",
     "displayName": "Perfume Bottles",
+    "parentId": "cat_parent_beauty",
     "color": "#0ea5e9",
     "folder": "47_perfume_bottles",
     "files": [
@@ -1229,6 +1514,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_radio",
     "guid": "db7f8a8e073f827498fff713acc70d25",
     "displayName": "Radio",
+    "parentId": "cat_parent_audio",
     "color": "#d946ef",
     "folder": "48_radio",
     "files": [
@@ -1254,6 +1540,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_repair",
     "guid": "e709e70f61d62be419780d8b61b4edac",
     "displayName": "Repair",
+    "parentId": "cat_parent_tools",
     "color": "#f97316",
     "folder": "49_repair",
     "files": [
@@ -1279,6 +1566,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_rotary_phones",
     "guid": "0960fc3b3e9f0cd4b81c66ce410afe34",
     "displayName": "Rotary Phones",
+    "parentId": "cat_parent_phones",
     "color": "#f472b6",
     "folder": "50_rotary_phones",
     "files": [
@@ -1304,6 +1592,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_sauces",
     "guid": "148fc765a0d1c374cb4cf94be10075d9",
     "displayName": "Sauces",
+    "parentId": "cat_parent_toppings",
     "color": "#f59e0b",
     "folder": "51_sauces",
     "files": [
@@ -1329,6 +1618,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_seashells",
     "guid": "c77111ed90688a847a632b97c408f722",
     "displayName": "Seashells",
+    "parentId": "cat_parent_sea_life",
     "color": "#fb923c",
     "folder": "52_seashells",
     "files": [
@@ -1354,6 +1644,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_ships",
     "guid": "60efecb80049f794baac4fbe98bd798d",
     "displayName": "Ships",
+    "parentId": "cat_parent_water",
     "color": "#38bdf8",
     "folder": "53_ships",
     "files": [
@@ -1379,6 +1670,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_smartphones",
     "guid": "9e192a5600b401a4d89f72c77da75127",
     "displayName": "Smartphones",
+    "parentId": "cat_parent_phones",
     "color": "#ef4444",
     "folder": "54_smartphones",
     "files": [
@@ -1404,6 +1696,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_snacks",
     "guid": "8dbe59be09754b54c8aae94a13777a58",
     "displayName": "Snacks",
+    "parentId": "cat_parent_snack_foods",
     "color": "#ec4899",
     "folder": "55_snacks",
     "files": [
@@ -1429,6 +1722,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_spaceships",
     "guid": "5526ffe845d12c349bbed2a94988a1df",
     "displayName": "Spaceships",
+    "parentId": "cat_parent_sky",
     "color": "#22c55e",
     "folder": "56_spaceships",
     "files": [
@@ -1454,6 +1748,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_submarines",
     "guid": "38cd03f163f7d7e4b95c6b29a6e4d2c9",
     "displayName": "Submarines",
+    "parentId": "cat_parent_water",
     "color": "#10b981",
     "folder": "57_submarines",
     "files": [
@@ -1479,6 +1774,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_sushi",
     "guid": "1f9e3a970dfb9db47a69d75822c574ba",
     "displayName": "Sushi",
+    "parentId": "cat_parent_meals",
     "color": "#a855f7",
     "folder": "58_sushi",
     "files": [
@@ -1504,6 +1800,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_textbooks",
     "guid": "4d2b465d54124d94fbdf0a38fa103dc0",
     "displayName": "Textbooks",
+    "parentId": "cat_parent_books",
     "color": "#e11d48",
     "folder": "59_textbooks",
     "files": [
@@ -1529,6 +1826,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_tote_bags",
     "guid": "047d9fd1e461cc24e8c6078ec5ccfd48",
     "displayName": "Tote Bags",
+    "parentId": "cat_parent_bags",
     "color": "#facc15",
     "folder": "60_tote_bags",
     "files": [
@@ -1554,6 +1852,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_vegetables",
     "guid": "7f093bebbf4f2f44bab4dcf67cee7365",
     "displayName": "Vegetables",
+    "parentId": "cat_parent_fruits_veggies",
     "color": "#b45309",
     "folder": "61_vegetables",
     "files": [
