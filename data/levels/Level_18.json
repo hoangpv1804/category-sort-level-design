@@ -6,8 +6,28 @@
   "visibleRowsWhenFalling": 3,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Fruits & Veggies",
       "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Pets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Animals",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -29,7 +49,73 @@
     },
     {
       "displayName": "Birds",
-      "parent": "",
+      "parent": "Wildlife",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cats",
+      "parent": "Pets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Corals",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -51,7 +137,7 @@
     },
     {
       "displayName": "Fish",
-      "parent": "",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -72,30 +158,8 @@
       ]
     },
     {
-      "displayName": "Flower",
-      "parent": "",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
       "displayName": "Fruits",
-      "parent": "",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -117,7 +181,7 @@
     },
     {
       "displayName": "Mushroom",
-      "parent": "",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -139,7 +203,7 @@
     },
     {
       "displayName": "Seashells",
-      "parent": "",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -167,16 +231,16 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 11
+              "category": "Animals",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 0
+              "category": "Cats",
+              "spriteIndex": 7
             }
           ]
         },
@@ -196,7 +260,7 @@
         {
           "items": [
             {
-              "category": "Flower",
+              "category": "Cats",
               "spriteIndex": 2
             }
           ]
@@ -225,16 +289,16 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 11
+              "category": "Dogs",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 15
+              "category": "Dogs",
+              "spriteIndex": 14
             }
           ]
         },
@@ -254,24 +318,24 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 6
+              "category": "Dogs",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 12
+              "category": "Animals",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 14
+              "category": "Animals",
+              "spriteIndex": 1
             }
           ]
         }
@@ -283,8 +347,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 4
+              "category": "Corals",
+              "spriteIndex": 15
             }
           ]
         },
@@ -328,8 +392,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 12
+              "category": "Corals",
+              "spriteIndex": 1
             }
           ]
         }
@@ -349,8 +413,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Corals",
+              "spriteIndex": 3
             }
           ]
         },
@@ -370,8 +434,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 13
+              "category": "Corals",
+              "spriteIndex": 12
             }
           ]
         },
@@ -386,8 +450,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 9
+              "category": "Corals",
+              "spriteIndex": 7
             }
           ]
         }
@@ -407,16 +471,16 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 10
+              "category": "Corals",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 11
+              "category": "Corals",
+              "spriteIndex": 8
             }
           ]
         }
@@ -428,8 +492,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 15
+              "category": "Corals",
+              "spriteIndex": 13
             }
           ]
         },
@@ -560,8 +624,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 0
+              "category": "Corals",
+              "spriteIndex": 6
             }
           ]
         }
@@ -629,11 +693,11 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Birds",
+      "category": "Wildlife",
       "capacity": 6
     },
     {
-      "category": "Flower",
+      "category": "Pets",
       "capacity": 5
     },
     {
@@ -641,7 +705,7 @@
       "capacity": 6
     },
     {
-      "category": "Animals",
+      "category": "Corals",
       "capacity": 9
     },
     {
