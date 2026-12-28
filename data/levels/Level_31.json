@@ -6,7 +6,55 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beauty",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Backpacks",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Bathroom",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +76,29 @@
     },
     {
       "displayName": "Candle",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +120,7 @@
     },
     {
       "displayName": "First Aid",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +142,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -91,6 +164,7 @@
     },
     {
       "displayName": "Hair Dryer",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +186,29 @@
     },
     {
       "displayName": "Handbag",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +230,7 @@
     },
     {
       "displayName": "Makeup Kit",
+      "parent": "Beauty",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +252,7 @@
     },
     {
       "displayName": "Nail Polish",
+      "parent": "Beauty",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -205,8 +304,8 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 6
+              "category": "Clock",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -238,8 +337,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 1
+              "category": "Backpacks",
+              "spriteIndex": 8
             }
           ]
         }
@@ -267,8 +366,8 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 4
+              "category": "Clock",
+              "spriteIndex": 14
             }
           ]
         }
@@ -280,8 +379,8 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 2
+              "category": "Lamps",
+              "spriteIndex": 11
             },
             {
               "category": "Nail Polish",
@@ -448,8 +547,8 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 10
+              "category": "Lamps",
+              "spriteIndex": 5
             }
           ]
         }
@@ -520,7 +619,7 @@
           "items": [
             {
               "category": "Candle",
-              "spriteIndex": 12
+              "spriteIndex": 11
             }
           ]
         },
@@ -647,8 +746,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 10
+              "category": "Backpacks",
+              "spriteIndex": 2
             },
             {
               "category": "Nail Polish",
@@ -659,8 +758,8 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 14
+              "category": "Lamps",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -683,6 +782,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Hair Dryer",
@@ -697,11 +797,11 @@
       "capacity": 5
     },
     {
-      "category": "Handbag",
+      "category": "Bags",
       "capacity": 5
     },
     {
-      "category": "Candle",
+      "category": "Home Decor",
       "capacity": 8
     },
     {
