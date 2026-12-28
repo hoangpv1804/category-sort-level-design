@@ -1629,6 +1629,7 @@ export function createBlankLevel(name = 'Level_20', categories = []) {
       { kind: CABINET_KIND.SHELF, slots: [{ items: [] }, { items: [] }, { items: [] }] },
       { kind: CABINET_KIND.SHELF, slots: [{ items: [] }, { items: [] }, { items: [] }] }
     ],
+    emptyCells: [],
     boxQueue: firstCat ? [{ categoryId: firstCat, capacity: 3 }] : [],
     cabinetLocks: []
   };
@@ -1664,6 +1665,13 @@ export function normalizeLevel(level) {
       })
     : [];
 
+  const emptyCells = Array.isArray(level.emptyCells)
+    ? level.emptyCells
+        .map((c) => Number(c))
+        .filter((c) => Number.isFinite(c))
+        .map((c) => Math.trunc(c))
+    : [];
+
   return {
     id: level.id || uid('lvl'),
     levelName: level.levelName || 'Level_01',
@@ -1672,6 +1680,7 @@ export function normalizeLevel(level) {
     visibleBoxCount: Math.max(1, Number(level.visibleBoxCount) || DEFAULT_VISIBLE_BOX_COUNT),
     visibleRowsWhenFalling: Math.max(0, Number(level.visibleRowsWhenFalling) || 0),
     cabinets,
+    emptyCells,
     boxQueue: (level.boxQueue || []).map((b) => ({
       categoryId: b.categoryId,
       capacity: Math.max(1, Number(b.capacity) || 3)
@@ -1699,6 +1708,9 @@ function toCategoryStruct(cat) {
 export function exportLevelToJson(level, categories, format = 'embedded') {
   const catMap = new Map(categories.map((c) => [c.id, c]));
   const locks = Array.isArray(level.cabinetLocks) ? level.cabinetLocks : [];
+  const emptyCells = Array.isArray(level.emptyCells)
+    ? level.emptyCells.map((c) => Math.trunc(Number(c))).filter((c) => Number.isFinite(c))
+    : [];
   const visibleRowsWhenFalling = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
 
   if (format === 'normalized') {
@@ -1737,6 +1749,7 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
           }))
         }))
       })),
+      emptyCells,
       boxQueue: level.boxQueue.map((box) => ({
         category: catMap.get(box.categoryId)?.displayName || 'Unknown',
         capacity: box.capacity
@@ -1765,6 +1778,7 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
         }))
       }))
     })),
+    emptyCells,
     boxQueue: level.boxQueue.map((box) => ({
       category: toCategoryStruct(catMap.get(box.categoryId)),
       capacity: box.capacity
@@ -1857,6 +1871,9 @@ export function importLevelFromJson(rawJson, existingCategories) {
         })
       }))
     })),
+    emptyCells: Array.isArray(data.emptyCells)
+      ? data.emptyCells.map((c) => Math.trunc(Number(c))).filter((c) => Number.isFinite(c))
+      : [],
     boxQueue: data.boxQueue.map((b) => ({
       categoryId: ensureCategory(b.category),
       capacity: Math.max(1, Number(b.capacity) || 3)
@@ -1957,6 +1974,7 @@ export function parseUnityAsset(text, existingCategories) {
 
     const lines = text.split(/\r?\n/);
     const cabinets = [];
+    const emptyCells = [];
     const boxQueue = [];
     const cabinetLocks = [];
 
@@ -1973,6 +1991,21 @@ export function parseUnityAsset(text, existingCategories) {
         section = 'cabinets';
         continue;
       }
+      if (/^\s{2}emptyCells:/.test(line)) {
+        section = 'emptyCells';
+        const packed = line.match(/emptyCells:\s*([a-f0-9]{8,})/i)?.[1];
+        if (packed) {
+          // Unity YAML packs List<int> as little-endian 32-bit hex pairs
+          for (let h = 0; h + 8 <= packed.length; h += 8) {
+            const b0 = parseInt(packed.slice(h, h + 2), 16);
+            const b1 = parseInt(packed.slice(h + 2, h + 4), 16);
+            const b2 = parseInt(packed.slice(h + 4, h + 6), 16);
+            const b3 = parseInt(packed.slice(h + 6, h + 8), 16);
+            emptyCells.push((b0 | (b1 << 8) | (b2 << 16) | (b3 << 24)) | 0);
+          }
+        }
+        continue;
+      }
       if (/^\s{2}boxQueue:/.test(line)) {
         section = 'boxQueue';
         continue;
@@ -1982,7 +2015,10 @@ export function parseUnityAsset(text, existingCategories) {
         continue;
       }
 
-      if (section === 'cabinets') {
+      if (section === 'emptyCells') {
+        const m = line.match(/^\s{2}-\s*(-?\d+)/);
+        if (m) emptyCells.push(Number(m[1]));
+      } else if (section === 'cabinets') {
         if (/^\s{2}-\s+kind:\s*(\d+)/.test(line)) {
           const kind = Number(line.match(/kind:\s*(\d+)/)[1]);
           curCabinet = { kind: parseCabinetKind(kind), slots: [] };
@@ -2037,6 +2073,7 @@ export function parseUnityAsset(text, existingCategories) {
       visibleBoxCount,
       visibleRowsWhenFalling,
       cabinets,
+      emptyCells,
       boxQueue,
       cabinetLocks
     };

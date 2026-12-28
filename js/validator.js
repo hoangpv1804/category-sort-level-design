@@ -57,7 +57,12 @@ export function validateLevel(level, categories) {
   let totalCapacity = 0;
   const hasFallingCabinets = (Number(level.visibleRowsWhenFalling) || 0) > 0;
   const locks = Array.isArray(level.cabinetLocks) ? level.cabinetLocks : [];
+  const emptyCells = Array.isArray(level.emptyCells) ? level.emptyCells : [];
+  const columns = Number(level.columns) || 0;
 
+  if (columns < 1) {
+    issues.push({ severity: 'err', message: 'Level must have at least 1 column.' });
+  }
   if (!level.cabinets || level.cabinets.length === 0) {
     issues.push({ severity: 'err', message: 'Level has no cabinets.' });
   }
@@ -193,6 +198,51 @@ export function validateLevel(level, categories) {
       });
     }
   });
+
+  // Validate emptyCells (mirrors Unity LevelData.ReportInvalidEmptyCells)
+  if (emptyCells.length > 0) {
+    if (hasFallingCabinets) {
+      issues.push({
+        severity: 'err',
+        message: 'Falling cabinets cannot have empty cells.'
+      });
+    } else if (columns >= 1) {
+      const cellCount = (level.cabinets?.length || 0) + emptyCells.length;
+      const uniqueCells = new Set();
+      emptyCells.forEach((cell) => {
+        if (!Number.isInteger(cell) || cell < 0 || cell >= cellCount) {
+          issues.push({
+            severity: 'err',
+            message: `Empty cell ${cell} is outside the board of ${cellCount} cells.`
+          });
+        } else if (uniqueCells.has(cell)) {
+          issues.push({
+            severity: 'err',
+            message: `Empty cell ${cell} is listed again.`
+          });
+        } else {
+          uniqueCells.add(cell);
+        }
+      });
+
+      for (let rowStart = 0; rowStart < cellCount; rowStart += columns) {
+        const rowEnd = Math.min(rowStart + columns, cellCount);
+        let rowEmpty = true;
+        for (let c = rowStart; c < rowEnd; c++) {
+          if (!uniqueCells.has(c)) {
+            rowEmpty = false;
+            break;
+          }
+        }
+        if (rowEmpty) {
+          issues.push({
+            severity: 'err',
+            message: `Row ${Math.floor(rowStart / columns) + 1} (index ${Math.floor(rowStart / columns)}) has no cabinets.`
+          });
+        }
+      }
+    }
+  }
 
   // Validate cabinetLocks (mirrors LevelData.ReportInvalidLocks)
   const lockedCabinets = new Set();

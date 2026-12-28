@@ -99,6 +99,10 @@ export function normalizeExternalLevelInput(input, categories, fallbackName = 'N
     };
   });
 
+  const emptyCells = Array.isArray(input.emptyCells)
+    ? input.emptyCells.map((c) => Math.trunc(Number(c))).filter((c) => Number.isFinite(c))
+    : [];
+
   return normalizeLevel({
     id,
     levelName,
@@ -107,6 +111,7 @@ export function normalizeExternalLevelInput(input, categories, fallbackName = 'N
     visibleBoxCount: Math.max(1, Number(input.visibleBoxCount) || 2),
     visibleRowsWhenFalling: Math.max(0, Number(input.visibleRowsWhenFalling) || 0),
     cabinets,
+    emptyCells,
     boxQueue,
     cabinetLocks
   });
@@ -415,6 +420,13 @@ export function applyEditOps(level, ops, categories) {
             categoryId
           });
         }
+        break;
+      }
+
+      case 'set_empty_cells': {
+        draft.emptyCells = Array.isArray(op.emptyCells)
+          ? op.emptyCells.map((c) => Math.trunc(Number(c))).filter((c) => Number.isFinite(c))
+          : [];
         break;
       }
 

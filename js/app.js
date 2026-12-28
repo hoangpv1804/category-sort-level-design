@@ -104,6 +104,7 @@ const els = {
   inputVisibleBoxes: document.getElementById('inputVisibleBoxes'),
   inputFallingRows: document.getElementById('inputFallingRows'),
   btnAddCabinet: document.getElementById('btnAddCabinet'),
+  btnAddEmptyCell: document.getElementById('btnAddEmptyCell'),
   btnGenerateLevel: document.getElementById('btnGenerateLevel'),
   btnShuffleBoard: document.getElementById('btnShuffleBoard'),
   btnClearBoard: document.getElementById('btnClearBoard'),
@@ -1234,9 +1235,23 @@ function renderBoxQueue() {
   });
 }
 
+function getCabinetCellIndex(level, cabIdx) {
+  const emptySet = new Set(Array.isArray(level.emptyCells) ? level.emptyCells : []);
+  let seenCabs = 0;
+  const totalCells = level.cabinets.length + emptySet.size;
+  for (let cell = 0; cell < totalCells; cell++) {
+    if (!emptySet.has(cell)) {
+      if (seenCabs === cabIdx) return cell;
+      seenCabs++;
+    }
+  }
+  return totalCells;
+}
+
 function renderCabinetGrid() {
   const level = getActiveLevel();
   const locks = Array.isArray(level.cabinetLocks) ? level.cabinetLocks : [];
+  const emptyCells = Array.isArray(level.emptyCells) ? level.emptyCells : [];
   const totalItems = level.cabinets.reduce(
     (sum, c) =>
       sum +
@@ -1248,10 +1263,18 @@ function renderCabinetGrid() {
   );
   const cols = Math.max(1, Number(level.columns) || 1);
   const fallingRows = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
+  if (els.btnAddEmptyCell) {
+    els.btnAddEmptyCell.disabled = fallingRows > 0;
+    els.btnAddEmptyCell.title =
+      fallingRows > 0
+        ? 'Falling cabinets cannot have empty cells (set Visible Rows to 0 first)'
+        : 'Add an empty board cell (blank space, no cabinet)';
+  }
+  const emptyPart = emptyCells.length > 0 ? ` · ${emptyCells.length} empty` : '';
   els.cabinetSummary.textContent =
     fallingRows > 0
       ? `${level.cabinets.length} cabinets · ${totalItems} items · Falling (${fallingRows} visible)`
-      : `${level.cabinets.length} cabinets · ${totalItems} items`;
+      : `${level.cabinets.length} cabinets${emptyPart} · ${totalItems} items`;
   els.cabinetGrid.style.gridTemplateColumns = `repeat(${cols}, minmax(220px, 1fr))`;
   els.cabinetGrid.classList.toggle('is-falling-editor', fallingRows > 0);
 
@@ -1319,6 +1342,7 @@ function renderCabinetGrid() {
         ${lockControlsHtml}
       </div>
       <div class="cabinet-actions">
+        ${fallingRows === 0 ? '<button class="icon-btn btn-cab-insert-empty" title="Insert empty cell before this cabinet">⬚</button>' : ''}
         <button class="icon-btn btn-cab-dup" title="Duplicate cabinet">❐</button>
         <button class="icon-btn btn-cab-del" title="Delete cabinet">✕</button>
       </div>
@@ -1415,9 +1439,26 @@ function renderCabinetGrid() {
       saveState();
       renderAll();
     });
+    const insertEmptyBtn = header.querySelector('.btn-cab-insert-empty');
+    if (insertEmptyBtn) {
+      insertEmptyBtn.addEventListener('click', () => {
+        pushHistory();
+        if (!Array.isArray(level.emptyCells)) level.emptyCells = [];
+        const cellIdx = getCabinetCellIndex(level, ci);
+        level.emptyCells = level.emptyCells.map((c) => (c >= cellIdx ? c + 1 : c));
+        level.emptyCells.push(cellIdx);
+        level.emptyCells.sort((a, b) => a - b);
+        saveState();
+        renderAll();
+      });
+    }
     header.querySelector('.btn-cab-dup').addEventListener('click', () => {
       pushHistory();
+      const cellIdx = getCabinetCellIndex(level, ci);
       level.cabinets.splice(ci + 1, 0, cloneData(cab));
+      if (Array.isArray(level.emptyCells) && level.emptyCells.length > 0) {
+        level.emptyCells = level.emptyCells.map((c) => (c > cellIdx ? c + 1 : c));
+      }
       if (Array.isArray(level.cabinetLocks)) {
         level.cabinetLocks.forEach((l) => {
           if (l.cabinet > ci) l.cabinet++;
@@ -1435,7 +1476,11 @@ function renderCabinetGrid() {
         return;
       }
       pushHistory();
+      const cellIdx = getCabinetCellIndex(level, ci);
       level.cabinets.splice(ci, 1);
+      if (Array.isArray(level.emptyCells) && level.emptyCells.length > 0) {
+        level.emptyCells = level.emptyCells.map((c) => (c > cellIdx ? c - 1 : c));
+      }
       if (Array.isArray(level.cabinetLocks)) {
         level.cabinetLocks = level.cabinetLocks
           .filter((l) => l.cabinet !== ci)
@@ -1972,6 +2017,62 @@ function renderCabinetGrid() {
         cutoff.textContent = `▲ Waiting above (${hiddenRows} hidden row${hiddenRows > 1 ? 's' : ''}) · ▼ Visible on board (${fallingRows} row${fallingRows > 1 ? 's' : ''})`;
         els.cabinetGrid.appendChild(cutoff);
       }
+    }
+  } else if (emptyCells.length > 0) {
+    const emptySet = new Set(emptyCells);
+    const totalCells = cardsByIndex.length + emptySet.size;
+    let cabCursor = 0;
+
+    for (let cellIdx = 0; cellIdx < totalCells; cellIdx++) {
+      if (emptySet.has(cellIdx)) {
+        const insertCabPos = cabCursor;
+        const emptyCard = document.createElement('div');
+        emptyCard.className = 'cabinet-card cabinet-empty-cell';
+        emptyCard.innerHTML = `
+          <div class="cabinet-header">
+            <div class="cabinet-title-group">
+              <span class="cabinet-title">Empty · Cell #${cellIdx}</span>
+            </div>
+            <div class="cabinet-actions">
+              <button type="button" class="icon-btn btn-empty-fill" title="Replace with a new Shelf cabinet">+ Cab</button>
+              <button type="button" class="icon-btn btn-empty-del" title="Remove empty cell">✕</button>
+            </div>
+          </div>
+          <div class="empty-cell-body">
+            <span class="empty-cell-x">✕</span>
+            <span class="empty-cell-label">Empty Cell (no cabinet)</span>
+          </div>
+        `;
+        emptyCard.querySelector('.btn-empty-fill').addEventListener('click', () => {
+          pushHistory();
+          level.emptyCells = (level.emptyCells || []).filter((c) => c !== cellIdx);
+          level.cabinets.splice(insertCabPos, 0, {
+            kind: CABINET_KIND.SHELF,
+            slots: [{ items: [] }, { items: [] }, { items: [] }]
+          });
+          if (Array.isArray(level.cabinetLocks)) {
+            level.cabinetLocks.forEach((l) => {
+              if (l.cabinet >= insertCabPos) l.cabinet++;
+            });
+          }
+          saveState();
+          renderAll();
+        });
+        emptyCard.querySelector('.btn-empty-del').addEventListener('click', () => {
+          pushHistory();
+          level.emptyCells = (level.emptyCells || [])
+            .filter((c) => c !== cellIdx)
+            .map((c) => (c > cellIdx ? c - 1 : c));
+          saveState();
+          renderAll();
+        });
+        els.cabinetGrid.appendChild(emptyCard);
+      } else if (cabCursor < cardsByIndex.length) {
+        els.cabinetGrid.appendChild(cardsByIndex[cabCursor++]);
+      }
+    }
+    while (cabCursor < cardsByIndex.length) {
+      els.cabinetGrid.appendChild(cardsByIndex[cabCursor++]);
     }
   } else {
     cardsByIndex.forEach((card) => els.cabinetGrid.appendChild(card));
@@ -2786,6 +2887,21 @@ function bindEvents() {
       kind: CABINET_KIND.SHELF,
       slots: [{ items: [] }, { items: [] }, { items: [] }]
     });
+    saveState();
+    renderCabinetGrid();
+    renderValidation();
+  });
+  els.btnAddEmptyCell?.addEventListener('click', () => {
+    const lvl = getActiveLevel();
+    if ((Number(lvl.visibleRowsWhenFalling) || 0) > 0) {
+      toast('Falling cabinets cannot have empty cells (set Visible Rows to 0 first).', 'err');
+      return;
+    }
+    pushHistory();
+    if (!Array.isArray(lvl.emptyCells)) lvl.emptyCells = [];
+    const nextCell = lvl.cabinets.length + lvl.emptyCells.length;
+    lvl.emptyCells.push(nextCell);
+    lvl.emptyCells.sort((a, b) => a - b);
     saveState();
     renderCabinetGrid();
     renderValidation();

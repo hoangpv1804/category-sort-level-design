@@ -124,6 +124,9 @@ export class PlaytestSession {
       unlocked: false
     }));
     this.visibleRowsWhenFalling = Math.max(0, Number(this.sourceLevel.visibleRowsWhenFalling) || 0);
+    this.emptyCells = Array.isArray(this.sourceLevel.emptyCells)
+      ? this.sourceLevel.emptyCells.map((c) => Math.trunc(Number(c))).filter((c) => Number.isFinite(c))
+      : [];
     this.fallingColumns =
       this.visibleRowsWhenFalling > 0
         ? createFallingColumns(this.cabinets.length, this.columns, this.visibleRowsWhenFalling)
@@ -632,6 +635,25 @@ export class PlaytestSession {
           }
         }
         cabinetsEl.appendChild(colWrap);
+      }
+    } else if (this.emptyCells.length > 0) {
+      const emptySet = new Set(this.emptyCells);
+      const totalCells = this.cabinets.length + emptySet.size;
+      let cabCursor = 0;
+      for (let cellIdx = 0; cellIdx < totalCells; cellIdx++) {
+        if (emptySet.has(cellIdx)) {
+          const blank = document.createElement('div');
+          blank.className = 'pt-empty-cell';
+          blank.setAttribute('aria-hidden', 'true');
+          cabinetsEl.appendChild(blank);
+        } else if (cabCursor < this.cabinets.length) {
+          cabinetsEl.appendChild(buildCabinetCard(this.cabinets[cabCursor], cabCursor));
+          cabCursor++;
+        }
+      }
+      while (cabCursor < this.cabinets.length) {
+        cabinetsEl.appendChild(buildCabinetCard(this.cabinets[cabCursor], cabCursor));
+        cabCursor++;
       }
     } else {
       this.cabinets.forEach((cab, ci) => {
