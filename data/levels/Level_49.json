@@ -6,7 +6,55 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Pets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Animals",
+      "parent": "Wildlife",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Birds",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +76,7 @@
     },
     {
       "displayName": "Cats",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +98,29 @@
     },
     {
       "displayName": "Corals",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +142,7 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +164,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +186,7 @@
     },
     {
       "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -133,6 +208,7 @@
     },
     {
       "displayName": "Garden Tools",
+      "parent": "Garden",
       "itemSprites": [
         "1",
         "2",
@@ -154,6 +230,7 @@
     },
     {
       "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -175,6 +252,7 @@
     },
     {
       "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -214,8 +292,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 4
+              "category": "Animals",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -243,8 +321,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 13
+              "category": "Dogs",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -313,8 +391,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 12
+              "category": "Dogs",
+              "spriteIndex": 14
             }
           ]
         },
@@ -413,7 +491,7 @@
           "items": [
             {
               "category": "Birds",
-              "spriteIndex": 5
+              "spriteIndex": 6
             },
             {
               "category": "Fruits",
@@ -580,8 +658,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 0
+              "category": "Dogs",
+              "spriteIndex": 3
             }
           ]
         }
@@ -638,8 +716,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 10
+              "category": "Animals",
+              "spriteIndex": 0
             }
           ]
         }
@@ -728,13 +806,14 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Cats",
+      "category": "Pets",
       "capacity": 7
     },
     {
-      "category": "Birds",
+      "category": "Wildlife",
       "capacity": 5
     },
     {
