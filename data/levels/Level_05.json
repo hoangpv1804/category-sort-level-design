@@ -6,38 +6,23 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Meals",
+      "displayName": "Home Decor",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Bags",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sweets",
+      "displayName": "Personal Care",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Snack Foods",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Beverages",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Toppings",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Candy",
-      "parent": "Sweets",
+      "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -58,8 +43,8 @@
       ]
     },
     {
-      "displayName": "Coffee Drinks",
-      "parent": "Beverages",
+      "displayName": "Bathroom",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -80,52 +65,8 @@
       ]
     },
     {
-      "displayName": "Cupcakes",
-      "parent": "Sweets",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Jam Jars",
-      "parent": "Toppings",
+      "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -146,52 +87,8 @@
       ]
     },
     {
-      "displayName": "Juice",
-      "parent": "Beverages",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Noodle",
-      "parent": "Meals",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Sauces",
-      "parent": "Toppings",
+      "displayName": "Hair Dryer",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -212,8 +109,8 @@
       ]
     },
     {
-      "displayName": "Snacks",
-      "parent": "Snack Foods",
+      "displayName": "Handbag",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -234,8 +131,8 @@
       ]
     },
     {
-      "displayName": "Sushi",
-      "parent": "Meals",
+      "displayName": "Lamps",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -253,28 +150,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
       ]
     }
   ],
@@ -285,34 +160,34 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Clock",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
               "spriteIndex": 5
             },
             {
-              "category": "Juice",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Sauces",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 3
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -326,10 +201,51 @@
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Hair Dryer",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
               "spriteIndex": 10
             },
             {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 0
+            },
+            {
               "category": null,
               "spriteIndex": 0
             }
@@ -338,11 +254,11 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 8
+              "category": "Clock",
+              "spriteIndex": 13
             },
             {
-              "category": "Cupcakes",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -350,12 +266,53 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Bathroom",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
               "spriteIndex": 1
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -367,22 +324,51 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 8
+              "category": "Hair Dryer",
+              "spriteIndex": 2
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Handbag",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Bathroom",
               "spriteIndex": 15
             },
             {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 6
+            },
+            {
               "category": null,
               "spriteIndex": 0
             }
@@ -391,11 +377,23 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Clock",
               "spriteIndex": 4
             },
             {
-              "category": "Juice",
+              "category": "Handbag",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -408,77 +406,36 @@
         {
           "items": [
             {
-              "category": "Candy",
+              "category": "Clock",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
               "spriteIndex": 7
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
+              "category": "Lamps",
               "spriteIndex": 15
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         }
@@ -490,8 +447,8 @@
         {
           "items": [
             {
-              "category": "Sushi",
-              "spriteIndex": 5
+              "category": "Hair Dryer",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -502,26 +459,26 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Hair Dryer",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
               "spriteIndex": 14
             },
             {
-              "category": "Juice",
+              "category": "Handbag",
               "spriteIndex": 9
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
         }
       ]
     },
@@ -531,11 +488,23 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 0
             },
             {
-              "category": "Coffee Drinks",
+              "category": "Backpacks",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Handbag",
               "spriteIndex": 6
             }
           ]
@@ -543,106 +512,12 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Sauces",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Sauces",
+              "category": "Lamps",
               "spriteIndex": 12
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 8
             }
           ]
         }
@@ -652,27 +527,27 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Snack Foods",
+      "category": "Hair Dryer",
       "capacity": 6
     },
     {
-      "category": "Fruits & Veggies",
+      "category": "Clock",
       "capacity": 8
     },
     {
-      "category": "Meals",
+      "category": "Bathroom",
       "capacity": 7
     },
     {
-      "category": "Sweets",
+      "category": "Lamps",
       "capacity": 7
     },
     {
-      "category": "Beverages",
+      "category": "Handbag",
       "capacity": 8
     },
     {
-      "category": "Toppings",
+      "category": "Backpacks",
       "capacity": 7
     }
   ],
