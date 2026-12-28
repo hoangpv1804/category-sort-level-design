@@ -6,7 +6,43 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Books",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Office",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +64,7 @@
     },
     {
       "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +86,7 @@
     },
     {
       "displayName": "Coffee Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +107,52 @@
       ]
     },
     {
+      "displayName": "Handbag",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Juice",
+      "parent": "Beverages",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Keys",
+      "parent": "Tools",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +174,29 @@
     },
     {
       "displayName": "Lamps",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Notebooks",
+      "parent": "Books",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +218,7 @@
     },
     {
       "displayName": "Pens",
+      "parent": "Office",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +240,7 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +262,7 @@
     },
     {
       "displayName": "Textbooks",
+      "parent": "Books",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -209,8 +318,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 2
+              "category": "Juice",
+              "spriteIndex": 14
             }
           ]
         }
@@ -292,8 +401,8 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 12
+              "category": "Notebooks",
+              "spriteIndex": 0
             }
           ]
         },
@@ -329,8 +438,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 7
+              "category": "Juice",
+              "spriteIndex": 11
             }
           ]
         },
@@ -350,8 +459,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 13
+              "category": "Handbag",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -473,8 +582,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 4
+              "category": "Handbag",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -625,12 +734,12 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 13
+              "category": "Juice",
+              "spriteIndex": 0
             },
             {
-              "category": "Textbooks",
-              "spriteIndex": 15
+              "category": "Notebooks",
+              "spriteIndex": 1
             }
           ]
         }
@@ -683,8 +792,8 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 3
+              "category": "Notebooks",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -707,6 +816,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Pens",
@@ -725,11 +835,11 @@
       "capacity": 7
     },
     {
-      "category": "Coffee Drinks",
+      "category": "Beverages",
       "capacity": 7
     },
     {
-      "category": "Backpacks",
+      "category": "Bags",
       "capacity": 5
     },
     {
@@ -737,7 +847,7 @@
       "capacity": 6
     },
     {
-      "category": "Textbooks",
+      "category": "Books",
       "capacity": 6
     }
   ],
