@@ -6,7 +6,38 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Backpacks",
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Books",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Office",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +58,52 @@
       ]
     },
     {
-      "displayName": "Board Games",
+      "displayName": "Fast Food",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,28 +124,52 @@
       ]
     },
     {
-      "displayName": "Clock",
+      "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Noodle",
+      "parent": "Meals",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Notebooks",
+      "parent": "Books",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +191,7 @@
     },
     {
       "displayName": "Pens",
+      "parent": "Office",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +212,8 @@
       ]
     },
     {
-      "displayName": "Textbooks",
+      "displayName": "Sushi",
+      "parent": "Meals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -129,6 +231,28 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -139,16 +263,16 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 13
+              "category": "Noodle",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 10
+              "category": "Candy",
+              "spriteIndex": 13
             }
           ]
         },
@@ -168,94 +292,36 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
+              "category": "Candy",
               "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
+              "category": "Vegetables",
               "spriteIndex": 10
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Textbooks",
+              "category": "Vegetables",
               "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Board Games",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -267,7 +333,15 @@
         {
           "items": [
             {
-              "category": "Lamps",
+              "category": "Candy",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
               "spriteIndex": 13
             }
           ]
@@ -275,16 +349,8 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 15
+              "category": "Ice Cream",
+              "spriteIndex": 13
             }
           ]
         }
@@ -296,7 +362,15 @@
         {
           "items": [
             {
-              "category": "Textbooks",
+              "category": "Juice",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fast Food",
               "spriteIndex": 6
             }
           ]
@@ -304,15 +378,7 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
+              "category": "Fruits",
               "spriteIndex": 3
             }
           ]
@@ -325,15 +391,7 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
+              "category": "Juice",
               "spriteIndex": 3
             }
           ]
@@ -341,8 +399,16 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 7
+              "category": "Noodle",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
             }
           ]
         }
@@ -354,7 +420,7 @@
         {
           "items": [
             {
-              "category": "Board Games",
+              "category": "Sushi",
               "spriteIndex": 11
             }
           ]
@@ -362,16 +428,16 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 1
+              "category": "Ice Cream",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 8
+              "category": "Sushi",
+              "spriteIndex": 6
             }
           ]
         }
@@ -383,15 +449,65 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 10
+              "category": "Notebooks",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Candy",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fast Food",
               "spriteIndex": 5
             }
           ]
@@ -399,6 +515,14 @@
         {
           "items": [
             {
+              "category": "Notebooks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Pens",
               "spriteIndex": 1
             }
@@ -412,8 +536,8 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 4
+              "category": "Sushi",
+              "spriteIndex": 2
             }
           ]
         },
@@ -428,8 +552,8 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 11
+              "category": "Noodle",
+              "spriteIndex": 8
             }
           ]
         }
@@ -449,16 +573,16 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 15
+              "category": "Fast Food",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 14
+              "category": "Ice Cream",
+              "spriteIndex": 10
             }
           ]
         }
@@ -473,20 +597,20 @@
         {
           "items": [
             {
-              "category": "Backpacks",
+              "category": "Ice Cream",
               "spriteIndex": 4
             },
             {
-              "category": "Clock",
-              "spriteIndex": 13
+              "category": "Notebooks",
+              "spriteIndex": 6
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 2
+              "category": "Juice",
+              "spriteIndex": 12
             },
             {
-              "category": "Clock",
-              "spriteIndex": 4
+              "category": "Notebooks",
+              "spriteIndex": 14
             },
             {
               "category": "Pens",
@@ -500,17 +624,18 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Textbooks",
+      "category": "Meals",
       "capacity": 9
     },
     {
-      "category": "Backpacks",
+      "category": "Sweets",
       "capacity": 8
     },
     {
-      "category": "Board Games",
+      "category": "Fruits & Veggies",
       "capacity": 7
     },
     {
@@ -518,11 +643,11 @@
       "capacity": 5
     },
     {
-      "category": "Lamps",
+      "category": "Juice",
       "capacity": 5
     },
     {
-      "category": "Clock",
+      "category": "Notebooks",
       "capacity": 5
     }
   ],
