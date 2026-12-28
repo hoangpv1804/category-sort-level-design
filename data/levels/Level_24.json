@@ -6,8 +6,50 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Drinks",
+      "displayName": "Fruits & Veggies",
       "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -29,7 +71,7 @@
     },
     {
       "displayName": "Garden Tools",
-      "parent": "",
+      "parent": "Garden",
       "itemSprites": [
         "1",
         "2",
@@ -51,7 +93,7 @@
     },
     {
       "displayName": "Jam Jars",
-      "parent": "",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -73,7 +115,7 @@
     },
     {
       "displayName": "Juice",
-      "parent": "",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -95,7 +137,7 @@
     },
     {
       "displayName": "Mushroom",
-      "parent": "",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -117,7 +159,7 @@
     },
     {
       "displayName": "Nuts",
-      "parent": "",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -138,8 +180,30 @@
       ]
     },
     {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Vegetables",
-      "parent": "",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -175,8 +239,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 2
+              "category": "Flower",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -264,8 +328,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 12
+              "category": "Sauces",
+              "spriteIndex": 1
             }
           ]
         },
@@ -329,8 +393,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 14
+              "category": "Sauces",
+              "spriteIndex": 13
             }
           ]
         },
@@ -459,8 +523,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 8
+              "category": "Sauces",
+              "spriteIndex": 0
             }
           ]
         },
@@ -475,8 +539,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 5
+              "category": "Flower",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -515,11 +579,11 @@
       "capacity": 9
     },
     {
-      "category": "Garden Tools",
+      "category": "Garden",
       "capacity": 5
     },
     {
-      "category": "Jam Jars",
+      "category": "Toppings",
       "capacity": 6
     }
   ],
