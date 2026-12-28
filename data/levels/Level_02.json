@@ -6,8 +6,23 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Backpacks",
+      "displayName": "Pets",
       "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Animals",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,8 +43,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "",
+      "displayName": "Birds",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -50,8 +65,8 @@
       ]
     },
     {
-      "displayName": "Pens",
-      "parent": "",
+      "displayName": "Cats",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -72,8 +87,74 @@
       ]
     },
     {
-      "displayName": "Textbooks",
-      "parent": "",
+      "displayName": "Corals",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "parent": "Pets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Fish",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -101,167 +182,167 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
+              "category": "Cats",
               "spriteIndex": 9
             },
             {
-              "category": "Clock",
-              "spriteIndex": 10
+              "category": "Birds",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Clock",
+              "category": "Dogs",
               "spriteIndex": 0
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Animals",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Animals",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Birds",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Animals",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Seashells",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 12
             }
           ]
         }
@@ -277,20 +358,16 @@
   ],
   "boxQueue": [
     {
-      "category": "Backpacks",
-      "capacity": 6
+      "category": "Pets",
+      "capacity": 8
     },
     {
-      "category": "Pens",
-      "capacity": 6
+      "category": "Wildlife",
+      "capacity": 9
     },
     {
-      "category": "Textbooks",
-      "capacity": 7
-    },
-    {
-      "category": "Clock",
-      "capacity": 7
+      "category": "Sea Life",
+      "capacity": 9
     }
   ],
   "cabinetLocks": []
