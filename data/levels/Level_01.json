@@ -1,7 +1,7 @@
 {
   "levelName": "Level_01",
   "moveLimit": 30,
-  "columns": 2,
+  "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
@@ -135,34 +135,6 @@
       "kind": 0,
       "slots": [
         {
-          "items": []
-        },
-        {
-          "items": []
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": []
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
           "items": [
             {
               "category": "Ice Cream",
@@ -243,7 +215,11 @@
     }
   ],
   "emptyCells": [
-    2
+    0,
+    2,
+    4,
+    6,
+    8
   ],
   "boxQueue": [
     {
