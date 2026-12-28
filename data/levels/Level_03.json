@@ -6,30 +6,77 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fish",
+      "displayName": "Fruits & Veggies",
       "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Books",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Office",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Drinks",
+      "parent": "Beverages",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
       ]
     },
     {
       "displayName": "Juice",
-      "parent": "",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -50,8 +97,8 @@
       ]
     },
     {
-      "displayName": "Seashells",
-      "parent": "",
+      "displayName": "Notebooks",
+      "parent": "Books",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -72,8 +119,8 @@
       ]
     },
     {
-      "displayName": "Ships",
-      "parent": "",
+      "displayName": "Pens",
+      "parent": "Office",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -94,8 +141,8 @@
       ]
     },
     {
-      "displayName": "Submarines",
-      "parent": "",
+      "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -113,6 +160,50 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Textbooks",
+      "parent": "Books",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -123,48 +214,11 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 9
+              "category": "Pens",
+              "spriteIndex": 1
             },
             {
-              "category": "Ships",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Ships",
+              "category": "Drinks",
               "spriteIndex": 10
             }
           ]
@@ -172,61 +226,20 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 12
+              "category": "Notebooks",
+              "spriteIndex": 0
             },
             {
-              "category": "Submarines",
+              "category": "Fruits",
               "spriteIndex": 10
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 11
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 12
+              "category": "Notebooks",
+              "spriteIndex": 14
             }
           ]
         }
@@ -238,98 +251,176 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 13
+              "category": "Textbooks",
+              "spriteIndex": 2
             },
-            {
-              "category": "Submarines",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
             {
               "category": "Juice",
               "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 7
             }
           ]
         }
@@ -343,23 +434,23 @@
   ],
   "boxQueue": [
     {
-      "category": "Fish",
+      "category": "Books",
       "capacity": 6
     },
     {
-      "category": "Juice",
+      "category": "Snack Foods",
       "capacity": 5
     },
     {
-      "category": "Seashells",
+      "category": "Office",
       "capacity": 6
     },
     {
-      "category": "Ships",
+      "category": "Beverages",
       "capacity": 5
     },
     {
-      "category": "Submarines",
+      "category": "Fruits & Veggies",
       "capacity": 7
     }
   ],
