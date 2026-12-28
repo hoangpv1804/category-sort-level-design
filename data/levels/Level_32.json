@@ -6,7 +6,38 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -27,7 +58,52 @@
       ]
     },
     {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -49,6 +125,7 @@
     },
     {
       "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -70,6 +147,7 @@
     },
     {
       "displayName": "Noodle",
+      "parent": "Meals",
       "itemSprites": [
         "1",
         "2",
@@ -91,6 +169,7 @@
     },
     {
       "displayName": "Sauces",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +191,7 @@
     },
     {
       "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +213,7 @@
     },
     {
       "displayName": "Sushi",
+      "parent": "Meals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +235,7 @@
     },
     {
       "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -238,8 +320,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 1
+              "category": "Juice",
+              "spriteIndex": 0
             }
           ]
         }
@@ -267,8 +349,8 @@
         {
           "items": [
             {
-              "category": "Sauces",
-              "spriteIndex": 13
+              "category": "Jam Jars",
+              "spriteIndex": 2
             }
           ]
         }
@@ -288,8 +370,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 5
+              "category": "Ice Cream",
+              "spriteIndex": 10
             }
           ]
         },
@@ -375,8 +457,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 10
+              "category": "Ice Cream",
+              "spriteIndex": 11
             }
           ]
         },
@@ -397,10 +479,10 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 4
+              "spriteIndex": 3
             },
             {
-              "category": "Sauces",
+              "category": "Jam Jars",
               "spriteIndex": 15
             }
           ]
@@ -412,8 +494,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 15
+              "category": "Juice",
+              "spriteIndex": 11
             }
           ]
         },
@@ -535,8 +617,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 8
+              "category": "Juice",
+              "spriteIndex": 2
             }
           ]
         }
@@ -548,8 +630,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 6
+              "category": "Ice Cream",
+              "spriteIndex": 13
             }
           ]
         },
@@ -578,7 +660,7 @@
           "items": [
             {
               "category": "Noodle",
-              "spriteIndex": 3
+              "spriteIndex": 14
             }
           ]
         },
@@ -593,8 +675,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 9
+              "category": "Ice Cream",
+              "spriteIndex": 14
             }
           ]
         }
@@ -607,15 +689,15 @@
           "items": [
             {
               "category": "Snacks",
-              "spriteIndex": 8
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 13
+              "category": "Ice Cream",
+              "spriteIndex": 9
             }
           ]
         },
@@ -636,7 +718,7 @@
           "items": [
             {
               "category": "Sauces",
-              "spriteIndex": 5
+              "spriteIndex": 13
             }
           ]
         },
@@ -659,13 +741,14 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Vegetables",
       "capacity": 9
     },
     {
-      "category": "Juice",
+      "category": "Ice Cream",
       "capacity": 5
     },
     {
@@ -677,7 +760,7 @@
       "capacity": 9
     },
     {
-      "category": "Sauces",
+      "category": "Toppings",
       "capacity": 5
     },
     {
@@ -689,7 +772,7 @@
       "capacity": 6
     },
     {
-      "category": "Drinks",
+      "category": "Beverages",
       "capacity": 6
     }
   ],
