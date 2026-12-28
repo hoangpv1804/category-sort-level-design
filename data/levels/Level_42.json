@@ -6,7 +6,65 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Pets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Animals",
+      "parent": "Wildlife",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Apron",
+      "parent": "Kitchen",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +86,29 @@
     },
     {
       "displayName": "Birds",
+      "parent": "Wildlife",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cats",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +130,7 @@
     },
     {
       "displayName": "Dogs",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +152,7 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +174,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +196,7 @@
     },
     {
       "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -133,6 +218,7 @@
     },
     {
       "displayName": "Garden Tools",
+      "parent": "Garden",
       "itemSprites": [
         "1",
         "2",
@@ -154,6 +240,7 @@
     },
     {
       "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +262,7 @@
     },
     {
       "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -193,6 +281,28 @@
         "15",
         "16"
       ]
+    },
+    {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
     }
   ],
   "cabinets": [
@@ -202,8 +312,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 3
+              "category": "Cats",
+              "spriteIndex": 14
             }
           ]
         },
@@ -295,8 +405,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 0
+              "category": "Sauces",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -365,8 +475,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 4
+              "category": "Cats",
+              "spriteIndex": 9
             }
           ]
         },
@@ -418,8 +528,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 9
+              "category": "Sauces",
+              "spriteIndex": 14
             },
             {
               "category": "Apron",
@@ -525,8 +635,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 8
+              "category": "Sauces",
+              "spriteIndex": 0
             }
           ]
         },
@@ -587,8 +697,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 1
+              "category": "Animals",
+              "spriteIndex": 8
             },
             {
               "category": "Apron",
@@ -644,7 +754,7 @@
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "Animals",
               "spriteIndex": 0
             }
           ]
@@ -686,8 +796,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 13
+              "category": "Sauces",
+              "spriteIndex": 8
             }
           ]
         },
@@ -710,6 +820,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Garden Tools",
@@ -720,11 +831,11 @@
       "capacity": 5
     },
     {
-      "category": "Jam Jars",
+      "category": "Toppings",
       "capacity": 8
     },
     {
-      "category": "Dogs",
+      "category": "Pets",
       "capacity": 5
     },
     {
@@ -736,7 +847,7 @@
       "capacity": 7
     },
     {
-      "category": "Birds",
+      "category": "Wildlife",
       "capacity": 5
     },
     {
