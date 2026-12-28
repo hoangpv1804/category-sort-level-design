@@ -6,7 +6,60 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Clock",
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Breakfast",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +80,8 @@
       ]
     },
     {
-      "displayName": "Hair Dryer",
+      "displayName": "Coffee Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +102,96 @@
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Cupcakes",
+      "parent": "Sweets",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fast Food",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +212,8 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,7 +234,8 @@
       ]
     },
     {
-      "displayName": "Repair",
+      "displayName": "Sauces",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +256,8 @@
       ]
     },
     {
-      "displayName": "Smartphones",
+      "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -139,8 +285,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 15
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -151,52 +297,11 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
+              "category": "Sauces",
               "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 5
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Repair",
+              "category": "Fruits",
               "spriteIndex": 13
             }
           ]
@@ -204,8 +309,8 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 7
+              "category": "Snacks",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -221,7 +326,11 @@
         {
           "items": [
             {
-              "category": "Smartphones",
+              "category": "Coffee Drinks",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -229,16 +338,24 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Coffee Drinks",
               "spriteIndex": 6
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 5
+              "category": "Snacks",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -250,11 +367,15 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 7
-            },
+              "category": "Coffee Drinks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": null,
+              "category": "Candy",
               "spriteIndex": 0
             }
           ]
@@ -262,24 +383,8 @@
         {
           "items": [
             {
-              "category": "Repair",
+              "category": "Fruits",
               "spriteIndex": 3
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         }
@@ -291,8 +396,8 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 9
+              "category": "Fast Food",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -303,11 +408,52 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Fast Food",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
               "spriteIndex": 8
             },
             {
-              "category": "Hair Dryer",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fast Food",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Fruits",
               "spriteIndex": 6
             }
           ]
@@ -315,8 +461,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 12
+              "category": "Coffee Drinks",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -332,183 +478,26 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
+              "category": "Breakfast",
               "spriteIndex": 1
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 9
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
+              "category": "Jam Jars",
               "spriteIndex": 13
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            }
+          ]
         }
       ]
     },
@@ -518,20 +507,20 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 11
+              "category": "Sauces",
+              "spriteIndex": 13
             },
             {
-              "category": "Radio",
-              "spriteIndex": 10
+              "category": "Snacks",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 1
+              "category": "Drinks",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -542,8 +531,165 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Ice Cream",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Fruits",
               "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -554,29 +700,30 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Smartphones",
+      "category": "Beverages",
       "capacity": 9
     },
     {
-      "category": "Clock",
+      "category": "Sweets",
       "capacity": 9
     },
     {
-      "category": "Lamps",
+      "category": "Toppings",
       "capacity": 6
     },
     {
-      "category": "Repair",
+      "category": "Meals",
       "capacity": 7
     },
     {
-      "category": "Hair Dryer",
+      "category": "Fruits",
       "capacity": 6
     },
     {
-      "category": "Radio",
+      "category": "Snacks",
       "capacity": 6
     }
   ],
