@@ -21,50 +21,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Candy",
-      "parent": "Sweets",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
-      "parent": "Beverages",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
       "displayName": "Fruits",
       "parent": "Fruits & Veggies",
       "itemSprites": [
@@ -129,28 +85,6 @@
         "15",
         "16"
       ]
-    },
-    {
-      "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
     }
   ],
   "cabinets": [
@@ -161,35 +95,6 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candy",
               "spriteIndex": 0
             }
           ]
@@ -197,16 +102,16 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 8
+              "category": "Ice Cream",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": "Ice Cream",
+              "spriteIndex": 7
             }
           ]
         }
@@ -219,23 +124,7 @@
           "items": [
             {
               "category": "Ice Cream",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
               "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -244,6 +133,51 @@
             {
               "category": "Fruits",
               "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -259,8 +193,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -271,12 +205,12 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
+              "category": "Fruits",
+              "spriteIndex": 3
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Juice",
+              "spriteIndex": 5
             }
           ]
         },
@@ -284,7 +218,7 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 14
+              "spriteIndex": 6
             },
             {
               "category": null,
