@@ -6,7 +6,48 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Pets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sky",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Baby Items",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tabletop Games",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Baby Bibs",
+      "parent": "Baby Items",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +69,7 @@
     },
     {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +91,29 @@
     },
     {
       "displayName": "Board Games",
+      "parent": "Tabletop Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +135,73 @@
     },
     {
       "displayName": "Cats",
+      "parent": "Pets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Chess",
+      "parent": "Tabletop Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cupcakes",
+      "parent": "Sweets",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Dogs",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +223,7 @@
     },
     {
       "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +245,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -133,6 +267,7 @@
     },
     {
       "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +289,7 @@
     },
     {
       "displayName": "Spaceships",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -189,8 +325,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 11
+              "category": "Chess",
+              "spriteIndex": 0
             }
           ]
         },
@@ -226,8 +362,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 7
+              "category": "Dogs",
+              "spriteIndex": 3
             }
           ]
         }
@@ -239,8 +375,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 13
+              "category": "Dogs",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -252,11 +388,11 @@
           "items": [
             {
               "category": "Snacks",
-              "spriteIndex": 9
+              "spriteIndex": 3
             },
             {
               "category": "Snacks",
-              "spriteIndex": 14
+              "spriteIndex": 11
             }
           ]
         },
@@ -280,8 +416,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 12
+              "category": "Chess",
+              "spriteIndex": 15
             },
             {
               "category": "Juice",
@@ -309,7 +445,7 @@
             },
             {
               "category": "Snacks",
-              "spriteIndex": 6
+              "spriteIndex": 12
             }
           ]
         }
@@ -345,8 +481,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 8
+              "category": "Candy",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -362,8 +498,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 15
+              "category": "Candy",
+              "spriteIndex": 0
             },
             {
               "category": "Backpacks",
@@ -386,8 +522,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 11
+              "category": "Cupcakes",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -419,8 +555,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 0
+              "category": "Chess",
+              "spriteIndex": 3
             }
           ]
         }
@@ -498,7 +634,7 @@
           "items": [
             {
               "category": "Board Games",
-              "spriteIndex": 7
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -515,7 +651,7 @@
           "items": [
             {
               "category": "Board Games",
-              "spriteIndex": 14
+              "spriteIndex": 8
             }
           ]
         },
@@ -555,8 +691,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 1
+              "category": "Dogs",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -567,8 +703,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 8
+              "category": "Dogs",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -600,8 +736,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 10
+              "category": "Chess",
+              "spriteIndex": 14
             }
           ]
         }
@@ -683,8 +819,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 13
+              "category": "Cupcakes",
+              "spriteIndex": 7
             }
           ]
         },
@@ -707,17 +843,18 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Cats",
+      "category": "Pets",
       "capacity": 8
     },
     {
-      "category": "Ice Cream",
+      "category": "Sweets",
       "capacity": 7
     },
     {
-      "category": "Board Games",
+      "category": "Tabletop Games",
       "capacity": 8
     },
     {
