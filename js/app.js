@@ -1069,8 +1069,6 @@ function renderCategories() {
       openCategoryModal(cat.id);
     });
     card.appendChild(header);
-    const cabCellIdx = fallingRows > 0 ? ci : getCabinetCellIndex(level, ci);
-    attachCabinetCellDrag(card, header, level, cabCellIdx);
 
     const grid = document.createElement('div');
     grid.className = 'sprite-grid';
