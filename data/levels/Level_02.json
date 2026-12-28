@@ -6,67 +6,28 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Home Decor",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Beverages",
+      "displayName": "Bags",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Toppings",
+      "displayName": "Books",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Drinks",
-      "parent": "Beverages",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
+      "displayName": "Office",
+      "parent": "",
+      "itemSprites": []
     },
     {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Jam Jars",
-      "parent": "Toppings",
+      "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -87,25 +48,69 @@
       ]
     },
     {
-      "displayName": "Juice",
-      "parent": "Beverages",
+      "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pens",
+      "parent": "Office",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Textbooks",
+      "parent": "Books",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -116,52 +121,23 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 9
+              "category": "Backpacks",
+              "spriteIndex": 6
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 2
+              "category": "Textbooks",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Backpacks",
               "spriteIndex": 7
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Jam Jars",
+              "category": "Clock",
               "spriteIndex": 14
             }
           ]
@@ -169,28 +145,12 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 5
+              "category": "Backpacks",
+              "spriteIndex": 8
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 11
+              "category": "Textbooks",
+              "spriteIndex": 8
             }
           ]
         }
@@ -202,11 +162,23 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 3
+              "category": "Backpacks",
+              "spriteIndex": 9
             },
             {
-              "category": "Juice",
+              "category": "Clock",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Textbooks",
               "spriteIndex": 9
             }
           ]
@@ -214,24 +186,16 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Pens",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Textbooks",
               "spriteIndex": 10
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 5
+              "category": "Clock",
+              "spriteIndex": 9
             }
           ]
         }
@@ -243,27 +207,23 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": "Pens",
+              "spriteIndex": 8
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 0
+              "category": "Textbooks",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 5
+              "category": "Pens",
+              "spriteIndex": 9
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Jam Jars",
+              "category": "Clock",
               "spriteIndex": 4
             }
           ]
@@ -271,11 +231,56 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Backpacks",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
               "spriteIndex": 11
             },
             {
-              "category": "Fruits",
+              "category": "Clock",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Textbooks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Clock",
               "spriteIndex": 0
             }
           ]
@@ -292,16 +297,20 @@
   ],
   "boxQueue": [
     {
-      "category": "Fruits & Veggies",
-      "capacity": 9
+      "category": "Backpacks",
+      "capacity": 6
     },
     {
-      "category": "Beverages",
-      "capacity": 9
+      "category": "Pens",
+      "capacity": 6
     },
     {
-      "category": "Toppings",
-      "capacity": 8
+      "category": "Textbooks",
+      "capacity": 7
+    },
+    {
+      "category": "Clock",
+      "capacity": 7
     }
   ],
   "cabinetLocks": []
