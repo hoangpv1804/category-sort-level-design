@@ -6,23 +6,67 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Pets",
+      "displayName": "Fruits & Veggies",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Wildlife",
+      "displayName": "Beverages",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sea Life",
+      "displayName": "Toppings",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Animals",
-      "parent": "Wildlife",
+      "displayName": "Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -43,135 +87,25 @@
       ]
     },
     {
-      "displayName": "Birds",
-      "parent": "Wildlife",
+      "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cats",
-      "parent": "Pets",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Corals",
-      "parent": "Sea Life",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Dogs",
-      "parent": "Pets",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Fish",
-      "parent": "Sea Life",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
-      "parent": "Sea Life",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -182,11 +116,11 @@
         {
           "items": [
             {
-              "category": "Cats",
+              "category": "Fruits",
               "spriteIndex": 9
             },
             {
-              "category": "Birds",
+              "category": "Drinks",
               "spriteIndex": 2
             }
           ]
@@ -194,52 +128,11 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
+              "category": "Fruits",
               "spriteIndex": 7
             },
             {
-              "category": "Fish",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Animals",
+              "category": "Jam Jars",
               "spriteIndex": 9
             }
           ]
@@ -247,16 +140,12 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 1
+              "category": "Fruits",
+              "spriteIndex": 13
             },
             {
-              "category": "Birds",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 15
+              "category": "Juice",
+              "spriteIndex": 4
             }
           ]
         }
@@ -268,36 +157,81 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 9
+              "category": "Fruits",
+              "spriteIndex": 1
             },
             {
-              "category": "Animals",
-              "spriteIndex": 1
+              "category": "Jam Jars",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "Fruits",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Drinks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
               "spriteIndex": 15
             },
             {
-              "category": "Fish",
+              "category": "Juice",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Jam Jars",
               "spriteIndex": 11
             }
           ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            }
+          ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 7
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
-              "category": "Seashells",
+              "category": "Jam Jars",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
               "spriteIndex": 2
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 5
             }
           ]
         }
@@ -309,40 +243,40 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 2
+              "category": "Fruits",
+              "spriteIndex": 3
             },
             {
-              "category": "Fish",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
+              "category": "Jam Jars",
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 5
             },
             {
-              "category": "Corals",
-              "spriteIndex": 12
+              "category": "Jam Jars",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
             }
           ]
         }
@@ -358,16 +292,16 @@
   ],
   "boxQueue": [
     {
-      "category": "Pets",
+      "category": "Fruits & Veggies",
+      "capacity": 9
+    },
+    {
+      "category": "Beverages",
+      "capacity": 9
+    },
+    {
+      "category": "Toppings",
       "capacity": 8
-    },
-    {
-      "category": "Wildlife",
-      "capacity": 9
-    },
-    {
-      "category": "Sea Life",
-      "capacity": 9
     }
   ],
   "cabinetLocks": []
