@@ -6,7 +6,60 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Water",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +81,7 @@
     },
     {
       "displayName": "Corals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +103,7 @@
     },
     {
       "displayName": "Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -70,6 +125,29 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Handbag",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +169,7 @@
     },
     {
       "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +190,30 @@
       ]
     },
     {
+      "displayName": "Juice",
+      "parent": "Beverages",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +235,7 @@
     },
     {
       "displayName": "Ships",
+      "parent": "Water",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +257,29 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -197,8 +323,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 12
+              "category": "Tote Bags",
+              "spriteIndex": 9
             }
           ]
         }
@@ -247,16 +373,16 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 10
+              "category": "Candy",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 10
+              "category": "Tote Bags",
+              "spriteIndex": 1
             }
           ]
         }
@@ -268,8 +394,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 14
+              "category": "Candy",
+              "spriteIndex": 8
             },
             {
               "category": "Ships",
@@ -325,8 +451,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 7
+              "category": "Handbag",
+              "spriteIndex": 11
             }
           ]
         }
@@ -376,7 +502,7 @@
           "items": [
             {
               "category": "Ice Cream",
-              "spriteIndex": 15
+              "spriteIndex": 11
             }
           ]
         },
@@ -449,8 +575,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 4
+              "category": "Candy",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -461,8 +587,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 9
+              "category": "Tote Bags",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -478,16 +604,16 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 1
+              "category": "Juice",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 5
+              "category": "Candy",
+              "spriteIndex": 0
             }
           ]
         },
@@ -548,8 +674,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 14
+              "category": "Handbag",
+              "spriteIndex": 1
             },
             {
               "category": "Corals",
@@ -560,8 +686,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 4
+              "category": "Juice",
+              "spriteIndex": 0
             },
             {
               "category": "Corals",
@@ -578,7 +704,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 9
+              "spriteIndex": 3
             }
           ]
         },
@@ -606,8 +732,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 11
+              "category": "Juice",
+              "spriteIndex": 12
             }
           ]
         },
@@ -622,8 +748,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 1
+              "category": "Handbag",
+              "spriteIndex": 9
             }
           ]
         }
@@ -648,7 +774,7 @@
           "items": [
             {
               "category": "Ice Cream",
-              "spriteIndex": 3
+              "spriteIndex": 13
             },
             {
               "category": "Ships",
@@ -660,7 +786,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 6
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -671,17 +797,18 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Fish",
       "capacity": 8
     },
     {
-      "category": "Ice Cream",
+      "category": "Sweets",
       "capacity": 8
     },
     {
-      "category": "Backpacks",
+      "category": "Bags",
       "capacity": 9
     },
     {
@@ -689,7 +816,7 @@
       "capacity": 5
     },
     {
-      "category": "Drinks",
+      "category": "Beverages",
       "capacity": 6
     },
     {
