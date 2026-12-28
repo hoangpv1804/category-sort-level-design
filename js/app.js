@@ -669,9 +669,13 @@ function mergeBuiltinCategories(existingCategories) {
       byId.get(b.id) ||
       (b.guid && byGuid.get(b.guid)) ||
       byName.get(b.displayName.toLowerCase());
-    if (!target || target.parentId) return;
-    // Do not assign a parent if this category already has children of its own
-    if (hydrated.some((c) => c.parentId === target.id)) return;
+    if (!target) return;
+    // Allow migrating old cat_drinks parent link to cat_parent_beverages; otherwise preserve user-chosen parentId
+    const shouldMigrateDrinksParent =
+      b.parentId === 'cat_parent_beverages' && target.parentId === 'cat_drinks';
+    if (target.parentId && !shouldMigrateDrinksParent) return;
+    // Do not assign a parent if this category already has children of its own (except cat_drinks being migrated)
+    if (hydrated.some((c) => c.parentId === target.id && !(target.id === 'cat_drinks' && (c.id === 'cat_juice' || c.id === 'cat_coffee_drinks')))) return;
     const builtinParent = builtinById.get(b.parentId);
     const resolvedParent =
       byId.get(b.parentId) ||

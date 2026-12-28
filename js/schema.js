@@ -91,6 +91,15 @@ const BUILTIN_CATEGORY_DEFS = [
     "files": []
   },
   {
+    "id": "cat_parent_beverages",
+    "guid": "",
+    "displayName": "Beverages",
+    "parentId": null,
+    "color": "#0ea5e9",
+    "folder": null,
+    "files": []
+  },
+  {
     "id": "cat_parent_toppings",
     "guid": "",
     "displayName": "Toppings",
@@ -708,7 +717,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_coffee_drinks",
     "guid": "a282e8e6d01422443b3a95761a7f0189",
     "displayName": "Coffee Drinks",
-    "parentId": "cat_drinks",
+    "parentId": "cat_parent_beverages",
     "color": "#8b5cf6",
     "folder": "17_coffee_drinks",
     "files": [
@@ -812,7 +821,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_drinks",
     "guid": "dae17135cfb6871489bfcfb195114e3f",
     "displayName": "Drinks",
-    "parentId": null,
+    "parentId": "cat_parent_beverages",
     "color": "#14b8a6",
     "folder": "21_drinks",
     "files": [
@@ -1202,7 +1211,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_juice",
     "guid": "f31514861a0c438498126d38a8aeffa6",
     "displayName": "Juice",
-    "parentId": "cat_drinks",
+    "parentId": "cat_parent_beverages",
     "color": "#facc15",
     "folder": "36_juice",
     "files": [
