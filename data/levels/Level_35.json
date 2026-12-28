@@ -6,7 +6,33 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Water",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sightseeing",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +54,7 @@
     },
     {
       "displayName": "Corals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +76,7 @@
     },
     {
       "displayName": "Egypt",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +98,7 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +120,29 @@
     },
     {
       "displayName": "Keys",
+      "parent": "Tools",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
+      "parent": "Tools",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +164,7 @@
     },
     {
       "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +186,7 @@
     },
     {
       "displayName": "Ships",
+      "parent": "Water",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +208,29 @@
     },
     {
       "displayName": "Submarines",
+      "parent": "Water",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -234,8 +311,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 10
+              "category": "Tote Bags",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -316,8 +393,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 15
+              "category": "Repair",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -472,8 +549,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 6
+              "category": "Tote Bags",
+              "spriteIndex": 14
             }
           ]
         },
@@ -567,8 +644,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 5
+              "category": "Repair",
+              "spriteIndex": 7
             }
           ]
         },
@@ -670,8 +747,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Keys",
-              "spriteIndex": 9
+              "category": "Repair",
+              "spriteIndex": 10
             }
           ]
         },
@@ -731,8 +808,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 2
+              "category": "Repair",
+              "spriteIndex": 0
             },
             {
               "category": "Corals",
@@ -743,6 +820,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Seashells",
@@ -761,7 +839,7 @@
       "capacity": 8
     },
     {
-      "category": "Keys",
+      "category": "Tools",
       "capacity": 9
     },
     {
@@ -769,7 +847,7 @@
       "capacity": 6
     },
     {
-      "category": "Backpacks",
+      "category": "Bags",
       "capacity": 5
     },
     {
