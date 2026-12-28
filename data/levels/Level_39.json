@@ -6,7 +6,43 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beauty",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +64,7 @@
     },
     {
       "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +86,7 @@
     },
     {
       "displayName": "Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -70,6 +108,7 @@
     },
     {
       "displayName": "Fast Food",
+      "parent": "Meals",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -91,6 +130,7 @@
     },
     {
       "displayName": "Gifts",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +152,7 @@
     },
     {
       "displayName": "Handbag",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +173,74 @@
       ]
     },
     {
+      "displayName": "Juice",
+      "parent": "Beverages",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Makeup",
+      "parent": "Beauty",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Makeup Kit",
+      "parent": "Beauty",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +262,7 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -205,8 +314,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 7
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -230,8 +339,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 9
+              "category": "Rotary Phones",
+              "spriteIndex": 4
             }
           ]
         },
@@ -251,8 +360,8 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 14
+              "category": "Makeup Kit",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -341,16 +450,16 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 5
+              "category": "Makeup Kit",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "category": "Juice",
+              "spriteIndex": 2
             }
           ]
         }
@@ -362,8 +471,8 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 8
+              "category": "Makeup Kit",
+              "spriteIndex": 0
             }
           ]
         },
@@ -391,8 +500,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 5
+              "category": "Juice",
+              "spriteIndex": 13
             }
           ]
         },
@@ -449,8 +558,8 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 13
+              "category": "Makeup Kit",
+              "spriteIndex": 7
             }
           ]
         },
@@ -519,8 +628,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 13
+              "category": "Rotary Phones",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -675,17 +784,18 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 6
+              "category": "Rotary Phones",
+              "spriteIndex": 3
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Drinks",
+      "category": "Beverages",
       "capacity": 6
     },
     {
@@ -693,7 +803,7 @@
       "capacity": 5
     },
     {
-      "category": "Smartphones",
+      "category": "Phones",
       "capacity": 7
     },
     {
@@ -705,7 +815,7 @@
       "capacity": 5
     },
     {
-      "category": "Makeup",
+      "category": "Beauty",
       "capacity": 9
     },
     {
