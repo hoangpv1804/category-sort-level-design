@@ -1175,6 +1175,127 @@ function renderParams() {
   }
 }
 
+function buildCategoryOptionsHtml(selectedId) {
+  const ordered = [];
+  const added = new Set();
+
+  // 1. Parent categories (with children) followed immediately by their children
+  state.categories.forEach((c) => {
+    if (c.parentId) return;
+    const kids = getCategoryChildren(c.id, state.categories);
+    if (kids.length > 0) {
+      ordered.push({ cat: c, label: `📁 ${c.displayName} (Parent)` });
+      added.add(c.id);
+      kids.forEach((ch) => {
+        ordered.push({ cat: ch, label: `   ↳ ${ch.displayName}` });
+        added.add(ch.id);
+      });
+    }
+  });
+
+  // 2. Remaining standalone categories (and any orphan children)
+  state.categories.forEach((c) => {
+    if (added.has(c.id)) return;
+    const parent = c.parentId ? getCategory(c.parentId) : null;
+    const label = parent ? `↳ ${c.displayName} (${parent.displayName})` : c.displayName;
+    ordered.push({ cat: c, label });
+    added.add(c.id);
+  });
+
+  return ordered
+    .map(
+      ({ cat, label }) =>
+        `<option value="${cat.id}" ${cat.id === selectedId ? 'selected' : ''}>${escapeHtml(label)}</option>`
+    )
+    .join('');
+}
+
+function switchBoxBetweenParentAndChild(level, box, targetCatId, direction) {
+  const oldCatId = box.categoryId;
+  const oldCat = getCategory(oldCatId);
+  const targetCat = getCategory(targetCatId);
+  if (!oldCat || !targetCat || oldCatId === targetCatId) return;
+
+  pushHistory();
+
+  let changedItems = 0;
+  if (direction === 'to-parent') {
+    // Remember previous child so switching back restores the exact child category
+    box._prevChildCategoryId = oldCatId;
+    box.categoryId = targetCatId;
+
+    // Sync items: if parent has its own sprites, switch child items to parent;
+    // if parent has 0 own sprites (pure group), keep child items' sprites (Unity CategoryData.Includes accepts them).
+    const parentHasSprites = (targetCat.itemSprites?.length || 0) > 0;
+    if (parentHasSprites) {
+      const spriteCount = targetCat.itemSprites.length;
+      level.cabinets.forEach((cab) =>
+        cab.slots.forEach((slot) =>
+          slot.items.forEach((it) => {
+            if (it.categoryId === oldCatId) {
+              it.categoryId = targetCatId;
+              it.spriteIndex = it.spriteIndex % spriteCount;
+              changedItems++;
+            }
+          })
+        )
+      );
+    }
+
+    // Sync category locks waiting on oldChild -> parent
+    if (Array.isArray(level.cabinetLocks)) {
+      const stillHasOldBox = level.boxQueue.some((b) => b.categoryId === oldCatId);
+      if (!stillHasOldBox) {
+        level.cabinetLocks.forEach((l) => {
+          if (l.categoryId === oldCatId) l.categoryId = targetCatId;
+        });
+      }
+    }
+
+    saveState();
+    renderAll();
+    toast(
+      parentHasSprites
+        ? `Switched box & ${changedItems} item(s) to parent "${targetCat.displayName}"`
+        : `Switched box to parent "${targetCat.displayName}" (child sprites kept & accepted by parent)`,
+      'ok'
+    );
+  } else {
+    // direction === 'to-child': switch parent box back to target child & sync all family items
+    const children = getCategoryChildren(oldCatId, state.categories);
+    const familyIds = new Set([oldCatId, ...children.map((c) => c.id)]);
+    const childSpriteCount = Math.max(1, targetCat.itemSprites?.length || 1);
+
+    box.categoryId = targetCatId;
+    level.cabinets.forEach((cab) =>
+      cab.slots.forEach((slot) =>
+        slot.items.forEach((it) => {
+          if (it.categoryId != null && familyIds.has(it.categoryId)) {
+            if (it.categoryId !== targetCatId) {
+              it.categoryId = targetCatId;
+              it.spriteIndex = it.spriteIndex % childSpriteCount;
+              changedItems++;
+            }
+          }
+        })
+      )
+    );
+
+    if (Array.isArray(level.cabinetLocks)) {
+      const stillHasParentBox = level.boxQueue.some((b) => b.categoryId === oldCatId);
+      if (!stillHasParentBox) {
+        level.cabinetLocks.forEach((l) => {
+          if (l.categoryId === oldCatId) l.categoryId = targetCatId;
+        });
+      }
+    }
+
+    saveState();
+    renderAll();
+    toast(`Switched box & ${changedItems} item(s) back to child "${targetCat.displayName}"`, 'ok');
+  }
+}
+
 function renderBoxQueue() {
   const level = getActiveLevel();
   const totalCap = level.boxQueue.reduce((s, b) => s + b.capacity, 0);
@@ -1195,17 +1316,24 @@ function renderBoxQueue() {
     card.draggable = true;
     card.title = 'Drag onto another box to swap positions';
 
-    const catOptions = state.categories
-      .map(
-        (c) =>
-          `<option value="${c.id}" ${c.id === box.categoryId ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
-      )
-      .join('');
-    const catIcon = cat?.spritePreviews?.[0];
+    const catOptions = buildCategoryOptionsHtml(box.categoryId);
+    const parentCat = cat?.parentId ? getCategory(cat.parentId) : null;
+    const childCats = cat && !cat.parentId ? getCategoryChildren(cat.id, state.categories) : [];
+    const fallbackChild =
+      childCats.find((c) => c.id === box._prevChildCategoryId) || childCats[0] || null;
+    const catIcon = cat?.spritePreviews?.[0] || fallbackChild?.spritePreviews?.[0];
+
+    let parentToggleHtml = '';
+    if (parentCat) {
+      parentToggleHtml = `<button type="button" class="btn-box-parent-toggle to-parent" title="Switch box &amp; items to parent category '${escapeHtml(parentCat.displayName)}'">↑ ${escapeHtml(parentCat.displayName)}</button>`;
+    } else if (fallbackChild) {
+      parentToggleHtml = `<button type="button" class="btn-box-parent-toggle to-child" title="Switch box &amp; items back to child category '${escapeHtml(fallbackChild.displayName)}'">↓ ${escapeHtml(fallbackChild.displayName)}</button>`;
+    }
 
     card.innerHTML = `
       <div class="box-card-top">
         <span class="box-index" title="${isVisible ? 'Active visible box' : 'Queued box'}">#${idx + 1}</span>
+        ${parentToggleHtml}
         <button class="icon-btn btn-del-box" title="Remove box">✕</button>
       </div>
       <div class="box-cat-row">
@@ -1221,9 +1349,30 @@ function renderBoxQueue() {
       </div>
     `;
 
+    const toggleParentBtn = card.querySelector('.btn-box-parent-toggle');
+    if (toggleParentBtn) {
+      toggleParentBtn.addEventListener('click', () => {
+        if (parentCat) {
+          switchBoxBetweenParentAndChild(level, box, parentCat.id, 'to-parent');
+        } else if (fallbackChild) {
+          switchBoxBetweenParentAndChild(level, box, fallbackChild.id, 'to-child');
+        }
+      });
+    }
+
     card.querySelector('.box-cat-select').addEventListener('change', (e) => {
+      const nextCatId = e.target.value;
+      const curCat = getCategory(box.categoryId);
+      if (curCat?.parentId === nextCatId) {
+        switchBoxBetweenParentAndChild(level, box, nextCatId, 'to-parent');
+        return;
+      }
+      if (getCategory(nextCatId)?.parentId === box.categoryId) {
+        switchBoxBetweenParentAndChild(level, box, nextCatId, 'to-child');
+        return;
+      }
       pushHistory();
-      box.categoryId = e.target.value;
+      box.categoryId = nextCatId;
       saveState();
       renderBoxQueue();
       renderValidation();
@@ -1444,12 +1593,7 @@ function renderCabinetGrid() {
     `;
     if (lock) {
       if (isByCategory) {
-        const lockCatOptions = state.categories
-          .map(
-            (c) =>
-              `<option value="${c.id}" ${c.id === lock.categoryId ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
-          )
-          .join('');
+        const lockCatOptions = buildCategoryOptionsHtml(lock.categoryId);
         lockControlsHtml += `
           <select class="select-input cab-lock-cat" title="Unlock when category box completes">${lockCatOptions}</select>
           <button type="button" class="btn-cab-lock-mode" title="Mode: Category — click to switch to Step Count">Cat ⇄</button>
@@ -2348,12 +2492,7 @@ function renderSlotInspector() {
 
     const catOptions =
       `<option value="" ${isEmptySpacer ? 'selected' : ''}>— Empty Spacer (null) —</option>` +
-      state.categories
-        .map(
-          (c) =>
-            `<option value="${c.id}" ${c.id === item.categoryId ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
-        )
-        .join('');
+      buildCategoryOptionsHtml(item.categoryId);
 
     const maxIdx = Math.max(0, (cat?.itemSprites.length || 1) - 1);
     const preview = cat?.spritePreviews?.[item.spriteIndex];
