@@ -6,7 +6,53 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +74,7 @@
     },
     {
       "displayName": "Birds",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +95,30 @@
       ]
     },
     {
+      "displayName": "Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
       "displayName": "Fast Food",
+      "parent": "Meals",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -70,6 +140,7 @@
     },
     {
       "displayName": "First Aid",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +162,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +184,7 @@
     },
     {
       "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -133,6 +206,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -154,6 +228,7 @@
     },
     {
       "displayName": "Lamps",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -174,7 +249,30 @@
       ]
     },
     {
+      "displayName": "Noodle",
+      "parent": "Meals",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -192,6 +290,50 @@
         "Item_14",
         "Item_15",
         "Item_16"
+      ]
+    },
+    {
+      "displayName": "Sushi",
+      "parent": "Meals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -214,8 +356,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 15
+              "category": "Vegetables",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -321,8 +463,8 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 2
+              "category": "Sushi",
+              "spriteIndex": 1
             }
           ]
         },
@@ -394,12 +536,12 @@
               "spriteIndex": 13
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 9
+              "category": "Noodle",
+              "spriteIndex": 14
             },
             {
-              "category": "Juice",
-              "spriteIndex": 11
+              "category": "Drinks",
+              "spriteIndex": 5
             },
             {
               "category": "Juice",
@@ -418,8 +560,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 6
+              "category": "Vegetables",
+              "spriteIndex": 9
             },
             {
               "category": "Fast Food",
@@ -459,8 +601,8 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 1
+              "category": "Noodle",
+              "spriteIndex": 4
             }
           ]
         },
@@ -591,8 +733,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Fast Food",
-              "spriteIndex": 4
+              "category": "Sushi",
+              "spriteIndex": 0
             }
           ]
         },
@@ -656,8 +798,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Juice",
-              "spriteIndex": 2
+              "category": "Drinks",
+              "spriteIndex": 3
             }
           ]
         }
@@ -681,8 +823,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 9
+              "category": "Drinks",
+              "spriteIndex": 10
             },
             {
               "category": "Snacks",
@@ -746,6 +888,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Lamps",
@@ -756,7 +899,7 @@
       "capacity": 5
     },
     {
-      "category": "Fruits",
+      "category": "Fruits & Veggies",
       "capacity": 5
     },
     {
@@ -772,7 +915,7 @@
       "capacity": 7
     },
     {
-      "category": "Fast Food",
+      "category": "Meals",
       "capacity": 7
     },
     {
@@ -780,7 +923,7 @@
       "capacity": 8
     },
     {
-      "category": "Juice",
+      "category": "Beverages",
       "capacity": 7
     }
   ],
