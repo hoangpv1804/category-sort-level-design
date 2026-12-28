@@ -6,7 +6,70 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Water",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sky",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sightseeing",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Bathroom",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +91,7 @@
     },
     {
       "displayName": "Egypt",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +113,29 @@
     },
     {
       "displayName": "First Aid",
+      "parent": "Personal Care",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Hair Dryer",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +157,7 @@
     },
     {
       "displayName": "Handbag",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +179,51 @@
     },
     {
       "displayName": "Keys",
+      "parent": "Tools",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
+      "parent": "Tools",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +245,7 @@
     },
     {
       "displayName": "Ships",
+      "parent": "Water",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +267,7 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +289,7 @@
     },
     {
       "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +311,7 @@
     },
     {
       "displayName": "Spaceships",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -259,16 +396,16 @@
               "spriteIndex": 6
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 6
+              "category": "Bathroom",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 3
+              "category": "Repair",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -284,8 +421,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 7
+              "category": "Rotary Phones",
+              "spriteIndex": 10
             },
             {
               "category": "Egypt",
@@ -493,8 +630,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 0
+              "category": "Bathroom",
+              "spriteIndex": 6
             }
           ]
         }
@@ -518,8 +655,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 12
+              "category": "Bathroom",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -588,8 +725,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 13
+              "category": "Repair",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -629,8 +766,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 7
+              "category": "Hair Dryer",
+              "spriteIndex": 5
             },
             {
               "category": "Egypt",
@@ -654,7 +791,7 @@
           "items": [
             {
               "category": "Handbag",
-              "spriteIndex": 5
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -694,8 +831,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 4
+              "category": "Rotary Phones",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -711,8 +848,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 2
+              "category": "Hair Dryer",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -723,8 +860,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 9
+              "category": "Hair Dryer",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -753,7 +890,7 @@
           "items": [
             {
               "category": "First Aid",
-              "spriteIndex": 8
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -788,6 +925,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Snacks",
@@ -798,11 +936,11 @@
       "capacity": 8
     },
     {
-      "category": "Smartphones",
+      "category": "Phones",
       "capacity": 5
     },
     {
-      "category": "Keys",
+      "category": "Tools",
       "capacity": 5
     },
     {
@@ -810,7 +948,7 @@
       "capacity": 7
     },
     {
-      "category": "First Aid",
+      "category": "Personal Care",
       "capacity": 9
     },
     {
