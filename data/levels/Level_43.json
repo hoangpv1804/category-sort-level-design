@@ -1,12 +1,13 @@
 {
   "levelName": "Level_43",
   "moveLimit": 80,
-  "columns": 2,
+  "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
       "displayName": "Apron",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +29,7 @@
     },
     {
       "displayName": "Breakfast",
+      "parent": "",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -49,6 +51,7 @@
     },
     {
       "displayName": "Candle",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +73,7 @@
     },
     {
       "displayName": "Coffee Drinks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +95,7 @@
     },
     {
       "displayName": "Cupcakes",
+      "parent": "",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +117,7 @@
     },
     {
       "displayName": "Drinks",
+      "parent": "",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -133,6 +139,7 @@
     },
     {
       "displayName": "Jam Jars",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +161,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "",
       "itemSprites": [
         "1",
         "2",
@@ -175,6 +183,7 @@
     },
     {
       "displayName": "Snacks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -586,6 +595,11 @@
         }
       ]
     }
+  ],
+  "emptyCells": [
+    1,
+    4,
+    7
   ],
   "boxQueue": [
     {
