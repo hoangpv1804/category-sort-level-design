@@ -7,6 +7,7 @@
   "categories": [
     {
       "displayName": "Fish",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +29,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "",
       "itemSprites": [
         "1",
         "2",
@@ -49,6 +51,7 @@
     },
     {
       "displayName": "Seashells",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +73,7 @@
     },
     {
       "displayName": "Ships",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +95,7 @@
     },
     {
       "displayName": "Submarines",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -330,6 +335,11 @@
         }
       ]
     }
+  ],
+  "emptyCells": [
+    0,
+    2,
+    4
   ],
   "boxQueue": [
     {
