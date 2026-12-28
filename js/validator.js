@@ -240,6 +240,18 @@ export function validateLevel(level, categories) {
       }
     });
 
+    const rootHasBox = (boxCaps.get(rootId) || 0) > 0;
+    const childrenWithBoxes = Array.from(memberIds).filter(
+      (cid) => cid !== rootId && (boxCaps.get(cid) || 0) > 0
+    );
+    if (rootHasBox && childrenWithBoxes.length > 0) {
+      const mixedNames = childrenWithBoxes.map((cid) => catMap.get(cid)?.displayName || 'Unknown').join(', ');
+      issues.push({
+        severity: 'err',
+        message: `Cannot mix parent box "${rootName}" with child box(es) (${mixedNames}) in the same level — use either parent OR children, not both.`
+      });
+    }
+
     if (familyItems !== familyCap) {
       const childDesc = childNames.length > 0 ? ` (with children ${childNames.join(', ')})` : '';
       const dir =

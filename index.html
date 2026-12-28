@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=29" />
+  <link rel="stylesheet" href="./styles.css?v=30" />
 </head>
 <body>
   <div class="app-shell">
@@ -75,6 +75,7 @@
           <h2>Categories (SO Structs)</h2>
           <div class="btn-group">
             <button id="btnExportCategoriesJson" class="btn btn-ghost btn-xs" title="Export categories.json (with parent-child links) for Unity">↓ JSON</button>
+            <button id="btnAddParentGroup" class="btn btn-secondary btn-xs" title="Create a Parent Category Group (groups child categories)">+ Group</button>
             <button id="btnAddCategory" class="btn btn-primary btn-xs">+ Category</button>
           </div>
         </div>
@@ -266,6 +267,14 @@
             <select id="catParentSelect" class="select-input"></select>
             <div id="catParentHint" class="cat-parent-hint"></div>
           </div>
+        </div>
+
+        <div class="form-group" id="catChildrenGroup">
+          <div class="form-label-row">
+            <label>Child Categories <span class="muted">(tick to assign children to this parent)</span></label>
+            <input id="catChildrenSearch" type="search" class="text-input cat-children-search" placeholder="Filter children..." />
+          </div>
+          <div id="catChildrenList" class="cat-children-list"></div>
         </div>
 
         <div class="form-group">
@@ -567,6 +576,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=33"></script>
+  <script type="module" src="./js/app.js?v=34"></script>
 </body>
 </html>

@@ -98,6 +98,7 @@ const els = {
   btnExportJson: document.getElementById('btnExportJson'),
 
   btnAddCategory: document.getElementById('btnAddCategory'),
+  btnAddParentGroup: document.getElementById('btnAddParentGroup'),
   btnExportCategoriesJson: document.getElementById('btnExportCategoriesJson'),
   toolModeControl: document.getElementById('toolModeControl'),
   activeBrushCard: document.getElementById('activeBrushCard'),
@@ -160,6 +161,9 @@ const els = {
   catColor: document.getElementById('catColor'),
   catParentSelect: document.getElementById('catParentSelect'),
   catParentHint: document.getElementById('catParentHint'),
+  catChildrenGroup: document.getElementById('catChildrenGroup'),
+  catChildrenSearch: document.getElementById('catChildrenSearch'),
+  catChildrenList: document.getElementById('catChildrenList'),
   btnAddSprite: document.getElementById('btnAddSprite'),
   btnUploadSprites: document.getElementById('btnUploadSprites'),
   spriteImageInput: document.getElementById('spriteImageInput'),
@@ -1087,8 +1091,45 @@ function renderCategories() {
 
     const grid = document.createElement('div');
     grid.className = 'sprite-grid';
-    if (cat.itemSprites.length === 0) {
-      grid.innerHTML = `<div class="cat-parent-empty-hint">${children.length > 0 ? `Group box for ${children.map((c) => escapeHtml(c.displayName)).join(', ')}` : 'No sprites (parent group)'}</div>`;
+    if (cat.itemSprites.length === 0 && children.length > 0) {
+      // Parent group: render child sprites right here so designers can paint/drag items belonging to this parent group
+      children.forEach((childCat) => {
+        const subLabel = document.createElement('div');
+        subLabel.className = 'cat-parent-sublabel';
+        subLabel.textContent = `↳ ${childCat.displayName}`;
+        grid.appendChild(subLabel);
+        childCat.itemSprites.forEach((spriteName, idx) => {
+          const chip = document.createElement('button');
+          const isActive = state.brush.categoryId === childCat.id && state.brush.spriteIndex === idx;
+          chip.className = `sprite-chip ${isActive ? 'active' : ''}`;
+          chip.title = `${cat.displayName} → ${childCat.displayName} [${idx}] (${spriteName}) — Click to select or drag into a cabinet slot`;
+          chip.draggable = true;
+          const preview = childCat.spritePreviews?.[idx];
+          chip.innerHTML = preview ? `<img src="${preview}" alt="" />` : `${idx}`;
+          chip.addEventListener('click', () => {
+            state.brush = { categoryId: childCat.id, spriteIndex: idx };
+            if (state.toolMode === 'inspect') setToolMode('paint');
+            else renderCategories();
+          });
+          chip.addEventListener('dragstart', (e) => {
+            paletteDragPayload = { categoryId: childCat.id, spriteIndex: idx };
+            state.brush = { categoryId: childCat.id, spriteIndex: idx };
+            chip.classList.add('dragging-source');
+            els.cabinetGrid.classList.add('is-dragging-palette');
+            e.dataTransfer.effectAllowed = 'copy';
+            e.dataTransfer.setData('text/plain', `palette:${childCat.id}:${idx}`);
+          });
+          chip.addEventListener('dragend', () => {
+            paletteDragPayload = null;
+            chip.classList.remove('dragging-source');
+            els.cabinetGrid.classList.remove('is-dragging-palette');
+            els.cabinetGrid.querySelectorAll('.drag-over').forEach((el) => el.classList.remove('drag-over'));
+          });
+          grid.appendChild(chip);
+        });
+      });
+    } else if (cat.itemSprites.length === 0) {
+      grid.innerHTML = '<div class="cat-parent-empty-hint">No sprites — edit to assign child categories</div>';
     }
     cat.itemSprites.forEach((spriteName, idx) => {
       const chip = document.createElement('button');
@@ -2485,11 +2526,61 @@ function setToolMode(mode) {
 }
 
 // Category Modal
-function openCategoryModal(categoryId = null) {
+let editingChildIds = new Set();
+
+function renderCatChildrenChecklist() {
+  if (!els.catChildrenList || !els.catChildrenGroup || !editingCategoryDraft) return;
+  const hasParent = Boolean(els.catParentSelect?.value);
+  els.catChildrenGroup.style.display = hasParent ? 'none' : '';
+  if (hasParent) return;
+
+  const q = (els.catChildrenSearch?.value || '').trim().toLowerCase();
+  const eligible = state.categories.filter((c) => {
+    if (c.id === editingCategoryDraft.id) return false;
+    // Cannot adopt a category that already has its own children (max 2 tiers)
+    if (getCategoryChildren(c.id, state.categories).length > 0) return false;
+    if (q && !c.displayName.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  els.catChildrenList.innerHTML = '';
+  if (eligible.length === 0) {
+    els.catChildrenList.innerHTML = '<div class="empty-hint">No matching categories.</div>';
+    return;
+  }
+
+  eligible.forEach((c) => {
+    const checked = editingChildIds.has(c.id);
+    const otherParent = c.parentId && c.parentId !== editingCategoryDraft.id ? getCategory(c.parentId) : null;
+    const item = document.createElement('label');
+    item.className = `cat-child-check ${checked ? 'is-checked' : ''}`;
+    item.innerHTML = `
+      <input type="checkbox" ${checked ? 'checked' : ''} />
+      <span class="cat-dot" style="background:${c.color}"></span>
+      <span class="cat-child-name">${escapeHtml(c.displayName)}</span>
+      ${otherParent ? `<span class="muted" style="font-size:10px;">(from ${escapeHtml(otherParent.displayName)})</span>` : ''}
+    `;
+    item.querySelector('input').addEventListener('change', (e) => {
+      if (e.target.checked) editingChildIds.add(c.id);
+      else editingChildIds.delete(c.id);
+      item.classList.toggle('is-checked', e.target.checked);
+      if (els.catParentSelect) {
+        els.catParentSelect.disabled = editingChildIds.size > 0;
+      }
+    });
+    els.catChildrenList.appendChild(item);
+  });
+}
+
+function openCategoryModal(categoryId = null, { asParentGroup = false } = {}) {
   editingCategoryId = categoryId;
+  editingChildIds = new Set();
+  if (els.catChildrenSearch) els.catChildrenSearch.value = '';
+
   if (categoryId) {
     const cat = getCategory(categoryId);
     editingCategoryDraft = cloneData(cat);
+    getCategoryChildren(categoryId, state.categories).forEach((c) => editingChildIds.add(c.id));
     els.categoryModalTitle.textContent = `Edit Category: ${cat.displayName}`;
     els.btnDeleteCategoryModal.style.display = state.categories.length > 1 ? '' : 'none';
   } else {
@@ -2498,20 +2589,21 @@ function openCategoryModal(categoryId = null) {
     editingCategoryDraft = {
       id: uid('cat'),
       guid: '',
-      displayName: `Category_${nextNum}`,
+      displayName: asParentGroup ? `Group_${nextNum}` : `Category_${nextNum}`,
       parentId: null,
       color: DEFAULT_COLORS[state.categories.length % DEFAULT_COLORS.length],
-      itemSprites: Array.from({ length: 6 }, (_, i) => `${slug}_${i}`),
+      itemSprites: asParentGroup ? [] : Array.from({ length: 6 }, (_, i) => `${slug}_${i}`),
       spritePreviews: {}
     };
-    els.categoryModalTitle.textContent = 'New Category (CategoryData SO Struct)';
+    els.categoryModalTitle.textContent = asParentGroup
+      ? 'New Parent Category Group (0 own sprites)'
+      : 'New Category (CategoryData SO Struct)';
     els.btnDeleteCategoryModal.style.display = 'none';
   }
 
   els.catDisplayName.value = editingCategoryDraft.displayName;
   els.catColor.value = editingCategoryDraft.color;
   if (els.catParentSelect) {
-    const myChildren = editingCategoryId ? getCategoryChildren(editingCategoryId, state.categories) : [];
     const eligibleParents = state.categories.filter(
       (c) => c.id !== editingCategoryDraft.id && !c.parentId
     );
@@ -2523,14 +2615,15 @@ function openCategoryModal(categoryId = null) {
             `<option value="${c.id}" ${c.id === (editingCategoryDraft.parentId || '') ? 'selected' : ''}>${escapeHtml(c.displayName)}</option>`
         )
         .join('');
-    els.catParentSelect.disabled = myChildren.length > 0;
+    els.catParentSelect.disabled = editingChildIds.size > 0;
     if (els.catParentHint) {
       els.catParentHint.textContent =
-        myChildren.length > 0
-          ? `Already a parent of ${myChildren.map((c) => c.displayName).join(', ')} (max 2 tiers).`
-          : 'Items in a child category also fit into its parent category box.';
+        editingChildIds.size > 0
+          ? `Has ${editingChildIds.size} child category(ies) (max 2 tiers).`
+          : 'Items in a child category also fit into its parent category box (a level uses either parent OR child boxes, never both).';
     }
   }
+  renderCatChildrenChecklist();
   renderSpriteEditorList();
   els.categoryModal.classList.remove('hidden');
 }
@@ -3144,6 +3237,9 @@ function bindEvents() {
 
   // Category Modal & Categories Catalog Export
   els.btnAddCategory.addEventListener('click', () => openCategoryModal(null));
+  els.btnAddParentGroup?.addEventListener('click', () => openCategoryModal(null, { asParentGroup: true }));
+  els.catParentSelect?.addEventListener('change', () => renderCatChildrenChecklist());
+  els.catChildrenSearch?.addEventListener('input', () => renderCatChildrenChecklist());
   els.btnExportCategoriesJson?.addEventListener('click', () => {
     const catalog = exportCategoriesCatalog(state.categories);
     const blob = new Blob([JSON.stringify(catalog, null, 2)], { type: 'application/json' });
@@ -3193,9 +3289,8 @@ function bindEvents() {
     editingCategoryDraft.color = els.catColor.value;
     const chosenParentId = els.catParentSelect ? (els.catParentSelect.value || null) : (editingCategoryDraft.parentId ?? null);
     if (chosenParentId) {
-      const myChildren = editingCategoryId ? getCategoryChildren(editingCategoryId, state.categories) : [];
       const parentObj = getCategory(chosenParentId);
-      if (chosenParentId === editingCategoryDraft.id || myChildren.length > 0 || parentObj?.parentId) {
+      if (chosenParentId === editingCategoryDraft.id || editingChildIds.size > 0 || parentObj?.parentId) {
         toast('Invalid parent category: only 2 tiers are allowed.', 'err');
         return;
       }
@@ -3206,7 +3301,20 @@ function bindEvents() {
       if (idx !== -1) state.categories[idx] = editingCategoryDraft;
     } else {
       state.categories.push(editingCategoryDraft);
-      state.brush = { categoryId: editingCategoryDraft.id, spriteIndex: 0 };
+      if (editingCategoryDraft.itemSprites.length > 0) {
+        state.brush = { categoryId: editingCategoryDraft.id, spriteIndex: 0 };
+      }
+    }
+    // Apply bulk child assignments (if top-level category)
+    if (!chosenParentId) {
+      state.categories.forEach((c) => {
+        if (c.id === editingCategoryDraft.id) return;
+        if (editingChildIds.has(c.id)) {
+          c.parentId = editingCategoryDraft.id;
+        } else if (c.parentId === editingCategoryDraft.id) {
+          c.parentId = null;
+        }
+      });
     }
     els.categoryModal.classList.add('hidden');
     persistSavedState();
