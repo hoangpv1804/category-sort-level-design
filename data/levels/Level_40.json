@@ -6,7 +6,80 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Apron",
+      "parent": "Kitchen",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Bathroom",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +101,29 @@
     },
     {
       "displayName": "Candle",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +145,7 @@
     },
     {
       "displayName": "Coffee Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +167,7 @@
     },
     {
       "displayName": "Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -91,6 +189,51 @@
     },
     {
       "displayName": "Fast Food",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "First Aid",
+      "parent": "Personal Care",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +255,7 @@
     },
     {
       "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +277,7 @@
     },
     {
       "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +299,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -175,6 +321,7 @@
     },
     {
       "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -196,6 +343,7 @@
     },
     {
       "displayName": "Noodle",
+      "parent": "Meals",
       "itemSprites": [
         "1",
         "2",
@@ -217,6 +365,7 @@
     },
     {
       "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -237,7 +386,30 @@
       ]
     },
     {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -259,6 +431,7 @@
     },
     {
       "displayName": "Sushi",
+      "parent": "Meals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -280,6 +453,7 @@
     },
     {
       "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -307,8 +481,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 4
+              "category": "Bathroom",
+              "spriteIndex": 2
             },
             {
               "category": "Snacks",
@@ -323,16 +497,16 @@
               "spriteIndex": 2
             },
             {
-              "category": "Juice",
-              "spriteIndex": 7
+              "category": "Flower",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Coffee Drinks",
+              "spriteIndex": 3
             },
             {
               "category": "Sushi",
@@ -355,8 +529,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "category": "Coffee Drinks",
+              "spriteIndex": 1
             },
             {
               "category": "Snacks",
@@ -367,7 +541,7 @@
               "spriteIndex": 14
             },
             {
-              "category": "Jam Jars",
+              "category": "Sauces",
               "spriteIndex": 13
             }
           ]
@@ -415,16 +589,16 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 8
+              "category": "Flower",
+              "spriteIndex": 1
             },
             {
               "category": "Mushroom",
               "spriteIndex": 1
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 9
+              "category": "Candy",
+              "spriteIndex": 13
             }
           ]
         }
@@ -440,8 +614,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Juice",
-              "spriteIndex": 6
+              "category": "Flower",
+              "spriteIndex": 7
             }
           ]
         },
@@ -497,8 +671,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 10
+              "category": "Candy",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -509,8 +683,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 10
+              "category": "Sauces",
+              "spriteIndex": 14
             },
             {
               "category": "Sushi",
@@ -530,8 +704,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 1
+              "category": "First Aid",
+              "spriteIndex": 15
             },
             {
               "category": "Apron",
@@ -578,8 +752,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 12
+              "category": "First Aid",
+              "spriteIndex": 5
             },
             {
               "category": "Nuts",
@@ -610,8 +784,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 11
+              "category": "Juice",
+              "spriteIndex": 12
             }
           ]
         },
@@ -622,8 +796,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 2
+              "category": "Bathroom",
+              "spriteIndex": 6
             }
           ]
         },
@@ -664,7 +838,7 @@
           "items": [
             {
               "category": "Fast Food",
-              "spriteIndex": 15
+              "spriteIndex": 5
             },
             {
               "category": "Fast Food",
@@ -679,8 +853,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 3
+              "category": "First Aid",
+              "spriteIndex": 2
             },
             {
               "category": "Noodle",
@@ -712,8 +886,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 0
+              "category": "Bathroom",
+              "spriteIndex": 9
             },
             {
               "category": "Noodle",
@@ -724,8 +898,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 10
+              "category": "Flower",
+              "spriteIndex": 9
             },
             {
               "category": "Sushi",
@@ -741,12 +915,12 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 6
+              "category": "Bathroom",
+              "spriteIndex": 7
             },
             {
-              "category": "Juice",
-              "spriteIndex": 9
+              "category": "Flower",
+              "spriteIndex": 11
             }
           ]
         },
@@ -765,8 +939,8 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 5
+              "category": "First Aid",
+              "spriteIndex": 3
             },
             {
               "category": "Mushroom",
@@ -798,7 +972,7 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Coffee Drinks",
               "spriteIndex": 12
             },
             {
@@ -823,7 +997,7 @@
             },
             {
               "category": "Ice Cream",
-              "spriteIndex": 14
+              "spriteIndex": 10
             }
           ]
         }
@@ -839,8 +1013,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Jam Jars",
-              "spriteIndex": 12
+              "category": "Sauces",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -852,7 +1026,7 @@
           "items": [
             {
               "category": "Snacks",
-              "spriteIndex": 6
+              "spriteIndex": 10
             },
             {
               "category": "Mushroom",
@@ -867,8 +1041,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 1
+              "category": "Juice",
+              "spriteIndex": 13
             },
             {
               "category": "Sushi",
@@ -904,8 +1078,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Juice",
-              "spriteIndex": 4
+              "category": "Flower",
+              "spriteIndex": 5
             }
           ]
         },
@@ -916,8 +1090,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 12
+              "category": "Candy",
+              "spriteIndex": 9
             }
           ]
         }
@@ -933,8 +1107,8 @@
               "spriteIndex": 1
             },
             {
-              "category": "Juice",
-              "spriteIndex": 5
+              "category": "Flower",
+              "spriteIndex": 10
             }
           ]
         },
@@ -970,8 +1144,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 7
+              "category": "Sauces",
+              "spriteIndex": 0
             },
             {
               "category": "Ice Cream",
@@ -983,19 +1157,19 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 14
+              "spriteIndex": 10
             },
             {
-              "category": "Juice",
-              "spriteIndex": 3
+              "category": "Flower",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 15
+              "category": "Juice",
+              "spriteIndex": 14
             },
             {
               "category": "Noodle",
@@ -1024,7 +1198,7 @@
           "items": [
             {
               "category": "Drinks",
-              "spriteIndex": 0
+              "spriteIndex": 11
             },
             {
               "category": "Vegetables",
@@ -1088,6 +1262,7 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Fast Food",
@@ -1102,11 +1277,11 @@
       "capacity": 9
     },
     {
-      "category": "Coffee Drinks",
+      "category": "Personal Care",
       "capacity": 8
     },
     {
-      "category": "Drinks",
+      "category": "Beverages",
       "capacity": 9
     },
     {
@@ -1118,11 +1293,11 @@
       "capacity": 6
     },
     {
-      "category": "Jam Jars",
+      "category": "Toppings",
       "capacity": 8
     },
     {
-      "category": "Juice",
+      "category": "Flower",
       "capacity": 8
     },
     {
@@ -1134,7 +1309,7 @@
       "capacity": 8
     },
     {
-      "category": "Ice Cream",
+      "category": "Sweets",
       "capacity": 6
     },
     {
