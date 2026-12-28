@@ -2735,6 +2735,40 @@ kbd {
   pointer-events: none;
 }
 
+/* Cabinet drag-to-swap */
+.cab-drag-header {
+  cursor: grab;
+}
+
+.cab-drag-header:active {
+  cursor: grabbing;
+}
+
+.cab-drag-grip {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1;
+  opacity: 0.65;
+  user-select: none;
+  margin-right: 2px;
+}
+
+.cab-drag-header:hover .cab-drag-grip {
+  opacity: 1;
+  color: var(--text-primary);
+}
+
+.cabinet-card.cab-dragging {
+  opacity: 0.45;
+  transform: scale(0.98);
+}
+
+.cabinet-card.cab-drag-over {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.22);
+}
+
 @keyframes toastIn {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }

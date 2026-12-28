@@ -68,6 +68,7 @@ let editingCategoryDraft = null;
 let dragPayload = null;
 let paletteDragPayload = null;
 let boxDragIdx = null;
+let cabDragCellIdx = null;
 let playtestSession = null;
 
 // DOM References
@@ -1068,6 +1069,8 @@ function renderCategories() {
       openCategoryModal(cat.id);
     });
     card.appendChild(header);
+    const cabCellIdx = fallingRows > 0 ? ci : getCabinetCellIndex(level, ci);
+    attachCabinetCellDrag(card, header, level, cabCellIdx);
 
     const grid = document.createElement('div');
     grid.className = 'sprite-grid';
@@ -1248,6 +1251,94 @@ function getCabinetCellIndex(level, cabIdx) {
   return totalCells;
 }
 
+function swapBoardCells(level, cellA, cellB) {
+  if (cellA === cellB) return;
+  const fallingRows = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
+  const emptySet = fallingRows > 0 ? new Set() : new Set(Array.isArray(level.emptyCells) ? level.emptyCells : []);
+  const totalCells = level.cabinets.length + emptySet.size;
+  if (cellA < 0 || cellA >= totalCells || cellB < 0 || cellB >= totalCells) return;
+
+  const boardCells = [];
+  let cabCursor = 0;
+  for (let c = 0; c < totalCells; c++) {
+    if (emptySet.has(c)) {
+      boardCells.push({ type: 'empty' });
+    } else {
+      boardCells.push({ type: 'cab', cab: level.cabinets[cabCursor], oldIdx: cabCursor });
+      cabCursor++;
+    }
+  }
+
+  [boardCells[cellA], boardCells[cellB]] = [boardCells[cellB], boardCells[cellA]];
+
+  const newCabinets = [];
+  const newEmptyCells = [];
+  const oldToNew = new Map();
+  boardCells.forEach((entry, idx) => {
+    if (entry.type === 'empty') {
+      newEmptyCells.push(idx);
+    } else {
+      oldToNew.set(entry.oldIdx, newCabinets.length);
+      newCabinets.push(entry.cab);
+    }
+  });
+
+  level.cabinets = newCabinets;
+  if (fallingRows === 0) {
+    level.emptyCells = newEmptyCells;
+  }
+  if (Array.isArray(level.cabinetLocks)) {
+    level.cabinetLocks = level.cabinetLocks.map((l) => ({
+      ...l,
+      cabinet: oldToNew.has(l.cabinet) ? oldToNew.get(l.cabinet) : l.cabinet
+    }));
+  }
+}
+
+function attachCabinetCellDrag(card, headerEl, level, cellIdx) {
+  headerEl.draggable = true;
+  headerEl.classList.add('cab-drag-header');
+  headerEl.addEventListener('dragstart', (e) => {
+    if (e.target.closest('button, select, input')) {
+      e.preventDefault();
+      return;
+    }
+    cabDragCellIdx = cellIdx;
+    card.classList.add('cab-dragging');
+    e.dataTransfer.effectAllowed = 'move';
+    e.dataTransfer.setData('text/plain', `cab:${cellIdx}`);
+  });
+  headerEl.addEventListener('dragend', () => {
+    cabDragCellIdx = null;
+    card.classList.remove('cab-dragging');
+    els.cabinetGrid.querySelectorAll('.cab-drag-over').forEach((el) => el.classList.remove('cab-drag-over'));
+  });
+  card.addEventListener('dragover', (e) => {
+    if (cabDragCellIdx === null || cabDragCellIdx === cellIdx) return;
+    e.preventDefault();
+    e.dataTransfer.dropEffect = 'move';
+    card.classList.add('cab-drag-over');
+  });
+  card.addEventListener('dragleave', (e) => {
+    if (!card.contains(e.relatedTarget)) {
+      card.classList.remove('cab-drag-over');
+    }
+  });
+  card.addEventListener('drop', (e) => {
+    if (cabDragCellIdx === null) return;
+    e.preventDefault();
+    card.classList.remove('cab-drag-over');
+    const fromCell = cabDragCellIdx;
+    cabDragCellIdx = null;
+    if (fromCell === cellIdx) return;
+    pushHistory();
+    swapBoardCells(level, fromCell, cellIdx);
+    state.selectedSlot = null;
+    saveState();
+    renderAll();
+  });
+}
+
 function renderCabinetGrid() {
   const level = getActiveLevel();
   const locks = Array.isArray(level.cabinetLocks) ? level.cabinetLocks : [];
@@ -1333,6 +1424,7 @@ function renderCabinetGrid() {
     header.className = 'cabinet-header';
     header.innerHTML = `
       <div class="cabinet-title-group">
+        <span class="cab-drag-grip" title="Drag header to swap cabinet position">⠿</span>
         <span class="cabinet-title">Cabinet #${ci + 1}</span>
         ${fallingBadgeHtml}
         <select class="select-input cabinet-kind-select" title="Cabinet kind">
@@ -1491,6 +1583,8 @@ function renderCabinetGrid() {
       renderAll();
     });
     card.appendChild(header);
+    const cabCellIdx = fallingRows > 0 ? ci : getCabinetCellIndex(level, ci);
+    attachCabinetCellDrag(card, header, level, cabCellIdx);
 
     const slotsEl = document.createElement('div');
     slotsEl.className = 'cabinet-slots';
@@ -2031,6 +2125,7 @@ function renderCabinetGrid() {
         emptyCard.innerHTML = `
           <div class="cabinet-header">
             <div class="cabinet-title-group">
+              <span class="cab-drag-grip" title="Drag header to swap empty cell position">⠿</span>
               <span class="cabinet-title">Empty · Cell #${cellIdx}</span>
             </div>
             <div class="cabinet-actions">
@@ -2043,6 +2138,7 @@ function renderCabinetGrid() {
             <span class="empty-cell-label">Empty Cell (no cabinet)</span>
           </div>
         `;
+        attachCabinetCellDrag(emptyCard, emptyCard.querySelector('.cabinet-header'), level, cellIdx);
         emptyCard.querySelector('.btn-empty-fill').addEventListener('click', () => {
           pushHistory();
           level.emptyCells = (level.emptyCells || []).filter((c) => c !== cellIdx);
