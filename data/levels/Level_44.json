@@ -6,7 +6,80 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Audio",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tabletop Games",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Apron",
+      "parent": "Kitchen",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +101,29 @@
     },
     {
       "displayName": "Bathroom",
+      "parent": "Personal Care",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Board Games",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +145,7 @@
     },
     {
       "displayName": "Candle",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +167,7 @@
     },
     {
       "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +189,7 @@
     },
     {
       "displayName": "First Aid",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +211,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -132,7 +232,52 @@
       ]
     },
     {
+      "displayName": "Gifts",
+      "parent": "Festivals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Hair Dryer",
+      "parent": "Personal Care",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Handbag",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +299,7 @@
     },
     {
       "displayName": "Keys",
+      "parent": "Tools",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +321,7 @@
     },
     {
       "displayName": "Lamps",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -196,6 +343,7 @@
     },
     {
       "displayName": "Radio",
+      "parent": "Audio",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -217,6 +365,7 @@
     },
     {
       "displayName": "Repair",
+      "parent": "Tools",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -238,6 +387,7 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -269,8 +419,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Keys",
-              "spriteIndex": 6
+              "category": "Apron",
+              "spriteIndex": 8
             }
           ]
         },
@@ -322,8 +472,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Candle",
-              "spriteIndex": 8
+              "category": "Gifts",
+              "spriteIndex": 1
             }
           ]
         },
@@ -359,8 +509,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 2
+              "category": "Handbag",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -424,20 +574,20 @@
               "spriteIndex": 3
             },
             {
-              "category": "Candle",
-              "spriteIndex": 5
+              "category": "Gifts",
+              "spriteIndex": 0
             },
             {
-              "category": "Clock",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Clock",
+              "category": "Board Games",
               "spriteIndex": 15
+            },
+            {
+              "category": "Handbag",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 4
             }
           ]
         },
@@ -452,8 +602,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -468,16 +618,16 @@
               "spriteIndex": 13
             },
             {
-              "category": "Candle",
-              "spriteIndex": 7
+              "category": "Gifts",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 4
+              "category": "Keys",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -509,8 +659,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Keys",
-              "spriteIndex": 9
+              "category": "Apron",
+              "spriteIndex": 7
             }
           ]
         },
@@ -591,8 +741,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Keys",
-              "spriteIndex": 10
+              "category": "Apron",
+              "spriteIndex": 0
             }
           ]
         },
@@ -669,20 +819,20 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 8
-            },
-            {
               "category": "Candle",
               "spriteIndex": 11
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 2
+              "category": "Clock",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -722,12 +872,12 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 9
+              "category": "Keys",
+              "spriteIndex": 7
             },
             {
-              "category": "Keys",
-              "spriteIndex": 5
+              "category": "Apron",
+              "spriteIndex": 3
             }
           ]
         }
@@ -758,8 +908,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Candle",
-              "spriteIndex": 6
+              "category": "Gifts",
+              "spriteIndex": 3
             }
           ]
         },
@@ -774,12 +924,12 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 0
+              "category": "Keys",
+              "spriteIndex": 14
             },
             {
-              "category": "Candle",
-              "spriteIndex": 4
+              "category": "Gifts",
+              "spriteIndex": 6
             }
           ]
         },
@@ -790,8 +940,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Clock",
-              "spriteIndex": 12
+              "category": "Board Games",
+              "spriteIndex": 13
             }
           ]
         },
@@ -816,7 +966,7 @@
           "items": [
             {
               "category": "Bathroom",
-              "spriteIndex": 11
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -860,16 +1010,16 @@
               "spriteIndex": 2
             },
             {
-              "category": "Clock",
-              "spriteIndex": 10
+              "category": "Board Games",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 8
+              "category": "Handbag",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -901,16 +1051,16 @@
               "spriteIndex": 5
             },
             {
-              "category": "Clock",
-              "spriteIndex": 13
+              "category": "Board Games",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 11
+              "category": "Candle",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -921,12 +1071,12 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 14
+              "category": "Board Games",
+              "spriteIndex": 8
             },
             {
-              "category": "Keys",
-              "spriteIndex": 7
+              "category": "Apron",
+              "spriteIndex": 14
             }
           ]
         }
@@ -942,8 +1092,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Keys",
-              "spriteIndex": 8
+              "category": "Apron",
+              "spriteIndex": 4
             }
           ]
         },
@@ -974,9 +1124,10 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Lamps",
+      "category": "Home Decor",
       "capacity": 6
     },
     {
@@ -992,11 +1143,11 @@
       "capacity": 9
     },
     {
-      "category": "Repair",
+      "category": "Tools",
       "capacity": 6
     },
     {
-      "category": "Backpacks",
+      "category": "Bags",
       "capacity": 6
     },
     {
@@ -1008,11 +1159,11 @@
       "capacity": 7
     },
     {
-      "category": "Clock",
+      "category": "Board Games",
       "capacity": 6
     },
     {
-      "category": "Candle",
+      "category": "Gifts",
       "capacity": 6
     },
     {
@@ -1020,7 +1171,7 @@
       "capacity": 8
     },
     {
-      "category": "Keys",
+      "category": "Apron",
       "capacity": 6
     }
   ],
