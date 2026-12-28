@@ -6,7 +6,55 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Pets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Animals",
+      "parent": "Wildlife",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Birds",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +76,7 @@
     },
     {
       "displayName": "Cats",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +98,7 @@
     },
     {
       "displayName": "Corals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +120,7 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +142,7 @@
     },
     {
       "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +164,7 @@
     },
     {
       "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -132,7 +185,30 @@
       ]
     },
     {
+      "displayName": "Garden Tools",
+      "parent": "Garden",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -154,6 +230,7 @@
     },
     {
       "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,8 +258,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 11
+              "category": "Garden Tools",
+              "spriteIndex": 5
             }
           ]
         },
@@ -197,8 +274,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 6
+              "category": "Garden Tools",
+              "spriteIndex": 9
             }
           ]
         }
@@ -300,8 +377,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 7
+              "category": "Animals",
+              "spriteIndex": 8
             }
           ]
         },
@@ -362,16 +439,16 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 0
+              "category": "Garden Tools",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 9
+              "category": "Animals",
+              "spriteIndex": 0
             }
           ]
         },
@@ -593,8 +670,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Flower",
-              "spriteIndex": 12
+              "category": "Garden Tools",
+              "spriteIndex": 1
             }
           ]
         },
@@ -683,9 +760,10 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Birds",
+      "category": "Wildlife",
       "capacity": 5
     },
     {
@@ -705,7 +783,7 @@
       "capacity": 5
     },
     {
-      "category": "Flower",
+      "category": "Garden",
       "capacity": 8
     },
     {
