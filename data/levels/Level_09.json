@@ -16,36 +16,14 @@
       "itemSprites": []
     },
     {
-      "displayName": "Pets",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Wildlife",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Animals",
-      "parent": "Wildlife",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
     },
     {
       "displayName": "Birds",
@@ -70,47 +48,25 @@
       ]
     },
     {
-      "displayName": "Cats",
-      "parent": "Pets",
+      "displayName": "Flower",
+      "parent": "Garden",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Dogs",
-      "parent": "Pets",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -133,6 +89,28 @@
         "item_15",
         "item_16",
         "item_110"
+      ]
+    },
+    {
+      "displayName": "Garden Tools",
+      "parent": "Garden",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
@@ -178,50 +156,6 @@
         "15",
         "16"
       ]
-    },
-    {
-      "displayName": "Sauces",
-      "parent": "Toppings",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
     }
   ],
   "cabinets": [
@@ -231,12 +165,82 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Jam Jars",
               "spriteIndex": 9
             },
             {
+              "category": "Garden Tools",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Birds",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
               "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -244,89 +248,19 @@
           "items": [
             {
               "category": "Jam Jars",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
               "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 6
             },
             {
               "category": "Fruits",
@@ -358,37 +292,37 @@
         {
           "items": [
             {
-              "category": "Sauces",
+              "category": "Birds",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
               "spriteIndex": 14
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 3
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 1
+              "category": "Garden Tools",
+              "spriteIndex": 9
             }
           ]
         }
@@ -400,102 +334,20 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
+              "category": "Garden Tools",
               "spriteIndex": 13
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 0
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 2
+              "category": "Garden Tools",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -507,7 +359,48 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 5
+              "spriteIndex": 15
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -523,8 +416,49 @@
         {
           "items": [
             {
-              "category": "Sauces",
+              "category": "Mushroom",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Jam Jars",
               "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 6
             },
             {
               "category": "Fruits",
@@ -535,20 +469,20 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 4
+              "category": "Mushroom",
+              "spriteIndex": 8
             },
             {
-              "category": "Vegetables",
-              "spriteIndex": 11
+              "category": "Jam Jars",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 9
+              "category": "Garden Tools",
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -564,7 +498,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Garden Tools",
               "spriteIndex": 8
             },
             {
@@ -576,8 +510,8 @@
         {
           "items": [
             {
-              "category": "Sauces",
-              "spriteIndex": 0
+              "category": "Birds",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -588,8 +522,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 7
+              "category": "Flower",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -605,26 +539,26 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Garden Tools",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
               "spriteIndex": 1
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 8
-            }
-          ]
         }
       ]
     },
@@ -634,16 +568,16 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 8
+              "category": "Flower",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 2
+              "category": "Mushroom",
+              "spriteIndex": 1
             }
           ]
         },
@@ -661,19 +595,19 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Pets",
+      "category": "Mushroom",
       "capacity": 8
     },
     {
-      "category": "Mushroom",
+      "category": "Flower",
       "capacity": 7
     },
     {
-      "category": "Toppings",
+      "category": "Birds",
       "capacity": 6
     },
     {
-      "category": "Wildlife",
+      "category": "Garden Tools",
       "capacity": 9
     },
     {
@@ -681,7 +615,7 @@
       "capacity": 9
     },
     {
-      "category": "Vegetables",
+      "category": "Jam Jars",
       "capacity": 6
     }
   ],
