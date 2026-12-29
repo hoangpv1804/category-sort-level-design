@@ -11,22 +11,12 @@
       "itemSprites": []
     },
     {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Toppings",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Pets",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Sea Life",
       "parent": "",
       "itemSprites": []
     },
@@ -36,123 +26,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Kitchen",
+      "displayName": "Cleaning",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Animals",
-      "parent": "Wildlife",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Apron",
-      "parent": "Kitchen",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Birds",
-      "parent": "Wildlife",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cats",
-      "parent": "Pets",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Dogs",
-      "parent": "Pets",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Fish",
-      "parent": "Sea Life",
+      "displayName": "Buckets",
+      "parent": "Cleaning",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -261,6 +141,50 @@
       ]
     },
     {
+      "displayName": "Juice",
+      "parent": "Beverages",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Nuts",
       "parent": "Fruits & Veggies",
       "itemSprites": [
@@ -283,25 +207,25 @@
       ]
     },
     {
-      "displayName": "Sauces",
-      "parent": "Toppings",
+      "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -312,8 +236,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 14
+              "category": "Mushroom",
+              "spriteIndex": 1
             }
           ]
         },
@@ -328,8 +252,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 2
+              "category": "Mushroom",
+              "spriteIndex": 5
             }
           ]
         }
@@ -350,7 +274,7 @@
           "items": [
             {
               "category": "Jam Jars",
-              "spriteIndex": 2
+              "spriteIndex": 1
             }
           ]
         },
@@ -373,8 +297,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 7
+              "category": "Vegetables",
+              "spriteIndex": 12
             },
             {
               "category": "Flower",
@@ -385,8 +309,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Birds",
-              "spriteIndex": 2
+              "category": "Juice",
+              "spriteIndex": 0
             },
             {
               "category": "Flower",
@@ -405,8 +329,8 @@
         {
           "items": [
             {
-              "category": "Sauces",
-              "spriteIndex": 2
+              "category": "Jam Jars",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -417,20 +341,20 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 15
+              "category": "Vegetables",
+              "spriteIndex": 10
             },
             {
-              "category": "Apron",
-              "spriteIndex": 8
+              "category": "Buckets",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 2
+              "category": "Vegetables",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -446,16 +370,16 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 1
+              "category": "Vegetables",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 15
+              "category": "Juice",
+              "spriteIndex": 1
             }
           ]
         },
@@ -475,8 +399,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 9
+              "category": "Mushroom",
+              "spriteIndex": 3
             }
           ]
         },
@@ -491,8 +415,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 1
+              "category": "Mushroom",
+              "spriteIndex": 11
             }
           ]
         }
@@ -528,12 +452,12 @@
         {
           "items": [
             {
-              "category": "Sauces",
-              "spriteIndex": 14
+              "category": "Jam Jars",
+              "spriteIndex": 12
             },
             {
-              "category": "Apron",
-              "spriteIndex": 0
+              "category": "Buckets",
+              "spriteIndex": 4
             }
           ]
         }
@@ -549,16 +473,16 @@
               "spriteIndex": 10
             },
             {
-              "category": "Apron",
-              "spriteIndex": 14
+              "category": "Buckets",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -610,8 +534,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 11
+              "category": "Vegetables",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -628,15 +552,15 @@
           "items": [
             {
               "category": "Jam Jars",
-              "spriteIndex": 5
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Sauces",
-              "spriteIndex": 0
+              "category": "Jam Jars",
+              "spriteIndex": 14
             }
           ]
         },
@@ -656,8 +580,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 5
+              "category": "Vegetables",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -668,12 +592,12 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 6
+              "category": "Vegetables",
+              "spriteIndex": 11
             },
             {
-              "category": "Apron",
-              "spriteIndex": 7
+              "category": "Buckets",
+              "spriteIndex": 5
             }
           ]
         },
@@ -681,7 +605,7 @@
           "items": [
             {
               "category": "Jam Jars",
-              "spriteIndex": 1
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -697,12 +621,12 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Juice",
+              "spriteIndex": 5
             },
             {
-              "category": "Apron",
-              "spriteIndex": 3
+              "category": "Buckets",
+              "spriteIndex": 12
             }
           ]
         },
@@ -746,16 +670,16 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 12
+              "category": "Vegetables",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 0
+              "category": "Juice",
+              "spriteIndex": 8
             }
           ]
         }
@@ -776,7 +700,7 @@
           "items": [
             {
               "category": "Jam Jars",
-              "spriteIndex": 10
+              "spriteIndex": 9
             }
           ]
         },
@@ -796,16 +720,16 @@
         {
           "items": [
             {
-              "category": "Sauces",
-              "spriteIndex": 8
+              "category": "Jam Jars",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 0
+              "category": "Mushroom",
+              "spriteIndex": 12
             }
           ]
         },
@@ -831,15 +755,15 @@
       "capacity": 5
     },
     {
-      "category": "Toppings",
+      "category": "Jam Jars",
       "capacity": 8
     },
     {
-      "category": "Pets",
+      "category": "Mushroom",
       "capacity": 5
     },
     {
-      "category": "Fish",
+      "category": "Vegetables",
       "capacity": 8
     },
     {
@@ -847,7 +771,7 @@
       "capacity": 7
     },
     {
-      "category": "Wildlife",
+      "category": "Juice",
       "capacity": 5
     },
     {
@@ -855,7 +779,7 @@
       "capacity": 5
     },
     {
-      "category": "Apron",
+      "category": "Buckets",
       "capacity": 5
     }
   ],
