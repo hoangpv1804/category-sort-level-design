@@ -6,22 +6,12 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Snack Foods",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Garden",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Tools",
       "parent": "",
       "itemSprites": []
     },
@@ -36,57 +26,18 @@
       "itemSprites": []
     },
     {
-      "displayName": "Tabletop Games",
+      "displayName": "Bedroom",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Board Games",
-      "parent": "Tabletop Games",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Devices",
+      "parent": "",
+      "itemSprites": []
     },
     {
       "displayName": "Candle",
       "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Chess",
-      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -129,6 +80,28 @@
       ]
     },
     {
+      "displayName": "Electronics",
+      "parent": "Devices",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Flower",
       "parent": "Garden",
       "itemSprites": [
@@ -151,8 +124,8 @@
       ]
     },
     {
-      "displayName": "Keys",
-      "parent": "Tools",
+      "displayName": "Game Devices",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +148,50 @@
     {
       "displayName": "Lamps",
       "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Mirrors",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pillows",
+      "parent": "Bedroom",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -237,28 +254,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Snacks",
-      "parent": "Snack Foods",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     }
   ],
   "cabinets": [
@@ -272,8 +267,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 5
+              "category": "Flower",
+              "spriteIndex": 13
             }
           ]
         },
@@ -292,90 +287,8 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 14
-            },
-            {
               "category": "Smartphones",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
               "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 10
             },
             {
               "category": null,
@@ -391,20 +304,20 @@
         {
           "items": [
             {
-              "category": "Smartphones",
+              "category": "Game Devices",
               "spriteIndex": 0
             },
             {
               "category": "Flower",
-              "spriteIndex": 10
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 2
+              "category": "Smartphones",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -415,7 +328,48 @@
         {
           "items": [
             {
-              "category": "Smartphones",
+              "category": "Electronics",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
               "spriteIndex": 12
             },
             {
@@ -432,123 +386,12 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Flower",
               "spriteIndex": 5
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
+              "category": "Pillows",
               "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -557,47 +400,6 @@
             {
               "category": "Smartphones",
               "spriteIndex": 8
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 2
             },
             {
               "category": null,
@@ -612,8 +414,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Flower",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -625,36 +427,36 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
+              "category": "Electronics",
               "spriteIndex": 3
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 1
+              "category": "Game Devices",
+              "spriteIndex": 11
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 2
             }
           ]
         }
@@ -666,11 +468,11 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 8
+              "category": "Smartphones",
+              "spriteIndex": 12
             },
             {
-              "category": null,
+              "category": "Clock",
               "spriteIndex": 0
             }
           ]
@@ -678,11 +480,11 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 15
+              "category": "Smartphones",
+              "spriteIndex": 3
             },
             {
-              "category": "Flower",
+              "category": "Candle",
               "spriteIndex": 1
             }
           ]
@@ -690,9 +492,38 @@
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Electronics",
               "spriteIndex": 15
             },
+            {
+              "category": "Electronics",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Flower",
               "spriteIndex": 11
@@ -707,8 +538,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 9
+              "category": "Pillows",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -719,12 +550,41 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 5
+              "category": "Flower",
+              "spriteIndex": 15
             },
             {
-              "category": "Keys",
-              "spriteIndex": 4
+              "category": "Mirrors",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -733,6 +593,141 @@
             {
               "category": "Flower",
               "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -750,27 +745,27 @@
       "capacity": 6
     },
     {
-      "category": "Home Decor",
+      "category": "Smartphones",
       "capacity": 7
     },
     {
-      "category": "Tabletop Games",
-      "capacity": 8
-    },
-    {
-      "category": "Smartphones",
+      "category": "Game Devices",
       "capacity": 8
     },
     {
       "category": "Flower",
-      "capacity": 9
-    },
-    {
-      "category": "Snacks",
       "capacity": 8
     },
     {
-      "category": "Keys",
+      "category": "Pillows",
+      "capacity": 9
+    },
+    {
+      "category": "Electronics",
+      "capacity": 8
+    },
+    {
+      "category": "Home Decor",
       "capacity": 5
     }
   ],
