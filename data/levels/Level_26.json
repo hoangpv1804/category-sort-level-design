@@ -6,17 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Beverages",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Tools",
       "parent": "",
       "itemSprites": []
     },
@@ -36,13 +26,45 @@
       "itemSprites": []
     },
     {
-      "displayName": "Phones",
+      "displayName": "Art",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Devices",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Backpacks",
       "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Chemical Lab",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -85,8 +107,8 @@
       ]
     },
     {
-      "displayName": "Coffee Drinks",
-      "parent": "Beverages",
+      "displayName": "Electronics",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -107,74 +129,8 @@
       ]
     },
     {
-      "displayName": "Handbag",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Juice",
-      "parent": "Beverages",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Keys",
-      "parent": "Tools",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Lamps",
-      "parent": "Home Decor",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -217,6 +173,28 @@
       ]
     },
     {
+      "displayName": "Painting",
+      "parent": "Art",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Pens",
       "parent": "Office",
       "itemSprites": [
@@ -239,8 +217,8 @@
       ]
     },
     {
-      "displayName": "Smartphones",
-      "parent": "Phones",
+      "displayName": "Stationery",
+      "parent": "Office",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -281,6 +259,28 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
     }
   ],
   "cabinets": [
@@ -302,193 +302,24 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Handbag",
+              "category": "Electronics",
               "spriteIndex": 1
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Stationery",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 14
+              "category": "Chemical Lab",
+              "spriteIndex": 2
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 9
+              "category": "Painting",
+              "spriteIndex": 8
             }
           ]
         }
@@ -500,19 +331,36 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 7
+              "category": "Maps",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Backpacks",
+              "category": "Electronics",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pens",
               "spriteIndex": 2
             },
             {
@@ -524,54 +372,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 2
+              "category": "Chemical Lab",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -582,82 +384,12 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
+              "category": "Electronics",
               "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 9
+              "category": "Stationery",
+              "spriteIndex": 14
             }
           ]
         }
@@ -669,8 +401,66 @@
         {
           "items": [
             {
+              "category": "Notebooks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Pens",
-              "spriteIndex": 10
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -681,11 +471,40 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 11
+              "category": "Clock",
+              "spriteIndex": 0
             },
             {
-              "category": "Smartphones",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Stationery",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Textbooks",
               "spriteIndex": 7
             }
           ]
@@ -693,8 +512,20 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 2
+              "category": "Backpacks",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -710,56 +541,7 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
               "category": "Pens",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
               "spriteIndex": 6
             }
           ]
@@ -767,8 +549,16 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 2
+              "category": "Tote Bags",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 4
             }
           ]
         }
@@ -781,7 +571,217 @@
           "items": [
             {
               "category": "Clock",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pens",
               "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Stationery",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -804,11 +804,11 @@
         {
           "items": [
             {
-              "category": "Keys",
+              "category": "Electronics",
               "spriteIndex": 14
             },
             {
-              "category": "Smartphones",
+              "category": "Stationery",
               "spriteIndex": 1
             }
           ]
@@ -823,7 +823,7 @@
       "capacity": 9
     },
     {
-      "category": "Keys",
+      "category": "Electronics",
       "capacity": 7
     },
     {
@@ -831,11 +831,11 @@
       "capacity": 7
     },
     {
-      "category": "Lamps",
+      "category": "Science",
       "capacity": 7
     },
     {
-      "category": "Beverages",
+      "category": "Painting",
       "capacity": 7
     },
     {
@@ -843,7 +843,7 @@
       "capacity": 5
     },
     {
-      "category": "Smartphones",
+      "category": "Stationery",
       "capacity": 6
     },
     {
