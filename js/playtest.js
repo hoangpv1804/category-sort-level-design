@@ -309,7 +309,9 @@ export class PlaytestSession {
     const freeIdx = this.firstFreeHoldingIndex();
     const catName = this.catMap.get(topItem.categoryId)?.displayName || 'Unknown';
     if (freeIdx === -1) {
-      this.message = `Buffer slots are full! "${catName}" cannot be buffered — sort a matching item first.`;
+      this.movesLeft--;
+      this.message = `Buffer slots are full! "${catName}" cannot be buffered (-1 move, as in the game).`;
+      this.checkOutcome();
       this.render();
       return;
     }
@@ -331,7 +333,9 @@ export class PlaytestSession {
 
     if (matchIdx === -1) {
       const catName = this.catMap.get(item.categoryId)?.displayName || 'Unknown';
-      this.message = `No visible box accepts buffered "${catName}" yet.`;
+      this.movesLeft--;
+      this.message = `No visible box accepts buffered "${catName}" yet (-1 move, as in the game).`;
+      this.checkOutcome();
       this.render();
       return;
     }

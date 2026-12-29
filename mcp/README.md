@@ -58,7 +58,7 @@ claude mcp add category-sort-level-design -- node d:/Projects/category-sort-leve
 | Tool | Purpose |
 |---|---|
 | `get_schema_and_rules` | Returns Category Sort level design rules, JSON schema, cabinet/lock/buffer rules, and optional Unity C# structs. |
-| `list_categories` | Lists all 20 built-in categories (`id`, `displayName`, `guid`, `spriteCount`, `itemSprites[]`). |
+| `list_categories` | Lists all built-in categories (`id`, `displayName`, `guid`, `spriteCount`, `itemSprites[]`). |
 | `list_levels` | Lists all levels with stats (`moveLimit`, `columns`, cabinets, dispensers, boxes, locks, items, validation status). |
 | `get_level` | Reads a level by `levelName` or `id` in `normalized` or `embedded` JSON format + validation report. |
 | `create_level` | Creates and saves a new level, validates, syncs to disk, and auto-commits to `deploy` (`autoCommit: true`, optional `push: true`). |
@@ -66,8 +66,8 @@ claude mcp add category-sort-level-design -- node d:/Projects/category-sort-leve
 | `edit_level_ops` | Applies targeted atomic edits (`set_params`, `add_cabinet`, `remove_cabinet`, `set_cabinet_kind`, `set_slot_items`, `push_slot_item`, `remove_slot_item`, `swap_slots`, `set_cabinet_lock`, `set_box_queue`, `sync_box_queue`, `shuffle_items`) with optional `dryRun` and auto-commit to `deploy`. |
 | `delete_level` | Deletes a level by `levelName` or `id` and auto-commits to `deploy`. |
 | `publish_to_deploy` | Explicitly commits pending level files to `deploy` and optionally pushes to `origin/deploy` (`push: true`). |
-| `validate_level` | Validates a saved level or unsaved draft JSON against Unity `LevelData.Validate()` + `CategoryLockDeadlock` rules. |
-| `simulate_level` | Runs headless playtest bot trials (with 4 buffer slots, cabinet-wide layer sync, and count/category locks) to report win rate, deadlocks, and average moves. |
+| `validate_level` | Validates a saved level or unsaved draft JSON against Unity `LevelData.Validate()` + `CategoryLockDeadlock` rules, and reports whether it can be solved and in how many moves. |
+| `simulate_level` | Runs headless playtest bot trials (with 3 open buffer slots, cabinet-wide layer sync, and count/category locks) to report win rate, deadlocks, and average moves. |
 | `export_level_json` | Exports a level to `normalized` or `embedded` Unity JSON (and optionally writes to a file inside the repo). |
 
 ---

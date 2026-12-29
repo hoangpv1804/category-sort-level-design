@@ -54,7 +54,8 @@ https://category-sort-level-mcp.<your-subdomain>.workers.dev/api/health
 3. Paste your Worker Base URL (`https://category-sort-level-mcp.<your-subdomain>.workers.dev`) and your `API_KEY` (if set).
 4. Click **Connect & Sync**.
    - Loading the page now pulls the latest levels live from the `deploy` branch.
-   - Clicking **Save** (`Ctrl+S`) commits straight to `deploy` on GitHub!
+   - Clicking **Save** (`Ctrl+S`) commits straight to `deploy` on GitHub.
+   - A save based on an old version of a level is refused with HTTP 409 and the editor asks which version to keep.
 
 ### 2. Antigravity (`~/.gemini/antigravity/mcp_config.json`)
 ```json

@@ -91,7 +91,7 @@ export function validateLevel(level, categories) {
     const isDispenser = cab.kind === CABINET_KIND.DISPENSER;
     if (!cab.slots || cab.slots.length !== CABINET_SLOT_COUNT) {
       issues.push({
-        severity: 'warn',
+        severity: 'err',
         target: { cabIdx: ci },
         message: `Cabinet #${ci + 1} has ${cab.slots?.length || 0} slot(s) (Unity expects ${CABINET_SLOT_COUNT}).`
       });
@@ -112,7 +112,7 @@ export function validateLevel(level, categories) {
 
       if (items.length === 0 || items[0].categoryId == null) {
         issues.push({
-          severity: 'warn',
+          severity: 'err',
           target: { cabIdx: ci, slotIdx: si },
           message: `Cabinet #${ci + 1} Slot #${si + 1} has an empty front layer (every active slot must hold an item at the start).`
         });
@@ -131,7 +131,7 @@ export function validateLevel(level, categories) {
           });
         } else if (it.spriteIndex < 0 || it.spriteIndex >= cat.itemSprites.length) {
           issues.push({
-            severity: 'warn',
+            severity: 'err',
             target: { cabIdx: ci, slotIdx: si },
             message: `Cabinet #${ci + 1} Slot #${si + 1}: spriteIndex ${it.spriteIndex} is out of range for "${cat.displayName}" (0..${Math.max(0, cat.itemSprites.length - 1)}).`
           });
@@ -432,22 +432,8 @@ export function validateLevel(level, categories) {
     });
   }
 
+  // Look-alike items are a design hint, not a data problem: reported apart from issues
   const visualRisk = analyzeLevelVisualRisk(level, categories);
-  if (
-    visualRisk &&
-    visualRisk.riskLevel === 'high' &&
-    Array.isArray(visualRisk.topPairs) &&
-    visualRisk.topPairs.length > 0
-  ) {
-    const topSummary = visualRisk.topPairs
-      .slice(0, 3)
-      .map((p) => `${p.nameA} ↔ ${p.nameB} (${Math.round((p.confusion || 0) * 100)}%)`)
-      .join(', ');
-    issues.push({
-      severity: 'warn',
-      message: `High visual confusion risk (${visualRisk.score}/100): ${topSummary}. Players may misclick visually similar items.`
-    });
-  }
 
   const hasErrors = issues.some((i) => i.severity === 'err');
   const hasWarnings = issues.some((i) => i.severity === 'warn');

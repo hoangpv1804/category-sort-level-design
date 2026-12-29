@@ -243,7 +243,7 @@ function pickHumanBotMove(simState, { visualErrors = true } = {}) {
 
       if (bIdx === -1) {
         // Non-matching item: check if visually confusable with an active visible box
-        if (useVisualErrors && freeBuffer > 0 && activeBoxes.length > 0) {
+        if (useVisualErrors && activeBoxes.length > 0) {
           let maxConf = 0;
           for (const box of activeBoxes) {
             const c = getCategoryConfusion(top.categoryId, box.categoryId);
@@ -300,7 +300,9 @@ function pickHumanBotMove(simState, { visualErrors = true } = {}) {
 
   // Helper: evaluate whether a visual misclick (false positive) occurs on this turn
   const maybeTriggerVisualMisclick = () => {
-    if (!useVisualErrors || freeBuffer <= 0 || confusingCandidates.length === 0) return null;
+    if (!useVisualErrors || confusingCandidates.length === 0) return null;
+    // With no move left the board is stuck: Unity ends the level before another tap
+    if (freeBuffer <= 0 && holdMoves.length === 0 && directMoves.length === 0) return null;
     let bestCand = confusingCandidates[0];
     for (let i = 1; i < confusingCandidates.length; i++) {
       if (confusingCandidates[i].confusion > bestCand.confusion) {
@@ -587,6 +589,7 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErro
   let movesUsed = 0;
   let bufferPeak = 0;
   let visualMistakes = 0;
+  let blockedTaps = 0;
   const visibleBoxCount = level.visibleBoxCount;
 
   const cabinets = level.cabinets.map((cab) => {
@@ -672,15 +675,15 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErro
   let safety = 0;
   while (safety++ < 1000) {
     if (remainingItems() === 0 && boxQueue.length === 0) {
-      return { status: 'won', movesUsed, bufferPeak, visualMistakes };
+      return { status: 'won', movesUsed, bufferPeak, visualMistakes, blockedTaps };
     }
     if (movesLeft <= 0) {
-      return { status: 'lost', reason: 'out_of_moves', movesUsed, bufferPeak, visualMistakes };
+      return { status: 'lost', reason: 'out_of_moves', movesUsed, bufferPeak, visualMistakes, blockedTaps };
     }
 
     const move = pickNextBotMove(simState, strategy, { visualErrors });
     if (!move) {
-      return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak, visualMistakes };
+      return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak, visualMistakes, blockedTaps };
     }
     if (move.isVisualMistake) {
       visualMistakes++;
@@ -707,6 +710,14 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErro
       const slot = cab.slots[move.slotIdx];
       const item = { ...slot.items[0] };
       const bIdx = findBox(item.categoryId);
+
+      if (bIdx === -1 && !holdingSlots.includes(null)) {
+        // Unity shakes the item and still spends the move
+        movesLeft--;
+        movesUsed++;
+        blockedTaps++;
+        continue;
+      }
 
       if (cab.kind === CABINET_KIND.DISPENSER) {
         slot.items.shift();
@@ -737,7 +748,7 @@ function runSingleTrial(level, { strategy = 'smart', holdingOpen = 3, visualErro
     }
   }
 
-  return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak, visualMistakes };
+  return { status: 'lost', reason: 'deadlock', movesUsed, bufferPeak, visualMistakes, blockedTaps };
 }
 
 export function evaluateLevelWinrate(
@@ -758,6 +769,8 @@ export function evaluateLevelWinrate(
   let maxWinMoves = 0;
   let totalBufferPeak = 0;
   let totalVisualMistakes = 0;
+  let totalBlockedTaps = 0;
+  const winMoves = [];
 
   const catMap = new Map((categories || []).map((c) => [c.id, c]));
   for (let i = 0; i < numTrials; i++) {
@@ -769,9 +782,11 @@ export function evaluateLevelWinrate(
     });
     totalBufferPeak += res.bufferPeak;
     totalVisualMistakes += res.visualMistakes || 0;
+    totalBlockedTaps += res.blockedTaps || 0;
     if (res.status === 'won') {
       wins++;
       totalWinMoves += res.movesUsed;
+      winMoves.push(res.movesUsed);
       if (res.movesUsed < minWinMoves) minWinMoves = res.movesUsed;
       if (res.movesUsed > maxWinMoves) maxWinMoves = res.movesUsed;
     } else if (res.reason === 'out_of_moves') {
@@ -802,6 +817,8 @@ export function evaluateLevelWinrate(
     minMovesOnWin: wins > 0 ? minWinMoves : null,
     maxMovesOnWin: wins > 0 ? maxWinMoves : null,
     avgBufferPeak: Number((totalBufferPeak / numTrials).toFixed(1)),
+    winMoves: summarizeWinMoves(winMoves),
+    avgBlockedTaps: Number((totalBlockedTaps / numTrials).toFixed(1)),
     avgVisualMistakes: Number((totalVisualMistakes / numTrials).toFixed(1)),
     visualRisk,
     moveLimit: level.moveLimit,
@@ -812,6 +829,13 @@ export function evaluateLevelWinrate(
 
 export function evaluateAllLevels(levels, categories, options = {}) {
   return levels.map((lvl) => evaluateLevelWinrate(lvl, categories, options));
+}
+
+function summarizeWinMoves(moves) {
+  if (moves.length === 0) return null;
+  const sorted = [...moves].sort((a, b) => a - b);
+  const at = (share) => sorted[Math.min(sorted.length - 1, Math.ceil(share * sorted.length) - 1)];
+  return { p75: at(0.75), p90: at(0.9), p95: at(0.95) };
 }
 
 function shuffleInPlace(arr) {
@@ -1432,7 +1456,7 @@ export async function generateLevelBySpec(allCategories, spec = {}) {
   };
 
   // 7. Run Smart Auto-Fill solver with all constraints & traps
-  return smartAutoFillLevel(skeleton, allCategories, {
+  const result = await smartAutoFillLevel(skeleton, allCategories, {
     difficulty,
     strategy,
     trials,
@@ -1446,4 +1470,6 @@ export async function generateLevelBySpec(allCategories, spec = {}) {
     categoryLockCount,
     autoOrderBoxes: spec.autoOrderBoxes !== false
   });
+  if (result.matched) result.level.difficulty = result.tier.id;
+  return result;
 }

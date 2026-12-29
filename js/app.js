@@ -26,21 +26,32 @@ import {
 import { PlaytestSession } from './playtest.js?v=7';
 import {
   evaluateLevelWinrate,
-  evaluateAllLevels,
   smartAutoFillLevel
-} from './botEvaluator.js?v=5';
+} from './botEvaluator.js?v=6';
+import { mergeCloudLevels, listUnsynced, levelFingerprint, fingerprintAll } from './cloudSync.js';
+import { difficultyLabel, difficultyOfWinRate, suggestMoveLimit } from './difficulty.js';
+import { createZip } from './zipWriter.js';
 
 const STORAGE_KEY = 'category_sort_editor_state_v4';
 const CLOUD_CONFIG_KEY = 'category_sort_cloud_config_v1';
 const DEFAULT_WORKER_URL = 'https://category-sort-level-mcp.catesort.workers.dev';
 const VERSION_HISTORY_KEY = 'category_sort_history_v1';
+const STALE_READ_WINDOW_MS = 60000;
 const MAX_HISTORY = 40;
 const MAX_VERSION_SNAPSHOTS = 15;
 
 let cloudConfig = { workerUrl: '', apiKey: '' };
 let lastCloudUpdatedAt = null;
 let cloudPollTimer = null;
-let cloudSyncInFlight = false;
+let cloudSyncQueued = false;
+let cloudQueue = Promise.resolve();
+let cloudStatus = 'checking'; // checking | ok | auth | offline
+let cloudChecksConflicts = false; // the deployed Worker rejects stale saves by itself
+let cloudBase = {}; // level id -> fingerprint of the cloud version it was last in step with
+let cloudConflictIds = new Set();
+let cloudCopies = new Map(); // level id -> cloud version of a conflicting level
+let storedCloudUpdatedAt = '';
+let lastPush = { at: 0, updatedAt: '' };
 let clipboardSlotItems = null;
 let canvasZoom = 1;
 let lastSavedAt = null;
@@ -73,6 +84,15 @@ let paletteDragPayload = null;
 let boxDragIdx = null;
 let cabDragCellIdx = null;
 let playtestSession = null;
+const openCategoryIds = new Set();
+const MAX_AUTO_OPEN_CATEGORIES = 4;
+const SOLVE_DELAY_MS = 250;
+let solverWorker = null;
+let solverRequestId = 0;
+const solverRequests = new Map();
+let solveTimer = null;
+let solvedKey = null;
+let benchmarkRun = 0;
 
 // DOM References
 const els = {
@@ -96,6 +116,8 @@ const els = {
   fileImportInput: document.getElementById('fileImportInput'),
   btnJsonPreview: document.getElementById('btnJsonPreview'),
   btnExportJson: document.getElementById('btnExportJson'),
+  btnExportAll: document.getElementById('btnExportAll'),
+  fileMenu: document.getElementById('fileMenu'),
 
   btnAddCategory: document.getElementById('btnAddCategory'),
   btnAddParentGroup: document.getElementById('btnAddParentGroup'),
@@ -104,7 +126,9 @@ const els = {
   activeBrushCard: document.getElementById('activeBrushCard'),
   categorySearchInput: document.getElementById('categorySearchInput'),
   categoryList: document.getElementById('categoryList'),
+  onlyUsedCategories: document.getElementById('onlyUsedCategories'),
 
+  inputDifficulty: document.getElementById('inputDifficulty'),
   inputMoveLimit: document.getElementById('inputMoveLimit'),
   inputColumns: document.getElementById('inputColumns'),
   inputVisibleBoxes: document.getElementById('inputVisibleBoxes'),
@@ -139,6 +163,9 @@ const els = {
   validationBadge: document.getElementById('validationBadge'),
   balanceTable: document.getElementById('balanceTable'),
   validationList: document.getElementById('validationList'),
+  solverResult: document.getElementById('solverResult'),
+  btnSuggestMoves: document.getElementById('btnSuggestMoves'),
+  moveSuggestion: document.getElementById('moveSuggestion'),
 
   // Bot Winrate panel & Benchmark modal
   winrateDiffBadge: document.getElementById('winrateDiffBadge'),
@@ -198,6 +225,11 @@ const els = {
   cloudModal: document.getElementById('cloudModal'),
   cloudWorkerUrl: document.getElementById('cloudWorkerUrl'),
   cloudApiKey: document.getElementById('cloudApiKey'),
+  cloudPendingBox: document.getElementById('cloudPendingBox'),
+  conflictModal: document.getElementById('conflictModal'),
+  conflictBody: document.getElementById('conflictBody'),
+  btnConflictUseMine: document.getElementById('btnConflictUseMine'),
+  btnConflictUseCloud: document.getElementById('btnConflictUseCloud'),
   btnDisconnectCloud: document.getElementById('btnDisconnectCloud'),
   btnSaveCloudConfig: document.getElementById('btnSaveCloudConfig'),
 
@@ -341,7 +373,7 @@ function openHistoryModal() {
           return;
         }
         pushHistory();
-        workingLevel = normalizeLevel(cloneData(entry.snapshot));
+        workingLevel = { ...normalizeLevel(cloneData(entry.snapshot)), id: level.id };
         state.selectedSlot = null;
         els.historyModal.classList.add('hidden');
         renderAll();
@@ -401,11 +433,43 @@ function saveCloudConfig() {
   updateCloudButton();
 }
 
+const CLOUD_STATUS = {
+  off: { text: '☁ Local only', cls: '', title: 'Not connected: levels are kept in this browser only' },
+  checking: { text: '☁ Checking…', cls: '', title: 'Reading levels from the cloud' },
+  ok: { text: '☁ Synced', cls: 'btn-cloud-connected', title: 'Every saved level matches the cloud' },
+  auth: { text: '☁ API key needed', cls: 'btn-cloud-error', title: 'The cloud refused the API key: nothing is being synced' },
+  offline: { text: '☁ Cloud unreachable', cls: 'btn-cloud-error', title: 'Could not reach the cloud: nothing is being synced' }
+};
+
+function getUnsynced() {
+  return listUnsynced(state.levels, cloudBase);
+}
+
 function updateCloudButton() {
   if (!els.btnCloudSync) return;
-  const connected = Boolean(cloudConfig.workerUrl);
-  els.btnCloudSync.classList.toggle('btn-cloud-connected', connected);
-  els.btnCloudSync.textContent = connected ? '☁ Synced' : '☁ Cloud';
+  const status = CLOUD_STATUS[cloudConfig.workerUrl ? cloudStatus : 'off'];
+  let { text, cls, title } = status;
+  if (cloudConfig.workerUrl && cloudStatus === 'ok') {
+    const unsynced = getUnsynced();
+    const count = unsynced.changed.length + unsynced.deletedIds.length;
+    if (cloudConflictIds.size > 0) {
+      text = `☁ ${cloudConflictIds.size} conflict${cloudConflictIds.size > 1 ? 's' : ''}`;
+      cls = 'btn-cloud-error';
+      title = 'A level was changed here and in the cloud: click to choose which version to keep';
+    } else if (count > 0) {
+      text = `☁ ${count} not on cloud`;
+      cls = 'btn-cloud-pending';
+      title = 'Saved in this browser only: click to push';
+    }
+  }
+  els.btnCloudSync.className = `btn btn-ghost btn-sm ${cls}`;
+  els.btnCloudSync.textContent = text;
+  els.btnCloudSync.title = title;
+}
+
+function setCloudStatus(status) {
+  cloudStatus = status;
+  updateCloudButton();
 }
 
 function cloudHeaders(extra = {}) {
@@ -416,63 +480,137 @@ function cloudHeaders(extra = {}) {
   return h;
 }
 
-async function syncLevelsFromCloud(silent = false) {
-  if (!cloudConfig.workerUrl || cloudSyncInFlight) return false;
-  cloudSyncInFlight = true;
-  try {
-    const res = await fetch(`${cloudConfig.workerUrl}/api/levels`, {
-      headers: cloudHeaders(),
-      cache: 'no-store'
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    if (!Array.isArray(data.levels) || !data.levels.length) {
-      throw new Error('Empty levels response from Worker');
-    }
+// Reads and writes run one at a time, so a poll never merges a copy older than our own push
+function enqueueCloud(task) {
+  const run = cloudQueue.then(task, task);
+  cloudQueue = run.catch(() => {});
+  return run;
+}
 
+async function cloudRequest(path, options = {}) {
+  let res;
+  try {
+    res = await fetch(`${cloudConfig.workerUrl}${path}`, {
+      cache: 'no-store',
+      ...options,
+      headers: cloudHeaders(options.headers)
+    });
+  } catch (err) {
+    setCloudStatus('offline');
+    throw err;
+  }
+  if (res.status === 401) {
+    setCloudStatus('auth');
+    const err = new Error('Missing or invalid API Key — enter API Key in ☁ Cloud to commit.');
+    err.code = 401;
+    throw err;
+  }
+  const text = await res.text();
+  let body = null;
+  try {
+    body = JSON.parse(text);
+  } catch {
+    // Not JSON: reported below
+  }
+  if (res.status === 409) {
+    const err = new Error('Changed in the cloud since your last sync');
+    err.code = 409;
+    err.cloudLevel = body?.level ? normalizeLevel(body.level) : null;
+    throw err;
+  }
+  if (!res.ok || !body) {
+    if (res.status >= 500) setCloudStatus('offline');
+    const err = new Error(body?.error || text.slice(0, 200) || `HTTP ${res.status}`);
+    err.code = res.status;
+    throw err;
+  }
+  return body;
+}
+
+async function fetchCloudLevels() {
+  const data = await cloudRequest('/api/levels');
+  if (!Array.isArray(data.levels) || !data.levels.length) {
+    setCloudStatus('offline');
+    throw new Error('Empty levels response from Worker');
+  }
+  cloudChecksConflicts = data.checksConflicts === true;
+  data.levels = data.levels.map(normalizeLevel);
+  return data;
+}
+
+function mergeIncomingLevels(incomingLevels) {
+  const activeId = state.activeLevelId;
+  const savedBefore = JSON.stringify(getSavedActiveLevel());
+  const merged = mergeCloudLevels({
+    localLevels: state.levels,
+    incomingLevels,
+    base: cloudBase,
+    heldId: isLevelDirty() ? activeId : null
+  });
+  const before = fingerprintAll(state.levels);
+  const after = fingerprintAll(merged.levels);
+  const changedCount = new Set(
+    [...Object.keys(before), ...Object.keys(after)].filter((id) => before[id] !== after[id])
+  ).size;
+
+  state.levels = merged.levels;
+  cloudBase = merged.base;
+  if (!state.levels.some((l) => l.id === activeId)) state.activeLevelId = state.levels[0].id;
+  // Undo history and selection survive as long as the open level itself did not change
+  const isActiveUntouched =
+    state.activeLevelId === activeId && JSON.stringify(getSavedActiveLevel()) === savedBefore;
+  if (!isActiveUntouched) {
+    state.selectedSlot = null;
+    loadWorkingLevelFromSaved();
+  }
+  return { changedCount, isActiveUntouched, conflictIds: merged.conflictIds };
+}
+
+function syncLevelsFromCloud(silent = false) {
+  if (!cloudConfig.workerUrl) return Promise.resolve(false);
+  if (silent && cloudSyncQueued) return Promise.resolve(false);
+  cloudSyncQueued = true;
+  return enqueueCloud(() => runCloudSync(silent)).finally(() => {
+    cloudSyncQueued = false;
+  });
+}
+
+async function runCloudSync(silent) {
+  if (!cloudConfig.workerUrl) return false;
+  try {
+    const data = await fetchCloudLevels();
     const incomingUpdatedAt = data.updatedAt || JSON.stringify(data.levels.map((l) => l.id));
-    if (silent && lastCloudUpdatedAt && incomingUpdatedAt === lastCloudUpdatedAt) {
+    // Right after a push the cloud may still answer with the copy from before it
+    const isStaleRead =
+      Date.now() - lastPush.at < STALE_READ_WINDOW_MS && data.updatedAt && data.updatedAt < lastPush.updatedAt;
+    if (isStaleRead) return false;
+    if (silent && incomingUpdatedAt === lastCloudUpdatedAt && cloudConflictIds.size === 0) {
+      setCloudStatus('ok');
       return false;
     }
 
-    const hadPrevSync = lastCloudUpdatedAt !== null;
+    const isFirstSync = lastCloudUpdatedAt === null;
+    const knownConflicts = cloudConflictIds;
     lastCloudUpdatedAt = incomingUpdatedAt;
-
-    const incomingLevels = data.levels.map(normalizeLevel);
-    const prevId = state.activeLevelId;
-    const dirty = isLevelDirty();
-
-    if (dirty && silent) {
-      // Preserve user's unsaved draft on active level, but still pull new/updated other levels into switcher
-      const currentSaved = getSavedActiveLevel();
-      state.levels = incomingLevels.map((lvl) =>
-        currentSaved && lvl.id === currentSaved.id ? currentSaved : lvl
-      );
-      if (currentSaved && !state.levels.some((l) => l.id === currentSaved.id)) {
-        state.levels.unshift(currentSaved);
-      }
-      renderTopbar();
-      toast('☁ Cloud updated (unsaved edits on current level kept)', 'info');
-      return true;
-    }
-
-    state.levels = incomingLevels;
-    state.activeLevelId = state.levels.some((l) => l.id === prevId)
-      ? prevId
-      : state.levels[0].id;
-    loadWorkingLevelFromSaved();
+    const { changedCount, isActiveUntouched, conflictIds } = mergeIncomingLevels(data.levels);
+    cloudConflictIds = new Set(conflictIds);
+    cloudCopies = new Map(data.levels.filter((l) => cloudConflictIds.has(l.id)).map((l) => [l.id, l]));
     persistSavedState();
-    renderAll();
+    setCloudStatus('ok');
+    if (isActiveUntouched) renderTopbar();
+    else renderAll();
 
-    if (!silent || hadPrevSync) {
-      toast(`☁ Synced ${state.levels.length} levels from "${data.branch || 'deploy'}"`, 'ok');
+    const newConflicts = conflictIds.filter((id) => !knownConflicts.has(id));
+    if (newConflicts.length > 0) {
+      const names = newConflicts.map((id) => state.levels.find((l) => l.id === id)?.levelName).join(', ');
+      toast(`⚠ Changed both here and in the cloud: ${names}. Your version is kept.`, 'err');
+    } else if (!silent || (changedCount > 0 && !isFirstSync)) {
+      toast(`☁ Up to date with "${data.branch || 'deploy'}" (${changedCount} level(s) updated)`, 'ok');
     }
     return true;
   } catch (err) {
     if (!silent) toast(`Cloud sync failed: ${err.message}`, 'err');
     return false;
-  } finally {
-    cloudSyncInFlight = false;
   }
 }
 
@@ -493,51 +631,279 @@ function stopCloudPolling() {
   }
 }
 
-async function pushLevelToCloud(levelObj, commitMessage) {
-  if (!cloudConfig.workerUrl) return null;
-  const res = await fetch(
-    `${cloudConfig.workerUrl}/api/levels/${encodeURIComponent(levelObj.id)}`,
-    {
-      method: 'PUT',
-      headers: cloudHeaders({ 'Content-Type': 'application/json' }),
-      body: JSON.stringify({ level: levelObj, commitMessage })
-    }
-  );
-  if (res.status === 401) {
-    const err = new Error('Missing or invalid API Key — enter API Key in ☁ Cloud to commit.');
-    err.code = 401;
-    throw err;
-  }
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(errText || `HTTP ${res.status}`);
-  }
-  return res.json();
+function markConflict(levelId, cloudLevel) {
+  cloudConflictIds.add(levelId);
+  if (cloudLevel) cloudCopies.set(levelId, cloudLevel);
+  else cloudCopies.delete(levelId);
+  updateCloudButton();
 }
 
-async function deleteLevelFromCloud(levelId) {
-  if (!cloudConfig.workerUrl) return null;
-  const res = await fetch(
-    `${cloudConfig.workerUrl}/api/levels/${encodeURIComponent(levelId)}`,
-    {
-      method: 'DELETE',
-      headers: cloudHeaders()
+function clearConflict(levelId) {
+  cloudConflictIds.delete(levelId);
+  cloudCopies.delete(levelId);
+}
+
+// A Worker deployed before conflict checks existed overwrites blindly, so look first
+async function assertCloudUnchanged(levelId) {
+  if (cloudChecksConflicts) return;
+  const data = await fetchCloudLevels();
+  if (cloudChecksConflicts) return;
+  const inCloud = data.levels.find((l) => l.id === levelId);
+  const cloudPrint = inCloud ? levelFingerprint(inCloud) : null;
+  const basePrint = cloudBase[levelId] ?? null;
+  const isAlreadyThere = cloudPrint === levelFingerprint(state.levels.find((l) => l.id === levelId) || {});
+  if (cloudPrint === basePrint || isAlreadyThere) return;
+  if (!inCloud && basePrint) return;
+  const err = new Error('Changed in the cloud since your last sync');
+  err.code = 409;
+  err.cloudLevel = inCloud;
+  throw err;
+}
+
+function rememberPush(git) {
+  lastPush = { at: Date.now(), updatedAt: git?.updatedAt || '' };
+}
+
+function pushLevelToCloud(levelId, commitMessage) {
+  if (!cloudConfig.workerUrl) return Promise.resolve(null);
+  return enqueueCloud(async () => {
+    const level = state.levels.find((l) => l.id === levelId);
+    if (!level) return null;
+    try {
+      await assertCloudUnchanged(levelId);
+      const sentPrint = levelFingerprint(level);
+      const res = await cloudRequest(`/api/levels/${encodeURIComponent(levelId)}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ level, commitMessage, baseFingerprint: cloudBase[levelId] ?? null })
+      });
+      rememberPush(res.git);
+      const storedPrint = res.level ? levelFingerprint(normalizeLevel(res.level)) : sentPrint;
+      cloudBase[levelId] = storedPrint;
+      clearConflict(levelId);
+      persistSavedState();
+      setCloudStatus('ok');
+      return { ...res, isStoredAsSent: storedPrint === sentPrint };
+    } catch (err) {
+      if (err.code === 409) markConflict(levelId, err.cloudLevel);
+      throw err;
     }
-  );
-  if (res.status === 401) {
-    const err = new Error('Missing or invalid API Key — enter API Key in ☁ Cloud to commit.');
-    err.code = 401;
-    throw err;
+  });
+}
+
+function deleteLevelFromCloud(levelId) {
+  if (!cloudConfig.workerUrl || !cloudBase[levelId]) return Promise.resolve(null);
+  return enqueueCloud(async () => {
+    await assertCloudUnchanged(levelId);
+    let res = null;
+    try {
+      res = await cloudRequest(
+        `/api/levels/${encodeURIComponent(levelId)}?baseFingerprint=${encodeURIComponent(cloudBase[levelId])}`,
+        { method: 'DELETE' }
+      );
+    } catch (err) {
+      if (err.code !== 404) throw err;
+    }
+    rememberPush(res?.git);
+    delete cloudBase[levelId];
+    persistSavedState();
+    setCloudStatus('ok');
+    return res;
+  });
+}
+
+function openCloudModal() {
+  els.cloudWorkerUrl.value = cloudConfig.workerUrl || DEFAULT_WORKER_URL;
+  els.cloudApiKey.value = cloudConfig.apiKey;
+  els.btnDisconnectCloud.style.display = cloudConfig.workerUrl ? '' : 'none';
+  renderCloudPending();
+  els.cloudModal.classList.remove('hidden');
+}
+
+function renderCloudPending() {
+  const box = els.cloudPendingBox;
+  if (!box) return;
+  const { changed, deletedIds } = cloudConfig.workerUrl ? getUnsynced() : { changed: [], deletedIds: [] };
+  const pending = changed.filter((l) => !cloudConflictIds.has(l.id));
+  const conflicts = state.levels.filter((l) => cloudConflictIds.has(l.id));
+  box.innerHTML = '';
+  conflicts.forEach((level) => {
+    const row = document.createElement('div');
+    row.className = 'val-item err cloud-pending-row';
+    row.innerHTML = `<span><strong>${escapeHtml(level.levelName)}</strong> changed here and in the cloud</span>
+      <button type="button" class="btn btn-secondary btn-xs">Choose version…</button>`;
+    row.querySelector('button').addEventListener('click', () => openConflictModal(level.id));
+    box.appendChild(row);
+  });
+  if (pending.length + deletedIds.length === 0) return;
+  const parts = [];
+  if (pending.length) parts.push(`Saved in this browser only: ${pending.map((l) => l.levelName).join(', ')}`);
+  if (deletedIds.length) parts.push(`${deletedIds.length} level(s) deleted here but still in the cloud`);
+  const row = document.createElement('div');
+  row.className = 'val-item warn cloud-pending-row';
+  row.innerHTML = `<span>${escapeHtml(parts.join(' · '))}</span>
+    <button type="button" class="btn btn-primary btn-xs">Push all</button>`;
+  row.querySelector('button').addEventListener('click', pushAllPending);
+  box.appendChild(row);
+}
+
+async function pushAllPending() {
+  const { changed, deletedIds } = getUnsynced();
+  const pending = changed.filter((l) => !cloudConflictIds.has(l.id));
+  let done = 0;
+  try {
+    for (const level of pending) {
+      try {
+        const res = await pushLevelToCloud(level.id, `chore(levels): save ${level.levelName} via Web Editor`);
+        if (res?.isStoredAsSent) done++;
+        else warnOutdatedWorker();
+      } catch (err) {
+        if (err.code !== 409) throw err;
+      }
+      renderCloudPending();
+    }
+    for (const id of deletedIds) {
+      try {
+        await deleteLevelFromCloud(id);
+        done++;
+      } catch (err) {
+        if (err.code !== 409) throw err;
+        restoreCloudLevel(id, err.cloudLevel);
+      }
+    }
+    toast(`Pushed ${done} change(s) → deploy`, 'ok');
+  } catch (err) {
+    toast(`Pushed ${done} change(s), then failed: ${err.message}`, 'err');
   }
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(errText || `HTTP ${res.status}`);
+  updateCloudButton();
+  renderCloudPending();
+}
+
+function warnOutdatedWorker() {
+  toast('The cloud did not store every field (difficulty). The Worker needs to be redeployed.', 'err');
+}
+
+// Deleted here, but someone changed it meanwhile: their work wins over the deletion
+function restoreCloudLevel(levelId, cloudLevel) {
+  delete cloudBase[levelId];
+  if (!cloudLevel) return;
+  state.levels.push(cloudLevel);
+  cloudBase[levelId] = levelFingerprint(cloudLevel);
+  persistSavedState();
+  renderTopbar();
+  toast(`"${cloudLevel.levelName}" was changed in the cloud, so it was restored instead of deleted`, 'err');
+}
+
+function openConflictModal(levelId) {
+  const mine = levelId === state.activeLevelId ? getActiveLevel() : state.levels.find((l) => l.id === levelId);
+  if (!mine) return;
+  const theirs = cloudCopies.get(levelId);
+  const describe = (level) => {
+    if (!level) return 'Deleted in the cloud';
+    const items = level.boxQueue.reduce((sum, box) => sum + box.capacity, 0);
+    return `${escapeHtml(level.levelName)} · ${level.moveLimit} moves · ${level.cabinets.length} cabinets · ${
+      level.boxQueue.length
+    } boxes (${items} items) · ${difficultyLabel(level.difficulty)}`;
+  };
+  els.conflictBody.innerHTML = `
+    <p class="empty-hint" style="margin-bottom:10px"><strong>${escapeHtml(mine.levelName)}</strong> was changed in the cloud after your last sync. The version you do not keep goes to 🕘 History.</p>
+    <div class="conflict-version"><span class="field-label">Yours</span>${describe(mine)}</div>
+    <div class="conflict-version"><span class="field-label">Cloud</span>${describe(theirs)}</div>
+  `;
+  els.btnConflictUseMine.onclick = () => resolveConflict(levelId, 'mine');
+  els.btnConflictUseCloud.onclick = () => resolveConflict(levelId, 'cloud');
+  els.conflictModal.classList.remove('hidden');
+}
+
+async function resolveConflict(levelId, choice) {
+  const idx = state.levels.findIndex((l) => l.id === levelId);
+  if (idx === -1) return;
+  const isActive = levelId === state.activeLevelId;
+  const mine = isActive ? cloneData(getActiveLevel()) : state.levels[idx];
+  const theirs = cloudCopies.get(levelId);
+  els.conflictModal.classList.add('hidden');
+
+  if (choice === 'cloud') {
+    recordVersionSnapshot(mine, 'My version (replaced by cloud)');
+    if (theirs) {
+      state.levels[idx] = theirs;
+      cloudBase[levelId] = levelFingerprint(theirs);
+    } else {
+      state.levels.splice(idx, 1);
+      delete cloudBase[levelId];
+      if (isActive) state.activeLevelId = state.levels[0].id;
+    }
+    clearConflict(levelId);
+    if (isActive) {
+      state.selectedSlot = null;
+      loadWorkingLevelFromSaved();
+    }
+    persistSavedState();
+    renderAll();
+    toast('Using the cloud version', 'ok');
+  } else {
+    if (isActive) state.levels[idx] = cloneData(getActiveLevel());
+    if (theirs) {
+      recordVersionSnapshot(theirs, 'Cloud version (replaced by mine)');
+      cloudBase[levelId] = levelFingerprint(theirs);
+    } else {
+      delete cloudBase[levelId];
+    }
+    await pushSavedLevel(levelId, `chore(levels): save ${mine.levelName} via Web Editor (conflict resolved)`);
   }
-  return res.json();
+  updateCloudButton();
+  renderCloudPending();
+}
+
+// Pushes a level already saved in this browser and reports the outcome
+async function pushSavedLevel(levelId, commitMessage, successText = 'Saved') {
+  const name = state.levels.find((l) => l.id === levelId)?.levelName;
+  if (!cloudConfig.workerUrl) {
+    toast(`${successText} "${name}"`, 'ok');
+    return;
+  }
+  try {
+    const res = await pushLevelToCloud(levelId, commitMessage);
+    if (res && !res.isStoredAsSent) warnOutdatedWorker();
+    else toast(`${successText} "${name}" → deploy (${res?.git?.commitSha || 'ok'})`, 'ok');
+  } catch (err) {
+    if (err.code === 409) {
+      openConflictModal(levelId);
+      return;
+    }
+    toast(`${successText} "${name}" in this browser only: ${err.message}`, 'err');
+    if (err.code === 401) {
+      openCloudModal();
+      els.cloudApiKey.focus();
+    }
+  } finally {
+    updateCloudButton();
+    updateSaveButtons();
+  }
+}
+
+function findSameNamedLevel(name, exceptId = null) {
+  const key = name.trim().toLowerCase();
+  return state.levels.find((l) => l.id !== exceptId && l.levelName.trim().toLowerCase() === key);
+}
+
+function nextFreeLevelName() {
+  let number = state.levels.length + 1;
+  const nameOf = (n) => `Level_${String(n).padStart(2, '0')}`;
+  while (findSameNamedLevel(nameOf(number))) number++;
+  return nameOf(number);
 }
 
 async function commitWorkingLevel() {
-  if (!workingLevel) return;
+  if (!workingLevel || !isLevelDirty()) return;
+  if (!workingLevel.levelName.trim()) {
+    toast('Enter a level name first', 'err');
+    return;
+  }
+  if (findSameNamedLevel(workingLevel.levelName, workingLevel.id)) {
+    toast(`Another level is already named "${workingLevel.levelName}"`, 'err');
+    return;
+  }
   const idx = state.levels.findIndex((l) => l.id === state.activeLevelId);
   const committed = cloneData(workingLevel);
   if (idx !== -1) {
@@ -550,27 +916,8 @@ async function commitWorkingLevel() {
   lastSavedAt = Date.now();
   recordVersionSnapshot(committed, cloudConfig.workerUrl ? 'Cloud + Local Save' : 'Local Save');
   renderTopbar();
-  updateSaveButtons();
-
-  if (cloudConfig.workerUrl) {
-    if (els.btnSaveLevel) els.btnSaveLevel.textContent = '☁ Saving...';
-    try {
-      const res = await pushLevelToCloud(committed);
-      toast(`Saved "${committed.levelName}" → deploy (${res?.git?.commitSha || 'ok'})`, 'ok');
-    } catch (err) {
-      toast(`Saved locally, but Cloud commit failed: ${err.message}`, 'err');
-      if (err.code === 401 && els.cloudModal) {
-        els.cloudWorkerUrl.value = cloudConfig.workerUrl || DEFAULT_WORKER_URL;
-        els.cloudApiKey.value = cloudConfig.apiKey;
-        els.cloudModal.classList.remove('hidden');
-        els.cloudApiKey.focus();
-      }
-    } finally {
-      updateSaveButtons();
-    }
-  } else {
-    toast(`Saved "${committed.levelName}"`, 'ok');
-  }
+  if (cloudConfig.workerUrl && els.btnSaveLevel) els.btnSaveLevel.textContent = '☁ Saving...';
+  await pushSavedLevel(committed.id);
 }
 
 function discardWorkingLevel() {
@@ -628,12 +975,15 @@ function persistSavedState() {
         levels: state.levels,
         activeLevelId: state.activeLevelId,
         jsonFormat: state.jsonFormat,
-        builtinUpdatedAt: getBuiltinLevelsUpdatedAt()
+        cloudBase,
+        cloudUpdatedAt: lastCloudUpdatedAt || storedCloudUpdatedAt
       })
     );
   } catch (e) {
     console.warn('Could not persist state to localStorage:', e);
+    toast('This browser could not store your levels (storage full). Export them before closing.', 'err');
   }
+  updateCloudButton();
 }
 
 // Draft edit hook: does NOT apply edits to state.levels until Save is clicked
@@ -688,38 +1038,36 @@ function mergeBuiltinCategories(existingCategories) {
   return hydrated;
 }
 
+// Older versions did not store what the cloud last held: treat known levels as in step with it
+function readStoredCloudBase(parsed) {
+  if (parsed.cloudBase && typeof parsed.cloudBase === 'object') return parsed.cloudBase;
+  const builtinIds = new Set(createDefaultLevels().map((l) => l.id));
+  return fingerprintAll(state.levels.filter((l) => builtinIds.has(l.id)));
+}
+
 function loadState() {
   const latestBuiltinAt = getBuiltinLevelsUpdatedAt();
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      const builtinChanged = latestBuiltinAt && parsed.builtinUpdatedAt !== latestBuiltinAt;
-      if (
-        !builtinChanged &&
-        Array.isArray(parsed.categories) &&
-        Array.isArray(parsed.levels) &&
-        parsed.levels.length
-      ) {
-        state.categories = mergeBuiltinCategories(parsed.categories);
-        state.levels = parsed.levels.map(normalizeLevel);
-        state.activeLevelId = parsed.activeLevelId || state.levels[0].id;
-        state.jsonFormat = parsed.jsonFormat || 'embedded';
-        loadWorkingLevelFromSaved();
-        return;
-      }
-      if (builtinChanged && parsed.activeLevelId) {
-        state.categories = Array.isArray(parsed.categories)
-          ? mergeBuiltinCategories(parsed.categories)
-          : createDefaultCategories();
-        state.levels = createDefaultLevels();
-        const stillExists = state.levels.some((l) => l.id === parsed.activeLevelId);
-        state.activeLevelId = stillExists ? parsed.activeLevelId : state.levels[0].id;
-        state.jsonFormat = parsed.jsonFormat || 'embedded';
-        loadWorkingLevelFromSaved();
+    const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (Array.isArray(parsed?.levels) && parsed.levels.length) {
+      state.categories = Array.isArray(parsed.categories)
+        ? mergeBuiltinCategories(parsed.categories)
+        : createDefaultCategories();
+      state.levels = parsed.levels.map(normalizeLevel);
+      state.jsonFormat = parsed.jsonFormat || 'embedded';
+      cloudBase = readStoredCloudBase(parsed);
+      state.activeLevelId = state.levels.some((l) => l.id === parsed.activeLevelId)
+        ? parsed.activeLevelId
+        : state.levels[0].id;
+      loadWorkingLevelFromSaved();
+
+      storedCloudUpdatedAt = parsed.cloudUpdatedAt || parsed.builtinUpdatedAt || '';
+      if (latestBuiltinAt && latestBuiltinAt > storedCloudUpdatedAt) {
+        mergeIncomingLevels(createDefaultLevels());
+        storedCloudUpdatedAt = latestBuiltinAt;
         persistSavedState();
-        return;
       }
+      return;
     }
   } catch (e) {
     console.warn('Resetting state due to load error:', e);
@@ -727,6 +1075,8 @@ function loadState() {
   state.categories = createDefaultCategories();
   state.levels = createDefaultLevels();
   state.activeLevelId = state.levels[0].id;
+  cloudBase = fingerprintAll(state.levels);
+  storedCloudUpdatedAt = latestBuiltinAt || '';
   loadWorkingLevelFromSaved();
 }
 
@@ -833,7 +1183,14 @@ function updateVisualErrorsToggleStates() {
   }
 }
 
-function renderWinrateReportIntoCard(rep) {
+function difficultyMismatchHtml(winRate, difficulty) {
+  const measured = difficultyOfWinRate(winRate);
+  if (!difficulty || measured === difficulty) return '';
+  const measuredText = measured ? difficultyLabel(measured) : 'harder than Super Hard';
+  return `<div class="val-item warn">⚠ Set to ${difficultyLabel(difficulty)}, but plays like ${measuredText}</div>`;
+}
+
+function renderWinrateReportIntoCard(rep, difficulty) {
   els.winrateDiffBadge.className = `badge ${rep.difficulty.cls}`;
   els.winrateDiffBadge.textContent = rep.difficulty.label;
 
@@ -854,7 +1211,7 @@ function renderWinrateReportIntoCard(rep) {
       </div>
       <div class="winrate-stat">
         <span>Avg Buffer Peak</span>
-        <strong>${rep.avgBufferPeak} / 4</strong>
+        <strong>${rep.avgBufferPeak} / 3</strong>
       </div>
       <div class="winrate-stat">
         <span>Deadlocks</span>
@@ -865,6 +1222,7 @@ function renderWinrateReportIntoCard(rep) {
         <strong>${rep.outOfMoves}</strong>
       </div>
     </div>
+    ${rep.strategy === 'human' ? difficultyMismatchHtml(rep.winRate, difficulty) : ''}
     ${visualHtml}
   `;
 }
@@ -875,7 +1233,7 @@ function runCurrentLevelWinrate() {
   const trials = Math.min(500, Math.max(10, Number(els.botTrialsInput?.value) || 100));
   const visualErrors = els.botVisualErrors ? els.botVisualErrors.checked : true;
   const rep = evaluateLevelWinrate(level, state.categories, { trials, strategy, visualErrors });
-  renderWinrateReportIntoCard(rep);
+  renderWinrateReportIntoCard(rep, level.difficulty);
 }
 
 function openAutoFillModal() {
@@ -1002,49 +1360,63 @@ async function runSmartAutoFillSearch() {
   }
 }
 
-function runAllLevelsBenchmark() {
+function openLevelFromBenchmark(levelId) {
+  if (!confirmDiscardIfDirty()) return;
+  state.activeLevelId = levelId;
+  state.selectedSlot = null;
+  loadWorkingLevelFromSaved();
+  els.benchmarkModal.classList.add('hidden');
+  renderAll();
+  runCurrentLevelWinrate();
+}
+
+function createBenchmarkRow(level, report, solution) {
+  const tr = document.createElement('tr');
+  const barColor = getWinrateColor(report.winRate);
+  const measured = difficultyOfWinRate(report.winRate);
+  const isMismatch = report.strategy === 'human' && level.difficulty && level.difficulty !== measured;
+  const minMoves = solution.status === 'solvable' ? solution.minMoves ?? '?' : solution.status === 'unknown' ? '?' : 'none';
+  tr.innerHTML = `
+    <td><button type="button" class="benchmark-level-btn">${escapeHtml(level.levelName)}</button></td>
+    <td>
+      <div class="benchmark-bar-cell">
+        <div class="winrate-bar"><div class="winrate-bar-fill" style="width:${report.winRate}%;background:${barColor}"></div></div>
+        <strong style="color:${barColor};min-width:42px;text-align:right">${report.winRate}%</strong>
+      </div>
+    </td>
+    <td><span class="badge ${report.difficulty.cls}">${report.difficulty.label}</span></td>
+    <td><span class="${isMismatch ? 'badge badge-warn' : 'muted'}" ${isMismatch ? 'title="Plays differently from the difficulty set on the level"' : ''}>${isMismatch ? '⚠ ' : ''}${difficultyLabel(level.difficulty)}</span></td>
+    <td>${report.wins} / ${report.deadlocks} / ${report.outOfMoves}</td>
+    <td>${minMoves} / ${report.avgMovesOnWin ?? '—'} / ${report.moveLimit}</td>
+    <td>${report.avgBufferPeak}</td>
+  `;
+  tr.querySelector('.benchmark-level-btn').addEventListener('click', () => openLevelFromBenchmark(level.id));
+  return tr;
+}
+
+async function runAllLevelsBenchmark() {
+  const run = ++benchmarkRun;
   const strategy = els.botStrategySelect?.value || 'smart';
   const trials = Math.min(200, Math.max(10, Number(els.botTrialsInput?.value) || 50));
   const visualErrors = els.botVisualErrors ? els.botVisualErrors.checked : true;
-  const results = evaluateAllLevels(state.levels, state.categories, { trials, strategy, visualErrors });
-
-  const avgWin =
-    results.length > 0
-      ? (results.reduce((s, r) => s + r.winRate, 0) / results.length).toFixed(1)
-      : '0.0';
-  const visualTag = strategy === 'human' ? (visualErrors ? ' · 👁 Visual On' : ' · 👁 Visual Off') : '';
-  els.benchmarkSummaryLabel.textContent = `${results.length} levels · ${trials} trials each · ${
-    strategy === 'human' ? 'Human Bot' : strategy === 'smart' ? 'Smart Bot' : 'Casual Bot'
-  }${visualTag} · Avg Winrate: ${avgWin}%`;
+  const levels = [...state.levels];
+  let totalWinRate = 0;
 
   els.benchmarkTableBody.innerHTML = '';
-  results.forEach((r) => {
-    const tr = document.createElement('tr');
-    const barColor = getWinrateColor(r.winRate);
-    tr.innerHTML = `
-      <td><button type="button" class="benchmark-level-btn" data-lvl-id="${r.levelId}">${escapeHtml(r.levelName)}</button></td>
-      <td>
-        <div class="benchmark-bar-cell">
-          <div class="winrate-bar"><div class="winrate-bar-fill" style="width:${r.winRate}%;background:${barColor}"></div></div>
-          <strong style="color:${barColor};min-width:42px;text-align:right">${r.winRate}%</strong>
-        </div>
-      </td>
-      <td><span class="badge ${r.difficulty.cls}">${r.difficulty.label}</span></td>
-      <td>${r.wins} / ${r.deadlocks} / ${r.outOfMoves}</td>
-      <td>${r.avgMovesOnWin !== null ? r.avgMovesOnWin : '—'} / ${r.moveLimit}</td>
-      <td>${r.avgBufferPeak}</td>
-    `;
-    tr.querySelector('.benchmark-level-btn').addEventListener('click', () => {
-      if (!confirmDiscardIfDirty()) return;
-      state.activeLevelId = r.levelId;
-      state.selectedSlot = null;
-      loadWorkingLevelFromSaved();
-      els.benchmarkModal.classList.add('hidden');
-      renderAll();
-      runCurrentLevelWinrate();
-    });
-    els.benchmarkTableBody.appendChild(tr);
-  });
+  for (let i = 0; i < levels.length; i++) {
+    els.benchmarkSummaryLabel.textContent = `Evaluating ${i + 1} / ${levels.length}…`;
+    const report = evaluateLevelWinrate(levels[i], state.categories, { trials, strategy, visualErrors });
+    const solution = await solveInBackground(levels[i]);
+    // Lets the page repaint between levels; a newer run or closing the window stops this one
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    if (run !== benchmarkRun || els.benchmarkModal.classList.contains('hidden')) return;
+    totalWinRate += report.winRate;
+    els.benchmarkTableBody.appendChild(createBenchmarkRow(levels[i], report, solution));
+  }
+
+  const visualTag = strategy === 'human' ? (visualErrors ? ' · 👁 Visual On' : ' · 👁 Visual Off') : '';
+  const botName = strategy === 'human' ? 'Human Bot' : strategy === 'smart' ? 'Smart Bot' : 'Casual Bot';
+  els.benchmarkSummaryLabel.textContent = `${levels.length} levels · ${trials} trials each · ${botName}${visualTag} · Avg Winrate: ${(totalWinRate / levels.length).toFixed(1)}%`;
 }
 
 function renderTopbar() {
@@ -1061,6 +1433,65 @@ function renderTopbar() {
   els.levelNameInput.value = level.levelName;
   els.btnDeleteLevel.disabled = state.levels.length <= 1;
   updateSaveButtons();
+}
+
+function createSpriteChip(cat, idx, ownerName) {
+  const spriteName = cat.itemSprites[idx];
+  const chip = document.createElement('button');
+  const isActive = state.brush.categoryId === cat.id && state.brush.spriteIndex === idx;
+  chip.className = `sprite-chip ${isActive ? 'active' : ''}`;
+  chip.title = `${ownerName} [${idx}] (${spriteName}) — Click to select or drag into a cabinet slot`;
+  chip.draggable = true;
+  const preview = cat.spritePreviews?.[idx];
+  chip.innerHTML = preview ? `<img src="${preview}" alt="" loading="lazy" />` : `${idx}`;
+  chip.addEventListener('click', () => {
+    state.brush = { categoryId: cat.id, spriteIndex: idx };
+    if (state.toolMode === 'inspect') setToolMode('paint');
+    else renderCategories();
+  });
+  chip.addEventListener('dragstart', (e) => {
+    paletteDragPayload = { categoryId: cat.id, spriteIndex: idx };
+    state.brush = { categoryId: cat.id, spriteIndex: idx };
+    chip.classList.add('dragging-chip');
+    els.cabinetGrid.classList.add('is-dragging-palette');
+    e.dataTransfer.effectAllowed = 'copy';
+    e.dataTransfer.setData('text/plain', `palette:${cat.id}:${idx}`);
+  });
+  chip.addEventListener('dragend', () => {
+    paletteDragPayload = null;
+    chip.classList.remove('dragging-chip');
+    els.cabinetGrid.classList.remove('is-dragging-palette');
+    els.cabinetGrid.querySelectorAll('.drag-over').forEach((el) => el.classList.remove('drag-over'));
+  });
+  return chip;
+}
+
+function createSpriteGrid(cat, children) {
+  const grid = document.createElement('div');
+  grid.className = 'sprite-grid';
+  cat.itemSprites.forEach((_, idx) => grid.appendChild(createSpriteChip(cat, idx, cat.displayName)));
+  if (cat.itemSprites.length > 0) return grid;
+  if (children.length === 0) {
+    grid.innerHTML = '<div class="cat-parent-empty-hint">No sprites — edit to assign child categories</div>';
+  }
+  children.forEach((child) => {
+    const subLabel = document.createElement('div');
+    subLabel.className = 'cat-parent-sublabel';
+    subLabel.textContent = `↳ ${child.displayName}`;
+    grid.appendChild(subLabel);
+    child.itemSprites.forEach((_, idx) =>
+      grid.appendChild(createSpriteChip(child, idx, `${cat.displayName} → ${child.displayName}`))
+    );
+  });
+  return grid;
+}
+
+function getUsedCategoryIds(level) {
+  const ids = new Set(level.boxQueue.map((box) => box.categoryId));
+  level.cabinets.forEach((cab) =>
+    cab.slots.forEach((slot) => slot.items.forEach((it) => it.categoryId && ids.add(it.categoryId)))
+  );
+  return ids;
 }
 
 function renderCategories() {
@@ -1082,16 +1513,22 @@ function renderCategories() {
     `;
   }
 
-  // Category list
+  // Category list: only open cards hold their sprites, so the page stays light
   const query = (els.categorySearchInput?.value || '').trim().toLowerCase();
+  const usedIds = els.onlyUsedCategories?.checked ? getUsedCategoryIds(getActiveLevel()) : null;
+  const visibleCats = state.categories.filter(
+    (c) => (!query || c.displayName.toLowerCase().includes(query)) && (!usedIds || usedIds.has(c.id))
+  );
+  const opensMatches = query && visibleCats.length <= MAX_AUTO_OPEN_CATEGORIES;
   els.categoryList.innerHTML = '';
-  const visibleCats = query
-    ? state.categories.filter((c) => c.displayName.toLowerCase().includes(query))
-    : state.categories;
+  if (visibleCats.length === 0) {
+    els.categoryList.innerHTML = '<p class="empty-hint">No matching categories.</p>';
+  }
   visibleCats.forEach((cat) => {
     const isSelectedCat = cat.id === state.brush.categoryId;
+    const isOpen = opensMatches || openCategoryIds.has(cat.id);
     const card = document.createElement('div');
-    card.className = `category-card ${isSelectedCat ? 'selected' : ''}`;
+    card.className = `category-card ${isSelectedCat ? 'selected' : ''} ${isOpen ? 'is-open' : ''}`;
     card.style.setProperty('--cat-color', cat.color);
 
     const parentCat = cat.parentId ? getCategory(cat.parentId) : null;
@@ -1101,100 +1538,35 @@ function renderCategories() {
       : children.length > 0
         ? `<span class="cat-parent-badge is-parent" title="Parent of: ${escapeHtml(children.map((c) => c.displayName).join(', '))}">📁 ${children.length}</span>`
         : '';
+    const thumb = [cat, ...children].map((c) => c.spritePreviews?.[0]).find(Boolean);
 
     const header = document.createElement('div');
     header.className = 'category-card-header';
     header.innerHTML = `
-      <span class="cat-dot" style="background:${cat.color}"></span>
-      <span class="cat-name" title="${escapeHtml(cat.displayName)}">${escapeHtml(cat.displayName)}</span>
+      <button type="button" class="cat-toggle" aria-expanded="${isOpen}" title="${isOpen ? 'Hide' : 'Show'} sprites">
+        <span class="cat-caret" aria-hidden="true">${isOpen ? '▾' : '▸'}</span>
+        ${thumb ? `<img class="cat-thumb" src="${thumb}" alt="" loading="lazy" />` : ''}
+        <span class="cat-dot" style="background:${cat.color}"></span>
+        <span class="cat-name" title="${escapeHtml(cat.displayName)}">${escapeHtml(cat.displayName)}</span>
+      </button>
       ${hierarchyBadge}
-      <span class="cat-count">${cat.itemSprites.length} spr</span>
-      <button class="icon-btn" title="Edit category">✎</button>
+      <button type="button" class="icon-btn cat-edit" title="Edit category">✎</button>
     `;
-    header.querySelector('button').addEventListener('click', (e) => {
-      e.stopPropagation();
-      openCategoryModal(cat.id);
+    header.querySelector('.cat-toggle').addEventListener('click', () => {
+      if (openCategoryIds.has(cat.id)) openCategoryIds.delete(cat.id);
+      else openCategoryIds.add(cat.id);
+      renderCategories();
     });
+    header.querySelector('.cat-edit').addEventListener('click', () => openCategoryModal(cat.id));
     card.appendChild(header);
-
-    const grid = document.createElement('div');
-    grid.className = 'sprite-grid';
-    if (cat.itemSprites.length === 0 && children.length > 0) {
-      // Parent group: render child sprites right here so designers can paint/drag items belonging to this parent group
-      children.forEach((childCat) => {
-        const subLabel = document.createElement('div');
-        subLabel.className = 'cat-parent-sublabel';
-        subLabel.textContent = `↳ ${childCat.displayName}`;
-        grid.appendChild(subLabel);
-        childCat.itemSprites.forEach((spriteName, idx) => {
-          const chip = document.createElement('button');
-          const isActive = state.brush.categoryId === childCat.id && state.brush.spriteIndex === idx;
-          chip.className = `sprite-chip ${isActive ? 'active' : ''}`;
-          chip.title = `${cat.displayName} → ${childCat.displayName} [${idx}] (${spriteName}) — Click to select or drag into a cabinet slot`;
-          chip.draggable = true;
-          const preview = childCat.spritePreviews?.[idx];
-          chip.innerHTML = preview ? `<img src="${preview}" alt="" />` : `${idx}`;
-          chip.addEventListener('click', () => {
-            state.brush = { categoryId: childCat.id, spriteIndex: idx };
-            if (state.toolMode === 'inspect') setToolMode('paint');
-            else renderCategories();
-          });
-          chip.addEventListener('dragstart', (e) => {
-            paletteDragPayload = { categoryId: childCat.id, spriteIndex: idx };
-            state.brush = { categoryId: childCat.id, spriteIndex: idx };
-            chip.classList.add('dragging-source');
-            els.cabinetGrid.classList.add('is-dragging-palette');
-            e.dataTransfer.effectAllowed = 'copy';
-            e.dataTransfer.setData('text/plain', `palette:${childCat.id}:${idx}`);
-          });
-          chip.addEventListener('dragend', () => {
-            paletteDragPayload = null;
-            chip.classList.remove('dragging-source');
-            els.cabinetGrid.classList.remove('is-dragging-palette');
-            els.cabinetGrid.querySelectorAll('.drag-over').forEach((el) => el.classList.remove('drag-over'));
-          });
-          grid.appendChild(chip);
-        });
-      });
-    } else if (cat.itemSprites.length === 0) {
-      grid.innerHTML = '<div class="cat-parent-empty-hint">No sprites — edit to assign child categories</div>';
-    }
-    cat.itemSprites.forEach((spriteName, idx) => {
-      const chip = document.createElement('button');
-      const isActive = isSelectedCat && state.brush.spriteIndex === idx;
-      chip.className = `sprite-chip ${isActive ? 'active' : ''}`;
-      chip.title = `${cat.displayName} [${idx}] (${spriteName}) — Click to select or drag into a cabinet slot`;
-      chip.draggable = true;
-      const preview = cat.spritePreviews?.[idx];
-      chip.innerHTML = preview ? `<img src="${preview}" alt="" />` : `${idx}`;
-      chip.addEventListener('click', () => {
-        state.brush = { categoryId: cat.id, spriteIndex: idx };
-        renderCategories();
-      });
-      chip.addEventListener('dragstart', (e) => {
-        paletteDragPayload = { categoryId: cat.id, spriteIndex: idx };
-        state.brush = { categoryId: cat.id, spriteIndex: idx };
-        chip.classList.add('dragging-chip');
-        els.cabinetGrid.classList.add('is-dragging-palette');
-        e.dataTransfer.effectAllowed = 'copy';
-        e.dataTransfer.setData('text/plain', `palette:${cat.id}:${idx}`);
-      });
-      chip.addEventListener('dragend', () => {
-        paletteDragPayload = null;
-        chip.classList.remove('dragging-chip');
-        els.cabinetGrid.classList.remove('is-dragging-palette');
-        els.cabinetGrid.querySelectorAll('.drag-over').forEach((el) => el.classList.remove('drag-over'));
-      });
-      grid.appendChild(chip);
-    });
-
-    card.appendChild(grid);
+    if (isOpen) card.appendChild(createSpriteGrid(cat, children));
     els.categoryList.appendChild(card);
   });
 }
 
 function renderParams() {
   const level = getActiveLevel();
+  els.inputDifficulty.value = level.difficulty || '';
   els.inputMoveLimit.value = level.moveLimit;
   els.inputColumns.value = level.columns;
   els.inputVisibleBoxes.value = level.visibleBoxCount;
@@ -2601,6 +2973,7 @@ function renderSlotInspector() {
 function renderValidation() {
   const level = getActiveLevel();
   const report = validateLevel(level, state.categories);
+  scheduleSolve();
 
   els.validationBadge.className = `badge badge-${report.status}`;
   els.validationBadge.textContent =
@@ -2643,6 +3016,7 @@ function renderValidation() {
     infoDiv.textContent = `ℹ ${report.info.cabinets} cabinets · ${report.totalItems} items · ${report.info.boxes} boxes · +${report.info.bufferMoves} buffer moves`;
     els.validationList.appendChild(infoDiv);
   }
+  let visualRiskRow = null;
   if (report.visualRisk) {
     const vr = report.visualRisk;
     const meta = getVisualRiskMeta(vr.riskLevel);
@@ -2656,10 +3030,10 @@ function renderValidation() {
           .join(' · ')
       : '';
     vrDiv.innerHTML = `
-      <div><span class="badge ${meta.cls}">👁 Visual Risk: ${meta.label} (${Math.round(vr.score || 0)})</span></div>
+      <div title="Design hint only: does not affect the validation status"><span class="badge ${meta.cls}">👁 Look-alike items: ${meta.label} (${Math.round(vr.score || 0)})</span></div>
       ${pairsText ? `<div class="val-visual-risk-pairs">${pairsText}</div>` : ''}
     `;
-    els.validationList.appendChild(vrDiv);
+    visualRiskRow = vrDiv;
   }
   if (report.issues.length === 0) {
     const okDiv = document.createElement('div');
@@ -2678,6 +3052,110 @@ function renderValidation() {
       }
       els.validationList.appendChild(div);
     });
+  }
+  if (visualRiskRow) els.validationList.appendChild(visualRiskRow);
+}
+
+// Solver & move limit suggestion
+function solveInBackground(level) {
+  if (!solverWorker) {
+    solverWorker = new Worker(new URL('./solverWorker.js', import.meta.url), { type: 'module' });
+    solverWorker.addEventListener('message', ({ data }) => {
+      solverRequests.get(data.requestId)?.(data.result);
+      solverRequests.delete(data.requestId);
+    });
+    solverWorker.addEventListener('error', () => {
+      solverRequests.forEach((resolve) => resolve({ status: 'unknown' }));
+      solverRequests.clear();
+    });
+  }
+  const requestId = ++solverRequestId;
+  return new Promise((resolve) => {
+    solverRequests.set(requestId, resolve);
+    solverWorker.postMessage({ requestId, level, categories: slimCategories() });
+  });
+}
+
+// The solver only needs the hierarchy, not the preview images
+function slimCategories() {
+  return state.categories.map(({ id, parentId }) => ({ id, parentId }));
+}
+
+function scheduleSolve() {
+  clearTimeout(solveTimer);
+  const key = levelFingerprint(getActiveLevel());
+  if (key === solvedKey) return;
+  solvedKey = key;
+  els.moveSuggestion.innerHTML = '';
+  els.solverResult.className = 'val-item info';
+  els.solverResult.textContent = 'Finding minimum moves…';
+  solveTimer = setTimeout(async () => {
+    const level = cloneData(getActiveLevel());
+    const result = await solveInBackground(level);
+    if (solvedKey === key) renderSolverResult(result, level.moveLimit);
+  }, SOLVE_DELAY_MS);
+}
+
+function describeSolution(result, moveLimit) {
+  if (result.status === 'unsolvable') {
+    return { cls: 'err', text: '✕ Cannot be solved with 3 open holding slots, whatever the move limit' };
+  }
+  if (result.status === 'unknown') return { cls: 'info', text: 'ℹ Too complex to check for a solution' };
+  if (result.minMoves === null) return { cls: 'ok', text: '✓ Solvable (minimum moves not found in time)' };
+  const spare = moveLimit - result.minMoves;
+  return spare < 0
+    ? { cls: 'err', text: `✕ Needs at least ${result.minMoves} moves, limit is ${moveLimit}` }
+    : { cls: 'ok', text: `✓ Minimum moves: ${result.minMoves} · limit ${moveLimit} (+${spare})` };
+}
+
+function renderSolverResult(result, moveLimit) {
+  const { cls, text } = describeSolution(result, moveLimit);
+  els.solverResult.className = `val-item ${cls}`;
+  els.solverResult.textContent = text;
+}
+
+async function suggestMovesForActiveLevel() {
+  const level = cloneData(getActiveLevel());
+  const key = levelFingerprint(level);
+  els.btnSuggestMoves.disabled = true;
+  els.moveSuggestion.innerHTML = '<div class="val-item info">Playing 300 games with the Human Bot…</div>';
+  await new Promise((resolve) => setTimeout(resolve, 20));
+  try {
+    const solution = await solveInBackground(level);
+    const totalItems = level.boxQueue.reduce((sum, box) => sum + box.capacity, 0);
+    // A roomy limit shows how many moves wins really take
+    const roomy = { ...level, moveLimit: Math.max(totalItems * 3, level.moveLimit) };
+    const report = evaluateLevelWinrate(roomy, state.categories, { trials: 300, strategy: 'human' });
+    if (levelFingerprint(getActiveLevel()) !== key) {
+      els.moveSuggestion.innerHTML = '';
+      return;
+    }
+    const suggested = suggestMoveLimit({
+      difficulty: level.difficulty,
+      winMoves: report.winMoves,
+      minMoves: solution.minMoves
+    });
+    if (!suggested) {
+      els.moveSuggestion.innerHTML = '<div class="val-item err">✕ The Human Bot never won, so there is nothing to base a limit on</div>';
+      return;
+    }
+    const check = evaluateLevelWinrate({ ...level, moveLimit: suggested }, state.categories, { trials: 300, strategy: 'human' });
+    const tier = difficultyLabel(level.difficulty || 'normal');
+    els.moveSuggestion.innerHTML = `
+      <div class="val-item info move-suggestion-row">
+        <span>For ${tier}: <strong>${suggested} moves</strong> (Human Bot wins ${check.winRate}%). 90% of its wins take up to ${report.winMoves.p90} moves.</span>
+        ${suggested === level.moveLimit ? '' : `<button type="button" class="btn btn-primary btn-xs">Use ${suggested}</button>`}
+      </div>
+      ${difficultyMismatchHtml(check.winRate, level.difficulty)}`;
+    els.moveSuggestion.querySelector('button')?.addEventListener('click', () => {
+      pushHistory();
+      getActiveLevel().moveLimit = suggested;
+      saveState();
+      renderParams();
+      renderValidation();
+    });
+  } finally {
+    els.btnSuggestMoves.disabled = false;
   }
 }
 
@@ -2875,23 +3353,64 @@ function renderJsonModalContent() {
   }
 }
 
+function downloadBlob(blob, fileName) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = fileName;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function levelJsonText(level) {
+  return JSON.stringify(exportLevelToJson(level, state.categories, state.jsonFormat), null, 2);
+}
+
 function downloadActiveLevelJson() {
   if (isLevelDirty()) {
     toast('Exporting last saved level — click Save first to include new edits.', 'info');
   }
   const level = getSavedActiveLevel();
-  const obj = exportLevelToJson(level, state.categories, state.jsonFormat);
-  const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = `${level.levelName || 'Level'}.json`;
-  a.click();
-  URL.revokeObjectURL(url);
-  toast(`Exported ${a.download}`, 'ok');
+  const fileName = `${level.levelName || 'Level'}.json`;
+  downloadBlob(new Blob([levelJsonText(level)], { type: 'application/json' }), fileName);
+  toast(`Exported ${fileName}`, 'ok');
 }
 
-// Import (.json or Unity .asset)
+// One zip of saved levels: unzip it and pick the folder in Unity's importer
+function downloadAllLevels() {
+  const broken = state.levels.filter((l) => validateLevel(l, state.categories).status === 'err');
+  if (
+    broken.length > 0 &&
+    !confirm(`${broken.length} level(s) have errors and Unity will reject them: ${broken.map((l) => l.levelName).join(', ')}. Export anyway?`)
+  ) {
+    return;
+  }
+  const files = state.levels.map((level) => ({
+    name: `${level.levelName.replace(/[^a-zA-Z0-9_-]+/g, '_') || level.id}.json`,
+    text: levelJsonText(level)
+  }));
+  downloadBlob(createZip(files), 'levels.zip');
+  toast(`Exported ${files.length} saved levels${isLevelDirty() ? ' (unsaved edits not included)' : ''}`, 'ok');
+}
+
+// Import (.json or Unity .asset): kept in this browser until pushed from ☁
+function addImportedLevel(level) {
+  const sameNamed = findSameNamedLevel(level.levelName);
+  if (sameNamed) {
+    if (!confirm(`"${level.levelName}" already exists. Replace it with the imported file? (The current version goes to History)`)) {
+      return false;
+    }
+    recordVersionSnapshot(sameNamed, 'Before import');
+    level.id = sameNamed.id;
+    level.difficulty = level.difficulty ?? sameNamed.difficulty;
+    state.levels[state.levels.indexOf(sameNamed)] = level;
+  } else {
+    state.levels.push(level);
+  }
+  state.activeLevelId = level.id;
+  return true;
+}
+
 async function handleFileImport(files) {
   if (!files || !files.length) return;
   if (!confirmDiscardIfDirty()) return;
@@ -2910,20 +3429,13 @@ async function handleFileImport(files) {
         } else {
           const res = importLevelFromJson(parsed, state.categories);
           state.categories = res.categories;
-          state.levels.push(res.level);
-          state.activeLevelId = res.level.id;
-          importedLevels++;
+          if (addImportedLevel(normalizeLevel(res.level))) importedLevels++;
         }
       } else {
         const res = parseUnityAsset(text, state.categories);
         state.categories = res.categories;
-        if (res.type === 'level') {
-          state.levels.push(res.level);
-          state.activeLevelId = res.level.id;
-          importedLevels++;
-        } else {
-          importedCats++;
-        }
+        if (res.type !== 'level') importedCats++;
+        else if (addImportedLevel(normalizeLevel(res.level))) importedLevels++;
       }
     } catch (err) {
       toast(`Failed to import ${file.name}: ${err.message}`, 'err');
@@ -2931,15 +3443,16 @@ async function handleFileImport(files) {
   }
 
   state.selectedSlot = null;
-  if (importedLevels) loadWorkingLevelFromSaved();
+  loadWorkingLevelFromSaved();
   persistSavedState();
   renderAll();
 
   if (importedLevels || importedCats) {
-    toast(
-      `Imported ${importedLevels ? `${importedLevels} level(s)` : ''}${importedLevels && importedCats ? ' & ' : ''}${importedCats ? `${importedCats} category(ies)` : ''}`,
-      'ok'
-    );
+    const parts = [];
+    if (importedLevels) parts.push(`${importedLevels} level(s)`);
+    if (importedCats) parts.push(`${importedCats} category(ies)`);
+    const hint = importedLevels && cloudConfig.workerUrl ? ' — in this browser only, click ☁ to push' : '';
+    toast(`Imported ${parts.join(' & ')}${hint}`, 'ok');
   }
 }
 
@@ -2966,12 +3479,7 @@ function bindEvents() {
   });
 
   // Cloud Sync Modal
-  els.btnCloudSync?.addEventListener('click', () => {
-    els.cloudWorkerUrl.value = cloudConfig.workerUrl || DEFAULT_WORKER_URL;
-    els.cloudApiKey.value = cloudConfig.apiKey;
-    els.btnDisconnectCloud.style.display = cloudConfig.workerUrl ? '' : 'none';
-    els.cloudModal.classList.remove('hidden');
-  });
+  els.btnCloudSync?.addEventListener('click', openCloudModal);
   document.getElementById('btnCopyTeamLink')?.addEventListener('click', async () => {
     const url = (els.cloudWorkerUrl.value || cloudConfig.workerUrl || DEFAULT_WORKER_URL).trim().replace(/\/+$/, '');
     const key = (els.cloudApiKey.value || cloudConfig.apiKey || '').trim();
@@ -2995,6 +3503,8 @@ function bindEvents() {
     }
     cloudConfig = { workerUrl: url, apiKey: els.cloudApiKey.value.trim() };
     lastCloudUpdatedAt = null;
+    cloudChecksConflicts = false;
+    cloudStatus = 'checking';
     saveCloudConfig();
     els.cloudModal.classList.add('hidden');
     await syncLevelsFromCloud(false);
@@ -3039,50 +3549,25 @@ function bindEvents() {
     level.levelName = e.target.value;
     saveState();
   });
-  els.btnNewLevel.addEventListener('click', async () => {
-    if (!confirmDiscardIfDirty()) return;
-    const nextIdx = String(state.levels.length + 1).padStart(2, '0');
-    const lvl = createBlankLevel(`Level_${nextIdx}`, state.categories);
-    state.levels.push(lvl);
-    state.activeLevelId = lvl.id;
+  const addLevel = async (level, verb) => {
+    state.levels.push(level);
+    state.activeLevelId = level.id;
     state.selectedSlot = null;
     loadWorkingLevelFromSaved();
     persistSavedState();
     renderAll();
-    if (cloudConfig.workerUrl) {
-      try {
-        await pushLevelToCloud(lvl, `feat(levels): create ${lvl.levelName} via Web Editor`);
-        toast(`Created ${lvl.levelName} → deploy`, 'ok');
-        return;
-      } catch (err) {
-        toast(`Created locally, Cloud sync failed: ${err.message}`, 'err');
-        return;
-      }
-    }
-    toast(`Created ${lvl.levelName}`, 'ok');
+    await pushSavedLevel(level.id, `feat(levels): create ${level.levelName} via Web Editor`, verb);
+  };
+  els.btnNewLevel.addEventListener('click', () => {
+    if (!confirmDiscardIfDirty()) return;
+    addLevel(createBlankLevel(nextFreeLevelName(), state.categories), 'Created');
   });
-  els.btnDuplicateLevel.addEventListener('click', async () => {
+  els.btnDuplicateLevel.addEventListener('click', () => {
     if (!confirmDiscardIfDirty()) return;
     const copy = cloneData(getSavedActiveLevel());
     copy.id = uid('lvl');
-    copy.levelName = `${copy.levelName}_Copy`;
-    state.levels.push(copy);
-    state.activeLevelId = copy.id;
-    state.selectedSlot = null;
-    loadWorkingLevelFromSaved();
-    persistSavedState();
-    renderAll();
-    if (cloudConfig.workerUrl) {
-      try {
-        await pushLevelToCloud(copy, `feat(levels): duplicate as ${copy.levelName} via Web Editor`);
-        toast(`Duplicated as ${copy.levelName} → deploy`, 'ok');
-        return;
-      } catch (err) {
-        toast(`Duplicated locally, Cloud sync failed: ${err.message}`, 'err');
-        return;
-      }
-    }
-    toast(`Duplicated as ${copy.levelName}`, 'ok');
+    copy.levelName = nextFreeLevelName();
+    addLevel(copy, 'Duplicated as');
   });
   els.btnDeleteLevel.addEventListener('click', async () => {
     if (state.levels.length <= 1) return;
@@ -3091,20 +3576,18 @@ function bindEvents() {
     state.levels = state.levels.filter((l) => l.id !== level.id);
     state.activeLevelId = state.levels[0].id;
     state.selectedSlot = null;
+    clearConflict(level.id);
     loadWorkingLevelFromSaved();
     persistSavedState();
     renderAll();
-    if (cloudConfig.workerUrl) {
-      try {
-        await deleteLevelFromCloud(level.id);
-        toast(`Deleted ${level.levelName} → deploy`);
-        return;
-      } catch (err) {
-        toast(`Deleted locally, Cloud sync failed: ${err.message}`, 'err');
-        return;
-      }
+    try {
+      await deleteLevelFromCloud(level.id);
+      toast(`Deleted ${level.levelName}`);
+    } catch (err) {
+      if (err.code === 409) restoreCloudLevel(level.id, err.cloudLevel);
+      else toast(`Deleted in this browser only: ${err.message}`, 'err');
     }
-    toast(`Deleted ${level.levelName}`);
+    updateCloudButton();
   });
 
   // Sidebar toggles, History, Shortcuts, Zoom, Contextual Selection Bar
@@ -3271,6 +3754,14 @@ function bindEvents() {
   els.categorySearchInput?.addEventListener('input', () => renderCategories());
 
   // Level parameters
+  els.inputDifficulty.addEventListener('change', (e) => {
+    pushHistory();
+    getActiveLevel().difficulty = e.target.value || null;
+    saveState();
+    renderValidation();
+  });
+  els.btnSuggestMoves.addEventListener('click', suggestMovesForActiveLevel);
+  els.onlyUsedCategories.addEventListener('change', renderCategories);
   els.inputMoveLimit.addEventListener('change', (e) => {
     pushHistory();
     getActiveLevel().moveLimit = Math.max(1, Number(e.target.value) || 1);
@@ -3347,11 +3838,12 @@ function bindEvents() {
     if (!res || !res.level) return;
     pushHistory();
     workingLevel = normalizeLevel(cloneData(res.level));
+    if (res.matched) workingLevel.difficulty = res.tier.id;
     state.selectedSlot = null;
     els.autoFillModal.classList.add('hidden');
     saveState();
     renderAll();
-    renderWinrateReportIntoCard(res.report);
+    renderWinrateReportIntoCard(res.report, workingLevel.difficulty);
     toast(
       `Applied Auto-Fill (${res.report.winRate}% winrate over ${res.report.trials} trials)`,
       'ok'
@@ -3529,6 +4021,11 @@ function bindEvents() {
   // JSON & C# Modal
   els.btnJsonPreview.addEventListener('click', openJsonModal);
   els.btnExportJson.addEventListener('click', downloadActiveLevelJson);
+  els.btnExportAll.addEventListener('click', downloadAllLevels);
+  document.addEventListener('click', (e) => {
+    const isInsideSummary = e.target.closest('#fileMenu summary');
+    if (!isInsideSummary) els.fileMenu.open = false;
+  });
   els.btnDownloadJsonModal.addEventListener('click', downloadActiveLevelJson);
   els.jsonTabControl.querySelectorAll('.seg-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -3567,21 +4064,14 @@ function bindEvents() {
   });
   els.btnRerunBenchmark?.addEventListener('click', runAllLevelsBenchmark);
 
-  // Playtest (uses saved level)
+  // Playtest (uses the working draft, saved or not)
   els.btnPlaytest.addEventListener('click', () => {
-    const savedLvl = getSavedActiveLevel();
+    const level = cloneData(getActiveLevel());
     const dirty = isLevelDirty();
-    if (els.playtestVersionBadge) {
-      els.playtestVersionBadge.textContent = dirty
-        ? `${savedLvl.levelName} · Saved (unsaved draft not included)`
-        : `${savedLvl.levelName} · Saved`;
-      els.playtestVersionBadge.className = `badge ${dirty ? 'badge-warn' : 'badge-muted'}`;
-    }
-    if (dirty) {
-      toast('Playtesting last saved level — click Save to apply current edits.', 'info');
-    }
+    els.playtestVersionBadge.textContent = `${level.levelName} · ${dirty ? 'Unsaved draft' : 'Saved'}`;
+    els.playtestVersionBadge.className = `badge ${dirty ? 'badge-warn' : 'badge-muted'}`;
     if (playtestSession) playtestSession.stopAutoplay();
-    playtestSession = new PlaytestSession(savedLvl, state.categories, {
+    playtestSession = new PlaytestSession(level, state.categories, {
       movesEl: els.playtestMoves,
       remainingEl: els.playtestRemaining,
       completedEl: els.playtestCompleted,

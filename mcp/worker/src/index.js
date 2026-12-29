@@ -13,8 +13,11 @@ import {
 import {
   getRepoConfig,
   loadLevelsFromGitHub,
-  commitLevelsToGitHub
+  commitLevelsToGitHub,
+  retryWhenBranchMoves
 } from './githubStore.js';
+import { levelFingerprint } from '../../../js/cloudSync.js';
+import { solveLevel } from '../../../js/solver.js';
 
 const SERVER_INFO = {
   name: 'category-sort-level-design-cloud',
@@ -33,6 +36,7 @@ const RULES_DOC = {
   summary: 'Category Sort level design rules and JSON schema (mirrors Unity LevelData + LevelEntries).',
   levelFields: {
     levelName: 'Unique level name, e.g. "Level_20"',
+    difficulty: 'Optional "Normal" | "Hard" | "SuperHard". Sets the win reward in Unity. Omitted = Unity keeps the difficulty it already has.',
     moveLimit: 'Integer >= 1. Must be >= total non-empty items (usually totalItems + 4..12 buffer moves).',
     columns: 'Integer 1..8. Number of cabinet columns in grid layout (typically 2 or 3).',
     visibleBoxCount: 'Integer >= 1 (typically 2). Number of active boxes visible simultaneously.',
@@ -43,19 +47,19 @@ const RULES_DOC = {
   },
   cabinetRules: {
     slotCount: 'Each cabinet has 3 slots (indices 0, 1, 2).',
-    kind0_Shelf: 'Standard shelf. Every slot should start with a non-empty front item (items[0]). Back layers (items[1..]) may use { category: null, spriteIndex: 0 } as empty spacers, but no back layer across all 3 slots may be completely empty.',
+    kind0_Shelf: 'Standard shelf. Every slot MUST start with a non-empty front item (items[0]). Back layers (items[1..]) may use { category: null, spriteIndex: 0 } as empty spacers, but no back layer across all 3 slots may be completely empty.',
     kind1_Dispenser: 'Dispenser cabinet. Only slot index 1 holds items (max 10 items); slots 0 and 2 MUST be empty [].',
     layerUnlockRule: 'During gameplay, queue[1] of a shelf cabinet only unlocks after ALL queue[0] items across all 3 slots of that cabinet are removed.'
   },
   lockRules: {
-    countLock: 'category = null, count >= 1. Counts down by 1 per collected item into any box.',
+    countLock: 'category = null, count >= 1. Counts down by 1 per item collected into any box, one lock at a time in list order.',
     categoryLock: 'category = <categoryName>, count = 0. Unlocks when all boxes of that category are completed. Must not create a circular deadlock.',
     constraints: 'At most 1 lock per cabinet; not every cabinet can be locked.'
   },
   bufferSlotRules: {
-    openAtStart: 4,
+    openAtStart: 3,
     maxCapacity: 5,
-    behavior: 'Clicking a non-matching cabinet item moves it to an open buffer slot (-1 move). Full buffer does not lose immediately; clicking a buffered item when its box appears sorts it (-1 move).'
+    behavior: 'Clicking a non-matching cabinet item moves it to an open buffer slot (-1 move). Clicking a buffered item when its box is visible sorts it (-1 move). A blocked click (buffer full, or no box for a buffered item) also costs 1 move. The level is lost when every open slot is full and no reachable item matches a visible box.'
   }
 };
 
@@ -72,7 +76,7 @@ const TOOLS = [
   },
   {
     name: 'list_categories',
-    description: 'List all 20 built-in categories with id, displayName, guid, spriteCount, and itemSprites[].',
+    description: 'List all built-in categories with id, displayName, guid, spriteCount, and itemSprites[].',
     inputSchema: { type: 'object', properties: {} }
   },
   {
@@ -453,7 +457,8 @@ async function handleToolCall(env, name, args = {}) {
       }
       return {
         levelName: target.levelName,
-        validation: validateLevel(target, categories)
+        validation: validateLevel(target, categories),
+        solution: solveLevel(target, categories)
       };
     }
 
@@ -535,6 +540,71 @@ async function handleToolCall(env, name, args = {}) {
   }
 }
 
+function findTargetIndex(levels, targetId) {
+  const byId = levels.findIndex((l) => l.id.toLowerCase() === targetId.toLowerCase());
+  return byId !== -1 ? byId : findLevelIndex(levels, targetId);
+}
+
+// baseFingerprint: the version the editor started from. undefined = an older editor that does not send it
+function isStaleSave(cloudLevel, baseFingerprint) {
+  if (baseFingerprint === undefined || !cloudLevel) return false;
+  return levelFingerprint(cloudLevel) !== baseFingerprint;
+}
+
+function conflictResponse(cloudLevel) {
+  return jsonResponse({ error: 'Level changed since your last sync.', level: cloudLevel }, 409);
+}
+
+// PUT /api/levels/:id (Save/Create level -> commit to deploy)
+async function saveLevelFromEditor(env, targetId, payload) {
+  const categories = getCategories();
+  const { levels } = await loadLevelsFromGitHub(env);
+  const rawLevel = payload.level || payload;
+  const normalized = normalizeExternalLevelInput(
+    { ...rawLevel, id: rawLevel.id || targetId },
+    categories,
+    rawLevel.levelName || targetId
+  );
+
+  const idx = findTargetIndex(levels, targetId);
+  const isAlreadySaved = idx !== -1 && levelFingerprint(levels[idx]) === levelFingerprint(normalized);
+  if (!isAlreadySaved && isStaleSave(levels[idx], payload.baseFingerprint)) return conflictResponse(levels[idx]);
+
+  const nameKey = normalized.levelName.toLowerCase();
+  if (levels.some((l, i) => i !== idx && l.levelName.toLowerCase() === nameKey)) {
+    return jsonResponse({ error: `Another level is already named "${normalized.levelName}".` }, 400);
+  }
+
+  const prevName = idx !== -1 ? levels[idx].levelName : null;
+  if (idx !== -1) levels[idx] = normalized;
+  else levels.push(normalized);
+
+  const git = await commitLevelsToGitHub(env, levels, categories, {
+    message:
+      payload.commitMessage ||
+      `${idx !== -1 ? 'chore(levels): save' : 'feat(levels): create'} ${normalized.levelName} via Web Editor`,
+    changedLevelNames: [normalized.levelName],
+    deletedLevelNames: prevName && prevName !== normalized.levelName ? [prevName] : []
+  });
+  return jsonResponse({ ok: true, level: normalized, git });
+}
+
+// DELETE /api/levels/:id
+async function deleteLevelFromEditor(env, targetId, baseFingerprint) {
+  const { levels } = await loadLevelsFromGitHub(env);
+  const idx = findTargetIndex(levels, targetId);
+  if (idx === -1) return jsonResponse({ error: `Level "${targetId}" not found.` }, 404);
+  if (isStaleSave(levels[idx], baseFingerprint)) return conflictResponse(levels[idx]);
+  if (levels.length <= 1) return jsonResponse({ error: 'Cannot delete the last remaining level.' }, 400);
+
+  const [removed] = levels.splice(idx, 1);
+  const git = await commitLevelsToGitHub(env, levels, getCategories(), {
+    message: `chore(levels): delete ${removed.levelName} via Web Editor`,
+    deletedLevelNames: [removed.levelName]
+  });
+  return jsonResponse({ ok: true, deleted: removed.levelName, git });
+}
+
 async function handleMcpJsonRpc(env, body) {
   const { id, method, params } = body || {};
 
@@ -567,7 +637,7 @@ async function handleMcpJsonRpc(env, body) {
     const toolName = params?.name;
     const toolArgs = params?.arguments || {};
     try {
-      const data = await handleToolCall(env, toolName, toolArgs);
+      const data = await retryWhenBranchMoves(() => handleToolCall(env, toolName, toolArgs));
       return jsonResponse({
         jsonrpc: '2.0',
         id,
@@ -652,68 +722,19 @@ export default {
       // Web Editor REST API: GET /api/levels
       if (pathname === '/api/levels' && request.method === 'GET') {
         const data = await loadLevelsFromGitHub(env);
-        return jsonResponse(data);
+        return jsonResponse({ ...data, checksConflicts: true });
       }
 
-      // Web Editor REST API: PUT /api/levels/:id (Save/Create level -> commit to deploy)
       const levelMatch = pathname.match(/^\/api\/levels\/([^/]+)$/);
       if (levelMatch && request.method === 'PUT') {
         const targetId = decodeURIComponent(levelMatch[1]);
         const payload = await request.json();
-        const categories = getCategories();
-        const { levels } = await loadLevelsFromGitHub(env);
-
-        const rawLevel = payload.level || payload;
-        const normalized = normalizeExternalLevelInput(
-          { ...rawLevel, id: rawLevel.id || targetId },
-          categories,
-          rawLevel.levelName || targetId
-        );
-
-        const idx = levels.findIndex(
-          (l) =>
-            l.id.toLowerCase() === targetId.toLowerCase() ||
-            l.levelName.toLowerCase() === targetId.toLowerCase()
-        );
-        const prevName = idx !== -1 ? levels[idx].levelName : null;
-        if (idx !== -1) levels[idx] = normalized;
-        else levels.push(normalized);
-
-        const git = await commitLevelsToGitHub(env, levels, categories, {
-          message:
-            payload.commitMessage ||
-            `${idx !== -1 ? 'chore(levels): save' : 'feat(levels): create'} ${normalized.levelName} via Web Editor`,
-          changedLevelNames: [normalized.levelName],
-          deletedLevelNames: prevName && prevName !== normalized.levelName ? [prevName] : []
-        });
-
-        return jsonResponse({
-          ok: true,
-          level: normalized,
-          git
-        });
+        return await retryWhenBranchMoves(() => saveLevelFromEditor(env, targetId, payload));
       }
-
-      // Web Editor REST API: DELETE /api/levels/:id
       if (levelMatch && request.method === 'DELETE') {
         const targetId = decodeURIComponent(levelMatch[1]);
-        const categories = getCategories();
-        const { levels } = await loadLevelsFromGitHub(env);
-        const idx = levels.findIndex(
-          (l) =>
-            l.id.toLowerCase() === targetId.toLowerCase() ||
-            l.levelName.toLowerCase() === targetId.toLowerCase()
-        );
-        if (idx === -1) return jsonResponse({ error: `Level "${targetId}" not found.` }, 404);
-        if (levels.length <= 1) return jsonResponse({ error: 'Cannot delete the last remaining level.' }, 400);
-
-        const [removed] = levels.splice(idx, 1);
-        const git = await commitLevelsToGitHub(env, levels, categories, {
-          message: `chore(levels): delete ${removed.levelName} via Web Editor`,
-          deletedLevelNames: [removed.levelName]
-        });
-
-        return jsonResponse({ ok: true, deleted: removed.levelName, git });
+        const baseFingerprint = new URL(request.url).searchParams.get('baseFingerprint') ?? undefined;
+        return await retryWhenBranchMoves(() => deleteLevelFromEditor(env, targetId, baseFingerprint));
       }
 
       return jsonResponse({ error: 'Not found' }, 404);

@@ -1,86 +1,64 @@
 # Category Sort — Web Level Editor
 
-A static, zero-build web level editor for **Category Sort** (`CategorySort.Gameplay.Data.LevelData` & `CategoryData`), deployed on **GitHub Pages**.
+A static, zero-build web level editor for **Category Sort** (Unity `LevelData` & `CategoryData`), hosted on **GitHub Pages**.
 
+- **Live editor**: https://hoangpv1804.github.io/category-sort-level-design/
 - **Repository**: https://github.com/hoangpv1804/category-sort-level-design
-- **Live Editor (GitHub Pages)**: https://hoangpv1804.github.io/category-sort-level-design/
+
+The live site is served from the **`deploy`** branch. Every push to `deploy` goes live, and every cloud Save commits there. `main` is old: do not work from it.
 
 ---
 
-## Project Structure
+## Project structure
 
 ```text
-category-sort-level-design/
-├── index.html          # Main 3-column studio UI & modals (Category, JSON/C#, Playtest)
-├── styles.css          # Dark studio theme, item icon framing (object-fit: contain)
-├── .nojekyll           # Disables Jekyll processing on GitHub Pages
-├── assets/
-│   └── items/          # 112 item PNG icons across 20 category folders (synced from Unity)
-│       ├── 1_cats/
-│       ├── 2_dogs/
-│       ├── ...
-│       └── 20_laboratory/
-├── data/
-│   └── levels/         # Clean normalized JSON files synced by the MCP server
-├── mcp/
-│   ├── server.js       # Zero-dependency stdio MCP server (11 tools for Claude & Antigravity)
-│   ├── levelStore.js   # Shared storage, atomic edit ops, and headless bot simulator
-│   ├── package.json
-│   └── README.md       # Setup guide for Antigravity, Claude Desktop, and Claude Code
-└── js/
-    ├── builtinLevels.js # All 19 Unity levels (Level_01..Level_19) synced in LevelDatabase order
-    ├── schema.js        # 20 built-in categories, GUID/sprite mappings, JSON/YAML import-export, C# struct gen
-    ├── app.js           # Editor state, localStorage persistence, undo/redo, UI rendering & events
-    ├── validator.js     # Level balance & Unity-mirrored validation (dispensers, falling rows, lock deadlocks)
-    └── playtest.js      # Interactive in-browser playtest simulator (with locks & dispensers)
+index.html, styles.css   # UI
+assets/items/            # Item icons, one folder per category (copied from Unity)
+data/levels/             # One normalized JSON per level, written by the Worker / MCP server
+js/
+  app.js                 # Editor state, rendering, events
+  schema.js              # Categories, level model, JSON / .asset import and export, C# structs
+  builtinLevels.js       # All levels; rewritten by every cloud save, do not edit by hand
+  cloudSync.js           # Merge and conflict rules (shared with the Worker)
+  difficulty.js          # Difficulty names, winrate tiers, move limit suggestion
+  solver.js              # Minimum moves; port of Unity's BoardSolver
+  solverWorker.js        # Runs the solver off the UI thread
+  botEvaluator.js        # Winrate bots, Auto-Fill, level generator
+  validator.js           # Same rules as Unity's LevelData.Validate()
+  visualSimilarity.js    # Look-alike item hints
+  playtest.js            # Interactive playtest
+  zipWriter.js           # "Export all levels"
+mcp/                     # Local MCP server (server.js) and Cloudflare Worker (worker/)
+tests/                   # node --test
 ```
 
 ---
 
-## Features
+## Working with levels
 
-- **Visual Cabinet Grid Editor**: Configure `moveLimit`, `columns`, `visibleBoxCount`, and `visibleRowsWhenFalling`, toggle cabinet `kind` (`0 = Shelf`, `1 = Dispenser`), manage `cabinetLocks` (by completed box count or by category), add/duplicate/remove cabinets and slots, drag-and-drop items between slots, and inspect/edit stacked item layers (`items[]`, including empty back-layer spacers `category: null`) with live item icon thumbnails.
-- **19 Built-in Unity Levels**: Preloaded with `Level_01` through `Level_19` in `LevelDatabase.asset` order (covering standard shelves, multi-layer spacers, falling rows, dispensers, and count/category cabinet locks).
-- **20 Built-in Categories with Item Icons**: Preloaded with all 20 Unity `CategoryData` categories (`Cats`, `Dogs`, `Flower`, `Windows`, `Baby`, `Royalty`, `Baby Item`, `Vehicles`, `Book`, `Vegetables`, `Yellow Fruit`, `Cupcakes`, `Fish`, `Clocks`, `Blue Aliens`, `Yellow Hair`, `Dog Bone`, `Hot Drink`, `Greek Gods`, `Laboratory`) and their 112 PNG item sprites, plus a sidebar search filter (`Filter categories...`) and custom image upload support.
-- **Box Queue Editor**: Reorder boxes, adjust `capacity`, see `Visible` vs `Queued` boxes with category icons, and **Sync with Items** in one click.
-- **Live Validation & Balance**: Checks per-category item count vs. total `boxQueue` capacity, `moveLimit`, `visibleBoxCount`, and `spriteIndex` bounds.
-- **Import / Export**:
-  - Export clean `.json` in either **Embedded Category Struct** format (1:1 mirror of `LevelData` + `CategoryData` SOs) or **Normalized** format (`categories[]` + `displayName` references).
-  - Import `.json` OR raw Unity `.asset` YAML files (`Level_01.asset`, `Baby.asset`, etc.) — imported categories automatically resolve built-in item icons via `guid` or `displayName`.
-  - Built-in copyable Unity C# `[Serializable]` structs (`{ } JSON` → `Unity C# Structs`).
-- **Interactive Playtest Mode**: Click through and test-solve levels right in the browser with item and box icons.
+- **Save** stores the level in this browser and commits it to `deploy` through the Worker. The ☁ button tells the real state: `Synced`, `N not on cloud` (click to push), `N conflicts`, `API key needed`, `Cloud unreachable` or `Local only`.
+- **Conflicts**: if someone else changed the level since your last sync, Save does not overwrite it. You choose a version; the other one goes to *File > History*.
+- **Import** keeps the files in this browser until you push them from ☁. A file with the name of an existing level asks before replacing it.
+- **Playtest** plays the working draft, saved or not.
+- **Difficulty** is stored on the level and exported to Unity. The bot result and the benchmark warn when a level plays differently from what is set.
+- **Minimum moves** updates as you edit. **Suggest limit** plays 300 Human Bot games and proposes a move limit for the chosen difficulty.
+- **Look-alike items** is a design hint and does not change the validation status.
+
+### Getting levels into Unity
+
+1. *File > Export all levels (.zip)* and unzip it.
+2. In Unity: `CategorySort > Import Levels From JSON Folder`, pick that folder, read the report, press Import.
 
 ---
 
-## Built-in Categories & Unity Sync
+## Game rules the tool must follow
 
-All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror the Unity project (`d:\Projects\category-sort`):
-- **Sprite source**: `Assets/_Project/Art/Sprites/Temp/Items/<folder>/*.png` → copied to `assets/items/<folder>/` (without `.meta` files).
-- **Category metadata**: `Assets/_Project/Data/Categories/*.asset` (`displayName`, `guid`, and exact `itemSprites[]` order).
-- **Built-in levels**: `js/builtinLevels.js` mirrors all 19 Unity levels (`Level_01.asset`–`Level_19.asset`) in `LevelDatabase.asset` order.
+The tool simulates the Unity game, so a rule change there needs the same change in `playtest.js`, `botEvaluator.js` and `solver.js`:
 
-| # | Category (`displayName`) | Folder | Sprites | Unity GUID |
-|---:|---|---|---:|---|
-| 1 | Cats | `1_cats` | 6 | `002aa5ab3459109468062639249c5a61` |
-| 2 | Dogs | `2_dogs` | 6 | `f78118aa2fc51dc4e8b4a11c188ff20c` |
-| 3 | Flower | `3_flower` | 6 | `c94d494d7411c0e408b65b64334cc7e6` |
-| 4 | Windows | `4_windows` | 4 | `a0b45cf85a7e1c2459c4afc4e47dcc60` |
-| 5 | Baby | `5_baby` | 6 | `1453acf59ef53b9409c6d06707e17fa9` |
-| 6 | Royalty | `6_royalty` | 5 | `df5c27df69c3d8d429d1fa5745d65e7e` |
-| 7 | Baby Item | `7_baby_item` | 6 | `70e3baa8c1246ae498d9340fe8f96c90` |
-| 8 | Vehicles | `8_vehicles` | 8 | `f4790797b36392f41875997a33c7359e` |
-| 9 | Book | `9_book` | 6 | `351baaf4c5128f54db45c31650720472` |
-| 10 | Vegetables | `10_vegetables` | 4 | `7f093bebbf4f2f44bab4dcf67cee7365` |
-| 11 | Yellow Fruit | `11_yellow_fruit` | 6 | `26e89a272ce204d4aaef533ed8813e00` |
-| 12 | Cupcakes | `12_cupcakes` | 7 | `b4f8c0799ee7ca047a857c40ccf932c9` |
-| 13 | Fish | `13_fish` | 6 | `169bfd398caf4f94cb236f6f8a9fe43f` |
-| 14 | Clocks | `14_clocks` | 6 | `2d5a6ada33b986242b275077afbddfc5` |
-| 15 | Blue Aliens | `15_blue_aliens` | 5 | `acee7f05efa8e4f40a58ae4dba67ef44` |
-| 16 | Yellow Hair | `16_yellow_hair` | 5 | `03b7f3a5541ca844082e5f827d00f58b` |
-| 17 | Dog Bone | `17_dog_bone` | 6 | `c49a1e343b4108b41a1323e1c08f00a0` |
-| 18 | Hot Drink | `18_hot_drink` | 4 | `38c4d09bac0e5f94db3b5ac78b312652` |
-| 19 | Greek Gods | `19_greek_gods` | 4 | `3c414ab6d01a4c042b602480c1dfa150` |
-| 20 | Laboratory | `20_laboratory` | 6 | `e14c5c026a8878b41a8440134cc20f11` |
+- 5 holding slots, 3 open at the start. 2 boxes open, plus one locked preview box.
+- Tapping an item costs 1 move, even when it cannot go anywhere. Tapping a locked cabinet or an empty place costs nothing.
+- The level is lost when moves run out, or when every open slot is full and no reachable item matches an open box.
+- A parent category's box takes items of all its children. A level may not have boxes for both a parent and its child.
 
 ---
 
@@ -91,6 +69,7 @@ All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror th
 ```json
 {
   "levelName": "Level_01",
+  "difficulty": "Hard",
   "moveLimit": 20,
   "columns": 2,
   "visibleBoxCount": 2,
@@ -132,50 +111,32 @@ All 20 built-in categories in `js/schema.js` (`BUILTIN_CATEGORY_DEFS`) mirror th
 }
 ```
 
+- `difficulty`: `"Normal"`, `"Hard"` or `"SuperHard"`. Left out when not set; the Unity importer then keeps the difficulty the level already has (new levels become Normal).
+- `emptyCells`: board cells without a cabinet, counted from 0, left to right and top to bottom.
 - `cabinets[].kind`: `0` = `Shelf`, `1` = `Dispenser` (only slot index `1` holds items, max 10).
 - `slots[].items[]`: back layers (`index >= 1`) may use `{ "category": null, "spriteIndex": 0 }` as an empty layer spacer.
-- `cabinetLocks[]`: unlocks either after `count` completed boxes (`category: null`) or when `category`'s box completes (`count: 0`).
+- `cabinetLocks[]`: unlocks either after `count` collected items (`category: null`, one lock at a time in list order) or when every box of `category` is full (`count: 0`).
 
 ---
 
-## Notes for AI Agents & Contributors
+## Notes for contributors
 
-- **Zero-build static ES modules**: Do not introduce bundlers or frameworks unless requested. Keep all asset paths relative (`./assets/...`, `./js/...`) so GitHub Pages subpath hosting (`/category-sort-level-design/`) works out of the box.
-- **Sprite URLs & filenames**: `buildCategory()` in `js/schema.js` uses `encodeURIComponent(file)` to safely handle filenames with spaces (e.g., `4_windows/window_ 1.png`). Keep `object-fit: contain` on icon images since item sprites are transparent, non-square PNGs.
-- **State & Hydration**:
-  - Editor state is saved in `localStorage` under `STORAGE_KEY = 'category_sort_editor_state_v3'` in `js/app.js`.
-  - `hydrateCategoryPreviews(categories)` in `js/schema.js` runs on `loadState()`, `importLevelFromJson()`, and `parseUnityAsset()` to backfill missing `spritePreviews` by matching `guid` or `displayName` while preserving custom uploaded previews.
-- **Adding/Updating Categories**:
-  1. Copy new PNGs into `assets/items/<folder>/` (no `.meta` files).
-  2. Add/update the entry in `BUILTIN_CATEGORY_DEFS` in `js/schema.js` (matching Unity `guid` and `itemSprites` order).
-  3. If breaking default categories for existing users, bump `STORAGE_KEY` in `js/app.js`.
-- **Quick Verification**:
-  ```bash
-  node --check js/builtinLevels.js
-  node --check js/schema.js
-  node --check js/app.js
-  node --check js/playtest.js
-  node --check js/validator.js
-  ```
+- **Zero-build ES modules**: no bundler or framework. Keep asset paths relative so the GitHub Pages subpath works.
+- After changing `app.js` or `styles.css`, raise the `?v=` number in `index.html` so browsers load the new file.
+- **Adding categories**: copy the PNGs to `assets/items/<folder>/` (no `.meta`), then add the entry to `BUILTIN_CATEGORY_DEFS` in `schema.js` with the Unity `guid` and the same `itemSprites` order.
+- After changing anything in `mcp/worker` or a `js/` file it imports, redeploy the Worker (see `mcp/worker/README.md`). The editor keeps working with an older Worker, but that one drops the `difficulty` field.
+- Never commit `.wrangler/` or `.dev.vars`: they hold account data.
 
----
-
-## Deploy Live on GitHub Pages
-
-1. Push changes to the `main` branch.
-2. Open **Settings → Pages** (`https://github.com/hoangpv1804/category-sort-level-design/settings/pages`).
-3. Under **Build and deployment → Source**, select **Deploy from a branch**.
-4. Choose branch **`main`** and folder **`/ (root)`**, then click **Save**.
-5. Live URL: `https://hoangpv1804.github.io/category-sort-level-design/`.
-
-## Local Preview
-
-Because ES modules require HTTP (not `file://`), run any static server in this folder:
+### Tests
 
 ```bash
-python -m http.server 8080
-# or
-npx serve .
+node --test "tests/*.test.mjs"
 ```
 
-Then open `http://localhost:8080`.
+### Local preview
+
+ES modules need HTTP, not `file://`:
+
+```bash
+npx serve .
+```

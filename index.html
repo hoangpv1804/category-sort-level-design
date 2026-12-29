@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=31" />
+  <link rel="stylesheet" href="./styles.css?v=32" />
 </head>
 <body>
   <div class="app-shell">
@@ -29,38 +29,36 @@
           <select id="levelSelect" class="select-input" title="Switch level"></select>
           <input id="levelNameInput" class="text-input level-name-input" type="text" placeholder="Level_01" title="Level Name" />
           <button id="btnNewLevel" class="btn btn-ghost btn-sm" title="Create new level">+ New</button>
-          <button id="btnDuplicateLevel" class="btn btn-ghost btn-sm" title="Duplicate current level">Duplicate</button>
-          <button id="btnDeleteLevel" class="btn btn-ghost btn-sm btn-danger-hover" title="Delete current level">Delete</button>
+          <button id="btnDuplicateLevel" class="btn btn-ghost btn-sm" title="Duplicate current level" aria-label="Duplicate level">❐</button>
+          <button id="btnDeleteLevel" class="btn btn-ghost btn-sm btn-danger-hover" title="Delete current level" aria-label="Delete level">🗑</button>
         </div>
       </div>
 
       <div class="topbar-right">
-        <button id="btnCloudSync" class="btn btn-ghost btn-sm" title="Connect to Cloudflare Worker for live GitHub deploy sync">☁ Cloud</button>
-        <button id="btnVersionHistory" class="btn btn-ghost btn-sm" title="View &amp; restore saved snapshots of this level">🕘 History</button>
+        <button id="btnCloudSync" class="btn btn-ghost btn-sm">☁ Cloud</button>
 
-        <div class="divider-v"></div>
+        <div class="btn-group">
+          <button id="btnUndo" class="btn btn-ghost btn-sm" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button>
+          <button id="btnRedo" class="btn btn-ghost btn-sm" title="Redo (Ctrl+Y / Ctrl+Shift+Z)" aria-label="Redo">↷</button>
+        </div>
 
         <div class="btn-group">
           <button id="btnDiscardLevel" class="btn btn-ghost btn-sm" title="Discard unsaved edits" disabled>Discard</button>
           <button id="btnSaveLevel" class="btn btn-save btn-sm" title="Save edits to level (Ctrl+S)" disabled>✓ Saved</button>
         </div>
 
-        <div class="divider-v"></div>
+        <button id="btnPlaytest" class="btn btn-accent btn-sm" title="Play the level as it is now, saved or not">▶ Playtest</button>
 
-        <div class="btn-group">
-          <button id="btnUndo" class="btn btn-ghost btn-sm" title="Undo (Ctrl+Z)">↶ Undo</button>
-          <button id="btnRedo" class="btn btn-ghost btn-sm" title="Redo (Ctrl+Y / Ctrl+Shift+Z)">↷ Redo</button>
-        </div>
-
-        <div class="divider-v"></div>
-
-        <button id="btnPlaytest" class="btn btn-accent btn-sm" title="Test playing this level">▶ Playtest</button>
-
-        <div class="btn-group">
-          <button id="btnImportFile" class="btn btn-secondary btn-sm" title="Import .json or Unity .asset">↑ Import</button>
-          <button id="btnJsonPreview" class="btn btn-secondary btn-sm" title="View JSON &amp; C# structs">{ } JSON</button>
-          <button id="btnExportJson" class="btn btn-primary btn-sm" title="Download level JSON">↓ Export</button>
-        </div>
+        <details id="fileMenu" class="menu">
+          <summary class="btn btn-secondary btn-sm">File ▾</summary>
+          <div class="menu-list">
+            <button id="btnImportFile" class="menu-item" title="Import .json or Unity .asset">↑ Import levels or categories…</button>
+            <button id="btnExportJson" class="menu-item">↓ Export this level</button>
+            <button id="btnExportAll" class="menu-item" title="One zip with a JSON file per level: unzip it and pick the folder in Unity's importer">↓ Export all levels (.zip)</button>
+            <button id="btnJsonPreview" class="menu-item">{ } View JSON &amp; C# structs</button>
+            <button id="btnVersionHistory" class="menu-item">🕘 History of this level</button>
+          </div>
+        </details>
         <button id="btnShortcutsHelp" class="icon-btn" title="Keyboard shortcuts (?)">?</button>
         <button id="btnToggleRight" class="icon-btn" title="Toggle Inspector &amp; Validation sidebar">◨</button>
         <input id="fileImportInput" type="file" accept=".json,.asset,.yaml,.yml" multiple hidden />
@@ -72,7 +70,7 @@
       <!-- Left Sidebar: Categories & Brush Palette -->
       <aside class="sidebar sidebar-left">
         <div class="panel-header">
-          <h2>Categories (SO Structs)</h2>
+          <h2>Categories</h2>
           <div class="btn-group">
             <button id="btnExportCategoriesJson" class="btn btn-ghost btn-xs" title="Export categories.json (with parent-child links) for Unity">↓ JSON</button>
             <button id="btnAddParentGroup" class="btn btn-secondary btn-xs" title="Create a Parent Category Group (groups child categories)">+ Group</button>
@@ -98,6 +96,8 @@
 
         <input id="categorySearchInput" type="search" class="text-input category-search-input" placeholder="Filter categories..." />
 
+        <label class="inline-check only-used-check"><input id="onlyUsedCategories" type="checkbox" /><span>Only categories in this level</span></label>
+
         <div class="category-list" id="categoryList"></div>
       </aside>
 
@@ -105,6 +105,15 @@
       <section class="canvas-area">
         <!-- Level Parameters Strip -->
         <div class="params-bar">
+          <div class="param-field">
+            <label for="inputDifficulty">Difficulty</label>
+            <select id="inputDifficulty" class="select-input select-sm" title="Exported to Unity. Not set = Unity keeps the difficulty it already has">
+              <option value="">Not set</option>
+              <option value="normal">Normal</option>
+              <option value="hard">Hard</option>
+              <option value="super_hard">Super Hard</option>
+            </select>
+          </div>
           <div class="param-field">
             <label for="inputMoveLimit">Move Limit</label>
             <input id="inputMoveLimit" type="number" min="1" max="999" class="num-input" />
@@ -203,6 +212,11 @@
             <h2>Validation &amp; Balance</h2>
             <span id="validationBadge" class="badge badge-ok">Valid</span>
           </div>
+          <div class="solver-row">
+            <div id="solverResult" class="val-item info"></div>
+            <button id="btnSuggestMoves" class="btn btn-secondary btn-xs" title="Play 300 games with the Human Bot and suggest a move limit for the chosen difficulty">Suggest limit</button>
+          </div>
+          <div id="moveSuggestion"></div>
           <div id="balanceTable" class="balance-table"></div>
           <div id="validationList" class="validation-list"></div>
         </div>
@@ -377,6 +391,7 @@
         <button class="icon-btn" data-close-modal="cloudModal" aria-label="Close">✕</button>
       </div>
       <div class="modal-body">
+        <div id="cloudPendingBox" class="cloud-pending"></div>
         <p class="empty-hint" style="margin-bottom:12px">
           Connect your Cloudflare Worker URL so every <strong>Save</strong> commits directly to the <code>deploy</code> branch on GitHub and pulls live edits made by AI Agents.
         </p>
@@ -395,6 +410,23 @@
         <div class="params-spacer"></div>
         <button class="btn btn-ghost btn-sm" data-close-modal="cloudModal">Cancel</button>
         <button id="btnSaveCloudConfig" class="btn btn-primary btn-sm">Connect &amp; Sync</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Conflict Modal -->
+  <div class="modal-backdrop hidden" id="conflictModal">
+    <div class="modal modal-md">
+      <div class="modal-header">
+        <h3>Changed by someone else</h3>
+        <button class="icon-btn" data-close-modal="conflictModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="conflictBody"></div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost btn-sm" data-close-modal="conflictModal">Decide later</button>
+        <div class="params-spacer"></div>
+        <button id="btnConflictUseCloud" class="btn btn-secondary btn-sm">Use cloud version</button>
+        <button id="btnConflictUseMine" class="btn btn-primary btn-sm">Keep mine, overwrite cloud</button>
       </div>
     </div>
   </div>
@@ -418,9 +450,10 @@
               <tr>
                 <th>Level</th>
                 <th>Winrate</th>
-                <th>Difficulty</th>
+                <th>Plays like</th>
+                <th>Set to</th>
                 <th>Wins / DL / OOM</th>
-                <th>Avg Moves / Limit</th>
+                <th>Min / Avg Moves / Limit</th>
                 <th>Buf Peak</th>
               </tr>
             </thead>
@@ -576,6 +609,6 @@
       document.body.appendChild(banner);
     }
   </script>
-  <script type="module" src="./js/app.js?v=37"></script>
+  <script type="module" src="./js/app.js?v=38"></script>
 </body>
 </html>

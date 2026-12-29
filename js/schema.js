@@ -3,6 +3,7 @@
 // and Unity .asset YAML parser.
 
 import * as builtinLevelsMod from './builtinLevels.js';
+import { parseDifficulty, difficultyUnityName } from './difficulty.js';
 
 const BUILTIN_LEVEL_DEFS = builtinLevelsMod.BUILTIN_LEVEL_DEFS;
 
@@ -2988,6 +2989,7 @@ export function createBlankLevel(name = 'Level_20', categories = []) {
   return {
     id: uid('lvl'),
     levelName: name,
+    difficulty: null,
     moveLimit: 20,
     columns: 2,
     visibleBoxCount: DEFAULT_VISIBLE_BOX_COUNT,
@@ -3042,6 +3044,7 @@ export function normalizeLevel(level) {
   return {
     id: level.id || uid('lvl'),
     levelName: level.levelName || 'Level_01',
+    difficulty: parseDifficulty(level.difficulty),
     moveLimit: Math.max(1, Number(level.moveLimit) || 20),
     columns: Math.max(1, Number(level.columns) || 2),
     visibleBoxCount: Math.max(1, Number(level.visibleBoxCount) || DEFAULT_VISIBLE_BOX_COUNT),
@@ -3191,6 +3194,9 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
     ? level.emptyCells.map((c) => Math.trunc(Number(c))).filter((c) => Number.isFinite(c))
     : [];
   const visibleRowsWhenFalling = Math.max(0, Number(level.visibleRowsWhenFalling) || 0);
+  // Left out when not set, so the Unity importer keeps the difficulty it already has
+  const difficultyName = difficultyUnityName(level.difficulty);
+  const difficultyField = difficultyName ? { difficulty: difficultyName } : {};
 
   if (format === 'normalized') {
     const usedIds = new Set();
@@ -3220,6 +3226,7 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
 
     return {
       levelName: level.levelName,
+      ...difficultyField,
       moveLimit: level.moveLimit,
       columns: level.columns,
       visibleBoxCount: level.visibleBoxCount,
@@ -3250,6 +3257,7 @@ export function exportLevelToJson(level, categories, format = 'embedded') {
   // Default: 'embedded' struct (exact mirror of LevelData + CategoryData SOs)
   return {
     levelName: level.levelName,
+    ...difficultyField,
     moveLimit: level.moveLimit,
     columns: level.columns,
     visibleBoxCount: level.visibleBoxCount,
@@ -3354,6 +3362,7 @@ export function importLevelFromJson(rawJson, existingCategories) {
   const level = {
     id: uid('lvl'),
     levelName: data.levelName || data.m_Name || 'Imported_Level',
+    difficulty: parseDifficulty(data.difficulty),
     moveLimit: Number(data.moveLimit) || 20,
     columns: Math.max(1, Number(data.columns) || 2),
     visibleBoxCount: Math.max(1, Number(data.visibleBoxCount) || DEFAULT_VISIBLE_BOX_COUNT),
@@ -3567,6 +3576,7 @@ export function parseUnityAsset(text, existingCategories) {
     const level = {
       id: uid('lvl'),
       levelName: mName,
+      difficulty: parseDifficulty(text.match(/^  difficulty:\s*(\d+)/m)?.[1]),
       moveLimit,
       columns,
       visibleBoxCount,
@@ -3643,6 +3653,7 @@ namespace CategorySort.Gameplay.Data
     public struct LevelDataJson
     {
         public string levelName;
+        public string difficulty; // "Normal", "Hard", "SuperHard"; missing = keep the current one
         public int moveLimit;
         public int columns;
         public int visibleBoxCount;
@@ -3712,6 +3723,7 @@ namespace CategorySort.Gameplay.Data
     public struct LevelDataJson
     {
         public string levelName;
+        public string difficulty; // "Normal", "Hard", "SuperHard"; missing = keep the current one
         public int moveLimit;
         public int columns;
         public int visibleBoxCount;

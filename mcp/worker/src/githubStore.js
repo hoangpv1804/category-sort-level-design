@@ -32,7 +32,9 @@ async function ghFetch(env, apiPath, options = {}) {
 
   if (!res.ok) {
     const errText = await res.text();
-    throw new Error(`GitHub API ${res.status} on ${apiPath}: ${errText}`);
+    const err = new Error(`GitHub API ${res.status} on ${apiPath}: ${errText}`);
+    err.status = res.status;
+    throw err;
   }
   return res.json();
 }
@@ -45,11 +47,36 @@ export function getRepoConfig(env) {
   };
 }
 
+const MAX_COMMIT_ATTEMPTS = 3;
+
+// The commit each loaded level list came from, so a save is built on exactly what was read
+const headOfLoadedLevels = new WeakMap();
+
+class BranchMovedError extends Error {}
+
+/** Re-runs a whole read-change-commit task when another commit landed in between. */
+export async function retryWhenBranchMoves(task) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await task();
+    } catch (err) {
+      if (!(err instanceof BranchMovedError) || attempt >= MAX_COMMIT_ATTEMPTS) throw err;
+    }
+  }
+}
+
+async function getBranchHead(env) {
+  const { owner, repo, branch } = getRepoConfig(env);
+  const ref = await ghFetch(env, `/repos/${owner}/${repo}/git/ref/heads/${encodeURIComponent(branch)}`);
+  return ref.object.sha;
+}
+
 export async function loadLevelsFromGitHub(env) {
   const { owner, repo, branch } = getRepoConfig(env);
+  const headSha = await getBranchHead(env);
   const data = await ghFetch(
     env,
-    `/repos/${owner}/${repo}/contents/js/builtinLevels.js?ref=${encodeURIComponent(branch)}`
+    `/repos/${owner}/${repo}/contents/js/builtinLevels.js?ref=${headSha}`
   );
   let text = '';
   if (data.content) {
@@ -65,6 +92,7 @@ export async function loadLevelsFromGitHub(env) {
   }
   const updatedAtMatch = text.match(/export const BUILTIN_LEVELS_UPDATED_AT\s*=\s*"([^"]+)"/);
   const levels = JSON.parse(match[1]).map(normalizeLevel);
+  headOfLoadedLevels.set(levels, headSha);
   return {
     levels,
     updatedAt: updatedAtMatch ? updatedAtMatch[1] : null,
@@ -98,12 +126,8 @@ export async function commitLevelsToGitHub(
     JSON.stringify(normalized) +
     ';\n';
 
-  // 1. Get current branch HEAD commit & base tree
-  const refData = await ghFetch(
-    env,
-    `/repos/${owner}/${repo}/git/ref/heads/${encodeURIComponent(branch)}`
-  );
-  const headCommitSha = refData.object.sha;
+  // 1. Build on the commit the levels were read from
+  const headCommitSha = headOfLoadedLevels.get(levels) ?? (await getBranchHead(env));
   const headCommit = await ghFetch(
     env,
     `/repos/${owner}/${repo}/git/commits/${headCommitSha}`
@@ -181,11 +205,17 @@ export async function commitLevelsToGitHub(
   });
 
   // 5. Move branch ref forward
-  await ghFetch(env, `/repos/${owner}/${repo}/git/refs/heads/${encodeURIComponent(branch)}`, {
-    method: 'PATCH',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ sha: newCommit.sha, force: false })
-  });
+  try {
+    await ghFetch(env, `/repos/${owner}/${repo}/git/refs/heads/${encodeURIComponent(branch)}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ sha: newCommit.sha, force: false })
+    });
+  } catch (err) {
+    // GitHub answers 422 when the branch is no longer at the parent commit
+    if (err.status === 422) throw new BranchMovedError(`Branch "${branch}" changed while saving. Try again.`);
+    throw err;
+  }
 
   return {
     branch,

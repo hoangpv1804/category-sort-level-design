@@ -8,6 +8,7 @@ import readline from 'readline';
 import { exportLevelToJson, generateCSharpStructs } from '../js/schema.js';
 import { validateLevel } from '../js/validator.js';
 import { evaluateLevelWinrate, generateLevelBySpec } from '../js/botEvaluator.js';
+import { solveLevel } from '../js/solver.js';
 import {
   REPO_ROOT,
   DATA_LEVELS_DIR,
@@ -32,6 +33,7 @@ const RULES_DOC = {
   summary: 'Category Sort level design rules and JSON schema (mirrors Unity LevelData + LevelEntries).',
   levelFields: {
     levelName: 'Unique level name, e.g. "Level_20"',
+    difficulty: 'Optional "Normal" | "Hard" | "SuperHard". Sets the win reward in Unity. Omitted = Unity keeps the difficulty it already has.',
     moveLimit: 'Integer >= 1. Must be >= total non-empty items (usually totalItems + 4..12 buffer moves).',
     columns: 'Integer 1..8. Number of cabinet columns in grid layout (typically 2 or 3).',
     visibleBoxCount: 'Integer >= 1 (typically 2). Number of active boxes visible simultaneously.',
@@ -42,19 +44,19 @@ const RULES_DOC = {
   },
   cabinetRules: {
     slotCount: 'Each cabinet has 3 slots (indices 0, 1, 2).',
-    kind0_Shelf: 'Standard shelf. Every slot should start with a non-empty front item (items[0]). Back layers (items[1..]) may use { category: null, spriteIndex: 0 } as empty spacers so layers stay aligned, but no back layer across all 3 slots may be completely empty.',
+    kind0_Shelf: 'Standard shelf. Every slot MUST start with a non-empty front item (items[0]). Back layers (items[1..]) may use { category: null, spriteIndex: 0 } as empty spacers so layers stay aligned, but no back layer across all 3 slots may be completely empty.',
     kind1_Dispenser: 'Dispenser cabinet. Only slot index 1 holds items (max 10 items); slots 0 and 2 MUST be empty [].',
     layerUnlockRule: 'During gameplay, queue[1] of a shelf cabinet only unlocks after ALL queue[0] items across all 3 slots of that cabinet are removed.'
   },
   lockRules: {
-    countLock: 'category = null, count >= 1. Counts down by 1 per collected item into any box.',
+    countLock: 'category = null, count >= 1. Counts down by 1 per item collected into any box, one lock at a time in list order.',
     categoryLock: 'category = <categoryName>, count = 0. Unlocks when all boxes of that category are completed. Must not create a circular deadlock.',
     constraints: 'At most 1 lock per cabinet; not every cabinet can be locked.'
   },
   bufferSlotRules: {
-    openAtStart: 4,
+    openAtStart: 3,
     maxCapacity: 5,
-    behavior: 'Clicking a non-matching cabinet item moves it to an open buffer slot (-1 move). Full buffer does not lose immediately; clicking a buffered item when its box appears sorts it (-1 move).'
+    behavior: 'Clicking a non-matching cabinet item moves it to an open buffer slot (-1 move). Clicking a buffered item when its box is visible sorts it (-1 move). A blocked click (buffer full, or no box for a buffered item) also costs 1 move. The level is lost when every open slot is full and no reachable item matches a visible box.'
   }
 };
 
@@ -74,7 +76,7 @@ const TOOLS = [
   },
   {
     name: 'list_categories',
-    description: 'List all 20 built-in categories with their id, displayName, guid, spriteCount, and itemSprites[] names.',
+    description: 'List all built-in categories with their id, displayName, guid, spriteCount, and itemSprites[] names.',
     inputSchema: {
       type: 'object',
       properties: {}
@@ -556,7 +558,8 @@ async function handleToolCall(name, args = {}) {
       }
       return {
         levelName: target.levelName,
-        validation: validateLevel(target, categories)
+        validation: validateLevel(target, categories),
+        solution: solveLevel(target, categories)
       };
     }
 

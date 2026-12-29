@@ -1,4 +1,4 @@
-// Shared storage, editing operations, and headless playtest simulator for the MCP server.
+// Shared storage and editing operations for the MCP server.
 // Uses the exact same schema & validator modules as the web editor.
 
 import fs from 'fs';
@@ -15,6 +15,7 @@ import {
   parseCabinetKind,
   exportLevelToJson
 } from '../js/schema.js';
+import { parseDifficulty } from '../js/difficulty.js';
 import {
   validateLevel,
   syncBoxQueueWithItems,
@@ -106,6 +107,7 @@ export function normalizeExternalLevelInput(input, categories, fallbackName = 'N
   return normalizeLevel({
     id,
     levelName,
+    difficulty: input.difficulty,
     moveLimit: Math.max(1, Number(input.moveLimit) || 20),
     columns: Math.max(1, Number(input.columns) || 2),
     visibleBoxCount: Math.max(1, Number(input.visibleBoxCount) || 2),
@@ -296,6 +298,7 @@ export function applyEditOps(level, ops, categories) {
     switch (op.op) {
       case 'set_params': {
         if (op.levelName !== undefined) draft.levelName = String(op.levelName).trim();
+        if (op.difficulty !== undefined) draft.difficulty = parseDifficulty(op.difficulty);
         if (op.moveLimit !== undefined) draft.moveLimit = Math.max(1, Number(op.moveLimit));
         if (op.columns !== undefined) draft.columns = Math.max(1, Number(op.columns));
         if (op.visibleBoxCount !== undefined) draft.visibleBoxCount = Math.max(1, Number(op.visibleBoxCount));
@@ -457,233 +460,4 @@ export function applyEditOps(level, ops, categories) {
   }
 
   return normalizeLevel(draft);
-}
-
-/**
- * Headless playtest simulator mirroring Unity BoardModel / PlaytestSession:
- * - Cabinet-wide queue[0] -> queue[1] layer sync
- * - 3 open holding buffer slots (up to 5 if holdingOpen=5)
- * - Count locks (count down per collected item) & Category locks
- */
-export function simulateLevel(level, categories, { trials = 20, holdingOpen = 3 } = {}) {
-  const numTrials = Math.min(200, Math.max(1, Number(trials) || 20));
-  const openSlots = Math.min(5, Math.max(1, Number(holdingOpen) || 3));
-
-  let wins = 0;
-  let deadlocks = 0;
-  let outOfMoves = 0;
-  let totalWinMoves = 0;
-  let minWinMoves = Infinity;
-  let maxWinMoves = 0;
-
-  for (let t = 0; t < numTrials; t++) {
-    const res = runSingleBotTrial(level, openSlots);
-    if (res.status === 'won') {
-      wins++;
-      totalWinMoves += res.movesUsed;
-      if (res.movesUsed < minWinMoves) minWinMoves = res.movesUsed;
-      if (res.movesUsed > maxWinMoves) maxWinMoves = res.movesUsed;
-    } else if (res.reason === 'out_of_moves') {
-      outOfMoves++;
-    } else {
-      deadlocks++;
-    }
-  }
-
-  const validation = validateLevel(level, categories);
-  return {
-    levelName: level.levelName,
-    trials: numTrials,
-    holdingOpen: openSlots,
-    winRate: Number(((wins / numTrials) * 100).toFixed(1)),
-    wins,
-    deadlocks,
-    outOfMoves,
-    avgMovesOnWin: wins > 0 ? Number((totalWinMoves / wins).toFixed(1)) : null,
-    minMovesOnWin: wins > 0 ? minWinMoves : null,
-    maxMovesOnWin: wins > 0 ? maxWinMoves : null,
-    moveLimit: level.moveLimit,
-    validationStatus: validation.status,
-    validationIssues: validation.issues
-  };
-}
-
-function advanceCabinetLayers(cab) {
-  let safety = 0;
-  while (safety++ < 30) {
-    const anyFront = cab.slots.some((s) => s.items.length > 0 && s.items[0].categoryId != null);
-    const anyRem = cab.slots.some((s) => s.items.length > 0);
-    if (anyFront || !anyRem) break;
-    cab.slots.forEach((s) => {
-      if (s.items.length > 0) s.items.shift();
-    });
-  }
-}
-
-function runSingleBotTrial(level, holdingOpen) {
-  let movesLeft = level.moveLimit;
-  let movesUsed = 0;
-  const visibleBoxCount = level.visibleBoxCount;
-  const cabinets = level.cabinets.map((cab) => {
-    const c = {
-      kind: cab.kind || CABINET_KIND.SHELF,
-      slots: cab.slots.map((s) => ({ items: s.items.map((it) => ({ ...it })) }))
-    };
-    advanceCabinetLayers(c);
-    return c;
-  });
-  const boxQueue = level.boxQueue.map((b) => ({
-    categoryId: b.categoryId,
-    capacity: b.capacity,
-    filled: 0
-  }));
-  const holding = Array.from({ length: holdingOpen }, () => null);
-  const locks = (level.cabinetLocks || []).map((l) => ({
-    cabinet: l.cabinet,
-    remainingCount: l.categoryId != null ? 0 : Math.max(0, l.count || 0),
-    categoryId: l.categoryId ?? null,
-    unlocked: false
-  }));
-
-  const isLocked = (ci) => locks.some((l) => l.cabinet === ci && !l.unlocked);
-
-  const countDownLocks = () => {
-    for (const l of locks) {
-      if (!l.unlocked && l.categoryId == null && l.remainingCount > 0) {
-        l.remainingCount--;
-        if (l.remainingCount <= 0) l.unlocked = true;
-        break;
-      }
-    }
-  };
-
-  const openCatLocks = (catId) => {
-    if (boxQueue.some((b) => b.categoryId === catId)) return;
-    for (const l of locks) {
-      if (!l.unlocked && l.categoryId === catId) l.unlocked = true;
-    }
-  };
-
-  const remainingItems = () => {
-    let n = 0;
-    for (const c of cabinets) {
-      for (const s of c.slots) {
-        for (const it of s.items) if (it.categoryId != null) n++;
-      }
-    }
-    for (const h of holding) if (h) n++;
-    return n;
-  };
-
-  let stepSafety = 0;
-  while (stepSafety++ < 1000) {
-    if (remainingItems() === 0 && boxQueue.length === 0) {
-      return { status: 'won', movesUsed };
-    }
-    if (movesLeft <= 0) {
-      return { status: 'lost', reason: 'out_of_moves', movesUsed };
-    }
-
-    const visible = boxQueue.slice(0, visibleBoxCount);
-    const findBox = (catId) =>
-      visible.findIndex((b) => b.categoryId === catId && b.filled < b.capacity);
-
-    // 1. Prefer collecting directly from holding buffer if it matches a visible box
-    const holdMatchIdx = holding.findIndex((h) => h && findBox(h.categoryId) !== -1);
-    if (holdMatchIdx !== -1) {
-      const item = holding[holdMatchIdx];
-      const bIdx = findBox(item.categoryId);
-      holding[holdMatchIdx] = null;
-      movesLeft--;
-      movesUsed++;
-      boxQueue[bIdx].filled++;
-      countDownLocks();
-      if (boxQueue[bIdx].filled >= boxQueue[bIdx].capacity) {
-        const doneCat = boxQueue[bIdx].categoryId;
-        boxQueue.splice(bIdx, 1);
-        openCatLocks(doneCat);
-      }
-      continue;
-    }
-
-    // 2. Collect any matching front item from an unlocked cabinet (randomized among matches)
-    const directMoves = [];
-    for (let ci = 0; ci < cabinets.length; ci++) {
-      if (isLocked(ci)) continue;
-      const cab = cabinets[ci];
-      for (let si = 0; si < cab.slots.length; si++) {
-        const top = cab.slots[si].items[0];
-        if (top && top.categoryId != null) {
-          const bIdx = findBox(top.categoryId);
-          if (bIdx !== -1) directMoves.push({ ci, si, bIdx });
-        }
-      }
-    }
-
-    if (directMoves.length > 0) {
-      const pick = directMoves[Math.floor(Math.random() * directMoves.length)];
-      const cab = cabinets[pick.ci];
-      const slot = cab.slots[pick.si];
-      if (cab.kind === CABINET_KIND.DISPENSER) {
-        slot.items.shift();
-        advanceCabinetLayers(cab);
-      } else {
-        slot.items[0] = { categoryId: null, spriteIndex: 0 };
-        advanceCabinetLayers(cab);
-      }
-      movesLeft--;
-      movesUsed++;
-      boxQueue[pick.bIdx].filled++;
-      countDownLocks();
-      if (boxQueue[pick.bIdx].filled >= boxQueue[pick.bIdx].capacity) {
-        const doneCat = boxQueue[pick.bIdx].categoryId;
-        boxQueue.splice(pick.bIdx, 1);
-        openCatLocks(doneCat);
-      }
-      continue;
-    }
-
-    // 3. No direct match -> buffer a front item if a free buffer slot exists
-    const freeBuf = holding.indexOf(null);
-    if (freeBuf === -1) {
-      return { status: 'lost', reason: 'deadlock', movesUsed };
-    }
-
-    const bufferCandidates = [];
-    for (let ci = 0; ci < cabinets.length; ci++) {
-      if (isLocked(ci)) continue;
-      const cab = cabinets[ci];
-      const hasBack = cab.slots.some((s) => s.items.length > 1);
-      for (let si = 0; si < cab.slots.length; si++) {
-        const top = cab.slots[si].items[0];
-        if (top && top.categoryId != null) {
-          bufferCandidates.push({ ci, si, weight: hasBack ? 3 : 1 });
-        }
-      }
-    }
-
-    if (bufferCandidates.length === 0) {
-      return { status: 'lost', reason: 'deadlock', movesUsed };
-    }
-
-    // Prefer cabinets that have back items to uncover
-    const preferred = bufferCandidates.filter((c) => c.weight > 1);
-    const pool = preferred.length > 0 ? preferred : bufferCandidates;
-    const pick = pool[Math.floor(Math.random() * pool.length)];
-    const cab = cabinets[pick.ci];
-    const slot = cab.slots[pick.si];
-    const item = { ...slot.items[0] };
-    if (cab.kind === CABINET_KIND.DISPENSER) {
-      slot.items.shift();
-      advanceCabinetLayers(cab);
-    } else {
-      slot.items[0] = { categoryId: null, spriteIndex: 0 };
-      advanceCabinetLayers(cab);
-    }
-    holding[freeBuf] = item;
-    movesLeft--;
-    movesUsed++;
-  }
-
-  return { status: 'lost', reason: 'deadlock', movesUsed };
 }
