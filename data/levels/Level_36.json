@@ -16,6 +16,11 @@
       "itemSprites": []
     },
     {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Snack Foods",
       "parent": "",
       "itemSprites": []
@@ -29,33 +34,6 @@
       "displayName": "Toppings",
       "parent": "",
       "itemSprites": []
-    },
-    {
-      "displayName": "Kitchen",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Apron",
-      "parent": "Kitchen",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     },
     {
       "displayName": "Breakfast",
@@ -143,6 +121,28 @@
         "item_14",
         "item_15",
         "item_16"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -404,7 +404,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 11
+              "spriteIndex": 1
             }
           ]
         }
@@ -417,7 +417,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 14
+              "spriteIndex": 5
             }
           ]
         },
@@ -446,7 +446,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 8
+              "spriteIndex": 3
             }
           ]
         },
@@ -454,7 +454,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 0
+              "spriteIndex": 11
             }
           ]
         },
@@ -483,7 +483,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 6
+              "spriteIndex": 12
             }
           ]
         },
@@ -512,7 +512,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 1
+              "spriteIndex": 6
             }
           ]
         },
@@ -520,7 +520,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 13
+              "spriteIndex": 9
             }
           ]
         }
@@ -533,7 +533,7 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 4
+              "spriteIndex": 2
             }
           ]
         },
@@ -635,8 +635,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 4
+              "category": "Ice Cream",
+              "spriteIndex": 0
             }
           ]
         }
@@ -722,8 +722,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 9
+              "category": "Ice Cream",
+              "spriteIndex": 1
             }
           ]
         }
@@ -735,8 +735,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 0
+              "category": "Ice Cream",
+              "spriteIndex": 2
             }
           ]
         },
@@ -751,7 +751,7 @@
         {
           "items": [
             {
-              "category": "Apron",
+              "category": "Ice Cream",
               "spriteIndex": 3
             }
           ]
@@ -809,8 +809,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 14
+              "category": "Ice Cream",
+              "spriteIndex": 4
             }
           ]
         }
@@ -822,16 +822,16 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 7
+              "category": "Ice Cream",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 12
+              "category": "Ice Cream",
+              "spriteIndex": 6
             }
           ]
         },
@@ -896,8 +896,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 5
+              "category": "Ice Cream",
+              "spriteIndex": 7
             }
           ]
         }
@@ -917,8 +917,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 1
+              "category": "Ice Cream",
+              "spriteIndex": 8
             }
           ]
         },
@@ -952,7 +952,7 @@
       "capacity": 8
     },
     {
-      "category": "Apron",
+      "category": "Ice Cream",
       "capacity": 9
     },
     {
