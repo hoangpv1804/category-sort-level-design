@@ -6,31 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Beverages",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Toppings",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Sea Life",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Garden",
       "parent": "",
       "itemSprites": []
@@ -46,26 +21,19 @@
       "itemSprites": []
     },
     {
-      "displayName": "Animals",
-      "parent": "Wildlife",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bedroom",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Cleaning",
+      "parent": "",
+      "itemSprites": []
     },
     {
       "displayName": "Apron",
@@ -112,8 +80,30 @@
       ]
     },
     {
-      "displayName": "Birds",
-      "parent": "Wildlife",
+      "displayName": "Brooms",
+      "parent": "Cleaning",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Buckets",
+      "parent": "Cleaning",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -156,52 +146,8 @@
       ]
     },
     {
-      "displayName": "Corals",
-      "parent": "Sea Life",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
-      "parent": "Beverages",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fish",
-      "parent": "Sea Life",
+      "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -266,50 +212,6 @@
       ]
     },
     {
-      "displayName": "Jam Jars",
-      "parent": "Toppings",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Juice",
-      "parent": "Beverages",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
       "displayName": "Lamps",
       "parent": "Home Decor",
       "itemSprites": [
@@ -332,30 +234,8 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Sauces",
-      "parent": "Toppings",
+      "displayName": "Mirrors",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -376,8 +256,8 @@
       ]
     },
     {
-      "displayName": "Seashells",
-      "parent": "Sea Life",
+      "displayName": "Pillows",
+      "parent": "Bedroom",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -398,25 +278,47 @@
       ]
     },
     {
-      "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
+      "displayName": "Pots",
+      "parent": "Kitchen",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
+      "parent": "Tools",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -427,8 +329,8 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 15
+              "category": "Brooms",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -439,8 +341,8 @@
         {
           "items": [
             {
-              "category": "Jam Jars",
-              "spriteIndex": 8
+              "category": "Lamps",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -451,11 +353,11 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Mirrors",
+              "spriteIndex": 1
             },
             {
-              "category": "Apron",
+              "category": "Repair",
               "spriteIndex": 10
             }
           ]
@@ -468,8 +370,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
+              "category": "Pots",
+              "spriteIndex": 2
             },
             {
               "category": "Garden Tools",
@@ -480,23 +382,23 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 5
+              "category": "Bells",
+              "spriteIndex": 2
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "category": "Mirrors",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 11
+              "category": "Clock",
+              "spriteIndex": 0
             },
             {
-              "category": "Animals",
+              "category": "Candle",
               "spriteIndex": 1
             }
           ]
@@ -513,8 +415,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Birds",
-              "spriteIndex": 0
+              "category": "Candle",
+              "spriteIndex": 12
             }
           ]
         },
@@ -523,121 +425,121 @@
             {
               "category": "Flower",
               "spriteIndex": 8
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Brooms",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 1
             },
             {
               "category": "Bells",
-              "spriteIndex": 5
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Corals",
+              "category": "Mirrors",
               "spriteIndex": 15
             },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
             {
               "category": "Candle",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 6
+              "spriteIndex": 7
             }
           ]
         },
@@ -661,146 +563,146 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bells",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
+              "category": "Buckets",
               "spriteIndex": 4
             },
             {
-              "category": "Animals",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Candle",
               "spriteIndex": 0
             }
           ]
@@ -825,20 +727,20 @@
         {
           "items": [
             {
-              "category": "Fish",
+              "category": "Brooms",
               "spriteIndex": 5
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 14
+              "category": "Lamps",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 13
+              "category": "Clock",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -849,8 +751,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 6
+              "category": "Pots",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -866,8 +768,8 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 12
+              "category": "Buckets",
+              "spriteIndex": 3
             },
             {
               "category": "Flower",
@@ -878,8 +780,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 12
+              "category": "Clock",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -907,8 +809,131 @@
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Clock",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Mirrors",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
               "spriteIndex": 8
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Brooms",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -920,142 +945,19 @@
           "items": [
             {
               "category": "Bells",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Sauces",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
               "spriteIndex": 12
             },
             {
-              "category": "Apron",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Corals",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Sauces",
-              "spriteIndex": 0
+              "category": "Mirrors",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
+              "category": "Brooms",
               "spriteIndex": 12
-            },
-            {
-              "category": "Apron",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 2
             },
             {
               "category": "Garden Tools",
@@ -1071,8 +973,8 @@
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 6
+              "category": "Clock",
+              "spriteIndex": 13
             },
             {
               "category": "Garden Tools",
@@ -1083,20 +985,20 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 9
+              "category": "Bells",
+              "spriteIndex": 13
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 1
+              "category": "Lamps",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 10
+              "category": "Clock",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -1112,8 +1014,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 12
+              "category": "Pots",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -1124,20 +1026,20 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 10
+              "category": "Bells",
+              "spriteIndex": 15
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 0
+              "category": "Mirrors",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 11
+              "category": "Bells",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -1151,19 +1053,19 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Vegetables",
+      "category": "Kitchen",
       "capacity": 9
     },
     {
-      "category": "Juice",
+      "category": "Clock",
       "capacity": 8
     },
     {
-      "category": "Sea Life",
+      "category": "Cleaning",
       "capacity": 9
     },
     {
-      "category": "Mushroom",
+      "category": "Bells",
       "capacity": 7
     },
     {
@@ -1171,11 +1073,11 @@
       "capacity": 6
     },
     {
-      "category": "Home Decor",
+      "category": "Pillows",
       "capacity": 8
     },
     {
-      "category": "Drinks",
+      "category": "Mirrors",
       "capacity": 7
     },
     {
@@ -1183,15 +1085,15 @@
       "capacity": 8
     },
     {
-      "category": "Toppings",
+      "category": "Lamps",
       "capacity": 8
     },
     {
-      "category": "Wildlife",
+      "category": "Candle",
       "capacity": 7
     },
     {
-      "category": "Apron",
+      "category": "Tools",
       "capacity": 6
     }
   ],
@@ -1199,7 +1101,7 @@
     {
       "cabinet": 15,
       "count": 0,
-      "category": "Vegetables"
+      "category": "Kitchen"
     }
   ]
 }
