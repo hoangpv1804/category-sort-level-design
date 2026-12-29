@@ -6,21 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Meals",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Beverages",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
@@ -31,12 +16,17 @@
       "itemSprites": []
     },
     {
-      "displayName": "Phones",
+      "displayName": "Personal Care",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Festivals",
+      "displayName": "Hats & Shoes",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
@@ -63,8 +53,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Bathroom",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -85,52 +75,30 @@
       ]
     },
     {
-      "displayName": "Drinks",
-      "parent": "Beverages",
+      "displayName": "Glasses",
+      "parent": "Accessories",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fast Food",
-      "parent": "Meals",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Gifts",
-      "parent": "Festivals",
+      "displayName": "Hair Dryer",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -173,25 +141,25 @@
       ]
     },
     {
-      "displayName": "Juice",
-      "parent": "Beverages",
+      "displayName": "Hats",
+      "parent": "Hats & Shoes",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -239,8 +207,8 @@
       ]
     },
     {
-      "displayName": "Rotary Phones",
-      "parent": "Phones",
+      "displayName": "Masks",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -261,8 +229,30 @@
       ]
     },
     {
-      "displayName": "Smartphones",
-      "parent": "Phones",
+      "displayName": "Shoes",
+      "parent": "Hats & Shoes",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Socks",
+      "parent": "Hats & Shoes",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -290,8 +280,8 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 7
+              "category": "Bathroom",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -302,20 +292,20 @@
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 1
+              "category": "Hair Dryer",
+              "spriteIndex": 2
             },
             {
-              "category": "Clock",
-              "spriteIndex": 3
+              "category": "Glasses",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Juice",
-              "spriteIndex": 11
+              "category": "Socks",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -339,16 +329,16 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 4
+              "category": "Hats",
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 3
+              "category": "Hats",
+              "spriteIndex": 1
             }
           ]
         }
@@ -376,8 +366,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Clock",
-              "spriteIndex": 8
+              "category": "Masks",
+              "spriteIndex": 2
             }
           ]
         },
@@ -405,16 +395,16 @@
               "spriteIndex": 11
             },
             {
-              "category": "Clock",
-              "spriteIndex": 6
+              "category": "Glasses",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Gifts",
-              "spriteIndex": 7
+              "category": "Shoes",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -425,7 +415,7 @@
         {
           "items": [
             {
-              "category": "Gifts",
+              "category": "Shoes",
               "spriteIndex": 11
             },
             {
@@ -442,8 +432,8 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Socks",
+              "spriteIndex": 2
             }
           ]
         },
@@ -458,7 +448,94 @@
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Socks",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Makeup Kit",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Socks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Socks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Shoes",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Shoes",
               "spriteIndex": 2
             }
           ]
@@ -472,93 +549,6 @@
           "items": [
             {
               "category": "Makeup Kit",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup Kit",
               "spriteIndex": 7
             }
           ]
@@ -574,8 +564,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 15
+              "category": "Masks",
+              "spriteIndex": 3
             }
           ]
         }
@@ -595,16 +585,16 @@
         {
           "items": [
             {
-              "category": "Drinks",
-              "spriteIndex": 3
+              "category": "Socks",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fast Food",
-              "spriteIndex": 6
+              "category": "Hair Dryer",
+              "spriteIndex": 8
             }
           ]
         }
@@ -620,16 +610,16 @@
               "spriteIndex": 1
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 3
+              "category": "Shoes",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 10
+              "category": "Hats",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -640,53 +630,94 @@
         {
           "items": [
             {
-              "category": "Gifts",
+              "category": "Shoes",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Shoes",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Makeup",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Makeup",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Shoes",
               "spriteIndex": 8
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 14
+              "category": "Masks",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Makeup",
+              "category": "Bathroom",
               "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 6
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Shoes",
+              "spriteIndex": 5
             }
           ]
         }
@@ -698,49 +729,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 7
+              "category": "Hats",
+              "spriteIndex": 15
             }
           ]
         },
@@ -768,7 +758,15 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Glasses",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
               "spriteIndex": 9
             }
           ]
@@ -776,16 +774,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 3
+              "category": "Hats",
+              "spriteIndex": 5
             }
           ]
         }
@@ -795,7 +785,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Beverages",
+      "category": "Socks",
       "capacity": 6
     },
     {
@@ -803,11 +793,11 @@
       "capacity": 5
     },
     {
-      "category": "Phones",
+      "category": "Hats",
       "capacity": 7
     },
     {
-      "category": "Fast Food",
+      "category": "Personal Care",
       "capacity": 5
     },
     {
@@ -819,11 +809,11 @@
       "capacity": 9
     },
     {
-      "category": "Gifts",
+      "category": "Shoes",
       "capacity": 9
     },
     {
-      "category": "Clock",
+      "category": "Accessories",
       "capacity": 7
     }
   ],
@@ -831,7 +821,7 @@
     {
       "cabinet": 11,
       "count": 0,
-      "category": "Fast Food"
+      "category": "Personal Care"
     }
   ]
 }
