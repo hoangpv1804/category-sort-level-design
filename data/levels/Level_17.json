@@ -1,6 +1,6 @@
 {
   "levelName": "Level_17",
-  "moveLimit": 53,
+  "moveLimit": 61,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
@@ -236,7 +236,11 @@
         {
           "items": [
             {
-              "category": "Fish",
+              "category": "Corals",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Corals",
               "spriteIndex": 7
             }
           ]
@@ -244,45 +248,24 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 3
+              "category": "Fish",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 12
             }
           ]
         },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
         {
           "items": [
             {
               "category": "Dogs",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
+              "spriteIndex": 2
+            },
             {
-              "category": "Pens",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 3
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -296,14 +279,22 @@
             {
               "category": "Birds",
               "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 2
+              "category": "Fish",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 14
             }
           ]
         },
@@ -312,6 +303,104 @@
             {
               "category": "Textbooks",
               "spriteIndex": 2
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -326,24 +415,24 @@
         {
           "items": [
             {
-              "category": "Dogs",
+              "category": "Cats",
               "spriteIndex": 9
             },
             {
-              "category": "Corals",
-              "spriteIndex": 3
+              "category": "Textbooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 1
             },
             {
               "category": "Notebooks",
-              "spriteIndex": 14
+              "spriteIndex": 1
             },
             {
               "category": "Pens",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 15
+              "spriteIndex": 4
             }
           ]
         },
@@ -358,74 +447,16 @@
         {
           "items": [
             {
-              "category": "Fish",
+              "category": "Animals",
               "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Cats",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": null,
+              "spriteIndex": 0
+            },
             {
-              "category": "Fish",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -434,6 +465,30 @@
             {
               "category": "Birds",
               "spriteIndex": 6
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -445,8 +500,12 @@
         {
           "items": [
             {
-              "category": "Corals",
+              "category": "Textbooks",
               "spriteIndex": 1
+            },
+            {
+              "category": "Fish",
+              "spriteIndex": 2
             }
           ]
         },
@@ -455,114 +514,6 @@
             {
               "category": "Animals",
               "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Corals",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Corals",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 2
             },
             {
               "category": "Corals",
@@ -573,8 +524,37 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 12
+              "category": "Animals",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -586,7 +566,60 @@
           "items": [
             {
               "category": "Fish",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
               "spriteIndex": 1
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -605,7 +638,7 @@
     },
     {
       "category": "Wildlife",
-      "capacity": 7
+      "capacity": 8
     },
     {
       "category": "Fish",
@@ -613,15 +646,15 @@
     },
     {
       "category": "Books",
-      "capacity": 6
+      "capacity": 8
     },
     {
       "category": "Pens",
-      "capacity": 5
+      "capacity": 8
     },
     {
       "category": "Corals",
-      "capacity": 5
+      "capacity": 8
     }
   ],
   "cabinetLocks": [
