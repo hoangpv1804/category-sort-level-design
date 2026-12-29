@@ -36,33 +36,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Kitchen",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Apron",
-      "parent": "Kitchen",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Breakfast",
       "parent": "Meals",
       "itemSprites": [
@@ -217,6 +190,28 @@
       ]
     },
     {
+      "displayName": "Noodle",
+      "parent": "Meals",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
       "displayName": "Nuts",
       "parent": "Fruits & Veggies",
       "itemSprites": [
@@ -347,8 +342,8 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 0
+              "category": "Noodle",
+              "spriteIndex": 5
             }
           ]
         }
@@ -393,8 +388,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Apron",
-              "spriteIndex": 7
+              "category": "Noodle",
+              "spriteIndex": 9
             }
           ]
         },
@@ -439,7 +434,7 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 12
+              "spriteIndex": 0
             }
           ]
         },
@@ -472,19 +467,19 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 11
+              "spriteIndex": 1
             },
             {
-              "category": "Apron",
-              "spriteIndex": 3
+              "category": "Noodle",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 8
+              "category": "Noodle",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -513,7 +508,7 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 13
+              "spriteIndex": 5
             },
             {
               "category": "Drinks",
@@ -583,7 +578,7 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 1
+              "spriteIndex": 4
             }
           ]
         },
@@ -591,7 +586,7 @@
           "items": [
             {
               "category": "Breakfast",
-              "spriteIndex": 0
+              "spriteIndex": 9
             }
           ]
         },
@@ -647,12 +642,12 @@
               "spriteIndex": 13
             },
             {
-              "category": "Apron",
-              "spriteIndex": 14
+              "category": "Noodle",
+              "spriteIndex": 13
             },
             {
-              "category": "Apron",
-              "spriteIndex": 11
+              "category": "Noodle",
+              "spriteIndex": 1
             },
             {
               "category": "Juice",
@@ -699,12 +694,12 @@
         {
           "items": [
             {
-              "category": "Apron",
-              "spriteIndex": 4
+              "category": "Noodle",
+              "spriteIndex": 3
             },
             {
-              "category": "Apron",
-              "spriteIndex": 10
+              "category": "Noodle",
+              "spriteIndex": 4
             }
           ]
         }
@@ -829,7 +824,7 @@
       "capacity": 9
     },
     {
-      "category": "Apron",
+      "category": "Noodle",
       "capacity": 8
     }
   ],
