@@ -36,11 +36,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Sea Life",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Candy",
       "parent": "Sweets",
       "itemSprites": [
@@ -126,28 +121,6 @@
         "item_14",
         "item_15",
         "item_16"
-      ]
-    },
-    {
-      "displayName": "Fish",
-      "parent": "Sea Life",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
       ]
     },
     {
@@ -369,6 +342,28 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
     }
   ],
   "cabinets": [
@@ -406,8 +401,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 7
+              "category": "Vegetables",
+              "spriteIndex": 12
             }
           ]
         }
@@ -419,8 +414,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 5
+              "category": "Vegetables",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -525,12 +520,12 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 1
+              "category": "Vegetables",
+              "spriteIndex": 14
             },
             {
-              "category": "Fish",
-              "spriteIndex": 15
+              "category": "Mushroom",
+              "spriteIndex": 5
             }
           ]
         }
@@ -546,16 +541,16 @@
               "spriteIndex": 8
             },
             {
-              "category": "Fish",
-              "spriteIndex": 11
+              "category": "Mushroom",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 11
+              "category": "Vegetables",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -583,8 +578,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 13
+              "category": "Vegetables",
+              "spriteIndex": 15
             }
           ]
         },
@@ -624,8 +619,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 7
+              "category": "Mushroom",
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -677,8 +672,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 3
+              "category": "Vegetables",
+              "spriteIndex": 8
             },
             {
               "category": "Snacks",
@@ -722,8 +717,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Fish",
-              "spriteIndex": 5
+              "category": "Mushroom",
+              "spriteIndex": 6
             }
           ]
         }
@@ -735,8 +730,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 14
+              "category": "Mushroom",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -833,16 +828,16 @@
               "spriteIndex": 13
             },
             {
-              "category": "Fish",
-              "spriteIndex": 1
+              "category": "Mushroom",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 6
+              "category": "Mushroom",
+              "spriteIndex": 11
             },
             {
               "category": "Nuts",
@@ -858,8 +853,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 6
+              "category": "Vegetables",
+              "spriteIndex": 11
             },
             {
               "category": "Coffee Drinks",
@@ -882,8 +877,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 2
+              "category": "Mushroom",
+              "spriteIndex": 3
             },
             {
               "category": "Juice",
@@ -940,8 +935,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 10
+              "category": "Vegetables",
+              "spriteIndex": 1
             }
           ]
         },
@@ -975,7 +970,7 @@
       "capacity": 9
     },
     {
-      "category": "Mushroom",
+      "category": "Vegetables",
       "capacity": 8
     },
     {
@@ -991,7 +986,7 @@
       "capacity": 6
     },
     {
-      "category": "Fish",
+      "category": "Mushroom",
       "capacity": 8
     },
     {
