@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Garden",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Home Decor",
       "parent": "",
       "itemSprites": []
@@ -31,26 +26,14 @@
       "itemSprites": []
     },
     {
-      "displayName": "Backpacks",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Hats & Shoes",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Accessories",
+      "parent": "",
+      "itemSprites": []
     },
     {
       "displayName": "Bathroom",
@@ -75,8 +58,8 @@
       ]
     },
     {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Glasses",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -94,72 +77,6 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Clock",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "First Aid",
-      "parent": "Personal Care",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Flower",
-      "parent": "Garden",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
       ]
     },
     {
@@ -207,8 +124,8 @@
       ]
     },
     {
-      "displayName": "Lamps",
-      "parent": "Home Decor",
+      "displayName": "Hats",
+      "parent": "Hats & Shoes",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -251,8 +168,96 @@
       ]
     },
     {
+      "displayName": "Mirrors",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
       "displayName": "Nail Polish",
       "parent": "Beauty",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Shoes",
+      "parent": "Hats & Shoes",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Socks",
+      "parent": "Hats & Shoes",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -292,136 +297,136 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
+              "category": "Mirrors",
               "spriteIndex": 1
+            },
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Shoes",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Socks",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 0
             },
             {
               "category": "Makeup Kit",
@@ -436,16 +441,16 @@
               "spriteIndex": 9
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 12
+              "category": "Glasses",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 6
+              "category": "Mirrors",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -461,8 +466,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 0
+              "category": "Glasses",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -477,16 +482,16 @@
               "spriteIndex": 15
             },
             {
-              "category": "Handbag",
-              "spriteIndex": 11
+              "category": "Tote Bags",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 2
+              "category": "Mirrors",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -531,7 +536,193 @@
         {
           "items": [
             {
-              "category": "First Aid",
+              "category": "Glasses",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Shoes",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Makeup Kit",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nail Polish",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Socks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Glasses",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Makeup Kit",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Glasses",
               "spriteIndex": 10
             }
           ]
@@ -539,214 +730,28 @@
         {
           "items": [
             {
+              "category": "Makeup Kit",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Bathroom",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
               "spriteIndex": 13
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
               "category": "Handbag",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup Kit",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 6
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup Kit",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup Kit",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Backpacks",
               "spriteIndex": 2
             },
             {
@@ -758,8 +763,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 15
+              "category": "Shoes",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -770,8 +775,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 3
+              "category": "Glasses",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -789,7 +794,7 @@
       "capacity": 8
     },
     {
-      "category": "Flower",
+      "category": "Mirrors",
       "capacity": 5
     },
     {
@@ -801,7 +806,7 @@
       "capacity": 5
     },
     {
-      "category": "Home Decor",
+      "category": "Hats & Shoes",
       "capacity": 8
     },
     {
@@ -809,7 +814,7 @@
       "capacity": 9
     },
     {
-      "category": "First Aid",
+      "category": "Glasses",
       "capacity": 7
     },
     {
