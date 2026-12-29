@@ -6,22 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Snack Foods",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Tools",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Personal Care",
       "parent": "",
       "itemSprites": []
     },
@@ -36,12 +21,17 @@
       "itemSprites": []
     },
     {
-      "displayName": "Phones",
+      "displayName": "Sightseeing",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sightseeing",
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Land",
       "parent": "",
       "itemSprites": []
     },
@@ -68,8 +58,30 @@
       ]
     },
     {
-      "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "displayName": "Bicycles",
+      "parent": "Land",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cars",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,8 +124,8 @@
       ]
     },
     {
-      "displayName": "First Aid",
-      "parent": "Personal Care",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -134,8 +146,8 @@
       ]
     },
     {
-      "displayName": "Hair Dryer",
-      "parent": "Personal Care",
+      "displayName": "Museum",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -156,74 +168,8 @@
       ]
     },
     {
-      "displayName": "Handbag",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Keys",
-      "parent": "Tools",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Repair",
-      "parent": "Tools",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Rotary Phones",
-      "parent": "Phones",
+      "displayName": "Planes",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -266,8 +212,8 @@
       ]
     },
     {
-      "displayName": "Smartphones",
-      "parent": "Phones",
+      "displayName": "Tickets",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -288,30 +234,8 @@
       ]
     },
     {
-      "displayName": "Snacks",
-      "parent": "Snack Foods",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Spaceships",
-      "parent": "Sky",
+      "displayName": "Wonders",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -363,8 +287,8 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 4
+              "category": "Planes",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -380,8 +304,8 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 9
+              "category": "Tickets",
+              "spriteIndex": 1
             },
             {
               "category": "Backpacks",
@@ -392,20 +316,20 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 6
+              "category": "Planes",
+              "spriteIndex": 1
             },
             {
-              "category": "Bathroom",
-              "spriteIndex": 9
+              "category": "Wonders",
+              "spriteIndex": 14
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 13
+              "category": "Museum",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -421,8 +345,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 10
+              "category": "Maps",
+              "spriteIndex": 0
             },
             {
               "category": "Egypt",
@@ -433,7 +357,7 @@
         {
           "items": [
             {
-              "category": "First Aid",
+              "category": "Wonders",
               "spriteIndex": 11
             },
             {
@@ -445,8 +369,8 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 10
+              "category": "Tickets",
+              "spriteIndex": 4
             },
             {
               "category": "Backpacks",
@@ -474,8 +398,8 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 12
+              "category": "Planes",
+              "spriteIndex": 5
             },
             {
               "category": "Backpacks",
@@ -486,8 +410,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 15
+              "category": "Maps",
+              "spriteIndex": 11
             },
             {
               "category": "Backpacks",
@@ -503,8 +427,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 4
+              "category": "Cars",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -515,8 +439,8 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 15
+              "category": "Tickets",
+              "spriteIndex": 6
             },
             {
               "category": "Backpacks",
@@ -527,8 +451,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 1
+              "category": "Museum",
+              "spriteIndex": 9
             },
             {
               "category": "Egypt",
@@ -544,24 +468,24 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 9
+              "category": "Maps",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 7
+              "category": "Planes",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 7
+              "category": "Tickets",
+              "spriteIndex": 5
             }
           ]
         }
@@ -585,8 +509,8 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 2
+              "category": "Tickets",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -597,8 +521,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 7
+              "category": "Museum",
+              "spriteIndex": 3
             },
             {
               "category": "Egypt",
@@ -614,15 +538,15 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 11
+              "category": "Planes",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Spaceships",
+              "category": "Planes",
               "spriteIndex": 14
             }
           ]
@@ -630,8 +554,8 @@
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 6
+              "category": "Wonders",
+              "spriteIndex": 8
             }
           ]
         }
@@ -643,8 +567,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 1
+              "category": "Bicycles",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -655,8 +579,8 @@
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 7
+              "category": "Wonders",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -667,7 +591,7 @@
         {
           "items": [
             {
-              "category": "Smartphones",
+              "category": "Maps",
               "spriteIndex": 3
             },
             {
@@ -684,8 +608,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 12
+              "category": "Cars",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -696,8 +620,8 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 6
+              "category": "Tickets",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -725,8 +649,8 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 3
+              "category": "Museum",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -737,8 +661,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 6
+              "category": "Bicycles",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -749,8 +673,8 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 10
+              "category": "Planes",
+              "spriteIndex": 7
             },
             {
               "category": "Backpacks",
@@ -766,34 +690,34 @@
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Egypt",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
+              "category": "Wonders",
               "spriteIndex": 9
             },
             {
+              "category": "Egypt",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Museum",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 2
+            },
+            {
               "category": null,
               "spriteIndex": 0
             }
@@ -807,7 +731,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Bicycles",
               "spriteIndex": 2
             },
             {
@@ -819,8 +743,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 11
+              "category": "Cars",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -831,8 +755,8 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 1
+              "category": "Maps",
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -848,8 +772,8 @@
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 15
+              "category": "Wonders",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -860,8 +784,8 @@
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 0
+              "category": "Wonders",
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -889,8 +813,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 2
+              "category": "Wonders",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -905,16 +829,16 @@
               "spriteIndex": 15
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 3
+              "category": "Wonders",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 2
+              "category": "Planes",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -928,27 +852,27 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Snacks",
+      "category": "Tickets",
       "capacity": 6
     },
     {
-      "category": "Spaceships",
+      "category": "Planes",
       "capacity": 8
     },
     {
-      "category": "Phones",
+      "category": "Maps",
       "capacity": 5
     },
     {
-      "category": "Tools",
+      "category": "Museum",
       "capacity": 5
     },
     {
-      "category": "Handbag",
+      "category": "Land",
       "capacity": 7
     },
     {
-      "category": "Personal Care",
+      "category": "Wonders",
       "capacity": 9
     },
     {
