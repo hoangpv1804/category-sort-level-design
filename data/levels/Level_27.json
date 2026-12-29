@@ -6,17 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Tools",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Personal Care",
       "parent": "",
       "itemSprites": []
     },
@@ -36,30 +26,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Backpacks",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
     },
     {
-      "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -102,8 +75,8 @@
       ]
     },
     {
-      "displayName": "First Aid",
-      "parent": "Personal Care",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -124,52 +97,8 @@
       ]
     },
     {
-      "displayName": "Handbag",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Keys",
-      "parent": "Tools",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Repair",
-      "parent": "Tools",
+      "displayName": "Planes",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -212,8 +141,8 @@
       ]
     },
     {
-      "displayName": "Spaceships",
-      "parent": "Sky",
+      "displayName": "Tickets",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -254,6 +183,28 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Wonders",
+      "parent": "Sightseeing",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
     }
   ],
   "cabinets": [
@@ -263,15 +214,15 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 9
+              "category": "Tickets",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Keys",
+              "category": "Maps",
               "spriteIndex": 0
             }
           ]
@@ -279,8 +230,8 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 10
+              "category": "Tickets",
+              "spriteIndex": 4
             }
           ]
         }
@@ -293,7 +244,7 @@
           "items": [
             {
               "category": "Backpacks",
-              "spriteIndex": 6
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -308,8 +259,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Keys",
-              "spriteIndex": 14
+              "category": "Maps",
+              "spriteIndex": 11
             }
           ]
         },
@@ -345,7 +296,7 @@
         {
           "items": [
             {
-              "category": "Repair",
+              "category": "Planes",
               "spriteIndex": 0
             },
             {
@@ -357,11 +308,11 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 13
+              "category": "Planes",
+              "spriteIndex": 1
             },
             {
-              "category": "Handbag",
+              "category": "Tote Bags",
               "spriteIndex": 9
             }
           ]
@@ -375,7 +326,7 @@
           "items": [
             {
               "category": "Backpacks",
-              "spriteIndex": 12
+              "spriteIndex": 4
             },
             {
               "category": "Egypt",
@@ -386,12 +337,12 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 10
+              "category": "Planes",
+              "spriteIndex": 5
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 3
+              "category": "Wonders",
+              "spriteIndex": 14
             }
           ]
         },
@@ -415,7 +366,7 @@
         {
           "items": [
             {
-              "category": "Repair",
+              "category": "Planes",
               "spriteIndex": 11
             }
           ]
@@ -424,7 +375,7 @@
           "items": [
             {
               "category": "Tote Bags",
-              "spriteIndex": 6
+              "spriteIndex": 12
             }
           ]
         },
@@ -444,8 +395,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 14
+              "category": "Backpacks",
+              "spriteIndex": 11
             },
             {
               "category": "Egypt",
@@ -456,8 +407,8 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 4
+              "category": "Planes",
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -485,8 +436,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 7
+              "category": "Maps",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -497,12 +448,12 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 3
+              "category": "Planes",
+              "spriteIndex": 14
             },
             {
-              "category": "Bathroom",
-              "spriteIndex": 7
+              "category": "Wonders",
+              "spriteIndex": 11
             }
           ]
         },
@@ -513,8 +464,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Keys",
-              "spriteIndex": 15
+              "category": "Maps",
+              "spriteIndex": 3
             }
           ]
         }
@@ -526,61 +477,20 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Spaceships",
+              "category": "Tickets",
               "spriteIndex": 6
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 11
+              "category": "Tote Bags",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 2
+              "category": "Planes",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -591,8 +501,8 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 3
+              "category": "Tickets",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -608,8 +518,49 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 7
+              "category": "Tickets",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Wonders",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -632,12 +583,12 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 13
+              "category": "Maps",
+              "spriteIndex": 12
             },
             {
-              "category": "Handbag",
-              "spriteIndex": 1
+              "category": "Tote Bags",
+              "spriteIndex": 8
             }
           ]
         }
@@ -653,8 +604,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 11
+              "category": "Wonders",
+              "spriteIndex": 13
             }
           ]
         },
@@ -665,8 +616,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Bathroom",
-              "spriteIndex": 6
+              "category": "Wonders",
+              "spriteIndex": 9
             }
           ]
         },
@@ -690,8 +641,8 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 1
+              "category": "Planes",
+              "spriteIndex": 9
             }
           ]
         },
@@ -706,8 +657,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 10
+              "category": "Maps",
+              "spriteIndex": 15
             }
           ]
         }
@@ -721,15 +672,15 @@
       "capacity": 7
     },
     {
-      "category": "Repair",
+      "category": "Planes",
       "capacity": 9
     },
     {
-      "category": "Spaceships",
+      "category": "Tickets",
       "capacity": 6
     },
     {
-      "category": "Keys",
+      "category": "Maps",
       "capacity": 6
     },
     {
@@ -741,7 +692,7 @@
       "capacity": 8
     },
     {
-      "category": "Personal Care",
+      "category": "Wonders",
       "capacity": 5
     }
   ],
