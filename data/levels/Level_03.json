@@ -6,23 +6,23 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Beverages",
+      "displayName": "Playthings",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sea Life",
+      "displayName": "Tabletop Games",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Water",
+      "displayName": "Devices",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Fish",
-      "parent": "Sea Life",
+      "displayName": "Board Games",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -43,30 +43,8 @@
       ]
     },
     {
-      "displayName": "Juice",
-      "parent": "Beverages",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
-      "parent": "Sea Life",
+      "displayName": "Dice",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -87,8 +65,8 @@
       ]
     },
     {
-      "displayName": "Ships",
-      "parent": "Water",
+      "displayName": "Game Devices",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -109,8 +87,30 @@
       ]
     },
     {
-      "displayName": "Submarines",
-      "parent": "Water",
+      "displayName": "Kites",
+      "parent": "Playthings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Robot",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -138,213 +138,213 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 9
+              "category": "Dice",
+              "spriteIndex": 1
             },
             {
-              "category": "Ships",
-              "spriteIndex": 9
+              "category": "Board Games",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 9
+              "category": "Robot",
+              "spriteIndex": 0
             },
             {
-              "category": "Submarines",
-              "spriteIndex": 9
+              "category": "Game Devices",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
+              "category": "Robot",
               "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 6
             }
           ]
         }
@@ -358,23 +358,23 @@
   ],
   "boxQueue": [
     {
-      "category": "Fish",
+      "category": "Robot",
       "capacity": 6
     },
     {
-      "category": "Juice",
+      "category": "Kites",
       "capacity": 5
     },
     {
-      "category": "Seashells",
+      "category": "Dice",
       "capacity": 6
     },
     {
-      "category": "Ships",
+      "category": "Board Games",
       "capacity": 5
     },
     {
-      "category": "Submarines",
+      "category": "Game Devices",
       "capacity": 7
     }
   ],
