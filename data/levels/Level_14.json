@@ -21,23 +21,40 @@
       "itemSprites": []
     },
     {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Beverages",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Books",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Office",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Candy",
       "parent": "Sweets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Coffee Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -168,30 +185,8 @@
       ]
     },
     {
-      "displayName": "Notebooks",
-      "parent": "Books",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Pens",
-      "parent": "Office",
+      "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -279,8 +274,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Pens",
-              "spriteIndex": 15
+              "category": "Snacks",
+              "spriteIndex": 0
             }
           ]
         },
@@ -304,8 +299,8 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 8
+              "category": "Snacks",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -361,8 +356,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Pens",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 3
             }
           ]
         },
@@ -390,7 +385,7 @@
               "spriteIndex": 8
             },
             {
-              "category": "Notebooks",
+              "category": "Coffee Drinks",
               "spriteIndex": 1
             },
             {
@@ -439,8 +434,8 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 7
+              "category": "Snacks",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -455,8 +450,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 14
+              "category": "Coffee Drinks",
+              "spriteIndex": 0
             }
           ]
         },
@@ -467,8 +462,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Pens",
-              "spriteIndex": 2
+              "category": "Snacks",
+              "spriteIndex": 12
             }
           ]
         }
@@ -504,8 +499,8 @@
               "spriteIndex": 8
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 6
+              "category": "Coffee Drinks",
+              "spriteIndex": 3
             }
           ]
         },
@@ -549,8 +544,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 3
+              "category": "Coffee Drinks",
+              "spriteIndex": 4
             }
           ]
         },
@@ -561,8 +556,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 12
+              "category": "Coffee Drinks",
+              "spriteIndex": 8
             }
           ]
         }
@@ -589,12 +584,12 @@
               "spriteIndex": 9
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 2
+              "category": "Coffee Drinks",
+              "spriteIndex": 9
             },
             {
-              "category": "Pens",
-              "spriteIndex": 12
+              "category": "Snacks",
+              "spriteIndex": 13
             }
           ]
         },
@@ -613,8 +608,8 @@
               "spriteIndex": 2
             },
             {
-              "category": "Pens",
-              "spriteIndex": 10
+              "category": "Snacks",
+              "spriteIndex": 11
             }
           ]
         },
@@ -625,8 +620,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 0
+              "category": "Coffee Drinks",
+              "spriteIndex": 15
             }
           ]
         },
@@ -660,7 +655,7 @@
       "capacity": 7
     },
     {
-      "category": "Pens",
+      "category": "Snacks",
       "capacity": 7
     },
     {
@@ -668,7 +663,7 @@
       "capacity": 7
     },
     {
-      "category": "Notebooks",
+      "category": "Coffee Drinks",
       "capacity": 7
     }
   ],
