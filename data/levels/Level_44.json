@@ -26,17 +26,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Bags",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Personal Care",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Phones",
       "parent": "",
       "itemSprites": []
     },
@@ -46,40 +36,18 @@
       "itemSprites": []
     },
     {
-      "displayName": "Tabletop Games",
+      "displayName": "Bedroom",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Festivals",
+      "displayName": "Cleaning",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Apron",
       "parent": "Kitchen",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Backpacks",
-      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -122,8 +90,30 @@
       ]
     },
     {
-      "displayName": "Board Games",
-      "parent": "Tabletop Games",
+      "displayName": "Brooms",
+      "parent": "Cleaning",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Buckets",
+      "parent": "Cleaning",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -188,28 +178,6 @@
       ]
     },
     {
-      "displayName": "First Aid",
-      "parent": "Personal Care",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Flower",
       "parent": "Garden",
       "itemSprites": [
@@ -232,25 +200,25 @@
       ]
     },
     {
-      "displayName": "Gifts",
-      "parent": "Festivals",
+      "displayName": "Garden Tools",
+      "parent": "Garden",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
@@ -276,52 +244,52 @@
       ]
     },
     {
-      "displayName": "Handbag",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Keys",
-      "parent": "Tools",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Lamps",
       "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pillows",
+      "parent": "Bedroom",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pots",
+      "parent": "Kitchen",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -366,28 +334,6 @@
     {
       "displayName": "Repair",
       "parent": "Tools",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Smartphones",
-      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -456,8 +402,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 9
+              "category": "Garden Tools",
+              "spriteIndex": 4
             },
             {
               "category": "Radio",
@@ -469,19 +415,19 @@
           "items": [
             {
               "category": "Lamps",
-              "spriteIndex": 5
+              "spriteIndex": 14
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 1
+              "category": "Brooms",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 15
+              "category": "Garden Tools",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -509,8 +455,8 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 9
+              "category": "Buckets",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -554,8 +500,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 9
+              "category": "Pillows",
+              "spriteIndex": 2
             }
           ]
         }
@@ -574,20 +520,20 @@
               "spriteIndex": 3
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 0
+              "category": "Brooms",
+              "spriteIndex": 3
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 15
+              "category": "Pots",
+              "spriteIndex": 2
             },
             {
-              "category": "Handbag",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Board Games",
+              "category": "Buckets",
               "spriteIndex": 4
+            },
+            {
+              "category": "Pots",
+              "spriteIndex": 1
             }
           ]
         },
@@ -603,7 +549,7 @@
           "items": [
             {
               "category": "Clock",
-              "spriteIndex": 14
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -614,20 +560,20 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 13
+              "category": "Buckets",
+              "spriteIndex": 3
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 10
+              "category": "Brooms",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 13
+              "category": "Repair",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -684,8 +630,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 6
+              "category": "Pillows",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -696,8 +642,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 14
+              "category": "Garden Tools",
+              "spriteIndex": 0
             },
             {
               "category": "Radio",
@@ -708,8 +654,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 3
+              "category": "Pillows",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -790,7 +736,7 @@
         {
           "items": [
             {
-              "category": "Smartphones",
+              "category": "Garden Tools",
               "spriteIndex": 3
             },
             {
@@ -807,8 +753,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 4
+              "category": "Garden Tools",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -823,8 +769,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 13
+              "category": "Brooms",
+              "spriteIndex": 7
             }
           ]
         },
@@ -860,8 +806,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 6
+              "category": "Buckets",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -872,8 +818,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 7
+              "category": "Repair",
+              "spriteIndex": 0
             },
             {
               "category": "Apron",
@@ -892,24 +838,24 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 4
+              "category": "Buckets",
+              "spriteIndex": 12
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 11
+              "category": "Pillows",
+              "spriteIndex": 6
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 15
+              "category": "Pillows",
+              "spriteIndex": 10
             },
             {
               "category": "Flower",
               "spriteIndex": 5
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 3
+              "category": "Brooms",
+              "spriteIndex": 12
             }
           ]
         },
@@ -924,12 +870,12 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 14
+              "category": "Repair",
+              "spriteIndex": 11
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 6
+              "category": "Brooms",
+              "spriteIndex": 13
             }
           ]
         },
@@ -940,8 +886,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 13
+              "category": "Pots",
+              "spriteIndex": 11
             }
           ]
         },
@@ -952,8 +898,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 10
+              "category": "Pillows",
+              "spriteIndex": 7
             }
           ]
         }
@@ -1006,19 +952,19 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 2
+              "category": "Garden Tools",
+              "spriteIndex": 6
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 11
+              "category": "Pots",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Buckets",
               "spriteIndex": 11
             },
             {
@@ -1047,12 +993,12 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 5
+              "category": "Garden Tools",
+              "spriteIndex": 2
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 3
+              "category": "Pots",
+              "spriteIndex": 0
             }
           ]
         },
@@ -1071,8 +1017,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 8
+              "category": "Pots",
+              "spriteIndex": 4
             },
             {
               "category": "Apron",
@@ -1088,8 +1034,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 0
+              "category": "Garden Tools",
+              "spriteIndex": 15
             },
             {
               "category": "Apron",
@@ -1100,8 +1046,8 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 1
+              "category": "Garden Tools",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -1139,7 +1085,7 @@
       "capacity": 7
     },
     {
-      "category": "Smartphones",
+      "category": "Garden Tools",
       "capacity": 9
     },
     {
@@ -1147,11 +1093,11 @@
       "capacity": 6
     },
     {
-      "category": "Bags",
+      "category": "Buckets",
       "capacity": 6
     },
     {
-      "category": "First Aid",
+      "category": "Pillows",
       "capacity": 6
     },
     {
@@ -1159,11 +1105,11 @@
       "capacity": 7
     },
     {
-      "category": "Board Games",
+      "category": "Pots",
       "capacity": 6
     },
     {
-      "category": "Gifts",
+      "category": "Brooms",
       "capacity": 6
     },
     {
