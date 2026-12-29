@@ -6,32 +6,125 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Pets",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Wildlife",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sea Life",
+      "displayName": "Playthings",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Books",
+      "displayName": "Tabletop Games",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Office",
+      "displayName": "Land",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Animals",
+      "displayName": "Devices",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Hobbies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Board Games",
+      "parent": "Tabletop Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Cars",
+      "parent": "Land",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Chess",
+      "parent": "Tabletop Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dice",
+      "parent": "Tabletop Games",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Dinosaurs",
       "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
@@ -53,8 +146,8 @@
       ]
     },
     {
-      "displayName": "Birds",
-      "parent": "Wildlife",
+      "displayName": "Game Devices",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -75,8 +168,8 @@
       ]
     },
     {
-      "displayName": "Cats",
-      "parent": "Pets",
+      "displayName": "Instruments",
+      "parent": "Hobbies",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -97,8 +190,8 @@
       ]
     },
     {
-      "displayName": "Corals",
-      "parent": "Sea Life",
+      "displayName": "Kites",
+      "parent": "Playthings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -119,8 +212,8 @@
       ]
     },
     {
-      "displayName": "Dogs",
-      "parent": "Pets",
+      "displayName": "Robot",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -141,74 +234,8 @@
       ]
     },
     {
-      "displayName": "Fish",
-      "parent": "Sea Life",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Notebooks",
-      "parent": "Books",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Pens",
-      "parent": "Office",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Textbooks",
-      "parent": "Books",
+      "displayName": "Sports",
+      "parent": "Hobbies",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -236,51 +263,51 @@
         {
           "items": [
             {
-              "category": "Corals",
+              "category": "Kites",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dinosaurs",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Cars",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Robot",
               "spriteIndex": 3
             },
             {
-              "category": "Corals",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 2
-            },
-            {
               "category": null,
               "spriteIndex": 0
             }
@@ -289,77 +316,24 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Corals",
+              "category": "Dinosaurs",
               "spriteIndex": 1
             },
             {
-              "category": "Corals",
+              "category": "Dinosaurs",
               "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Dinosaurs",
+              "spriteIndex": 3
             }
           ]
         }
@@ -371,23 +345,64 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 3
+              "category": "Sports",
+              "spriteIndex": 2
             },
             {
-              "category": "Pens",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 7
+              "category": "Dinosaurs",
+              "spriteIndex": 5
             },
             {
-              "category": "Pens",
+              "category": "Instruments",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Cars",
               "spriteIndex": 2
             }
           ]
@@ -395,8 +410,20 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 9
+              "category": "Dice",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Cars",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -415,24 +442,24 @@
         {
           "items": [
             {
-              "category": "Cats",
+              "category": "Chess",
               "spriteIndex": 9
             },
             {
-              "category": "Textbooks",
+              "category": "Sports",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Dinosaurs",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Instruments",
               "spriteIndex": 11
             },
             {
-              "category": "Fish",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 4
+              "category": "Cars",
+              "spriteIndex": 8
             }
           ]
         },
@@ -447,8 +474,8 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 12
+              "category": "Robot",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -463,114 +490,32 @@
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "Game Devices",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Cars",
               "spriteIndex": 6
             },
             {
-              "category": "Pens",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
+              "category": "Cars",
               "spriteIndex": 3
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Dice",
+              "spriteIndex": 5
             },
             {
-              "category": "Corals",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Pens",
+              "category": "Sports",
               "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -582,31 +527,52 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Corals",
+              "category": "Instruments",
               "spriteIndex": 14
             },
             {
-              "category": "Notebooks",
+              "category": "Dinosaurs",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Kites",
               "spriteIndex": 15
             }
           ]
@@ -614,8 +580,69 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 2
+              "category": "Robot",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dinosaurs",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Cars",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Sports",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -633,27 +660,27 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Pets",
+      "category": "Tabletop Games",
       "capacity": 8
     },
     {
-      "category": "Wildlife",
+      "category": "Devices",
       "capacity": 8
     },
     {
-      "category": "Fish",
+      "category": "Dinosaurs",
       "capacity": 8
     },
     {
-      "category": "Books",
+      "category": "Hobbies",
       "capacity": 8
     },
     {
-      "category": "Pens",
+      "category": "Cars",
       "capacity": 8
     },
     {
-      "category": "Corals",
+      "category": "Kites",
       "capacity": 8
     }
   ],
