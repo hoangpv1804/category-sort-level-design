@@ -36,72 +36,30 @@
       "itemSprites": []
     },
     {
-      "displayName": "Garden",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Kitchen",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Festivals",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Apron",
-      "parent": "Kitchen",
+      "displayName": "Breakfast",
+      "parent": "Meals",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
-      "displayName": "Bells",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -210,28 +168,6 @@
       ]
     },
     {
-      "displayName": "Flower",
-      "parent": "Garden",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
       "displayName": "Fruits",
       "parent": "Fruits & Veggies",
       "itemSprites": [
@@ -254,8 +190,8 @@
       ]
     },
     {
-      "displayName": "Gifts",
-      "parent": "Festivals",
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -320,74 +256,8 @@
       ]
     },
     {
-      "displayName": "Lamps",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
       "displayName": "Noodle",
       "parent": "Meals",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Nuts",
-      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -472,6 +342,28 @@
         "Item_15",
         "Item_16"
       ]
+    },
+    {
+      "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
     }
   ],
   "cabinets": [
@@ -485,16 +377,16 @@
               "spriteIndex": 5
             },
             {
-              "category": "Apron",
-              "spriteIndex": 8
+              "category": "Vegetables",
+              "spriteIndex": 12
             },
             {
-              "category": "Apron",
-              "spriteIndex": 7
+              "category": "Vegetables",
+              "spriteIndex": 10
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 7
+              "category": "Ice Cream",
+              "spriteIndex": 0
             }
           ]
         },
@@ -509,7 +401,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Flower",
+              "category": "Snacks",
               "spriteIndex": 0
             },
             {
@@ -533,8 +425,8 @@
               "spriteIndex": 14
             },
             {
-              "category": "Apron",
-              "spriteIndex": 3
+              "category": "Vegetables",
+              "spriteIndex": 14
             }
           ]
         }
@@ -554,12 +446,12 @@
               "spriteIndex": 10
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 11
+              "category": "Fruits",
+              "spriteIndex": 0
             },
             {
-              "category": "Flower",
-              "spriteIndex": 11
+              "category": "Snacks",
+              "spriteIndex": 1
             }
           ]
         },
@@ -578,8 +470,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 13
+              "category": "Drinks",
+              "spriteIndex": 5
             }
           ]
         },
@@ -594,8 +486,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Flower",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 3
             },
             {
               "category": "Juice",
@@ -615,11 +507,11 @@
               "spriteIndex": 15
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 13
+              "category": "Breakfast",
+              "spriteIndex": 0
             },
             {
-              "category": "Flower",
+              "category": "Snacks",
               "spriteIndex": 6
             },
             {
@@ -639,12 +531,12 @@
               "spriteIndex": 0
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 3
+              "category": "Drinks",
+              "spriteIndex": 7
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 0
+              "category": "Drinks",
+              "spriteIndex": 3
             }
           ]
         },
@@ -684,12 +576,12 @@
               "spriteIndex": 0
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 6
+              "category": "Breakfast",
+              "spriteIndex": 1
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 11
+              "category": "Ice Cream",
+              "spriteIndex": 1
             }
           ]
         },
@@ -700,12 +592,12 @@
               "spriteIndex": 5
             },
             {
-              "category": "Bells",
-              "spriteIndex": 14
+              "category": "Fruits",
+              "spriteIndex": 1
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 1
+              "category": "Breakfast",
+              "spriteIndex": 5
             },
             {
               "category": "Juice",
@@ -756,8 +648,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 12
+              "category": "Ice Cream",
+              "spriteIndex": 2
             }
           ]
         },
@@ -776,8 +668,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 9
+              "category": "Candy",
+              "spriteIndex": 4
             },
             {
               "category": "Coffee Drinks",
@@ -796,16 +688,16 @@
               "spriteIndex": 13
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 11
+              "category": "Breakfast",
+              "spriteIndex": 4
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 0
+              "category": "Breakfast",
+              "spriteIndex": 9
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 1
+              "category": "Drinks",
+              "spriteIndex": 10
             }
           ]
         },
@@ -816,16 +708,16 @@
               "spriteIndex": 0
             },
             {
-              "category": "Apron",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Fruits",
+              "category": "Vegetables",
               "spriteIndex": 3
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 5
+              "category": "Breakfast",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 3
             }
           ]
         }
@@ -841,8 +733,8 @@
               "spriteIndex": 9
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 4
+              "category": "Candy",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -861,16 +753,16 @@
               "spriteIndex": 13
             },
             {
-              "category": "Candle",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 10
+              "category": "Fruits",
+              "spriteIndex": 4
             },
             {
               "category": "Snacks",
-              "spriteIndex": 0
+              "spriteIndex": 12
+            },
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 4
             }
           ]
         },
@@ -885,8 +777,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Apron",
-              "spriteIndex": 0
+              "category": "Vegetables",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -906,16 +798,16 @@
               "spriteIndex": 11
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 10
+              "category": "Candy",
+              "spriteIndex": 7
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 12
+              "category": "Breakfast",
+              "spriteIndex": 2
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 13
+              "category": "Ice Cream",
+              "spriteIndex": 5
             }
           ]
         },
@@ -926,12 +818,12 @@
               "spriteIndex": 5
             },
             {
-              "category": "Candle",
-              "spriteIndex": 4
+              "category": "Fruits",
+              "spriteIndex": 5
             },
             {
-              "category": "Flower",
-              "spriteIndex": 7
+              "category": "Snacks",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -950,8 +842,8 @@
               "spriteIndex": 5
             },
             {
-              "category": "Flower",
-              "spriteIndex": 13
+              "category": "Snacks",
+              "spriteIndex": 11
             },
             {
               "category": "Coffee Drinks",
@@ -971,12 +863,12 @@
               "spriteIndex": 6
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 13
+              "category": "Candy",
+              "spriteIndex": 5
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 4
+              "category": "Ice Cream",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -991,8 +883,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 5
+              "category": "Fruits",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -1011,16 +903,16 @@
               "spriteIndex": 15
             },
             {
-              "category": "Bells",
-              "spriteIndex": 5
+              "category": "Fruits",
+              "spriteIndex": 6
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 5
+              "category": "Candy",
+              "spriteIndex": 3
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 0
+              "category": "Breakfast",
+              "spriteIndex": 10
             }
           ]
         }
@@ -1036,16 +928,16 @@
               "spriteIndex": 8
             },
             {
-              "category": "Drinks",
+              "category": "Candy",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Vegetables",
               "spriteIndex": 8
             },
             {
-              "category": "Apron",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 10
+              "category": "Drinks",
+              "spriteIndex": 13
             }
           ]
         },
@@ -1060,8 +952,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 3
+              "category": "Breakfast",
+              "spriteIndex": 12
             },
             {
               "category": "Coffee Drinks",
@@ -1076,16 +968,16 @@
               "spriteIndex": 12
             },
             {
-              "category": "Apron",
-              "spriteIndex": 12
+              "category": "Vegetables",
+              "spriteIndex": 11
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 6
+              "category": "Drinks",
+              "spriteIndex": 11
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 15
+              "category": "Drinks",
+              "spriteIndex": 2
             }
           ]
         }
@@ -1108,8 +1000,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Apron",
-              "spriteIndex": 4
+              "category": "Vegetables",
+              "spriteIndex": 1
             },
             {
               "category": "Juice",
@@ -1132,16 +1024,16 @@
               "spriteIndex": 12
             },
             {
-              "category": "Candle",
-              "spriteIndex": 13
+              "category": "Fruits",
+              "spriteIndex": 3
             },
             {
               "category": "Juice",
               "spriteIndex": 12
             },
             {
-              "category": "Flower",
-              "spriteIndex": 9
+              "category": "Snacks",
+              "spriteIndex": 8
             }
           ]
         },
@@ -1152,16 +1044,16 @@
               "spriteIndex": 11
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 6
+              "category": "Candy",
+              "spriteIndex": 2
             },
             {
-              "category": "Drinks",
-              "spriteIndex": 11
+              "category": "Candy",
+              "spriteIndex": 8
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 3
+              "category": "Ice Cream",
+              "spriteIndex": 7
             }
           ]
         },
@@ -1176,8 +1068,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Apron",
-              "spriteIndex": 11
+              "category": "Vegetables",
+              "spriteIndex": 5
             },
             {
               "category": "Coffee Drinks",
@@ -1207,7 +1099,7 @@
       "capacity": 8
     },
     {
-      "category": "Home Decor",
+      "category": "Fruits",
       "capacity": 7
     },
     {
@@ -1215,19 +1107,19 @@
       "capacity": 7
     },
     {
-      "category": "Drinks",
+      "category": "Candy",
       "capacity": 8
     },
     {
-      "category": "Fruits & Veggies",
+      "category": "Breakfast",
       "capacity": 9
     },
     {
-      "category": "Apron",
+      "category": "Vegetables",
       "capacity": 9
     },
     {
-      "category": "Flower",
+      "category": "Snacks",
       "capacity": 8
     },
     {
@@ -1239,11 +1131,11 @@
       "capacity": 9
     },
     {
-      "category": "Gifts",
+      "category": "Drinks",
       "capacity": 7
     },
     {
-      "category": "Snacks",
+      "category": "Ice Cream",
       "capacity": 8
     }
   ],
