@@ -11,27 +11,12 @@
       "itemSprites": []
     },
     {
-      "displayName": "Office",
+      "displayName": "Garden",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Water",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Sky",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Phones",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Tabletop Games",
+      "displayName": "Home Decor",
       "parent": "",
       "itemSprites": []
     },
@@ -41,8 +26,35 @@
       "itemSprites": []
     },
     {
-      "displayName": "Board Games",
-      "parent": "Tabletop Games",
+      "displayName": "Accessories",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bells",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candle",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -85,8 +97,8 @@
       ]
     },
     {
-      "displayName": "Chess",
-      "parent": "Tabletop Games",
+      "displayName": "Christmas",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -129,7 +141,29 @@
       ]
     },
     {
-      "displayName": "Gifts",
+      "displayName": "Flower",
+      "parent": "Garden",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Halloween",
       "parent": "Festivals",
       "itemSprites": [
         "Item_1",
@@ -173,96 +207,8 @@
       ]
     },
     {
-      "displayName": "Pens",
-      "parent": "Office",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Rotary Phones",
-      "parent": "Phones",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Ships",
-      "parent": "Water",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Smartphones",
-      "parent": "Phones",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Spaceships",
-      "parent": "Sky",
+      "displayName": "Masks",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -290,20 +236,20 @@
         {
           "items": [
             {
-              "category": "Ships",
-              "spriteIndex": 10
+              "category": "Halloween",
+              "spriteIndex": 0
             },
             {
-              "category": "Firework",
-              "spriteIndex": 3
+              "category": "Bells",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 15
+              "category": "Flower",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -314,8 +260,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 9
+              "category": "Christmas",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -331,8 +277,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 8
+              "category": "Christmas",
+              "spriteIndex": 3
             }
           ]
         },
@@ -347,7 +293,188 @@
         {
           "items": [
             {
-              "category": "Pens",
+              "category": "Firework",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Christmas",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Christmas",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Masks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
               "spriteIndex": 7
             }
           ]
@@ -360,15 +487,44 @@
         {
           "items": [
             {
-              "category": "Gifts",
-              "spriteIndex": 0
+              "category": "Firework",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Pens",
+              "category": "Flower",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
               "spriteIndex": 3
             }
           ]
@@ -376,7 +532,7 @@
         {
           "items": [
             {
-              "category": "Pens",
+              "category": "Ice Cream",
               "spriteIndex": 13
             }
           ]
@@ -389,38 +545,26 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Masks",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 11
-            },
+              "category": "Masks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Smartphones",
+              "category": "Halloween",
               "spriteIndex": 6
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
         }
       ]
     },
@@ -430,8 +574,8 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
-              "spriteIndex": 8
+              "category": "Candle",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -442,206 +586,8 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 13
+              "category": "Bells",
+              "spriteIndex": 12
             },
             {
               "category": "Candy",
@@ -669,8 +615,8 @@
         {
           "items": [
             {
-              "category": "Ships",
-              "spriteIndex": 9
+              "category": "Halloween",
+              "spriteIndex": 8
             },
             {
               "category": "Candy",
@@ -681,11 +627,85 @@
         {
           "items": [
             {
-              "category": "Board Games",
+              "category": "Christmas",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Masks",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
               "spriteIndex": 15
             },
             {
-              "category": "Chess",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Masks",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
               "spriteIndex": 6
             }
           ]
@@ -693,12 +713,8 @@
         {
           "items": [
             {
-              "category": "Gifts",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Flower",
+              "spriteIndex": 4
             }
           ]
         }
@@ -710,82 +726,12 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 12
+              "category": "Christmas",
+              "spriteIndex": 11
             },
             {
-              "category": null,
+              "category": "Candle",
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 15
             }
           ]
         },
@@ -804,8 +750,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 5
+              "category": "Christmas",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -819,15 +765,15 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Board Games",
+      "category": "Christmas",
       "capacity": 7
     },
     {
-      "category": "Ships",
+      "category": "Halloween",
       "capacity": 6
     },
     {
-      "category": "Pens",
+      "category": "Firework",
       "capacity": 9
     },
     {
@@ -835,19 +781,19 @@
       "capacity": 9
     },
     {
-      "category": "Spaceships",
+      "category": "Flower",
       "capacity": 7
     },
     {
-      "category": "Festivals",
+      "category": "Bells",
       "capacity": 6
     },
     {
-      "category": "Chess",
+      "category": "Masks",
       "capacity": 5
     },
     {
-      "category": "Phones",
+      "category": "Candle",
       "capacity": 5
     }
   ],
