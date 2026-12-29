@@ -149,10 +149,6 @@
             {
               "category": "Vegetables",
               "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -160,10 +156,6 @@
           "items": [
             {
               "category": "Fast Food",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Snacks",
               "spriteIndex": 12
             },
             {
@@ -181,10 +173,6 @@
             {
               "category": "Snacks",
               "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         }
@@ -278,6 +266,47 @@
         {
           "items": [
             {
+              "category": "Fast Food",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Drinks",
               "spriteIndex": 11
             },
@@ -325,10 +354,6 @@
             {
               "category": "Noodle",
               "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
@@ -340,20 +365,12 @@
             },
             {
               "category": "Vegetables",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Vegetables",
               "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 3
-            },
             {
               "category": "Snacks",
               "spriteIndex": 2
@@ -378,19 +395,11 @@
             {
               "category": "Snacks",
               "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 2
-            },
             {
               "category": "Noodle",
               "spriteIndex": 10
@@ -409,10 +418,6 @@
             },
             {
               "category": "Vegetables",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Vegetables",
               "spriteIndex": 13
             }
           ]
@@ -422,7 +427,6 @@
   ],
   "emptyCells": [
     1,
-    4,
     7
   ],
   "boxQueue": [
