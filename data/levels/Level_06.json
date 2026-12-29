@@ -6,33 +6,28 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Books",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Pets",
+      "displayName": "Office",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Wildlife",
+      "displayName": "Art",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sea Life",
+      "displayName": "Science",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Garden",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Birds",
-      "parent": "Wildlife",
+      "displayName": "Chemical Lab",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -53,8 +48,8 @@
       ]
     },
     {
-      "displayName": "Dogs",
-      "parent": "Pets",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -75,8 +70,8 @@
       ]
     },
     {
-      "displayName": "Fish",
-      "parent": "Sea Life",
+      "displayName": "Notebooks",
+      "parent": "Books",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -97,47 +92,47 @@
       ]
     },
     {
-      "displayName": "Garden Tools",
-      "parent": "Garden",
+      "displayName": "Painting",
+      "parent": "Art",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
+      "displayName": "Stationery",
+      "parent": "Office",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -148,77 +143,36 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
+              "category": "Painting",
               "spriteIndex": 8
             },
             {
-              "category": "Fish",
-              "spriteIndex": 5
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 0
             }
           ]
         }
@@ -230,20 +184,8 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 11
+              "category": "Chemical Lab",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -254,7 +196,60 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Maps",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
               "spriteIndex": 7
             },
             {
@@ -271,24 +266,24 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 10
+              "category": "Notebooks",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 12
+              "category": "Notebooks",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 12
+              "category": "Chemical Lab",
+              "spriteIndex": 0
             }
           ]
         }
@@ -300,23 +295,23 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 9
+              "category": "Notebooks",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 8
+              "category": "Chemical Lab",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "Stationery",
               "spriteIndex": 2
             }
           ]
@@ -329,8 +324,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 8
+              "category": "Notebooks",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -341,24 +336,24 @@
         {
           "items": [
             {
-              "category": "Vegetables",
+              "category": "Painting",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
               "spriteIndex": 13
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 12
+              "category": "Maps",
+              "spriteIndex": 3
             }
           ]
         }
@@ -370,7 +365,36 @@
         {
           "items": [
             {
-              "category": "Dogs",
+              "category": "Notebooks",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Notebooks",
               "spriteIndex": 3
             }
           ]
@@ -378,7 +402,32 @@
         {
           "items": [
             {
-              "category": "Fish",
+              "category": "Painting",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Maps",
               "spriteIndex": 7
             }
           ]
@@ -386,74 +435,20 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 14
+              "category": "Stationery",
+              "spriteIndex": 5
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 8
+              "category": "Maps",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 0
+              "category": "Stationery",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -467,23 +462,23 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Dogs",
+      "category": "Notebooks",
       "capacity": 6
     },
     {
-      "category": "Fish",
+      "category": "Chemical Lab",
       "capacity": 7
     },
     {
-      "category": "Birds",
+      "category": "Stationery",
       "capacity": 6
     },
     {
-      "category": "Vegetables",
+      "category": "Painting",
       "capacity": 8
     },
     {
-      "category": "Garden Tools",
+      "category": "Maps",
       "capacity": 6
     }
   ],
