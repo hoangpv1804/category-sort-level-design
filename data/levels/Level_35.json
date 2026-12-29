@@ -6,33 +6,28 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Sea Life",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Tools",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Bags",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Water",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sightseeing",
+      "displayName": "Sky",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Backpacks",
-      "parent": "Bags",
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Land",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bicycles",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -53,8 +48,8 @@
       ]
     },
     {
-      "displayName": "Corals",
-      "parent": "Sea Life",
+      "displayName": "Cars",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -75,8 +70,8 @@
       ]
     },
     {
-      "displayName": "Egypt",
-      "parent": "Sightseeing",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -97,8 +92,8 @@
       ]
     },
     {
-      "displayName": "Fish",
-      "parent": "Sea Life",
+      "displayName": "Planes",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -119,8 +114,8 @@
       ]
     },
     {
-      "displayName": "Keys",
-      "parent": "Tools",
+      "displayName": "Road Signs",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -141,30 +136,8 @@
       ]
     },
     {
-      "displayName": "Repair",
-      "parent": "Tools",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
-      "parent": "Sea Life",
+      "displayName": "Rocket",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -227,28 +200,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Tote Bags",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     }
   ],
   "cabinets": [
@@ -258,8 +209,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 1
+              "category": "Bicycles",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -270,26 +221,67 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 2
+              "category": "Cars",
+              "spriteIndex": 1
             },
             {
-              "category": "Corals",
+              "category": "Maps",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bicycles",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Road Signs",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Maps",
               "spriteIndex": 11
             }
           ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
         }
       ]
     },
@@ -299,11 +291,7 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
+              "category": "Rocket",
               "spriteIndex": 0
             }
           ]
@@ -311,45 +299,8 @@
         {
           "items": [
             {
-              "category": "Tote Bags",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Corals",
+              "category": "Bicycles",
               "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Egypt",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 6
             }
           ]
         },
@@ -369,8 +320,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 8
+              "category": "Bicycles",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -385,7 +336,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Egypt",
+              "category": "Rocket",
               "spriteIndex": 1
             }
           ]
@@ -393,8 +344,8 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 13
+              "category": "Planes",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -410,8 +361,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 2
+              "category": "Road Signs",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -426,115 +377,115 @@
               "spriteIndex": 13
             },
             {
-              "category": "Egypt",
+              "category": "Rocket",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bicycles",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bicycles",
               "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Submarines",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ships",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 14
             },
             {
               "category": null,
@@ -549,15 +500,15 @@
               "spriteIndex": 4
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 14
+              "category": "Road Signs",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Egypt",
+              "category": "Rocket",
               "spriteIndex": 3
             },
             {
@@ -574,7 +525,7 @@
         {
           "items": [
             {
-              "category": "Corals",
+              "category": "Maps",
               "spriteIndex": 12
             },
             {
@@ -615,15 +566,7 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Backpacks",
+              "category": "Cars",
               "spriteIndex": 13
             }
           ]
@@ -631,8 +574,16 @@
         {
           "items": [
             {
-              "category": "Egypt",
-              "spriteIndex": 10
+              "category": "Road Signs",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rocket",
+              "spriteIndex": 4
             }
           ]
         }
@@ -644,8 +595,8 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 7
+              "category": "Planes",
+              "spriteIndex": 11
             }
           ]
         },
@@ -660,7 +611,7 @@
         {
           "items": [
             {
-              "category": "Fish",
+              "category": "Bicycles",
               "spriteIndex": 15
             }
           ]
@@ -673,12 +624,12 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 1
+              "category": "Road Signs",
+              "spriteIndex": 4
             },
             {
-              "category": "Corals",
-              "spriteIndex": 14
+              "category": "Maps",
+              "spriteIndex": 15
             }
           ]
         },
@@ -701,7 +652,7 @@
               "spriteIndex": 3
             },
             {
-              "category": "Corals",
+              "category": "Maps",
               "spriteIndex": 7
             }
           ]
@@ -714,8 +665,8 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 8
+              "category": "Cars",
+              "spriteIndex": 11
             }
           ]
         },
@@ -730,8 +681,8 @@
         {
           "items": [
             {
-              "category": "Egypt",
-              "spriteIndex": 6
+              "category": "Rocket",
+              "spriteIndex": 7
             }
           ]
         }
@@ -743,20 +694,20 @@
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 0
+              "category": "Cars",
+              "spriteIndex": 10
             },
             {
-              "category": "Repair",
-              "spriteIndex": 10
+              "category": "Planes",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 10
+              "category": "Planes",
+              "spriteIndex": 14
             },
             {
               "category": "Submarines",
@@ -767,8 +718,8 @@
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 6
+              "category": "Planes",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -796,7 +747,7 @@
         {
           "items": [
             {
-              "category": "Keys",
+              "category": "Planes",
               "spriteIndex": 13
             },
             {
@@ -808,12 +759,12 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 0
+              "category": "Planes",
+              "spriteIndex": 9
             },
             {
-              "category": "Corals",
-              "spriteIndex": 1
+              "category": "Maps",
+              "spriteIndex": 9
             }
           ]
         }
@@ -823,11 +774,11 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Seashells",
+      "category": "Cars",
       "capacity": 8
     },
     {
-      "category": "Fish",
+      "category": "Bicycles",
       "capacity": 7
     },
     {
@@ -839,19 +790,19 @@
       "capacity": 8
     },
     {
-      "category": "Tools",
+      "category": "Planes",
       "capacity": 9
     },
     {
-      "category": "Egypt",
+      "category": "Rocket",
       "capacity": 6
     },
     {
-      "category": "Bags",
+      "category": "Road Signs",
       "capacity": 5
     },
     {
-      "category": "Corals",
+      "category": "Maps",
       "capacity": 8
     }
   ],
@@ -859,7 +810,7 @@
     {
       "cabinet": 12,
       "count": 0,
-      "category": "Fish"
+      "category": "Bicycles"
     }
   ]
 }
