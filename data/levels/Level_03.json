@@ -6,23 +6,50 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Playthings",
+      "displayName": "Meals",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Tabletop Games",
+      "displayName": "Fruits & Veggies",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Devices",
+      "displayName": "Sweets",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Board Games",
-      "parent": "Tabletop Games",
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Breakfast",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -43,8 +70,30 @@
       ]
     },
     {
-      "displayName": "Dice",
-      "parent": "Tabletop Games",
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -65,69 +114,25 @@
       ]
     },
     {
-      "displayName": "Game Devices",
-      "parent": "Devices",
+      "displayName": "Noodle",
+      "parent": "Meals",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Kites",
-      "parent": "Playthings",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Robot",
-      "parent": "Devices",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     }
   ],
@@ -138,32 +143,32 @@
         {
           "items": [
             {
-              "category": "Dice",
+              "category": "Fruits",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
               "spriteIndex": 1
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Robot",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Game Devices",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Robot",
-              "spriteIndex": 2
             }
           ]
         }
@@ -175,32 +180,32 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Breakfast",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
               "spriteIndex": 4
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dice",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dice",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Game Devices",
-              "spriteIndex": 2
+              "category": "Noodle",
+              "spriteIndex": 9
             }
           ]
         }
@@ -212,64 +217,11 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Jam Jars",
               "spriteIndex": 1
             },
             {
-              "category": "Game Devices",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Robot",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dice",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Game Devices",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Robot",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Game Devices",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Kites",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Game Devices",
+              "category": "Noodle",
               "spriteIndex": 11
             }
           ]
@@ -277,12 +229,24 @@
         {
           "items": [
             {
-              "category": "Dice",
+              "category": "Breakfast",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
               "spriteIndex": 5
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 2
+              "category": "Noodle",
+              "spriteIndex": 14
             }
           ]
         }
@@ -294,7 +258,11 @@
         {
           "items": [
             {
-              "category": "Board Games",
+              "category": "Breakfast",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Noodle",
               "spriteIndex": 13
             }
           ]
@@ -302,16 +270,24 @@
         {
           "items": [
             {
-              "category": "Kites",
-              "spriteIndex": 5
+              "category": "Jam Jars",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dice",
+              "category": "Fruits",
               "spriteIndex": 7
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 5
             }
           ]
         }
@@ -323,28 +299,57 @@
         {
           "items": [
             {
-              "category": "Kites",
-              "spriteIndex": 7
+              "category": "Candy",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 13
             },
             {
-              "category": "Game Devices",
-              "spriteIndex": 1
+              "category": "Noodle",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Robot",
-              "spriteIndex": 15
+              "category": "Breakfast",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Kites",
-              "spriteIndex": 6
+              "category": "Jam Jars",
+              "spriteIndex": 14
             }
           ]
         }
@@ -358,23 +363,23 @@
   ],
   "boxQueue": [
     {
-      "category": "Robot",
+      "category": "Breakfast",
       "capacity": 6
     },
     {
-      "category": "Kites",
+      "category": "Jam Jars",
       "capacity": 5
     },
     {
-      "category": "Dice",
+      "category": "Fruits",
       "capacity": 6
     },
     {
-      "category": "Board Games",
+      "category": "Candy",
       "capacity": 5
     },
     {
-      "category": "Game Devices",
+      "category": "Noodle",
       "capacity": 7
     }
   ],
