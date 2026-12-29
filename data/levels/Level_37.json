@@ -6,22 +6,12 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Snack Foods",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Home Decor",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Bags",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Personal Care",
       "parent": "",
       "itemSprites": []
     },
@@ -41,7 +31,17 @@
       "itemSprites": []
     },
     {
-      "displayName": "Tabletop Games",
+      "displayName": "Art",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Devices",
       "parent": "",
       "itemSprites": []
     },
@@ -68,8 +68,8 @@
       ]
     },
     {
-      "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "displayName": "Calendar",
+      "parent": "Books",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,30 +90,8 @@
       ]
     },
     {
-      "displayName": "Board Games",
-      "parent": "Tabletop Games",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Chess",
-      "parent": "Tabletop Games",
+      "displayName": "Chemical Lab",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -156,8 +134,8 @@
       ]
     },
     {
-      "displayName": "First Aid",
-      "parent": "Personal Care",
+      "displayName": "Electronics",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -178,52 +156,8 @@
       ]
     },
     {
-      "displayName": "Hair Dryer",
-      "parent": "Personal Care",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Handbag",
-      "parent": "Bags",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Lamps",
-      "parent": "Home Decor",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -246,6 +180,28 @@
     {
       "displayName": "Notebooks",
       "parent": "Books",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Painting",
+      "parent": "Art",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -332,8 +288,8 @@
       ]
     },
     {
-      "displayName": "Snacks",
-      "parent": "Snack Foods",
+      "displayName": "Stationery",
+      "parent": "Office",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -405,7 +361,7 @@
         {
           "items": [
             {
-              "category": "Chess",
+              "category": "Calendar",
               "spriteIndex": 0
             },
             {
@@ -433,8 +389,8 @@
               "spriteIndex": 1
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 15
+              "category": "Painting",
+              "spriteIndex": 8
             }
           ]
         }
@@ -446,12 +402,12 @@
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 7
+              "category": "Stationery",
+              "spriteIndex": 13
             },
             {
               "category": "Pens",
-              "spriteIndex": 1
+              "spriteIndex": 2
             }
           ]
         },
@@ -459,7 +415,7 @@
           "items": [
             {
               "category": "Clock",
-              "spriteIndex": 1
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -470,8 +426,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 10
+              "category": "Stationery",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -487,12 +443,12 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 10
+              "category": "Chemical Lab",
+              "spriteIndex": 2
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 11
+              "category": "Electronics",
+              "spriteIndex": 1
             }
           ]
         },
@@ -511,12 +467,12 @@
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 9
+              "category": "Stationery",
+              "spriteIndex": 14
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 6
+              "category": "Backpacks",
+              "spriteIndex": 0
             }
           ]
         }
@@ -532,8 +488,8 @@
               "spriteIndex": 4
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 4
+              "category": "Painting",
+              "spriteIndex": 0
             }
           ]
         },
@@ -544,8 +500,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 1
+              "category": "Painting",
+              "spriteIndex": 5
             }
           ]
         },
@@ -569,16 +525,16 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 4
+              "category": "Maps",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 12
+              "category": "Calendar",
+              "spriteIndex": 2
             }
           ]
         },
@@ -586,7 +542,7 @@
           "items": [
             {
               "category": "Pens",
-              "spriteIndex": 0
+              "spriteIndex": 8
             }
           ]
         }
@@ -610,24 +566,24 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 14
+              "category": "Calendar",
+              "spriteIndex": 4
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 0
+              "category": "Electronics",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 8
+              "category": "Chemical Lab",
+              "spriteIndex": 7
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 3
+              "category": "Painting",
+              "spriteIndex": 15
             }
           ]
         }
@@ -643,16 +599,16 @@
               "spriteIndex": 6
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 2
+              "category": "Electronics",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 6
+              "category": "Stationery",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -663,8 +619,8 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 13
+              "category": "Calendar",
+              "spriteIndex": 12
             },
             {
               "category": "Rotary Phones",
@@ -683,24 +639,24 @@
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Maps",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Electronics",
               "spriteIndex": 3
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 15
-            },
-            {
               "category": "Pens",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Electronics",
               "spriteIndex": 2
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 12
             }
           ]
         },
@@ -716,7 +672,7 @@
           "items": [
             {
               "category": "Clock",
-              "spriteIndex": 15
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -739,12 +695,12 @@
         {
           "items": [
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 5
+              "category": "Stationery",
+              "spriteIndex": 7
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 2
+              "category": "Painting",
+              "spriteIndex": 3
             }
           ]
         }
@@ -761,7 +717,7 @@
             },
             {
               "category": "Pens",
-              "spriteIndex": 4
+              "spriteIndex": 6
             }
           ]
         },
@@ -772,20 +728,20 @@
               "spriteIndex": 5
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 1
+              "category": "Electronics",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Hair Dryer",
+              "category": "Stationery",
               "spriteIndex": 1
             },
             {
               "category": "Pens",
-              "spriteIndex": 6
+              "spriteIndex": 12
             }
           ]
         }
@@ -797,8 +753,8 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 2
+              "category": "Calendar",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -809,65 +765,24 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
+              "category": "Maps",
               "spriteIndex": 4
             },
             {
               "category": "Tote Bags",
-              "spriteIndex": 14
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -879,8 +794,49 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 5
+              "category": "Clock",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -892,11 +848,11 @@
           "items": [
             {
               "category": "Pens",
-              "spriteIndex": 15
+              "spriteIndex": 13
             },
             {
-              "category": "Handbag",
-              "spriteIndex": 9
+              "category": "Tote Bags",
+              "spriteIndex": 12
             }
           ]
         },
@@ -904,11 +860,11 @@
           "items": [
             {
               "category": "Notebooks",
-              "spriteIndex": 3
+              "spriteIndex": 12
             },
             {
               "category": "Backpacks",
-              "spriteIndex": 15
+              "spriteIndex": 11
             }
           ]
         }
@@ -920,12 +876,12 @@
         {
           "items": [
             {
-              "category": "First Aid",
+              "category": "Stationery",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Painting",
               "spriteIndex": 12
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 13
             }
           ]
         },
@@ -933,11 +889,11 @@
           "items": [
             {
               "category": "Notebooks",
-              "spriteIndex": 0
+              "spriteIndex": 7
             },
             {
-              "category": "Board Games",
-              "spriteIndex": 3
+              "category": "Electronics",
+              "spriteIndex": 10
             }
           ]
         },
@@ -945,7 +901,7 @@
           "items": [
             {
               "category": "Notebooks",
-              "spriteIndex": 6
+              "spriteIndex": 9
             },
             {
               "category": "Smartphones",
@@ -961,12 +917,12 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 3
+              "category": "Calendar",
+              "spriteIndex": 6
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 14
+              "category": "Painting",
+              "spriteIndex": 13
             }
           ]
         },
@@ -974,121 +930,10 @@
           "items": [
             {
               "category": "Clock",
-              "spriteIndex": 14
+              "spriteIndex": 8
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Notebooks",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Pens",
+              "category": "Tote Bags",
               "spriteIndex": 5
             }
           ]
@@ -1096,8 +941,119 @@
         {
           "items": [
             {
-              "category": "Chess",
+              "category": "Textbooks",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Calendar",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Calendar",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Textbooks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
               "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Calendar",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -1111,11 +1067,11 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Chess",
+      "category": "Calendar",
       "capacity": 9
     },
     {
-      "category": "Personal Care",
+      "category": "Stationery",
       "capacity": 9
     },
     {
@@ -1127,7 +1083,7 @@
       "capacity": 6
     },
     {
-      "category": "Snacks",
+      "category": "Science",
       "capacity": 9
     },
     {
@@ -1143,7 +1099,7 @@
       "capacity": 8
     },
     {
-      "category": "Board Games",
+      "category": "Electronics",
       "capacity": 8
     },
     {
@@ -1151,7 +1107,7 @@
       "capacity": 7
     },
     {
-      "category": "Lamps",
+      "category": "Painting",
       "capacity": 8
     }
   ],
