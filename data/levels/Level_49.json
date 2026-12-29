@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Pets",
       "parent": "",
       "itemSprites": []
@@ -22,11 +17,6 @@
     },
     {
       "displayName": "Sea Life",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Garden",
       "parent": "",
       "itemSprites": []
     },
@@ -75,28 +65,6 @@
       ]
     },
     {
-      "displayName": "Cats",
-      "parent": "Pets",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Corals",
       "parent": "Sea Life",
       "itemSprites": [
@@ -119,8 +87,8 @@
       ]
     },
     {
-      "displayName": "Dogs",
-      "parent": "Pets",
+      "displayName": "Dinosaurs",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -163,91 +131,69 @@
       ]
     },
     {
-      "displayName": "Flower",
-      "parent": "Garden",
+      "displayName": "Hamster",
+      "parent": "Pets",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "displayName": "Rabbit",
+      "parent": "Pets",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Garden Tools",
-      "parent": "Garden",
+      "displayName": "Sea Animals",
+      "parent": "Sea Life",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -280,20 +226,20 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": "Sea Animals",
+              "spriteIndex": 0
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 13
+              "category": "Sea Animals",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 8
+              "category": "Rabbit",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -321,8 +267,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 2
+              "category": "Hamster",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -362,24 +308,24 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 3
+              "category": "Rabbit",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 7
+              "category": "Hamster",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 6
+              "category": "Sea Animals",
+              "spriteIndex": 1
             }
           ]
         }
@@ -391,8 +337,8 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 14
+              "category": "Hamster",
+              "spriteIndex": 3
             }
           ]
         },
@@ -407,8 +353,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 0
+              "category": "Sea Animals",
+              "spriteIndex": 3
             }
           ]
         }
@@ -436,7 +382,7 @@
         {
           "items": [
             {
-              "category": "Cats",
+              "category": "Hamster",
               "spriteIndex": 4
             }
           ]
@@ -449,8 +395,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 7
+              "category": "Sea Animals",
+              "spriteIndex": 5
             },
             {
               "category": "Seashells",
@@ -465,7 +411,89 @@
               "spriteIndex": 13
             },
             {
-              "category": "Mushroom",
+              "category": "Dinosaurs",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dinosaurs",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rabbit",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dinosaurs",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dinosaurs",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Fish",
               "spriteIndex": 9
             }
           ]
@@ -473,8 +501,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 0
+              "category": "Animals",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -491,89 +519,7 @@
           "items": [
             {
               "category": "Birds",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
               "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 9
             }
           ]
         },
@@ -588,8 +534,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 2
+              "category": "Hamster",
+              "spriteIndex": 9
             }
           ]
         }
@@ -601,12 +547,12 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 14
+              "category": "Rabbit",
+              "spriteIndex": 13
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 11
+              "category": "Sea Animals",
+              "spriteIndex": 4
             }
           ]
         },
@@ -625,8 +571,8 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 1
+              "category": "Hamster",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -658,7 +604,36 @@
         {
           "items": [
             {
-              "category": "Dogs",
+              "category": "Hamster",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Animals",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
               "spriteIndex": 3
             }
           ]
@@ -671,7 +646,15 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Corals",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Animals",
               "spriteIndex": 12
             }
           ]
@@ -679,16 +662,8 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 2
+              "category": "Rabbit",
+              "spriteIndex": 0
             }
           ]
         }
@@ -700,15 +675,23 @@
         {
           "items": [
             {
-              "category": "Corals",
-              "spriteIndex": 8
+              "category": "Birds",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
+              "category": "Corals",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -717,44 +700,7 @@
           "items": [
             {
               "category": "Animals",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Corals",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 8
+              "spriteIndex": 9
             },
             {
               "category": "Seashells",
@@ -782,20 +728,20 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 5
+              "category": "Birds",
+              "spriteIndex": 7
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 8
+              "category": "Dinosaurs",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 1
+              "category": "Animals",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -809,19 +755,19 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Pets",
+      "category": "Hamster",
       "capacity": 7
     },
     {
-      "category": "Wildlife",
+      "category": "Rabbit",
       "capacity": 5
     },
     {
-      "category": "Garden Tools",
+      "category": "Animals",
       "capacity": 5
     },
     {
-      "category": "Flower",
+      "category": "Birds",
       "capacity": 5
     },
     {
@@ -833,7 +779,7 @@
       "capacity": 5
     },
     {
-      "category": "Mushroom",
+      "category": "Dinosaurs",
       "capacity": 5
     },
     {
@@ -841,7 +787,7 @@
       "capacity": 6
     },
     {
-      "category": "Fruits",
+      "category": "Sea Animals",
       "capacity": 7
     }
   ],
@@ -849,7 +795,7 @@
     {
       "cabinet": 6,
       "count": 0,
-      "category": "Flower"
+      "category": "Birds"
     }
   ]
 }
