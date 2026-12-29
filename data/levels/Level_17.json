@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Playthings",
       "parent": "",
       "itemSprites": []
@@ -21,45 +16,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Land",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Devices",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Hobbies",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Board Games",
       "parent": "Tabletop Games",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cars",
-      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -124,52 +87,8 @@
       ]
     },
     {
-      "displayName": "Dinosaurs",
-      "parent": "Wildlife",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Game Devices",
       "parent": "Devices",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Instruments",
-      "parent": "Hobbies",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -232,28 +151,6 @@
         "Item_15",
         "Item_16"
       ]
-    },
-    {
-      "displayName": "Sports",
-      "parent": "Hobbies",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     }
   ],
   "cabinets": [
@@ -263,24 +160,12 @@
         {
           "items": [
             {
-              "category": "Kites",
-              "spriteIndex": 0
+              "category": "Dice",
+              "spriteIndex": 4
             },
             {
-              "category": "Kites",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dinosaurs",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Cars",
-              "spriteIndex": 1
+              "category": "Dice",
+              "spriteIndex": 5
             }
           ]
         },
@@ -291,8 +176,114 @@
               "spriteIndex": 2
             },
             {
+              "category": "Chess",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 3
+            },
+            {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Dice",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Dice",
+              "spriteIndex": 3
             }
           ]
         }
@@ -305,125 +296,31 @@
           "items": [
             {
               "category": "Robot",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dinosaurs",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Dinosaurs",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Instruments",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Dinosaurs",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sports",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dinosaurs",
               "spriteIndex": 5
             },
             {
-              "category": "Instruments",
+              "category": "Chess",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
               "spriteIndex": 6
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Game Devices",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Kites",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Kites",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
               "category": "Chess",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Cars",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dice",
               "spriteIndex": 4
-            },
-            {
-              "category": "Cars",
-              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 8
+              "category": "Robot",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -442,24 +339,24 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Sports",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Dinosaurs",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Instruments",
+              "category": "Robot",
               "spriteIndex": 11
             },
             {
-              "category": "Cars",
+              "category": "Kites",
               "spriteIndex": 8
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Chess",
+              "spriteIndex": 7
             }
           ]
         },
@@ -474,8 +371,8 @@
         {
           "items": [
             {
-              "category": "Robot",
-              "spriteIndex": 5
+              "category": "Game Devices",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -491,27 +388,27 @@
           "items": [
             {
               "category": "Game Devices",
-              "spriteIndex": 5
+              "spriteIndex": 10
             },
             {
-              "category": "Cars",
-              "spriteIndex": 6
+              "category": "Chess",
+              "spriteIndex": 8
             },
             {
-              "category": "Cars",
-              "spriteIndex": 3
+              "category": "Chess",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Dice",
-              "spriteIndex": 5
+              "category": "Robot",
+              "spriteIndex": 14
             },
             {
-              "category": "Sports",
-              "spriteIndex": 9
+              "category": "Kites",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -527,11 +424,23 @@
         {
           "items": [
             {
-              "category": "Instruments",
+              "category": "Kites",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Board Games",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
               "spriteIndex": 14
             },
             {
-              "category": "Dinosaurs",
+              "category": "Dice",
               "spriteIndex": 7
             }
           ]
@@ -539,65 +448,12 @@
         {
           "items": [
             {
-              "category": "Robot",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Kites",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Game Devices",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cars",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Kites",
               "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Robot",
-              "spriteIndex": 10
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dinosaurs",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Cars",
-              "spriteIndex": 13
             }
           ]
         }
@@ -609,12 +465,20 @@
         {
           "items": [
             {
-              "category": "Game Devices",
-              "spriteIndex": 10
+              "category": "Chess",
+              "spriteIndex": 11
             },
             {
-              "category": "Kites",
-              "spriteIndex": 11
+              "category": "Dice",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 8
             },
             {
               "category": null,
@@ -626,23 +490,56 @@
           "items": [
             {
               "category": "Board Games",
-              "spriteIndex": 10
+              "spriteIndex": 11
+            },
+            {
+              "category": "Chess",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Dice",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Dice",
+              "spriteIndex": 15
             },
             {
               "category": "Kites",
               "spriteIndex": 12
-            },
-            {
-              "category": "Sports",
-              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 14
+              "category": "Robot",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -660,27 +557,27 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Tabletop Games",
+      "category": "Robot",
       "capacity": 8
     },
     {
-      "category": "Devices",
+      "category": "Game Devices",
       "capacity": 8
     },
     {
-      "category": "Dinosaurs",
-      "capacity": 8
-    },
-    {
-      "category": "Hobbies",
-      "capacity": 8
-    },
-    {
-      "category": "Cars",
+      "category": "Board Games",
       "capacity": 8
     },
     {
       "category": "Kites",
+      "capacity": 8
+    },
+    {
+      "category": "Chess",
+      "capacity": 8
+    },
+    {
+      "category": "Dice",
       "capacity": 8
     }
   ],
