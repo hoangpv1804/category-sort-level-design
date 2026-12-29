@@ -6,99 +6,28 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Playthings",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Snack Foods",
+      "displayName": "Tabletop Games",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Beverages",
+      "displayName": "Devices",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Books",
+      "displayName": "Hobbies",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Office",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Drinks",
-      "parent": "Beverages",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Juice",
-      "parent": "Beverages",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Pens",
-      "parent": "Office",
+      "displayName": "Board Games",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -119,8 +48,8 @@
       ]
     },
     {
-      "displayName": "Snacks",
-      "parent": "Snack Foods",
+      "displayName": "Chess",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -141,8 +70,8 @@
       ]
     },
     {
-      "displayName": "Textbooks",
-      "parent": "Books",
+      "displayName": "Dice",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -163,25 +92,113 @@
       ]
     },
     {
-      "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
+      "displayName": "Game Devices",
+      "parent": "Devices",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Instruments",
+      "parent": "Hobbies",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Kites",
+      "parent": "Playthings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Robot",
+      "parent": "Devices",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Sports",
+      "parent": "Hobbies",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -192,36 +209,77 @@
         {
           "items": [
             {
-              "category": "Juice",
+              "category": "Board Games",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Instruments",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
               "spriteIndex": 2
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Kites",
+              "spriteIndex": 1
             }
           ]
         }
@@ -233,56 +291,7 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
+              "category": "Robot",
               "spriteIndex": 4
             }
           ]
@@ -290,8 +299,16 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 9
+              "category": "Board Games",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sports",
+              "spriteIndex": 0
             }
           ]
         }
@@ -303,163 +320,11 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Vegetables",
+              "category": "Robot",
               "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 1
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 2
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Drinks",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Snacks",
+              "category": "Instruments",
               "spriteIndex": 7
             }
           ]
@@ -467,24 +332,24 @@
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 6
+              "category": "Chess",
+              "spriteIndex": 5
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 0
+              "category": "Game Devices",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Textbooks",
-              "spriteIndex": 11
+              "category": "Kites",
+              "spriteIndex": 3
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 14
+              "category": "Sports",
+              "spriteIndex": 3
             }
           ]
         }
@@ -496,20 +361,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
+              "category": "Robot",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -520,12 +373,176 @@
         {
           "items": [
             {
-              "category": "Drinks",
+              "category": "Game Devices",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
               "spriteIndex": 2
             },
             {
-              "category": "Pens",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Sports",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Instruments",
               "spriteIndex": 5
+            },
+            {
+              "category": "Sports",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Kites",
+              "spriteIndex": 7
             }
           ]
         }
@@ -535,23 +552,23 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Textbooks",
+      "category": "Robot",
       "capacity": 8
     },
     {
-      "category": "Beverages",
+      "category": "Tabletop Games",
       "capacity": 9
     },
     {
-      "category": "Snacks",
+      "category": "Game Devices",
       "capacity": 9
     },
     {
-      "category": "Pens",
+      "category": "Kites",
       "capacity": 5
     },
     {
-      "category": "Fruits & Veggies",
+      "category": "Hobbies",
       "capacity": 8
     }
   ],
