@@ -11,12 +11,12 @@
       "itemSprites": []
     },
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Sweets",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sweets",
+      "displayName": "Snack Foods",
       "parent": "",
       "itemSprites": []
     },
@@ -36,40 +36,18 @@
       "itemSprites": []
     },
     {
-      "displayName": "Tabletop Games",
+      "displayName": "Festivals",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Festivals",
+      "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Bells",
       "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Board Games",
-      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -134,52 +112,8 @@
       ]
     },
     {
-      "displayName": "Chess",
-      "parent": "Tabletop Games",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Christmas",
       "parent": "Festivals",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Clock",
-      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -288,25 +222,25 @@
       ]
     },
     {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "displayName": "Gifts",
+      "parent": "Festivals",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -376,25 +310,25 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
+      "displayName": "Masks",
+      "parent": "Accessories",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -420,25 +354,25 @@
       ]
     },
     {
-      "displayName": "Nuts",
-      "parent": "Fruits & Veggies",
+      "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -486,8 +420,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Clock",
-              "spriteIndex": 14
+              "category": "Masks",
+              "spriteIndex": 2
             },
             {
               "category": "Noodle",
@@ -518,8 +452,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": "Snacks",
+              "spriteIndex": 0
             },
             {
               "category": "Christmas",
@@ -547,8 +481,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 0
+              "category": "Gifts",
+              "spriteIndex": 15
             },
             {
               "category": "Drinks",
@@ -559,8 +493,8 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 15
+              "category": "Gifts",
+              "spriteIndex": 1
             },
             {
               "category": "Firework",
@@ -600,12 +534,12 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 1
+              "category": "Gifts",
+              "spriteIndex": 8
             },
             {
-              "category": "Clock",
-              "spriteIndex": 8
+              "category": "Masks",
+              "spriteIndex": 3
             }
           ]
         },
@@ -613,11 +547,11 @@
           "items": [
             {
               "category": "Bells",
-              "spriteIndex": 9
+              "spriteIndex": 2
             },
             {
               "category": "Bells",
-              "spriteIndex": 5
+              "spriteIndex": 11
             }
           ]
         }
@@ -633,8 +567,8 @@
               "spriteIndex": 11
             },
             {
-              "category": "Clock",
-              "spriteIndex": 0
+              "category": "Masks",
+              "spriteIndex": 4
             }
           ]
         },
@@ -671,7 +605,7 @@
           "items": [
             {
               "category": "Bells",
-              "spriteIndex": 0
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -735,8 +669,8 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 1
+              "category": "Gifts",
+              "spriteIndex": 5
             },
             {
               "category": "Firework",
@@ -756,7 +690,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Clock",
+              "category": "Masks",
               "spriteIndex": 5
             }
           ]
@@ -768,20 +702,20 @@
               "spriteIndex": 6
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 2
+              "category": "Snacks",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 13
+              "category": "Snacks",
+              "spriteIndex": 3
             },
             {
-              "category": "Clock",
-              "spriteIndex": 9
+              "category": "Masks",
+              "spriteIndex": 7
             }
           ]
         }
@@ -794,7 +728,7 @@
           "items": [
             {
               "category": "Bells",
-              "spriteIndex": 6
+              "spriteIndex": 12
             },
             {
               "category": null,
@@ -846,12 +780,12 @@
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 2
+              "category": "Gifts",
+              "spriteIndex": 7
             },
             {
               "category": "Bells",
-              "spriteIndex": 8
+              "spriteIndex": 13
             }
           ]
         },
@@ -892,19 +826,19 @@
             },
             {
               "category": "Bells",
-              "spriteIndex": 4
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 14
+              "category": "Gifts",
+              "spriteIndex": 12
             },
             {
-              "category": "Clock",
-              "spriteIndex": 4
+              "category": "Masks",
+              "spriteIndex": 6
             }
           ]
         }
@@ -940,8 +874,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 11
+              "category": "Snacks",
+              "spriteIndex": 6
             },
             {
               "category": "Noodle",
@@ -960,7 +894,7 @@
         {
           "items": [
             {
-              "category": "Chess",
+              "category": "Gifts",
               "spriteIndex": 3
             },
             {
@@ -997,15 +931,15 @@
             },
             {
               "category": "Bells",
-              "spriteIndex": 3
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 15
+              "category": "Gifts",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -1017,7 +951,7 @@
           "items": [
             {
               "category": "Bells",
-              "spriteIndex": 7
+              "spriteIndex": 0
             },
             {
               "category": "Drinks",
@@ -1098,8 +1032,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 12
             },
             {
               "category": "Candle",
@@ -1127,19 +1061,19 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 10
+              "category": "Masks",
+              "spriteIndex": 12
             },
             {
-              "category": "Clock",
-              "spriteIndex": 13
+              "category": "Masks",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Nuts",
+              "category": "Snacks",
               "spriteIndex": 13
             },
             {
@@ -1156,12 +1090,12 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 15
+              "category": "Snacks",
+              "spriteIndex": 11
             },
             {
-              "category": "Clock",
-              "spriteIndex": 2
+              "category": "Masks",
+              "spriteIndex": 14
             }
           ]
         },
@@ -1195,11 +1129,11 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Fruits & Veggies",
+      "category": "Snacks",
       "capacity": 7
     },
     {
-      "category": "Tabletop Games",
+      "category": "Gifts",
       "capacity": 8
     },
     {
@@ -1231,7 +1165,7 @@
       "capacity": 6
     },
     {
-      "category": "Clock",
+      "category": "Masks",
       "capacity": 9
     },
     {
