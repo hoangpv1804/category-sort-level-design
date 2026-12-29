@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Pets",
       "parent": "",
       "itemSprites": []
@@ -22,11 +17,6 @@
     },
     {
       "displayName": "Sea Life",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Garden",
       "parent": "",
       "itemSprites": []
     },
@@ -141,91 +131,69 @@
       ]
     },
     {
-      "displayName": "Flower",
-      "parent": "Garden",
+      "displayName": "Hamster",
+      "parent": "Pets",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "displayName": "Rabbit",
+      "parent": "Pets",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Garden Tools",
-      "parent": "Garden",
+      "displayName": "Sea Animals",
+      "parent": "Sea Life",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -258,24 +226,24 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 5
+              "category": "Hamster",
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 13
+              "category": "Rabbit",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 9
+              "category": "Hamster",
+              "spriteIndex": 1
             }
           ]
         }
@@ -311,8 +279,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 3
+              "category": "Rabbit",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -328,8 +296,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 4
+              "category": "Rabbit",
+              "spriteIndex": 9
             },
             {
               "category": "Fish",
@@ -340,8 +308,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 1
+              "category": "Sea Animals",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -352,8 +320,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 5
+              "category": "Hamster",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -385,8 +353,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 11
+              "category": "Sea Animals",
+              "spriteIndex": 2
             }
           ]
         }
@@ -439,8 +407,8 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 2
+              "category": "Hamster",
+              "spriteIndex": 4
             }
           ]
         },
@@ -455,8 +423,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 7
+              "category": "Sea Animals",
+              "spriteIndex": 1
             }
           ]
         }
@@ -468,8 +436,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 8
+              "category": "Hamster",
+              "spriteIndex": 9
             }
           ]
         },
@@ -497,8 +465,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 5
+              "category": "Sea Animals",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -525,8 +493,8 @@
               "spriteIndex": 13
             },
             {
-              "category": "Fruits",
-              "spriteIndex": 6
+              "category": "Rabbit",
+              "spriteIndex": 13
             }
           ]
         }
@@ -567,16 +535,16 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 3
+              "category": "Sea Animals",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 2
+              "category": "Hamster",
+              "spriteIndex": 13
             }
           ]
         },
@@ -596,8 +564,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 10
+              "category": "Hamster",
+              "spriteIndex": 14
             }
           ]
         },
@@ -612,8 +580,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 13
+              "category": "Sea Animals",
+              "spriteIndex": 7
             }
           ]
         }
@@ -633,7 +601,7 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Rabbit",
               "spriteIndex": 0
             }
           ]
@@ -641,8 +609,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 8
+              "category": "Sea Animals",
+              "spriteIndex": 4
             }
           ]
         }
@@ -670,8 +638,8 @@
               "spriteIndex": 15
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 1
+              "category": "Hamster",
+              "spriteIndex": 10
             }
           ]
         },
@@ -695,7 +663,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Sea Animals",
               "spriteIndex": 6
             },
             {
@@ -771,7 +739,7 @@
       "capacity": 7
     },
     {
-      "category": "Mushroom",
+      "category": "Sea Animals",
       "capacity": 8
     },
     {
@@ -779,11 +747,11 @@
       "capacity": 5
     },
     {
-      "category": "Fruits",
+      "category": "Rabbit",
       "capacity": 5
     },
     {
-      "category": "Garden",
+      "category": "Hamster",
       "capacity": 8
     },
     {
