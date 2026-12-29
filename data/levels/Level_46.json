@@ -16,6 +16,11 @@
       "itemSprites": []
     },
     {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Snack Foods",
       "parent": "",
       "itemSprites": []
@@ -26,33 +31,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Wildlife",
+      "displayName": "Toppings",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Garden",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Bags",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Personal Care",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Backpacks",
-      "parent": "Bags",
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -73,25 +58,25 @@
       ]
     },
     {
-      "displayName": "Birds",
-      "parent": "Wildlife",
+      "displayName": "Cupcakes",
+      "parent": "Sweets",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
       ]
     },
     {
@@ -139,8 +124,30 @@
       ]
     },
     {
-      "displayName": "First Aid",
-      "parent": "Personal Care",
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -161,47 +168,25 @@
       ]
     },
     {
-      "displayName": "Flower",
-      "parent": "Garden",
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -227,25 +212,25 @@
       ]
     },
     {
-      "displayName": "Lamps",
-      "parent": "Home Decor",
+      "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
@@ -268,6 +253,50 @@
         "14",
         "15",
         "16"
+      ]
+    },
+    {
+      "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -344,8 +373,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 8
+              "category": "Nuts",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -356,8 +385,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 8
+              "category": "Candy",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -368,8 +397,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 12
+              "category": "Mushroom",
+              "spriteIndex": 1
             },
             {
               "category": "Fast Food",
@@ -385,15 +414,15 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 5
+              "category": "Sauces",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "Nuts",
               "spriteIndex": 7
             }
           ]
@@ -401,8 +430,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 10
+              "category": "Vegetables",
+              "spriteIndex": 12
             }
           ]
         }
@@ -414,36 +443,36 @@
         {
           "items": [
             {
-              "category": "Lamps",
+              "category": "Jam Jars",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
               "spriteIndex": 11
             },
             {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 0
+              "category": "Mushroom",
+              "spriteIndex": 5
             }
           ]
         }
@@ -471,8 +500,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 9
+              "category": "Mushroom",
+              "spriteIndex": 3
             }
           ]
         }
@@ -484,20 +513,20 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 4
+              "category": "Nuts",
+              "spriteIndex": 13
             },
             {
-              "category": "Flower",
-              "spriteIndex": 10
+              "category": "Mushroom",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 8
+              "category": "Fruits",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -508,8 +537,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 5
+              "category": "Ice Cream",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -528,8 +557,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 14
+              "category": "Mushroom",
+              "spriteIndex": 12
             },
             {
               "category": "Snacks",
@@ -560,8 +589,8 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 9
+              "category": "Candy",
+              "spriteIndex": 1
             },
             {
               "category": "Fast Food",
@@ -572,8 +601,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 13
+              "category": "Vegetables",
+              "spriteIndex": 10
             },
             {
               "category": null,
@@ -584,8 +613,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 7
+              "category": "Sauces",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -630,16 +659,16 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 7
+              "category": "Fruits",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 2
+              "category": "Jam Jars",
+              "spriteIndex": 4
             }
           ]
         },
@@ -659,24 +688,24 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 5
+              "category": "Nuts",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 10
+              "category": "Sauces",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 12
+              "category": "Cupcakes",
+              "spriteIndex": 1
             }
           ]
         }
@@ -688,8 +717,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 5
+              "category": "Fruits",
+              "spriteIndex": 4
             },
             {
               "category": null,
@@ -712,8 +741,8 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 5
+              "category": "Mushroom",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -729,8 +758,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 3
+              "category": "Fruits",
+              "spriteIndex": 5
             },
             {
               "category": "Sushi",
@@ -741,8 +770,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 9
+              "category": "Vegetables",
+              "spriteIndex": 14
             },
             {
               "category": null,
@@ -774,16 +803,16 @@
               "spriteIndex": 5
             },
             {
-              "category": "Flower",
-              "spriteIndex": 4
+              "category": "Mushroom",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 10
+              "category": "Nuts",
+              "spriteIndex": 12
             },
             {
               "category": "Snacks",
@@ -794,8 +823,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 9
+              "category": "Nuts",
+              "spriteIndex": 14
             },
             {
               "category": "Drinks",
@@ -811,8 +840,8 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 14
+              "category": "Fruits",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -835,8 +864,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 7
+              "category": "Vegetables",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -852,7 +881,7 @@
         {
           "items": [
             {
-              "category": "Lamps",
+              "category": "Jam Jars",
               "spriteIndex": 12
             },
             {
@@ -864,8 +893,8 @@
         {
           "items": [
             {
-              "category": "Backpacks",
-              "spriteIndex": 12
+              "category": "Vegetables",
+              "spriteIndex": 15
             },
             {
               "category": "Juice",
@@ -876,8 +905,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 2
+              "category": "Nuts",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -891,27 +920,27 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Lamps",
+      "category": "Toppings",
       "capacity": 6
     },
     {
-      "category": "First Aid",
+      "category": "Fruits",
       "capacity": 5
     },
     {
-      "category": "Fruits & Veggies",
+      "category": "Sweets",
       "capacity": 5
     },
     {
-      "category": "Birds",
+      "category": "Nuts",
       "capacity": 8
     },
     {
-      "category": "Backpacks",
+      "category": "Vegetables",
       "capacity": 5
     },
     {
-      "category": "Flower",
+      "category": "Mushroom",
       "capacity": 7
     },
     {
@@ -931,7 +960,7 @@
     {
       "cabinet": 3,
       "count": 0,
-      "category": "Lamps"
+      "category": "Toppings"
     }
   ]
 }
