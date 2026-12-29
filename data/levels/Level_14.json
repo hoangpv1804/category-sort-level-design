@@ -1,6 +1,6 @@
 {
   "levelName": "Level_14",
-  "moveLimit": 53,
+  "moveLimit": 58,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
@@ -263,8 +263,24 @@
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 4
+              "category": "Fast Food",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 15
             }
           ]
         },
@@ -272,14 +288,10 @@
           "items": [
             {
               "category": "Candy",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
+              "spriteIndex": 0
+            },
             {
-              "category": "Pens",
+              "category": "Juice",
               "spriteIndex": 12
             }
           ]
@@ -292,8 +304,49 @@
         {
           "items": [
             {
-              "category": "Candy",
+              "category": "Pens",
               "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -308,91 +361,8 @@
               "spriteIndex": 10
             },
             {
-              "category": "Juice",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Juice",
-              "spriteIndex": 3
+              "category": "Pens",
+              "spriteIndex": 1
             }
           ]
         },
@@ -401,6 +371,31 @@
             {
               "category": "Noodle",
               "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -409,35 +404,30 @@
             {
               "category": "Fruits",
               "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
               "category": "Sushi",
               "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
-              "category": "Ice Cream",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
+              "category": "Fruits",
+              "spriteIndex": 3
+            },
             {
-              "category": "Sushi",
-              "spriteIndex": 6
+              "category": "Juice",
+              "spriteIndex": 5
             }
           ]
         }
@@ -448,17 +438,25 @@
       "slots": [
         {
           "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Vegetables",
+              "spriteIndex": 8
+            },
             {
               "category": "Notebooks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 0
+              "spriteIndex": 14
             }
           ]
         },
@@ -466,7 +464,11 @@
           "items": [
             {
               "category": "Juice",
-              "spriteIndex": 0
+              "spriteIndex": 11
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 2
             }
           ]
         }
@@ -480,22 +482,46 @@
             {
               "category": "Fruits",
               "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 8
+            },
             {
               "category": "Notebooks",
-              "spriteIndex": 1
+              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 9
+              "category": "Fruits",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -504,85 +530,39 @@
     {
       "kind": 0,
       "slots": [
+        {
+          "items": [
+            {
+              "category": "Fast Food",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 3
+            }
+          ]
+        },
         {
           "items": [
             {
               "category": "Fast Food",
               "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
+            },
             {
               "category": "Notebooks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Sushi",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fast Food",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Ice Cream",
-              "spriteIndex": 10
+              "spriteIndex": 12
             }
           ]
         }
@@ -597,29 +577,70 @@
         {
           "items": [
             {
-              "category": "Ice Cream",
+              "category": "Noodle",
               "spriteIndex": 4
             },
             {
-              "category": "Notebooks",
-              "spriteIndex": 6
+              "category": "Ice Cream",
+              "spriteIndex": 10
             },
             {
-              "category": "Juice",
-              "spriteIndex": 12
+              "category": "Vegetables",
+              "spriteIndex": 9
             },
             {
               "category": "Notebooks",
-              "spriteIndex": 14
+              "spriteIndex": 2
             },
             {
               "category": "Pens",
-              "spriteIndex": 7
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Pens",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Notebooks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
         }
       ]
     }
@@ -640,15 +661,15 @@
     },
     {
       "category": "Pens",
-      "capacity": 5
+      "capacity": 7
     },
     {
       "category": "Juice",
-      "capacity": 5
+      "capacity": 7
     },
     {
       "category": "Notebooks",
-      "capacity": 5
+      "capacity": 7
     }
   ],
   "cabinetLocks": []
