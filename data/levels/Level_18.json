@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 3,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Pets",
       "parent": "",
       "itemSprites": []
@@ -158,47 +153,25 @@
       ]
     },
     {
-      "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "displayName": "Sea Animals",
+      "parent": "Sea Life",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
-      ]
-    },
-    {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
@@ -232,7 +205,7 @@
           "items": [
             {
               "category": "Animals",
-              "spriteIndex": 0
+              "spriteIndex": 13
             }
           ]
         },
@@ -247,8 +220,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 9
+              "category": "Animals",
+              "spriteIndex": 12
             }
           ]
         }
@@ -268,16 +241,16 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 7
+              "category": "Animals",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 4
+              "category": "Animals",
+              "spriteIndex": 15
             }
           ]
         }
@@ -335,7 +308,7 @@
           "items": [
             {
               "category": "Animals",
-              "spriteIndex": 1
+              "spriteIndex": 11
             }
           ]
         }
@@ -463,8 +436,8 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 13
+              "category": "Birds",
+              "spriteIndex": 2
             }
           ]
         },
@@ -508,8 +481,8 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 12
+              "category": "Sea Animals",
+              "spriteIndex": 0
             }
           ]
         }
@@ -521,24 +494,24 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Birds",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
             }
           ]
         }
@@ -558,86 +531,7 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Corals",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
+              "category": "Birds",
               "spriteIndex": 10
             }
           ]
@@ -645,8 +539,87 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 4
+              "category": "Fish",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 6
             }
           ]
         },
@@ -666,24 +639,24 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 0
+              "category": "Sea Animals",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 6
+              "category": "Birds",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 13
+              "category": "Sea Animals",
+              "spriteIndex": 7
             }
           ]
         }
@@ -693,7 +666,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Wildlife",
+      "category": "Animals",
       "capacity": 6
     },
     {
@@ -709,11 +682,11 @@
       "capacity": 9
     },
     {
-      "category": "Mushroom",
+      "category": "Sea Animals",
       "capacity": 6
     },
     {
-      "category": "Fruits",
+      "category": "Birds",
       "capacity": 7
     },
     {
