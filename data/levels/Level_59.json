@@ -1,12 +1,48 @@
 {
   "levelName": "Level_59",
-  "moveLimit": 74,
+  "moveLimit": 73,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Audio",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tabletop Games",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bedroom",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Art",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Chess",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,48 +64,7 @@
     },
     {
       "displayName": "Clock",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Keys",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +86,51 @@
     },
     {
       "displayName": "Lamps",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pillows",
+      "parent": "Bedroom",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pots",
+      "parent": "Kitchen",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,27 +152,7 @@
     },
     {
       "displayName": "Radio",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Repair",
+      "parent": "Audio",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +174,29 @@
     },
     {
       "displayName": "Rotary Phones",
+      "parent": "Phones",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Yarns",
+      "parent": "Art",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,183 +224,176 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 7
-            },
-            {
               "category": "Radio",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
               "spriteIndex": 5
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 8
             },
             {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Lamps",
-              "spriteIndex": 9
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Chess",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -372,20 +408,24 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 10
+              "category": "Rotary Phones",
+              "spriteIndex": 8
             },
             {
-              "category": "Keys",
+              "category": "Pillows",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Radio",
               "spriteIndex": 15
             },
             {
-              "category": "Keys",
+              "category": "Pillows",
               "spriteIndex": 7
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 10
+              "category": "Clock",
+              "spriteIndex": 0
             }
           ]
         },
@@ -400,11 +440,7 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Keys",
+              "category": "Rotary Phones",
               "spriteIndex": 11
             }
           ]
@@ -412,24 +448,16 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 1
+              "category": "Yarns",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 14
+              "category": "Lamps",
+              "spriteIndex": 8
             }
           ]
         }
@@ -442,27 +470,36 @@
           "items": [
             {
               "category": "Clock",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 1
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 13
-            },
+              "category": "Pots",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 1
+              "category": "Pillows",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -473,11 +510,106 @@
         {
           "items": [
             {
-              "category": "Chess",
+              "category": "Radio",
               "spriteIndex": 7
             },
             {
-              "category": "Radio",
+              "category": "Clock",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Chess",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pots",
               "spriteIndex": 5
             },
             {
@@ -485,65 +617,44 @@
               "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 3
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 14
+              "category": "Radio",
+              "spriteIndex": 8
             },
             {
               "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 12
             },
             {
-              "category": "Radio",
+              "category": "Clock",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -551,15 +662,44 @@
         {
           "items": [
             {
-              "category": "Repair",
+              "category": "Chess",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Lamps",
               "spriteIndex": 6
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 0
-            },
+              "category": "Radio",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Lamps",
+              "category": "Rotary Phones",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
               "spriteIndex": 1
             }
           ]
@@ -567,61 +707,89 @@
         {
           "items": [
             {
-              "category": "Repair",
-              "spriteIndex": 7
+              "category": "Chess",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 1
             },
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 10
+              "category": "Pillows",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 13
             },
             {
-              "category": "Keys",
-              "spriteIndex": 10
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 4
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Chess",
-      "capacity": 6
-    },
-    {
-      "category": "Repair",
-      "capacity": 7
-    },
-    {
-      "category": "Clock",
-      "capacity": 7
-    },
-    {
-      "category": "Garden Tools",
-      "capacity": 9
+      "category": "Lamps",
+      "capacity": 8
     },
     {
       "category": "Rotary Phones",
       "capacity": 6
     },
     {
-      "category": "Keys",
-      "capacity": 9
+      "category": "Yarns",
+      "capacity": 8
     },
     {
-      "category": "Radio",
+      "category": "Pots",
       "capacity": 7
     },
     {
-      "category": "Lamps",
-      "capacity": 9
+      "category": "Chess",
+      "capacity": 8
+    },
+    {
+      "category": "Pillows",
+      "capacity": 5
+    },
+    {
+      "category": "Radio",
+      "capacity": 8
+    },
+    {
+      "category": "Clock",
+      "capacity": 8
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 7,
-      "count": 0,
-      "category": "Chess"
-    }
-  ]
+  "cabinetLocks": []
 }
