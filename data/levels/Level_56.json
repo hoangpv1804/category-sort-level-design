@@ -1,12 +1,43 @@
 {
   "levelName": "Level_56",
-  "moveLimit": 76,
+  "moveLimit": 74,
   "columns": 3,
   "visibleBoxCount": 2,
-  "visibleRowsWhenFalling": 0,
+  "visibleRowsWhenFalling": 3,
   "categories": [
     {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Books",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Office",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Art",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,28 +58,8 @@
       ]
     },
     {
-      "displayName": "Board Games",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Chess",
+      "displayName": "Chemical Lab",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +81,29 @@
     },
     {
       "displayName": "Clock",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +125,29 @@
     },
     {
       "displayName": "Notebooks",
+      "parent": "Books",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Painting",
+      "parent": "Art",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +169,7 @@
     },
     {
       "displayName": "Pens",
+      "parent": "Office",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +190,8 @@
       ]
     },
     {
-      "displayName": "Snacks",
+      "displayName": "Stationery",
+      "parent": "Office",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +213,29 @@
     },
     {
       "displayName": "Textbooks",
+      "parent": "Books",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Yarns",
+      "parent": "Art",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,15 +263,7 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Notebooks",
+              "category": "Pens",
               "spriteIndex": 6
             }
           ]
@@ -197,32 +271,16 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 2
+              "category": "Clock",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
-              "spriteIndex": 10
-            },
-            {
               "category": "Textbooks",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "spriteIndex": 4
             }
           ]
         }
@@ -234,15 +292,7 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 1
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Textbooks",
+              "category": "Clock",
               "spriteIndex": 4
             }
           ]
@@ -250,61 +300,8 @@
         {
           "items": [
             {
-              "category": "Snacks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 13
+              "category": "Textbooks",
+              "spriteIndex": 7
             }
           ]
         },
@@ -312,64 +309,94 @@
           "items": [
             {
               "category": "Clock",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
               "spriteIndex": 3
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Backpacks",
+              "category": "Textbooks",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Textbooks",
               "spriteIndex": 1
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
+              "category": "Painting",
               "spriteIndex": 8
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 11
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Notebooks",
-              "spriteIndex": 10
+              "spriteIndex": 2
             }
           ]
         }
@@ -381,15 +408,94 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 10
-            },
+              "category": "Painting",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Notebooks",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
               "category": "Textbooks",
-              "spriteIndex": 12
-            },
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Chess",
+              "category": "Yarns",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Painting",
               "spriteIndex": 13
             }
           ]
@@ -397,174 +503,58 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 6
-            },
-            {
               "category": "Notebooks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 13
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Snacks",
+              "category": "Pens",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yarns",
               "spriteIndex": 2
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Chess",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Snacks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 5
             }
           ]
         },
@@ -573,55 +563,315 @@
             {
               "category": "Pens",
               "spriteIndex": 4
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Notebooks",
+              "category": "Yarns",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
               "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pens",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Stationery",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
-    {
-      "category": "Pens",
-      "capacity": 8
-    },
-    {
-      "category": "Board Games",
-      "capacity": 6
-    },
-    {
-      "category": "Snacks",
-      "capacity": 7
-    },
     {
       "category": "Clock",
       "capacity": 9
     },
     {
-      "category": "Backpacks",
-      "capacity": 8
+      "category": "Books",
+      "capacity": 9
     },
     {
-      "category": "Notebooks",
-      "capacity": 8
+      "category": "Pens",
+      "capacity": 6
     },
     {
-      "category": "Chess",
+      "category": "Science",
+      "capacity": 6
+    },
+    {
+      "category": "Painting",
       "capacity": 7
     },
     {
-      "category": "Textbooks",
-      "capacity": 8
+      "category": "Yarns",
+      "capacity": 7
+    },
+    {
+      "category": "Backpacks",
+      "capacity": 9
+    },
+    {
+      "category": "Stationery",
+      "capacity": 7
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 8,
-      "count": 12,
-      "category": null
-    }
-  ]
+  "cabinetLocks": []
 }
