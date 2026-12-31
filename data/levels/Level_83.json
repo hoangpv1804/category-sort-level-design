@@ -1,12 +1,33 @@
 {
   "levelName": "Level_83",
-  "moveLimit": 76,
+  "moveLimit": 79,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Clock",
+      "displayName": "Sky",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Audio",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Devices",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Chemical Lab",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +48,8 @@
       ]
     },
     {
-      "displayName": "Hair Dryer",
+      "displayName": "Electronics",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +70,52 @@
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Maps",
+      "parent": "Science",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Binoculars",
+      "parent": "Science",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Planes",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +137,7 @@
     },
     {
       "displayName": "Radio",
+      "parent": "Audio",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,7 +158,8 @@
       ]
     },
     {
-      "displayName": "Rotary Phones",
+      "displayName": "Robot",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +180,8 @@
       ]
     },
     {
-      "displayName": "Smartphones",
+      "displayName": "Rocket",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,27 +203,7 @@
     },
     {
       "displayName": "Spaceships",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Submarines",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,265 +231,77 @@
         {
           "items": [
             {
-              "category": "Hair Dryer",
+              "category": "Electronics",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Rocket",
               "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 0
             },
             {
-              "category": "Clock",
-              "spriteIndex": 5
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 2
             },
             {
-              "category": "Clock",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Robot",
               "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 6
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Spaceships",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Spaceships",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 10
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Spaceships",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
+              "category": "Rocket",
               "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 14
             },
             {
-              "category": "Lamps",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
               "spriteIndex": 1
             },
             {
-              "category": "Smartphones",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -451,48 +313,36 @@
         {
           "items": [
             {
-              "category": "Rotary Phones",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            },
-            {
               "category": "Spaceships",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Rotary Phones",
-              "spriteIndex": 2
+              "spriteIndex": 14
             },
             {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Chemical Lab",
               "spriteIndex": 8
             },
             {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Spaceships",
-              "spriteIndex": 11
+              "spriteIndex": 4
             },
             {
-              "category": "Clock",
-              "spriteIndex": 1
+              "category": "Robot",
+              "spriteIndex": 4
             }
           ]
         }
@@ -504,48 +354,36 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 2
+              "category": "Spaceships",
+              "spriteIndex": 0
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 3
+              "category": "Planes",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Hair Dryer",
+              "category": "Radio",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Robot",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
               "spriteIndex": 5
             },
             {
-              "category": "Spaceships",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Smartphones",
-              "spriteIndex": 10
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -561,8 +399,8 @@
               "spriteIndex": 0
             },
             {
-              "category": "Spaceships",
-              "spriteIndex": 9
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -570,61 +408,476 @@
           "items": [
             {
               "category": "Radio",
-              "spriteIndex": 1
+              "spriteIndex": 13
             },
             {
-              "category": "Spaceships",
-              "spriteIndex": 5
+              "category": "Rocket",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Rotary Phones",
+              "category": "Spaceships",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
               "spriteIndex": 3
             },
             {
-              "category": "Lamps",
+              "category": "Maps",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Planes",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Rocket",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Robot",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Rocket",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
               "spriteIndex": 9
+            },
+            {
+              "category": "Robot",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Spaceships",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Binoculars",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Chemical Lab",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Spaceships",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Planes",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Planes",
+              "spriteIndex": 5
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
       "category": "Radio",
-      "capacity": 9
-    },
-    {
-      "category": "Rotary Phones",
-      "capacity": 9
-    },
-    {
-      "category": "Hair Dryer",
-      "capacity": 9
-    },
-    {
-      "category": "Lamps",
       "capacity": 7
+    },
+    {
+      "category": "Chemical Lab",
+      "capacity": 5
+    },
+    {
+      "category": "Binoculars",
+      "capacity": 9
+    },
+    {
+      "category": "Maps",
+      "capacity": 9
     },
     {
       "category": "Spaceships",
+      "capacity": 7
+    },
+    {
+      "category": "Planes",
       "capacity": 8
     },
     {
-      "category": "Submarines",
-      "capacity": 6
-    },
-    {
-      "category": "Smartphones",
+      "category": "Robot",
       "capacity": 7
     },
     {
-      "category": "Clock",
-      "capacity": 7
+      "category": "Electronics",
+      "capacity": 8
+    },
+    {
+      "category": "Rocket",
+      "capacity": 5
     }
   ],
   "cabinetLocks": [
@@ -634,9 +887,9 @@
       "category": null
     },
     {
-      "cabinet": 2,
+      "cabinet": 1,
       "count": 0,
-      "category": "Radio"
+      "category": "Binoculars"
     }
   ]
 }
