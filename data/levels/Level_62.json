@@ -6,7 +6,60 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Baby Bibs",
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Breakfast",
+      "parent": "Meals",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +80,8 @@
       ]
     },
     {
-      "displayName": "Bathroom",
+      "displayName": "Coffee Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +102,52 @@
       ]
     },
     {
-      "displayName": "Candle",
+      "displayName": "Cupcakes",
+      "parent": "Sweets",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16",
+        "item_110"
+      ]
+    },
+    {
+      "displayName": "Ice Cream",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +168,8 @@
       ]
     },
     {
-      "displayName": "Hair Dryer",
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,70 +190,52 @@
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Makeup",
+      "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
       ]
     },
     {
-      "displayName": "Nail Polish",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Perfume Bottles",
+      "displayName": "Snacks",
+      "parent": "Snack Foods",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,321 +263,36 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
+              "category": "Jam Jars",
               "spriteIndex": 9
             },
             {
-              "category": "Candle",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 2
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Perfume Bottles",
+              "category": "Coffee Drinks",
               "spriteIndex": 8
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Baby Bibs",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Bathroom",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Candle",
+              "category": "Fruits",
               "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 12
             },
             {
-              "category": "Candle",
-              "spriteIndex": 2
+              "category": "Snacks",
+              "spriteIndex": 8
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Hair Dryer",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Makeup",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Nail Polish",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Baby Bibs",
-              "spriteIndex": 13
             },
             {
               "category": null,
@@ -506,24 +303,20 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 14
+              "category": "Juice",
+              "spriteIndex": 9
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 6
+              "category": "Nuts",
+              "spriteIndex": 7
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 1
+              "category": "Snacks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 12
             }
           ]
         }
@@ -535,31 +328,279 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 7
+              "category": "Juice",
+              "spriteIndex": 3
             },
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Lamps",
+              "category": "Jam Jars",
               "spriteIndex": 11
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Bathroom",
+              "category": "Juice",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Candy",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Juice",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Nuts",
               "spriteIndex": 5
             },
             {
-              "category": "Lamps",
+              "category": "Coffee Drinks",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": "Ice Cream",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Juice",
               "spriteIndex": 5
             },
             {
-              "category": "Candle",
+              "category": "Cupcakes",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Breakfast",
               "spriteIndex": 10
             }
           ]
@@ -567,54 +608,83 @@
         {
           "items": [
             {
-              "category": "Makeup",
-              "spriteIndex": 11
+              "category": "Fruits",
+              "spriteIndex": 5
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 6
+              "category": "Juice",
+              "spriteIndex": 15
             },
             {
-              "category": "Hair Dryer",
-              "spriteIndex": 13
+              "category": "Snacks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [
+    1,
+    4,
+    7
+  ],
   "boxQueue": [
     {
-      "category": "Makeup",
+      "category": "Fruits",
       "capacity": 9
     },
     {
-      "category": "Baby Bibs",
-      "capacity": 9
-    },
-    {
-      "category": "Bathroom",
+      "category": "Jam Jars",
       "capacity": 6
     },
     {
-      "category": "Nail Polish",
+      "category": "Juice",
       "capacity": 8
     },
     {
-      "category": "Hair Dryer",
+      "category": "Nuts",
+      "capacity": 9
+    },
+    {
+      "category": "Coffee Drinks",
+      "capacity": 6
+    },
+    {
+      "category": "Snacks",
       "capacity": 7
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Sweets",
+      "capacity": 7
+    },
+    {
+      "category": "Breakfast",
       "capacity": 8
-    },
-    {
-      "category": "Lamps",
-      "capacity": 9
-    },
-    {
-      "category": "Candle",
-      "capacity": 6
     }
   ],
   "cabinetLocks": []
