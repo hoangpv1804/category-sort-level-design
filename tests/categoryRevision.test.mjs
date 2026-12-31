@@ -17,7 +17,8 @@ const FORMER_NAMES = {
   cat_parent_hats_shoes: 'Hats & Shoes',
   cat_parent_land: 'Land',
   cat_noodle: 'Noodle',
-  cat_clock: 'Clock'
+  cat_clock: 'Clock',
+  cat_beach_toys: 'Beach Toys'
 };
 
 const FORMER_PARENTS = {
@@ -80,6 +81,20 @@ test('level files with the former names still open on the same categories', () =
       assert.deepEqual(summary(result.categories), summary(createDefaultCategories()), level.levelName);
     }
   }
+});
+
+test('a file with only the latest former name keeps the current group names', () => {
+  const catalog = {
+    categories: [
+      { displayName: 'Accessories', parent: '', itemSprites: [] },
+      { displayName: 'Hats', parent: 'Accessories', itemSprites: [] },
+      { displayName: 'Beach Toys', parent: 'Playthings', itemSprites: [] },
+      { displayName: 'Playthings', parent: '', itemSprites: [] }
+    ]
+  };
+  const result = importCategoriesCatalog(catalog, createDefaultCategories());
+  assert.deepEqual(result.createdNames, []);
+  assert.deepEqual(summary(result.categories), summary(createDefaultCategories()));
 });
 
 test('a category catalog with the former names creates no duplicates', () => {

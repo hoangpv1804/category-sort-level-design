@@ -494,7 +494,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_beach_toys",
     "guid": "913678c698b20234b926d1deb93f749d",
-    "displayName": "Beach Toys",
+    "displayName": "Sea",
     "parentId": "cat_parent_playthings",
     "color": "#ef4444",
     "folder": "06_beach_toys",
@@ -2913,7 +2913,7 @@ const BUILTIN_CATEGORY_DEFS = [
 
 // Categories renamed or moved to match the "Categories" sheet of the GDD. Ids never change.
 // Raise the revision when adding entries, so browsers with stored categories pick them up once.
-export const CATEGORY_REVISION = 1;
+export const CATEGORY_REVISION = 2;
 
 // 'Accessories' moves from one group to another, so its old owner must be renamed first
 const CATEGORY_RENAMES = [
@@ -2936,7 +2936,8 @@ const CATEGORY_RENAMES = [
   { id: 'cat_rabbit', formerName: 'Rabbit' },
   { id: 'cat_radio', formerName: 'Radio' },
   { id: 'cat_robot', formerName: 'Robot' },
-  { id: 'cat_yarns', formerName: 'Yarns' }
+  { id: 'cat_yarns', formerName: 'Yarns' },
+  { id: 'cat_beach_toys', formerName: 'Beach Toys', revision: 2 }
 ];
 
 const CATEGORY_FORMER_PARENTS = [
@@ -2991,9 +2992,9 @@ export function applyCategoryRevision(categories) {
 }
 
 /**
- * JSON written before the renames uses the former names. A file is old when it has a name only used
- * back then, or a category under its group's former name; it is then read with the former names
- * throughout ('Accessories' means a different group in old files).
+ * JSON written before the renames uses the former names, which are always understood when no category
+ * has that name now. 'Accessories' means a different group in files from before revision 1: such a file
+ * has another name only used back then, or a category under its group's former name.
  */
 function createNameReader(data, categories) {
   const currentNames = new Set(categories.map((c) => c.displayName.toLowerCase()));
@@ -3004,12 +3005,13 @@ function createNameReader(data, categories) {
       nameById.get(id)
     ])
   );
+  const laterNames = new Set(CATEGORY_RENAMES.filter((r) => r.revision > 1).map((r) => r.formerName.toLowerCase()));
   const parentNameOf = new Map(categories.map((c) => [c.displayName.toLowerCase(), nameById.get(c.parentId)]));
   let isOldFile = false;
   JSON.stringify(data, (key, value) => {
     if ((key === 'displayName' || key === 'parent' || key === 'category') && typeof value === 'string') {
       const name = value.trim().toLowerCase();
-      if (renamed.has(name) && !currentNames.has(name)) isOldFile = true;
+      if (renamed.has(name) && !currentNames.has(name) && !laterNames.has(name)) isOldFile = true;
     }
     if (typeof value?.displayName === 'string' && typeof value.parent === 'string') {
       const currentParent = parentNameOf.get(value.displayName.trim().toLowerCase());
@@ -3017,7 +3019,10 @@ function createNameReader(data, categories) {
     }
     return value;
   });
-  return (name) => (isOldFile && renamed.get(name.toLowerCase())) || name;
+  return (name) => {
+    const key = name.toLowerCase();
+    return ((isOldFile || !currentNames.has(key)) && renamed.get(key)) || name;
+  };
 }
 
 export function categoryIncludes(boxCatId, itemCatId, catMap) {
