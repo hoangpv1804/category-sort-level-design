@@ -1,12 +1,53 @@
 {
   "levelName": "Level_61",
-  "moveLimit": 77,
+  "moveLimit": 73,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sky",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sightseeing",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Hats & Shoes",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Accessories",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +68,8 @@
       ]
     },
     {
-      "displayName": "Birds",
+      "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +90,8 @@
       ]
     },
     {
-      "displayName": "Fish",
+      "displayName": "Glasses",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,108 +112,157 @@
       ]
     },
     {
-      "displayName": "Flower",
+      "displayName": "Handbag",
+      "parent": "Bags",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Fruits",
+      "displayName": "Hats",
+      "parent": "Hats & Shoes",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16",
-        "item_110"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Mushroom",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Nuts",
+      "displayName": "Planes",
+      "parent": "Sky",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Vegetables",
+      "displayName": "Smartphones",
+      "parent": "Phones",
       "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tickets",
+      "parent": "Sightseeing",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tote Bags",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     }
   ],
@@ -181,8 +273,8 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 12
+              "category": "Glasses",
+              "spriteIndex": 0
             },
             {
               "category": null,
@@ -193,11 +285,11 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 10
+              "category": "Planes",
+              "spriteIndex": 0
             },
             {
-              "category": "Flower",
+              "category": "Maps",
               "spriteIndex": 4
             }
           ]
@@ -205,12 +297,12 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Glasses",
               "spriteIndex": 6
             },
             {
-              "category": "Nuts",
-              "spriteIndex": 6
+              "category": "Tickets",
+              "spriteIndex": 13
             }
           ]
         }
@@ -222,12 +314,61 @@
         {
           "items": [
             {
-              "category": "Fish",
+              "category": "Clock",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
               "spriteIndex": 2
             },
             {
-              "category": "Flower",
+              "category": "Tickets",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Maps",
               "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 1
             },
             {
               "category": null,
@@ -238,32 +379,12 @@
         {
           "items": [
             {
-              "category": "Mushroom",
-              "spriteIndex": 12
+              "category": "Smartphones",
+              "spriteIndex": 11
             },
             {
-              "category": "Animals",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 9
+              "category": "Clock",
+              "spriteIndex": 8
             }
           ]
         }
@@ -275,15 +396,69 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Smartphones",
               "spriteIndex": 5
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Fruits",
+              "category": "Tote Bags",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
               "spriteIndex": 10
             },
             {
-              "category": "Animals",
+              "category": "Tickets",
               "spriteIndex": 0
             }
           ]
@@ -291,269 +466,11 @@
         {
           "items": [
             {
-              "category": "Fish",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Fruits",
+              "category": "Smartphones",
               "spriteIndex": 0
             },
             {
-              "category": "Animals",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Birds",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Fruits",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Animals",
+              "category": "Hats",
               "spriteIndex": 6
             }
           ]
@@ -561,31 +478,308 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Planes",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
               "spriteIndex": 0
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 7
+              "category": "Tote Bags",
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Glasses",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Handbag",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Tickets",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
               "spriteIndex": 8
             },
             {
-              "category": "Animals",
-              "spriteIndex": 11
+              "category": "Hats",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 10
             },
             {
-              "category": "Birds",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Planes",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Hats",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Smartphones",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
               "spriteIndex": 3
             }
           ]
@@ -593,50 +787,46 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Mushroom",
+      "category": "Smartphones",
       "capacity": 9
     },
     {
-      "category": "Vegetables",
+      "category": "Bags",
       "capacity": 8
     },
     {
-      "category": "Fish",
+      "category": "Glasses",
+      "capacity": 9
+    },
+    {
+      "category": "Planes",
+      "capacity": 9
+    },
+    {
+      "category": "Clock",
+      "capacity": 6
+    },
+    {
+      "category": "Hats",
+      "capacity": 5
+    },
+    {
+      "category": "Maps",
       "capacity": 7
     },
     {
-      "category": "Fruits",
-      "capacity": 9
-    },
-    {
-      "category": "Flower",
-      "capacity": 9
-    },
-    {
-      "category": "Birds",
+      "category": "Tickets",
       "capacity": 6
-    },
-    {
-      "category": "Nuts",
-      "capacity": 6
-    },
-    {
-      "category": "Animals",
-      "capacity": 9
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 0,
-      "count": 8,
-      "category": null
-    },
-    {
-      "cabinet": 8,
+      "cabinet": 14,
       "count": 0,
-      "category": "Fish"
+      "category": "Smartphones"
     }
   ]
 }
