@@ -1,54 +1,43 @@
 {
   "levelName": "Level_74",
-  "moveLimit": 113,
+  "moveLimit": 106,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Board Games",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
     },
     {
-      "displayName": "Candle",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Phones",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Audio",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Devices",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Hobbies",
+      "parent": "",
+      "itemSprites": []
     },
     {
       "displayName": "Clock",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +58,8 @@
       ]
     },
     {
-      "displayName": "Gifts",
+      "displayName": "Electronics",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,7 +80,52 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Game Devices",
+      "parent": "Devices",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Hair Dryer",
+      "parent": "Personal Care",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Instruments",
+      "parent": "Hobbies",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +147,7 @@
     },
     {
       "displayName": "Lamps",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +168,8 @@
       ]
     },
     {
-      "displayName": "Makeup",
+      "displayName": "Radio",
+      "parent": "Audio",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +190,30 @@
       ]
     },
     {
-      "displayName": "Perfume Bottles",
+      "displayName": "Robot",
+      "parent": "Devices",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Rotary Phones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +235,7 @@
     },
     {
       "displayName": "Smartphones",
+      "parent": "Phones",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -195,28 +256,8 @@
       ]
     },
     {
-      "displayName": "Textbooks",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Tote Bags",
+      "displayName": "Speakers",
+      "parent": "Audio",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -244,12 +285,20 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 12
+              "category": "Instruments",
+              "spriteIndex": 0
             },
             {
-              "category": "Textbooks",
-              "spriteIndex": 14
+              "category": "Rotary Phones",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -260,32 +309,12 @@
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Lamps",
+              "category": "Game Devices",
               "spriteIndex": 9
             },
             {
-              "category": "Candle",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 8
+              "category": "Rotary Phones",
+              "spriteIndex": 1
             }
           ]
         }
@@ -297,68 +326,187 @@
         {
           "items": [
             {
-              "category": "Gifts",
+              "category": "Game Devices",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Robot",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
               "spriteIndex": 12
             },
             {
-              "category": "Candle",
+              "category": "Rotary Phones",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Robot",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Robot",
               "spriteIndex": 2
             },
             {
-              "category": "Makeup",
-              "spriteIndex": 9
+              "category": "Robot",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Perfume Bottles",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Handbag",
+              "category": "Speakers",
               "spriteIndex": 12
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Handbag",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Board Games",
+              "category": "Rotary Phones",
               "spriteIndex": 2
             }
           ]
@@ -366,456 +514,12 @@
         {
           "items": [
             {
-              "category": "Handbag",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Gifts",
-              "spriteIndex": 13
+              "category": "Electronics",
+              "spriteIndex": 2
             },
             {
               "category": "Lamps",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
               "spriteIndex": 1
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Gifts",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Handbag",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Perfume Bottles",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Textbooks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 10
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Makeup",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 12
             }
           ]
         }
@@ -830,23 +534,468 @@
         {
           "items": [
             {
+              "category": "Radio",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Electronics",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Clock",
               "spriteIndex": 10
             },
             {
-              "category": "Handbag",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
               "spriteIndex": 0
             },
             {
-              "category": "Textbooks",
-              "spriteIndex": 9
+              "category": "Smartphones",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 3
             },
             {
-              "category": "Textbooks",
+              "category": "Clock",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
               "spriteIndex": 15
             },
             {
-              "category": "Handbag",
+              "category": "Smartphones",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Speakers",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Rotary Phones",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hair Dryer",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Smartphones",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Lamps",
               "spriteIndex": 11
             }
           ]
@@ -857,62 +1006,58 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
+      "category": "Hair Dryer",
+      "capacity": 6
+    },
+    {
+      "category": "Instruments",
+      "capacity": 9
+    },
+    {
+      "category": "Radio",
+      "capacity": 9
+    },
+    {
+      "category": "Game Devices",
+      "capacity": 9
+    },
+    {
+      "category": "Robot",
+      "capacity": 9
+    },
+    {
+      "category": "Electronics",
+      "capacity": 9
+    },
+    {
       "category": "Clock",
-      "capacity": 10
+      "capacity": 6
     },
     {
       "category": "Smartphones",
       "capacity": 8
     },
     {
-      "category": "Perfume Bottles",
+      "category": "Rotary Phones",
       "capacity": 9
     },
     {
-      "category": "Gifts",
-      "capacity": 7
-    },
-    {
-      "category": "Handbag",
-      "capacity": 8
+      "category": "Speakers",
+      "capacity": 9
     },
     {
       "category": "Lamps",
-      "capacity": 10
-    },
-    {
-      "category": "Textbooks",
-      "capacity": 10
-    },
-    {
-      "category": "Board Games",
-      "capacity": 8
-    },
-    {
-      "category": "Candle",
-      "capacity": 10
-    },
-    {
-      "category": "Makeup",
-      "capacity": 10
-    },
-    {
-      "category": "Tote Bags",
-      "capacity": 9
+      "capacity": 7
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 8,
-      "count": 12,
+      "cabinet": 5,
+      "count": 8,
       "category": null
-    },
-    {
-      "cabinet": 1,
-      "count": 0,
-      "category": "Clock"
     }
   ]
 }
