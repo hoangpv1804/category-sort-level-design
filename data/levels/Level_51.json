@@ -1,12 +1,43 @@
 {
   "levelName": "Level_51",
-  "moveLimit": 71,
+  "moveLimit": 72,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Breakfast",
+      "parent": "Meals",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -27,28 +58,8 @@
       ]
     },
     {
-      "displayName": "Candy",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Coffee Drinks",
+      "parent": "Beverages",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +81,7 @@
     },
     {
       "displayName": "Cupcakes",
+      "parent": "Sweets",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -91,6 +103,7 @@
     },
     {
       "displayName": "Fruits",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -112,6 +125,7 @@
     },
     {
       "displayName": "Jam Jars",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +147,7 @@
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -154,6 +169,7 @@
     },
     {
       "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -172,6 +188,50 @@
         "15",
         "16"
       ]
+    },
+    {
+      "displayName": "Sauces",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Snacks",
+      "parent": "Snack Foods",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
     }
   ],
   "cabinets": [
@@ -181,23 +241,93 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 7
+              "category": "Coffee Drinks",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 6
+              "category": "Breakfast",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 4
             },
             {
-              "category": "Candy",
+              "category": "Breakfast",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Jam Jars",
               "spriteIndex": 15
             }
           ]
@@ -205,12 +335,94 @@
         {
           "items": [
             {
-              "category": "Nuts",
-              "spriteIndex": 11
-            },
-            {
               "category": "Cupcakes",
               "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 10
             }
           ]
         }
@@ -223,23 +435,73 @@
           "items": [
             {
               "category": "Coffee Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 8
+              "spriteIndex": 9
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 14
-            },
+              "category": "Fruits",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Breakfast",
+              "category": "Snacks",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
               "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cupcakes",
+              "spriteIndex": 12
             }
           ]
         },
@@ -247,11 +509,176 @@
           "items": [
             {
               "category": "Nuts",
-              "spriteIndex": 13
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 11
             },
             {
-              "category": "Jam Jars",
+              "category": "Nuts",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Sauces",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fruits",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sauces",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 4
             }
           ]
         }
@@ -266,20 +693,24 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Cupcakes",
+              "category": "Nuts",
               "spriteIndex": 11
+            },
+            {
+              "category": "Breakfast",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
             },
             {
               "category": "Jam Jars",
               "spriteIndex": 13
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 8
             }
           ]
         },
@@ -295,252 +726,7 @@
           "items": [
             {
               "category": "Coffee Drinks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Jam Jars",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 11
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candy",
               "spriteIndex": 12
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Breakfast",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Nuts",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 14
             }
           ]
         },
@@ -548,49 +734,54 @@
           "items": [
             {
               "category": "Fruits",
-              "spriteIndex": 9
-            },
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Cupcakes",
-              "spriteIndex": 3
+              "category": "Juice",
+              "spriteIndex": 9
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Nuts",
-      "capacity": 8
-    },
-    {
       "category": "Fruits",
-      "capacity": 7
+      "capacity": 6
     },
     {
-      "category": "Coffee Drinks",
-      "capacity": 7
-    },
-    {
-      "category": "Candy",
+      "category": "Juice",
       "capacity": 7
     },
     {
       "category": "Cupcakes",
-      "capacity": 9
+      "capacity": 7
     },
     {
-      "category": "Juice",
+      "category": "Snacks",
+      "capacity": 7
+    },
+    {
+      "category": "Coffee Drinks",
       "capacity": 6
+    },
+    {
+      "category": "Nuts",
+      "capacity": 7
     },
     {
       "category": "Breakfast",
-      "capacity": 6
+      "capacity": 7
     },
     {
-      "category": "Jam Jars",
-      "capacity": 7
+      "category": "Toppings",
+      "capacity": 9
     }
   ],
   "cabinetLocks": []
