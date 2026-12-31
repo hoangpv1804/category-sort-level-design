@@ -1,0 +1,1148 @@
+{
+  "levelName": "Level_94",
+  "moveLimit": 109,
+  "columns": 3,
+  "visibleBoxCount": 2,
+  "visibleRowsWhenFalling": 0,
+  "categories": [
+    {
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bedroom",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Cleaning",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Art",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Devices",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Apron",
+      "parent": "Kitchen",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Bathroom",
+      "parent": "Personal Care",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Brooms",
+      "parent": "Cleaning",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Buckets",
+      "parent": "Cleaning",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Candle",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Clock",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Electronics",
+      "parent": "Devices",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Flower",
+      "parent": "Garden",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Lamps",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Mirrors",
+      "parent": "Home Decor",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Painting",
+      "parent": "Art",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pillows",
+      "parent": "Bedroom",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Pots",
+      "parent": "Kitchen",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Repair",
+      "parent": "Tools",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    }
+  ],
+  "cabinets": [
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Buckets",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Apron",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Buckets",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Clock",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Pots",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Buckets",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Flower",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mirrors",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Clock",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Lamps",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Electronics",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Flower",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Repair",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "emptyCells": [],
+  "boxQueue": [
+    {
+      "category": "Mirrors",
+      "capacity": 9
+    },
+    {
+      "category": "Candle",
+      "capacity": 6
+    },
+    {
+      "category": "Electronics",
+      "capacity": 8
+    },
+    {
+      "category": "Bathroom",
+      "capacity": 7
+    },
+    {
+      "category": "Clock",
+      "capacity": 9
+    },
+    {
+      "category": "Flower",
+      "capacity": 9
+    },
+    {
+      "category": "Kitchen",
+      "capacity": 8
+    },
+    {
+      "category": "Painting",
+      "capacity": 9
+    },
+    {
+      "category": "Pillows",
+      "capacity": 8
+    },
+    {
+      "category": "Cleaning",
+      "capacity": 7
+    },
+    {
+      "category": "Lamps",
+      "capacity": 7
+    },
+    {
+      "category": "Tools",
+      "capacity": 8
+    }
+  ],
+  "cabinetLocks": [
+    {
+      "cabinet": 4,
+      "count": 0,
+      "category": "Electronics"
+    }
+  ]
+}
