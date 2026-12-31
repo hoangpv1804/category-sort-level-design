@@ -1,33 +1,38 @@
 {
   "levelName": "Level_73",
-  "moveLimit": 70,
+  "moveLimit": 78,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sightseeing",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
     },
     {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +54,7 @@
     },
     {
       "displayName": "Birds",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +76,7 @@
     },
     {
       "displayName": "Corals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +98,51 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Binoculars",
+      "parent": "Science",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Sea Animals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,6 +164,7 @@
     },
     {
       "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,28 +185,8 @@
       ]
     },
     {
-      "displayName": "Ships",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Submarines",
+      "displayName": "Tickets",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -182,189 +215,11 @@
           "items": [
             {
               "category": "Fish",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Birds",
               "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 1
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
+              "category": "Binoculars",
               "spriteIndex": 13
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 7
             }
           ]
         },
@@ -372,105 +227,64 @@
           "items": [
             {
               "category": "Fish",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Animals",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Ships",
               "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Seashells",
-              "spriteIndex": 0
             },
             {
               "category": "Corals",
-              "spriteIndex": 7
-            },
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Backpacks",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Fish",
-              "spriteIndex": 1
+              "spriteIndex": 15
             },
             {
-              "category": "Ships",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Corals",
+              "category": "Tickets",
               "spriteIndex": 5
             }
           ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Tickets",
+              "spriteIndex": 1
+            }
+          ]
         },
         {
           "items": [
             {
               "category": "Fish",
-              "spriteIndex": 11
+              "spriteIndex": 12
             },
             {
-              "category": "Submarines",
-              "spriteIndex": 10
+              "category": "Corals",
+              "spriteIndex": 3
             }
           ]
         }
@@ -482,12 +296,45 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 11
-            },
+              "category": "Tickets",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 1
+              "category": "Binoculars",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 2
             }
           ]
         },
@@ -495,10 +342,85 @@
           "items": [
             {
               "category": "Fish",
-              "spriteIndex": 9
-            },
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Backpacks",
+              "category": "Tickets",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
               "spriteIndex": 8
             }
           ]
@@ -506,12 +428,254 @@
         {
           "items": [
             {
+              "category": "Seashells",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 3
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 10
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Binoculars",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Fish",
               "spriteIndex": 13
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 4
+              "category": "Sea Animals",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Binoculars",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sea Animals",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 14
             }
           ]
         }
@@ -524,34 +688,51 @@
           "items": [
             {
               "category": "Fish",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Submarines",
-              "spriteIndex": 4
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Seashells",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 1
+              "category": "Birds",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Seashells",
+              "category": "Sea Animals",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
               "spriteIndex": 2
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Ships",
+              "category": "Birds",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
               "spriteIndex": 13
             }
           ]
@@ -559,38 +740,39 @@
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
-    {
-      "category": "Fish",
-      "capacity": 9
-    },
-    {
-      "category": "Animals",
-      "capacity": 8
-    },
-    {
-      "category": "Birds",
-      "capacity": 6
-    },
     {
       "category": "Seashells",
       "capacity": 6
     },
     {
-      "category": "Corals",
-      "capacity": 6
+      "category": "Fish",
+      "capacity": 9
     },
     {
-      "category": "Ships",
+      "category": "Birds",
       "capacity": 7
     },
     {
       "category": "Backpacks",
-      "capacity": 7
+      "capacity": 5
     },
     {
-      "category": "Submarines",
-      "capacity": 7
+      "category": "Tickets",
+      "capacity": 8
+    },
+    {
+      "category": "Binoculars",
+      "capacity": 9
+    },
+    {
+      "category": "Corals",
+      "capacity": 9
+    },
+    {
+      "category": "Sea Animals",
+      "capacity": 9
     }
   ],
   "cabinetLocks": []
