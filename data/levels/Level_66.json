@@ -6,7 +6,28 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits",
+      "displayName": "Meals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Fruits & Veggies",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Beverages",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Toppings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Breakfast",
+      "parent": "Meals",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -17,17 +38,84 @@
         "item_7",
         "item_8",
         "item_9",
+        "item_10",
         "item_11",
         "item_12",
         "item_13",
         "item_14",
         "item_15",
-        "item_16",
-        "item_110"
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Coffee Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Drinks",
+      "parent": "Beverages",
+      "itemSprites": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6",
+        "item_7",
+        "item_8",
+        "item_9",
+        "item_10",
+        "item_11",
+        "item_12",
+        "item_13",
+        "item_14",
+        "item_15",
+        "item_16"
+      ]
+    },
+    {
+      "displayName": "Jam Jars",
+      "parent": "Toppings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
       "displayName": "Juice",
+      "parent": "Beverages",
       "itemSprites": [
         "1",
         "2",
@@ -49,6 +137,7 @@
     },
     {
       "displayName": "Mushroom",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -70,6 +159,7 @@
     },
     {
       "displayName": "Noodle",
+      "parent": "Meals",
       "itemSprites": [
         "1",
         "2",
@@ -91,6 +181,7 @@
     },
     {
       "displayName": "Nuts",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -112,6 +203,7 @@
     },
     {
       "displayName": "Sauces",
+      "parent": "Toppings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +225,7 @@
     },
     {
       "displayName": "Sushi",
+      "parent": "Meals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +247,7 @@
     },
     {
       "displayName": "Vegetables",
+      "parent": "Fruits & Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -181,12 +275,12 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 12
+              "category": "Sauces",
+              "spriteIndex": 14
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -194,10 +288,10 @@
           "items": [
             {
               "category": "Vegetables",
-              "spriteIndex": 2
+              "spriteIndex": 14
             },
             {
-              "category": "Juice",
+              "category": "Vegetables",
               "spriteIndex": 15
             }
           ]
@@ -205,12 +299,12 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Mushroom",
               "spriteIndex": 9
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 11
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -222,23 +316,15 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 10
+              "category": "Noodle",
+              "spriteIndex": 11
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Nuts",
+              "category": "Sushi",
               "spriteIndex": 5
             }
           ]
@@ -246,11 +332,7 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Juice",
+              "category": "Mushroom",
               "spriteIndex": 7
             }
           ]
@@ -263,32 +345,12 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Nuts",
+              "category": "Breakfast",
               "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Fruits",
-              "spriteIndex": 4
             },
             {
               "category": "Sushi",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "spriteIndex": 14
             }
           ]
         },
@@ -296,15 +358,23 @@
           "items": [
             {
               "category": "Mushroom",
-              "spriteIndex": 8
+              "spriteIndex": 6
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 2
             },
             {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 11
             }
           ]
         }
@@ -316,15 +386,40 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 1
-            },
+              "category": "Nuts",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
               "category": "Sushi",
-              "spriteIndex": 9
+              "spriteIndex": 12
             },
             {
-              "category": "Sushi",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -332,32 +427,106 @@
         {
           "items": [
             {
-              "category": "Fruits",
+              "category": "Juice",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
               "spriteIndex": 5
             },
             {
-              "category": "Juice",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 6
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Vegetables",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Noodle",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Sushi",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Nuts",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
               "spriteIndex": 10
             },
+            {
+              "category": "Nuts",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Mushroom",
               "spriteIndex": 11
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 14
+              "category": "Vegetables",
+              "spriteIndex": 12
             }
           ]
         }
@@ -369,89 +538,106 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 13
-            },
-            {
               "category": "Sauces",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Sauces",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Nuts",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Sauces",
-              "spriteIndex": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Vegetables",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 14
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Vegetables",
               "spriteIndex": 9
             },
             {
-              "category": "Sushi",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
               "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Vegetables",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Jam Jars",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Noodle",
+              "spriteIndex": 4
             }
           ]
         }
@@ -464,34 +650,63 @@
           "items": [
             {
               "category": "Noodle",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 13
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
-              "spriteIndex": 3
+              "category": "Coffee Drinks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Drinks",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 1
             },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Nuts",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Nuts",
               "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Mushroom",
-              "spriteIndex": 14
             },
             {
-              "category": "Mushroom",
+              "category": "Vegetables",
               "spriteIndex": 1
             }
           ]
@@ -504,35 +719,64 @@
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Mushroom",
-              "spriteIndex": 12
+              "category": "Coffee Drinks",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Sauces",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Mushroom",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Coffee Drinks",
               "spriteIndex": 10
             },
             {
-              "category": "Mushroom",
-              "spriteIndex": 13
+              "category": "Nuts",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Vegetables",
-              "spriteIndex": 7
+              "category": "Drinks",
+              "spriteIndex": 2
             },
             {
-              "category": "Sauces",
+              "category": "Noodle",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Breakfast",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -545,86 +789,75 @@
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 6
+              "category": "Sushi",
+              "spriteIndex": 11
             },
             {
-              "category": "Sushi",
+              "category": "Vegetables",
               "spriteIndex": 8
-            },
-            {
-              "category": "Sushi",
-              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Fruits",
-              "spriteIndex": 2
+              "category": "Jam Jars",
+              "spriteIndex": 3
             },
             {
-              "category": "Juice",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Juice",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Noodle",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Mushroom",
+              "category": null,
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Juice",
+              "spriteIndex": 11
             },
             {
-              "category": "Sauces",
-              "spriteIndex": 12
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Fruits",
-      "capacity": 8
+      "category": "Mushroom",
+      "capacity": 9
     },
     {
-      "category": "Vegetables",
+      "category": "Beverages",
       "capacity": 9
+    },
+    {
+      "category": "Breakfast",
+      "capacity": 6
+    },
+    {
+      "category": "Toppings",
+      "capacity": 6
+    },
+    {
+      "category": "Sushi",
+      "capacity": 6
     },
     {
       "category": "Noodle",
       "capacity": 7
     },
     {
-      "category": "Mushroom",
+      "category": "Nuts",
       "capacity": 9
     },
     {
-      "category": "Juice",
-      "capacity": 8
-    },
-    {
-      "category": "Nuts",
-      "capacity": 6
-    },
-    {
-      "category": "Sushi",
-      "capacity": 8
-    },
-    {
-      "category": "Sauces",
-      "capacity": 7
+      "category": "Vegetables",
+      "capacity": 9
     }
   ],
   "cabinetLocks": []
