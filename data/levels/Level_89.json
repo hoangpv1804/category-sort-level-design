@@ -1,12 +1,38 @@
 {
   "levelName": "Level_89",
-  "moveLimit": 81,
+  "moveLimit": 82,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Backpacks",
+      "displayName": "Water",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sky",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sightseeing",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Land",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bicycles",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +53,8 @@
       ]
     },
     {
-      "displayName": "Corals",
+      "displayName": "Cars",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +75,8 @@
       ]
     },
     {
-      "displayName": "Egypt",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +97,8 @@
       ]
     },
     {
-      "displayName": "First Aid",
+      "displayName": "Planes",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,7 +119,8 @@
       ]
     },
     {
-      "displayName": "Fish",
+      "displayName": "Road Signs",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,28 +141,8 @@
       ]
     },
     {
-      "displayName": "Keys",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Seashells",
+      "displayName": "Rocket",
+      "parent": "Sky",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +164,7 @@
     },
     {
       "displayName": "Ships",
+      "parent": "Water",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -175,6 +186,29 @@
     },
     {
       "displayName": "Submarines",
+      "parent": "Water",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tickets",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -202,12 +236,12 @@
         {
           "items": [
             {
-              "category": "Egypt",
-              "spriteIndex": 0
+              "category": "Ships",
+              "spriteIndex": 15
             },
             {
-              "category": "Corals",
-              "spriteIndex": 14
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -215,11 +249,11 @@
           "items": [
             {
               "category": "Ships",
-              "spriteIndex": 12
+              "spriteIndex": 7
             },
             {
-              "category": "Ships",
-              "spriteIndex": 13
+              "category": "Maps",
+              "spriteIndex": 5
             }
           ]
         },
@@ -227,11 +261,11 @@
           "items": [
             {
               "category": "Submarines",
-              "spriteIndex": 12
+              "spriteIndex": 6
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 7
+              "category": "Rocket",
+              "spriteIndex": 13
             }
           ]
         }
@@ -243,16 +277,53 @@
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 0
+              "category": "Cars",
+              "spriteIndex": 6
             },
             {
-              "category": "Keys",
+              "category": "Bicycles",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 2
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rocket",
               "spriteIndex": 3
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 5
+              "category": "Maps",
+              "spriteIndex": 3
             }
           ]
         },
@@ -260,14 +331,68 @@
           "items": [
             {
               "category": "Ships",
-              "spriteIndex": 14
+              "spriteIndex": 11
             },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bicycles",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
               "category": "Ships",
-              "spriteIndex": 8
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 5
             },
             {
-              "category": "Fish",
+              "category": null,
               "spriteIndex": 0
             }
           ]
@@ -279,12 +404,20 @@
               "spriteIndex": 9
             },
             {
-              "category": "Corals",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
               "spriteIndex": 5
             },
             {
-              "category": "Backpacks",
-              "spriteIndex": 10
+              "category": "Bicycles",
+              "spriteIndex": 4
             }
           ]
         }
@@ -296,15 +429,64 @@
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 15
+              "category": "Cars",
+              "spriteIndex": 7
             },
             {
-              "category": "Fish",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Rocket",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
               "spriteIndex": 1
             },
             {
-              "category": null,
+              "category": "Bicycles",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Bicycles",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Road Signs",
               "spriteIndex": 0
             }
           ]
@@ -312,28 +494,8 @@
         {
           "items": [
             {
-              "category": "Egypt",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 3
+              "category": "Cars",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -346,22 +508,6 @@
     {
       "kind": 0,
       "slots": [
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 8
-            }
-          ]
-        },
         {
           "items": [
             {
@@ -369,11 +515,48 @@
               "spriteIndex": 11
             },
             {
-              "category": "Ships",
-              "spriteIndex": 15
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 9
             },
             {
-              "category": "Fish",
+              "category": "Road Signs",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 7
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Rocket",
               "spriteIndex": 2
             }
           ]
@@ -381,122 +564,106 @@
         {
           "items": [
             {
-              "category": "Egypt",
+              "category": "Ships",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Bicycles",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Submarines",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Road Signs",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Ships",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
               "spriteIndex": 3
             },
             {
-              "category": "Corals",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Submarines",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Egypt",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Backpacks",
+              "category": "Maps",
               "spriteIndex": 9
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Corals",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Egypt",
-              "spriteIndex": 1
+              "category": "Tickets",
+              "spriteIndex": 13
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Egypt",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 11
             }
           ]
         }
@@ -508,85 +675,24 @@
         {
           "items": [
             {
-              "category": "First Aid",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 5
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Submarines",
+              "category": "Cars",
               "spriteIndex": 10
             },
             {
-              "category": "Fish",
-              "spriteIndex": 4
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Rocket",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Ships",
-              "spriteIndex": 10
+              "category": "Cars",
+              "spriteIndex": 11
             },
             {
-              "category": "Keys",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 6
+              "category": "Bicycles",
+              "spriteIndex": 3
             }
           ]
         },
@@ -597,7 +703,49 @@
               "spriteIndex": 13
             },
             {
-              "category": "Seashells",
+              "category": "Maps",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Planes",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rocket",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rocket",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cars",
               "spriteIndex": 8
             },
             {
@@ -605,6 +753,30 @@
               "spriteIndex": 0
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Road Signs",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Bicycles",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 7
+            }
+          ]
         }
       ]
     },
@@ -614,91 +786,74 @@
         {
           "items": [
             {
-              "category": "Egypt",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "First Aid",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Corals",
+              "category": "Ships",
               "spriteIndex": 2
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": null,
+              "category": "Rocket",
               "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Submarines",
+              "spriteIndex": 9
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "First Aid",
+      "category": "Cars",
       "capacity": 7
     },
     {
-      "category": "Submarines",
-      "capacity": 7
-    },
-    {
-      "category": "Egypt",
-      "capacity": 7
+      "category": "Tickets",
+      "capacity": 8
     },
     {
       "category": "Ships",
       "capacity": 8
     },
     {
-      "category": "Keys",
-      "capacity": 6
+      "category": "Planes",
+      "capacity": 5
     },
     {
-      "category": "Corals",
+      "category": "Submarines",
       "capacity": 8
     },
     {
-      "category": "Fish",
-      "capacity": 9
+      "category": "Rocket",
+      "capacity": 8
     },
     {
-      "category": "Seashells",
+      "category": "Maps",
       "capacity": 7
     },
     {
-      "category": "Backpacks",
+      "category": "Bicycles",
       "capacity": 8
+    },
+    {
+      "category": "Road Signs",
+      "capacity": 7
     }
   ],
-  "cabinetLocks": []
+  "cabinetLocks": [
+    {
+      "cabinet": 9,
+      "count": 0,
+      "category": "Ships"
+    }
+  ]
 }
