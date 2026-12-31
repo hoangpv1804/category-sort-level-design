@@ -1,12 +1,28 @@
 {
   "levelName": "Level_52",
-  "moveLimit": 74,
+  "moveLimit": 73,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Pets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Wildlife",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sea Life",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Birds",
+      "parent": "Wildlife",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +44,29 @@
     },
     {
       "displayName": "Cats",
+      "parent": "Pets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Corals",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +88,7 @@
     },
     {
       "displayName": "Dogs",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +110,7 @@
     },
     {
       "displayName": "Fish",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,49 +131,8 @@
       ]
     },
     {
-      "displayName": "Flower",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
-      ]
-    },
-    {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
-      ]
-    },
-    {
-      "displayName": "Keys",
+      "displayName": "Hamster",
+      "parent": "Pets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +153,30 @@
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Rabbit",
+      "parent": "Pets",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Seashells",
+      "parent": "Sea Life",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -182,35 +205,23 @@
           "items": [
             {
               "category": "Dogs",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Cats",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
               "spriteIndex": 0
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 11
-            },
+              "category": "Rabbit",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 10
+              "category": "Corals",
+              "spriteIndex": 8
             }
           ]
         }
@@ -222,109 +233,11 @@
         {
           "items": [
             {
-              "category": "Dogs",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Fish",
+              "category": "Hamster",
               "spriteIndex": 13
             },
             {
-              "category": "Keys",
+              "category": "Rabbit",
               "spriteIndex": 4
             }
           ]
@@ -332,45 +245,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 9
+              "category": "Seashells",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -381,24 +257,12 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 1
+              "category": "Dogs",
+              "spriteIndex": 14
             },
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
             {
               "category": "Cats",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Fish",
-              "spriteIndex": 1
+              "spriteIndex": 8
             }
           ]
         }
@@ -407,35 +271,332 @@
     {
       "kind": 0,
       "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hamster",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Hamster",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Hamster",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Rabbit",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hamster",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rabbit",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cats",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hamster",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dogs",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rabbit",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Fish",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Cats",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
+              "spriteIndex": 7
+            }
+          ]
+        },
         {
           "items": [
             {
               "category": "Dogs",
               "spriteIndex": 5
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 11
-            },
+              "category": "Hamster",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Keys",
+              "category": "Hamster",
               "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 10
+              "category": "Seashells",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Corals",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Rabbit",
+              "spriteIndex": 11
             },
             {
               "category": null,
@@ -451,12 +612,24 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 9
+              "category": "Dogs",
+              "spriteIndex": 1
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 11
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Rabbit",
+              "spriteIndex": 1
             }
           ]
         },
@@ -464,10 +637,52 @@
           "items": [
             {
               "category": "Birds",
-              "spriteIndex": 6
+              "spriteIndex": 3
             },
             {
-              "category": "Keys",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hamster",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Seashells",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Corals",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Birds",
               "spriteIndex": 2
             }
           ]
@@ -475,29 +690,8 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 7
+              "category": "Fish",
+              "spriteIndex": 10
             }
           ]
         },
@@ -505,120 +699,52 @@
           "items": [
             {
               "category": "Birds",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Keys",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Dogs",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 7
-            },
-            {
-              "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Flower",
-              "spriteIndex": 12
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
-    {
-      "category": "Dogs",
-      "capacity": 9
-    },
-    {
-      "category": "Birds",
-      "capacity": 9
-    },
-    {
-      "category": "Cats",
-      "capacity": 8
-    },
-    {
-      "category": "Garden Tools",
-      "capacity": 7
-    },
-    {
-      "category": "Lamps",
-      "capacity": 7
-    },
     {
       "category": "Fish",
       "capacity": 6
     },
     {
-      "category": "Keys",
+      "category": "Seashells",
+      "capacity": 5
+    },
+    {
+      "category": "Birds",
+      "capacity": 8
+    },
+    {
+      "category": "Corals",
+      "capacity": 9
+    },
+    {
+      "category": "Dogs",
+      "capacity": 6
+    },
+    {
+      "category": "Rabbit",
       "capacity": 7
     },
     {
-      "category": "Flower",
-      "capacity": 7
+      "category": "Hamster",
+      "capacity": 9
+    },
+    {
+      "category": "Cats",
+      "capacity": 6
     }
   ],
   "cabinetLocks": [
     {
       "cabinet": 7,
-      "count": 15,
+      "count": 8,
       "category": null
     }
   ]
