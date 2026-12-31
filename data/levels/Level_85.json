@@ -1,12 +1,43 @@
 {
   "levelName": "Level_85",
-  "moveLimit": 75,
+  "moveLimit": 80,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Sightseeing",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Hats & Shoes",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Accessories",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Bells",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,27 +59,7 @@
     },
     {
       "displayName": "Candle",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Candy",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -70,6 +81,7 @@
     },
     {
       "displayName": "Egypt",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,6 +103,7 @@
     },
     {
       "displayName": "Gifts",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +124,8 @@
       ]
     },
     {
-      "displayName": "Keys",
+      "displayName": "Glasses",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +146,30 @@
       ]
     },
     {
-      "displayName": "Seashells",
+      "displayName": "Hats",
+      "parent": "Hats & Shoes",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Tickets",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +191,29 @@
     },
     {
       "displayName": "Tote Bags",
+      "parent": "Bags",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Wonders",
+      "parent": "Sightseeing",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,43 +241,60 @@
         {
           "items": [
             {
-              "category": "Bells",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Tickets",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 3
-            },
+              "category": "Hats",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Egypt",
-              "spriteIndex": 14
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 4
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 14
+              "category": "Candle",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 11
+              "category": "Hats",
+              "spriteIndex": 5
             },
             {
               "category": "Gifts",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
               "spriteIndex": 5
             },
             {
@@ -234,120 +311,65 @@
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 4
+              "category": "Tickets",
+              "spriteIndex": 6
             },
             {
-              "category": "Tote Bags",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 13
+              "category": "Candle",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 15
+              "category": "Glasses",
+              "spriteIndex": 3
             },
             {
-              "category": "Gifts",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 7
+              "category": "Tote Bags",
+              "spriteIndex": 8
             }
           ]
         },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
               "category": "Bells",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Egypt",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Egypt",
               "spriteIndex": 9
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 1,
-      "slots": [
-        {
-          "items": []
         },
         {
           "items": [
             {
-              "category": "Candy",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": []
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 0
+              "category": "Wonders",
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 4
-            },
             {
               "category": "Egypt",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 0
+              "spriteIndex": 7
             }
           ]
         }
@@ -359,155 +381,49 @@
         {
           "items": [
             {
-              "category": "Bells",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bells",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
+              "category": "Wonders",
               "spriteIndex": 7
             },
             {
-              "category": "Seashells",
+              "category": "Gifts",
               "spriteIndex": 10
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 6
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Candy",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Egypt",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Seashells",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 5
-            },
             {
               "category": "Bells",
-              "spriteIndex": 2
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Candle",
               "spriteIndex": 12
             },
             {
-              "category": "Bells",
-              "spriteIndex": 14
+              "category": "Egypt",
+              "spriteIndex": 1
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 6
+              "category": "Tickets",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 9
             },
             {
               "category": null,
@@ -518,12 +434,24 @@
         {
           "items": [
             {
-              "category": "Candy",
+              "category": "Glasses",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
               "spriteIndex": 0
             },
             {
-              "category": "Seashells",
-              "spriteIndex": 11
+              "category": "Tote Bags",
+              "spriteIndex": 12
             }
           ]
         }
@@ -535,86 +463,359 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Tote Bags",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 10
+              "category": "Egypt",
+              "spriteIndex": 4
             },
             {
               "category": "Egypt",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Gifts",
-              "spriteIndex": 1
+              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Keys",
-              "spriteIndex": 14
+              "category": "Wonders",
+              "spriteIndex": 13
             },
             {
-              "category": "Seashells",
+              "category": "Gifts",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
               "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 10
+            },
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 1
             },
             {
               "category": "Gifts",
               "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Egypt",
+              "spriteIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Wonders",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Wonders",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Hats",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Hats",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Wonders",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Glasses",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tickets",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Hats",
+              "spriteIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Tote Bags",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Candle",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Gifts",
+              "spriteIndex": 8
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Wonders",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Wonders",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Egypt",
+              "spriteIndex": 11
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Keys",
+      "category": "Wonders",
+      "capacity": 8
+    },
+    {
+      "category": "Glasses",
+      "capacity": 8
+    },
+    {
+      "category": "Tickets",
+      "capacity": 6
+    },
+    {
+      "category": "Bells",
+      "capacity": 7
+    },
+    {
+      "category": "Egypt",
+      "capacity": 7
+    },
+    {
+      "category": "Hats",
+      "capacity": 7
+    },
+    {
+      "category": "Tote Bags",
       "capacity": 8
     },
     {
       "category": "Candle",
-      "capacity": 6
-    },
-    {
-      "category": "Candy",
-      "capacity": 8
-    },
-    {
-      "category": "Bells",
-      "capacity": 9
-    },
-    {
-      "category": "Egypt",
-      "capacity": 6
-    },
-    {
-      "category": "Tote Bags",
-      "capacity": 6
-    },
-    {
-      "category": "Seashells",
-      "capacity": 9
+      "capacity": 7
     },
     {
       "category": "Gifts",
-      "capacity": 9
+      "capacity": 8
     }
   ],
   "cabinetLocks": []
