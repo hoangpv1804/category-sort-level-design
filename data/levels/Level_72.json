@@ -1,12 +1,43 @@
 {
   "levelName": "Level_72",
-  "moveLimit": 79,
+  "moveLimit": 76,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Clock",
+      "displayName": "Garden",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Kitchen",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bedroom",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Cleaning",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Apron",
+      "parent": "Kitchen",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +58,8 @@
       ]
     },
     {
-      "displayName": "Coffee Drinks",
+      "displayName": "Bathroom",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +80,8 @@
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Brooms",
+      "parent": "Cleaning",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +102,8 @@
       ]
     },
     {
-      "displayName": "Notebooks",
+      "displayName": "Buckets",
+      "parent": "Cleaning",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,7 +124,30 @@
       ]
     },
     {
-      "displayName": "Pens",
+      "displayName": "Garden Tools",
+      "parent": "Garden",
+      "itemSprites": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "displayName": "Pillows",
+      "parent": "Bedroom",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +168,8 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Pots",
+      "parent": "Kitchen",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,28 +190,8 @@
       ]
     },
     {
-      "displayName": "Smartphones",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Textbooks",
+      "displayName": "Repair",
+      "parent": "Tools",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,223 +219,23 @@
         {
           "items": [
             {
-              "category": "Smartphones",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 13
+              "category": "Garden Tools",
+              "spriteIndex": 2
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Coffee Drinks",
-              "spriteIndex": 13
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 15
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Pens",
+              "category": "Apron",
               "spriteIndex": 8
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 2
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Notebooks",
+              "category": "Buckets",
               "spriteIndex": 10
             }
           ]
@@ -410,47 +248,23 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Textbooks",
+              "category": "Bathroom",
               "spriteIndex": 13
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Notebooks",
+              "category": "Pillows",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
               "spriteIndex": 8
             }
           ]
@@ -463,88 +277,52 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
+              "category": "Apron",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
               "spriteIndex": 3
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Clock",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Coffee Drinks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Radio",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Smartphones",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Textbooks",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Notebooks",
+              "category": "Pillows",
               "spriteIndex": 7
             }
           ]
@@ -557,28 +335,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Pens",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Notebooks",
-              "spriteIndex": 14
+              "category": "Apron",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -589,66 +347,444 @@
         {
           "items": [
             {
-              "category": "Coffee Drinks",
+              "category": "Garden Tools",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Pots",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Apron",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Pots",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Pillows",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Pots",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 5
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
               "spriteIndex": 9
             },
             {
-              "category": "Radio",
-              "spriteIndex": 14
+              "category": "Pots",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Pots",
+              "spriteIndex": 15
             },
             {
-              "category": "Notebooks",
+              "category": "Brooms",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Pillows",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Apron",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bathroom",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Garden Tools",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Brooms",
               "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Brooms",
+              "spriteIndex": 0
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Smartphones",
-      "capacity": 6
+      "category": "Tools",
+      "capacity": 5
     },
     {
-      "category": "Coffee Drinks",
+      "category": "Garden Tools",
       "capacity": 9
     },
     {
-      "category": "Lamps",
-      "capacity": 9
-    },
-    {
-      "category": "Clock",
-      "capacity": 7
-    },
-    {
-      "category": "Pens",
-      "capacity": 9
-    },
-    {
-      "category": "Radio",
-      "capacity": 6
-    },
-    {
-      "category": "Notebooks",
+      "category": "Buckets",
       "capacity": 8
     },
     {
-      "category": "Textbooks",
+      "category": "Bathroom",
+      "capacity": 7
+    },
+    {
+      "category": "Apron",
+      "capacity": 9
+    },
+    {
+      "category": "Pillows",
+      "capacity": 8
+    },
+    {
+      "category": "Pots",
+      "capacity": 7
+    },
+    {
+      "category": "Brooms",
       "capacity": 9
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 1,
-      "count": 0,
-      "category": "Coffee Drinks"
-    },
-    {
-      "cabinet": 8,
-      "count": 12,
-      "category": null
-    }
-  ]
+  "cabinetLocks": []
 }
