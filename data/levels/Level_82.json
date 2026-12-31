@@ -1,12 +1,43 @@
 {
   "levelName": "Level_82",
-  "moveLimit": 72,
+  "moveLimit": 81,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Snack Foods",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bags",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Personal Care",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Playthings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Hats & Shoes",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Backpacks",
+      "parent": "Bags",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -24,73 +55,11 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Birds",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Board Games",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Drinks",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
       ]
     },
     {
       "displayName": "First Aid",
+      "parent": "Personal Care",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,28 +80,96 @@
       ]
     },
     {
-      "displayName": "Flower",
+      "displayName": "Hats",
+      "parent": "Hats & Shoes",
       "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Kites",
+      "parent": "Playthings",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Maps",
+      "parent": "Science",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Binoculars",
+      "parent": "Science",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Shoes",
+      "parent": "Hats & Shoes",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +191,29 @@
     },
     {
       "displayName": "Snacks",
+      "parent": "Snack Foods",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Socks",
+      "parent": "Hats & Shoes",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,8 +241,37 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 5
+              "category": "Socks",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 2
             },
             {
               "category": null,
@@ -193,265 +282,24 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 7
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
+              "category": "Maps",
               "spriteIndex": 12
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
+              "category": "Socks",
               "spriteIndex": 4
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 6
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 11
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 8
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 1
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 2
-            },
-            {
               "category": "Backpacks",
-              "spriteIndex": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Drinks",
               "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Lamps",
-              "spriteIndex": 11
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 3
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Lamps",
+              "category": "Hats",
               "spriteIndex": 10
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Board Games",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Flower",
-              "spriteIndex": 10
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Backpacks",
-              "spriteIndex": 11
             }
           ]
         }
@@ -466,20 +314,24 @@
         {
           "items": [
             {
-              "category": "Birds",
-              "spriteIndex": 5
+              "category": "Backpacks",
+              "spriteIndex": 13
             },
             {
-              "category": "Drinks",
+              "category": "Socks",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Shoes",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": "Shoes",
               "spriteIndex": 2
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Snacks",
-              "spriteIndex": 15
             }
           ]
         },
@@ -494,11 +346,241 @@
         {
           "items": [
             {
-              "category": "Lamps",
+              "category": "Binoculars",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 13
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Socks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 14
+            },
+            {
+              "category": "Hats",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 11
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Hats",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "First Aid",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
               "spriteIndex": 2
             },
             {
-              "category": "Drinks",
+              "category": "Hats",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Hats",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Socks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Snacks",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Binoculars",
               "spriteIndex": 8
             }
           ]
@@ -506,11 +588,7 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Lamps",
+              "category": "Socks",
               "spriteIndex": 15
             }
           ]
@@ -518,11 +596,94 @@
         {
           "items": [
             {
-              "category": "Birds",
+              "category": "First Aid",
               "spriteIndex": 4
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Lamps",
+              "category": "Binoculars",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Snacks",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Binoculars",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
               "spriteIndex": 12
             }
           ]
@@ -535,93 +696,121 @@
         {
           "items": [
             {
-              "category": "Flower",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Drinks",
-              "spriteIndex": 3
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Birds",
-              "spriteIndex": 1
-            },
-            {
-              "category": "First Aid",
+              "category": "Socks",
               "spriteIndex": 10
             },
             {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Hats",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Board Games",
+              "category": "Binoculars",
               "spriteIndex": 6
             },
             {
-              "category": "Drinks",
+              "category": "Shoes",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Shoes",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Shoes",
+              "spriteIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Backpacks",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Maps",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Shoes",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
               "spriteIndex": 4
             },
             {
-              "category": "Snacks",
-              "spriteIndex": 12
+              "category": "Maps",
+              "spriteIndex": 9
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Birds",
-      "capacity": 6
+      "category": "Kites",
+      "capacity": 8
     },
     {
-      "category": "Flower",
-      "capacity": 9
-    },
-    {
-      "category": "Board Games",
-      "capacity": 7
-    },
-    {
-      "category": "Lamps",
-      "capacity": 7
-    },
-    {
-      "category": "Drinks",
+      "category": "Binoculars",
       "capacity": 8
     },
     {
       "category": "First Aid",
-      "capacity": 8
+      "capacity": 5
     },
     {
       "category": "Backpacks",
-      "capacity": 6
+      "capacity": 9
     },
     {
       "category": "Snacks",
       "capacity": 7
+    },
+    {
+      "category": "Socks",
+      "capacity": 7
+    },
+    {
+      "category": "Maps",
+      "capacity": 7
+    },
+    {
+      "category": "Hats",
+      "capacity": 8
+    },
+    {
+      "category": "Shoes",
+      "capacity": 6
     }
   ],
-  "cabinetLocks": [
-    {
-      "cabinet": 7,
-      "count": 0,
-      "category": "Flower"
-    }
-  ]
+  "cabinetLocks": []
 }
