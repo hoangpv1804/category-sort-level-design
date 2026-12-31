@@ -6,17 +6,12 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Books",
+      "displayName": "School",
       "parent": "",
       "itemSprites": []
     },
@@ -48,8 +43,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -93,7 +88,7 @@
     },
     {
       "displayName": "Textbooks",
-      "parent": "Books",
+      "parent": "School",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -137,7 +132,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 14
             }
           ]
@@ -166,7 +161,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 10
             }
           ]
@@ -194,7 +189,7 @@
               "spriteIndex": 10
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 9
             }
           ]
@@ -223,7 +218,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 4
             }
           ]
@@ -252,7 +247,7 @@
               "spriteIndex": 11
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 5
             }
           ]
@@ -268,7 +263,7 @@
               "spriteIndex": 13
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             }
           ]
@@ -280,7 +275,7 @@
               "spriteIndex": 11
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 0
             }
           ]
@@ -309,7 +304,7 @@
       "capacity": 7
     },
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 7
     }
   ],

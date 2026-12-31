@@ -21,11 +21,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Personal Care",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bedroom",
       "parent": "",
       "itemSprites": []
@@ -59,7 +54,7 @@
     },
     {
       "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",

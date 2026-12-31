@@ -11,11 +11,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Phones",
       "parent": "",
       "itemSprites": []
@@ -34,50 +29,6 @@
       "displayName": "Devices",
       "parent": "",
       "itemSprites": []
-    },
-    {
-      "displayName": "Candle",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Clock",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     },
     {
       "displayName": "Electronics",
@@ -147,29 +98,7 @@
     },
     {
       "displayName": "Lamps",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Mirrors",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -212,7 +141,7 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Radios",
       "parent": "Audio",
       "itemSprites": [
         "Item_1",
@@ -263,7 +192,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 4
             },
             {
@@ -275,7 +204,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 2
             },
             {
@@ -357,7 +286,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 10
             },
             {
@@ -472,8 +401,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Clock",
-              "spriteIndex": 0
+              "category": "Lamps",
+              "spriteIndex": 5
             }
           ]
         },
@@ -484,8 +413,8 @@
               "spriteIndex": 3
             },
             {
-              "category": "Candle",
-              "spriteIndex": 1
+              "category": "Lamps",
+              "spriteIndex": 11
             }
           ]
         },
@@ -554,15 +483,15 @@
               "spriteIndex": 15
             },
             {
-              "category": "Mirrors",
-              "spriteIndex": 1
+              "category": "Lamps",
+              "spriteIndex": 10
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 8
             },
             {
@@ -620,7 +549,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 1
             },
             {
@@ -673,7 +602,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 15
             },
             {
@@ -741,7 +670,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Radio",
+      "category": "Radios",
       "capacity": 6
     },
     {
@@ -765,7 +694,7 @@
       "capacity": 8
     },
     {
-      "category": "Home Decor",
+      "category": "Lamps",
       "capacity": 5
     }
   ],
@@ -773,7 +702,7 @@
     {
       "cabinet": 3,
       "count": 0,
-      "category": "Radio"
+      "category": "Radios"
     }
   ]
 }

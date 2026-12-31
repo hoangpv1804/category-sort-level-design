@@ -4,6 +4,9 @@ import {
   DEFAULT_COLORS,
   uid,
   createDefaultCategories,
+  applyCategoryRevision,
+  dropRemovedGroups,
+  CATEGORY_REVISION,
   createDefaultLevels,
   getBuiltinLevelsUpdatedAt,
   hydrateCategoryPreviews,
@@ -972,6 +975,7 @@ function persistSavedState() {
       STORAGE_KEY,
       JSON.stringify({
         categories: state.categories,
+        categoryRevision: CATEGORY_REVISION,
         levels: state.levels,
         activeLevelId: state.activeLevelId,
         jsonFormat: state.jsonFormat,
@@ -1050,6 +1054,9 @@ function loadState() {
   try {
     const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
     if (Array.isArray(parsed?.levels) && parsed.levels.length) {
+      if (Array.isArray(parsed.categories) && !(parsed.categoryRevision >= CATEGORY_REVISION)) {
+        applyCategoryRevision(parsed.categories);
+      }
       state.categories = Array.isArray(parsed.categories)
         ? mergeBuiltinCategories(parsed.categories)
         : createDefaultCategories();
@@ -1067,6 +1074,7 @@ function loadState() {
         storedCloudUpdatedAt = latestBuiltinAt;
         persistSavedState();
       }
+      state.categories = dropRemovedGroups(state.categories, [...state.levels, getActiveLevel()]);
       return;
     }
   } catch (e) {

@@ -11,40 +11,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Sea Life",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Animals",
-      "parent": "Wildlife",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Birds",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -404,7 +377,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Animals",
+              "category": "Birds",
               "spriteIndex": 8
             },
             {
@@ -502,8 +475,8 @@
               "spriteIndex": 7
             },
             {
-              "category": "Animals",
-              "spriteIndex": 3
+              "category": "Birds",
+              "spriteIndex": 9
             }
           ]
         }
@@ -539,12 +512,12 @@
         {
           "items": [
             {
-              "category": "Animals",
-              "spriteIndex": 0
+              "category": "Birds",
+              "spriteIndex": 10
             },
             {
-              "category": "Animals",
-              "spriteIndex": 1
+              "category": "Birds",
+              "spriteIndex": 13
             }
           ]
         }
@@ -607,7 +580,7 @@
       "capacity": 7
     },
     {
-      "category": "Wildlife",
+      "category": "Birds",
       "capacity": 8
     },
     {

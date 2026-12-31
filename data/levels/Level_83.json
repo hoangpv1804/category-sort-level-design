@@ -6,7 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Sky",
+      "displayName": "Air Transport",
       "parent": "",
       "itemSprites": []
     },
@@ -71,7 +71,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -114,8 +114,8 @@
       ]
     },
     {
-      "displayName": "Planes",
-      "parent": "Sky",
+      "displayName": "Airplanes",
+      "parent": "Air Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Radios",
       "parent": "Audio",
       "itemSprites": [
         "Item_1",
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "displayName": "Robot",
+      "displayName": "Robots",
       "parent": "Devices",
       "itemSprites": [
         "Item_1",
@@ -181,7 +181,7 @@
     },
     {
       "displayName": "Rocket",
-      "parent": "Sky",
+      "parent": "Air Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -203,7 +203,7 @@
     },
     {
       "displayName": "Spaceships",
-      "parent": "Sky",
+      "parent": "Air Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -272,7 +272,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 11
             },
             {
@@ -296,7 +296,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 1
             },
             {
@@ -341,7 +341,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 4
             }
           ]
@@ -358,7 +358,7 @@
               "spriteIndex": 0
             },
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 1
             }
           ]
@@ -366,11 +366,11 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 6
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 13
             }
           ]
@@ -378,7 +378,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 5
             },
             {
@@ -395,7 +395,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 0
             },
             {
@@ -407,7 +407,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 13
             },
             {
@@ -436,7 +436,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 12
             },
             {
@@ -448,7 +448,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 3
             },
             {
@@ -481,7 +481,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 7
             }
           ]
@@ -534,7 +534,7 @@
               "spriteIndex": 8
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 6
             }
           ]
@@ -542,7 +542,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 0
             },
             {
@@ -571,7 +571,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 3
             },
             {
@@ -624,7 +624,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 15
             },
             {
@@ -645,7 +645,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 7
             }
           ]
@@ -665,7 +665,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 15
             },
             {
@@ -706,7 +706,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 13
             },
             {
@@ -821,7 +821,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 11
             }
           ]
@@ -829,11 +829,11 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 7
             },
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 5
             }
           ]
@@ -844,7 +844,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Radio",
+      "category": "Radios",
       "capacity": 7
     },
     {
@@ -864,11 +864,11 @@
       "capacity": 7
     },
     {
-      "category": "Planes",
+      "category": "Airplanes",
       "capacity": 8
     },
     {
-      "category": "Robot",
+      "category": "Robots",
       "capacity": 7
     },
     {

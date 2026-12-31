@@ -21,18 +21,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Science",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Land",
+      "displayName": "Land Transport",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Bicycles",
-      "parent": "Land",
+      "parent": "Land Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -76,7 +71,7 @@
     },
     {
       "displayName": "Cars",
-      "parent": "Land",
+      "parent": "Land Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -120,7 +115,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -141,7 +136,7 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Radios",
       "parent": "Audio",
       "itemSprites": [
         "Item_1",
@@ -186,7 +181,7 @@
     },
     {
       "displayName": "Road Signs",
-      "parent": "Land",
+      "parent": "Land Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -313,7 +308,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 13
             },
             {
@@ -342,7 +337,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 4
             }
           ]
@@ -350,7 +345,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 3
             }
           ]
@@ -428,7 +423,7 @@
               "spriteIndex": 11
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 5
             }
           ]
@@ -469,7 +464,7 @@
               "spriteIndex": 6
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 14
             }
           ]
@@ -494,7 +489,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 7
             },
             {
@@ -703,7 +698,7 @@
               "spriteIndex": 0
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 8
             }
           ]
@@ -720,7 +715,7 @@
               "spriteIndex": 6
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 15
             }
           ]
@@ -771,7 +766,7 @@
       "capacity": 9
     },
     {
-      "category": "Radio",
+      "category": "Radios",
       "capacity": 8
     },
     {

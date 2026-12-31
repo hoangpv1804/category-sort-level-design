@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
@@ -26,18 +21,18 @@
       "itemSprites": []
     },
     {
-      "displayName": "Hats & Shoes",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
     {
+      "displayName": "Style",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -59,7 +54,7 @@
     },
     {
       "displayName": "Glasses",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -102,7 +97,7 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Handbags",
       "parent": "Bags",
       "itemSprites": [
         "Item_1",
@@ -125,7 +120,7 @@
     },
     {
       "displayName": "Hats",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -169,7 +164,7 @@
     },
     {
       "displayName": "Mirrors",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -213,7 +208,7 @@
     },
     {
       "displayName": "Shoes",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -235,7 +230,7 @@
     },
     {
       "displayName": "Socks",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -342,7 +337,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 1
             }
           ]
@@ -581,7 +576,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 3
             }
           ]
@@ -751,7 +746,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 2
             },
             {
@@ -806,7 +801,7 @@
       "capacity": 5
     },
     {
-      "category": "Hats & Shoes",
+      "category": "Accessories",
       "capacity": 8
     },
     {

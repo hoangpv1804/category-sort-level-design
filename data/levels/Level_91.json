@@ -11,11 +11,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
@@ -31,7 +26,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Accessories",
+      "displayName": "Style",
       "parent": "",
       "itemSprites": []
     },
@@ -59,7 +54,7 @@
     },
     {
       "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -80,8 +75,8 @@
       ]
     },
     {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Candles",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -125,7 +120,7 @@
     },
     {
       "displayName": "Glasses",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -168,7 +163,7 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Handbags",
       "parent": "Bags",
       "itemSprites": [
         "Item_1",
@@ -213,7 +208,7 @@
     },
     {
       "displayName": "Mirrors",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -304,7 +299,7 @@
               "spriteIndex": 0
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 1
             }
           ]
@@ -365,7 +360,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 10
             }
           ]
@@ -459,7 +454,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 6
             }
           ]
@@ -480,7 +475,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 7
             }
           ]
@@ -517,7 +512,7 @@
               "spriteIndex": 8
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 3
             }
           ]
@@ -550,7 +545,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 12
             }
           ]
@@ -587,7 +582,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 7
             }
           ]
@@ -628,7 +623,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 4
             }
           ]
@@ -710,7 +705,7 @@
               "spriteIndex": 1
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 13
             }
           ]
@@ -876,7 +871,7 @@
       "capacity": 5
     },
     {
-      "category": "Candle",
+      "category": "Candles",
       "capacity": 7
     }
   ],

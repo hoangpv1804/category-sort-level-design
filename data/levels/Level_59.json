@@ -11,11 +11,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Phones",
       "parent": "",
       "itemSprites": []
@@ -63,8 +58,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -86,7 +81,7 @@
     },
     {
       "displayName": "Lamps",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -151,7 +146,7 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Radios",
       "parent": "Audio",
       "itemSprites": [
         "Item_1",
@@ -195,7 +190,7 @@
       ]
     },
     {
-      "displayName": "Yarns",
+      "displayName": "Yarn",
       "parent": "Art",
       "itemSprites": [
         "Item_1",
@@ -224,7 +219,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 5
             },
             {
@@ -252,7 +247,7 @@
               "spriteIndex": 1
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 2
             }
           ]
@@ -269,7 +264,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 4
             }
           ]
@@ -289,7 +284,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 4
             },
             {
@@ -306,7 +301,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 12
             }
           ]
@@ -351,7 +346,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 15
             }
           ]
@@ -364,11 +359,11 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 2
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 0
             }
           ]
@@ -416,7 +411,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 15
             },
             {
@@ -424,7 +419,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 0
             }
           ]
@@ -448,7 +443,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 7
             }
           ]
@@ -469,7 +464,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 8
             }
           ]
@@ -510,11 +505,11 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 7
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             }
           ]
@@ -588,7 +583,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 8
             }
           ]
@@ -621,7 +616,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 8
             },
             {
@@ -637,7 +632,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 3
             }
           ]
@@ -650,7 +645,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 5
             },
             {
@@ -678,7 +673,7 @@
               "spriteIndex": 6
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 6
             }
           ]
@@ -699,7 +694,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 1
             }
           ]
@@ -720,7 +715,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 1
             },
             {
@@ -732,7 +727,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 13
             },
             {
@@ -744,11 +739,11 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 5
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 4
             }
           ]
@@ -767,7 +762,7 @@
       "capacity": 6
     },
     {
-      "category": "Yarns",
+      "category": "Yarn",
       "capacity": 8
     },
     {
@@ -783,11 +778,11 @@
       "capacity": 5
     },
     {
-      "category": "Radio",
+      "category": "Radios",
       "capacity": 8
     },
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 8
     }
   ],

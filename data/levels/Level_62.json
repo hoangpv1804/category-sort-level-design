@@ -11,7 +11,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Veggies",
       "parent": "",
       "itemSprites": []
     },
@@ -125,7 +125,7 @@
     },
     {
       "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "parent": "Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -213,7 +213,7 @@
     },
     {
       "displayName": "Nuts",
-      "parent": "Fruits & Veggies",
+      "parent": "Veggies",
       "itemSprites": [
         "1",
         "2",

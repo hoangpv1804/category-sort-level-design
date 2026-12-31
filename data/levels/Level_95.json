@@ -11,7 +11,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Books",
+      "displayName": "School",
       "parent": "",
       "itemSprites": []
     },
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "displayName": "Kites",
+      "displayName": "Kite",
       "parent": "Playthings",
       "itemSprites": [
         "Item_1",
@@ -200,30 +200,8 @@
       ]
     },
     {
-      "displayName": "Maps",
-      "parent": "Science",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
       "displayName": "Notebooks",
-      "parent": "Books",
+      "parent": "School",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -244,7 +222,7 @@
       ]
     },
     {
-      "displayName": "Painting",
+      "displayName": "Art Supplies",
       "parent": "Art",
       "itemSprites": [
         "Item_1",
@@ -266,7 +244,7 @@
       ]
     },
     {
-      "displayName": "Robot",
+      "displayName": "Robots",
       "parent": "Devices",
       "itemSprites": [
         "Item_1",
@@ -311,7 +289,7 @@
     },
     {
       "displayName": "Textbooks",
-      "parent": "Books",
+      "parent": "School",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -339,7 +317,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 7
             },
             {
@@ -351,7 +329,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 13
             },
             {
@@ -367,7 +345,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 4
             }
           ]
@@ -388,7 +366,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 5
             }
           ]
@@ -396,7 +374,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 0
             }
           ]
@@ -421,7 +399,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 1
             },
             {
@@ -433,7 +411,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 0
             },
             {
@@ -450,7 +428,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 2
             },
             {
@@ -462,7 +440,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 15
             },
             {
@@ -491,7 +469,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 5
             },
             {
@@ -503,7 +481,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 6
             },
             {
@@ -543,7 +521,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 15
             },
             {
@@ -571,7 +549,7 @@
               "spriteIndex": 10
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 8
             }
           ]
@@ -579,7 +557,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 11
             },
             {
@@ -649,7 +627,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 1
             },
             {
@@ -673,7 +651,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 2
             },
             {
@@ -690,11 +668,11 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 3
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 13
             }
           ]
@@ -702,8 +680,8 @@
         {
           "items": [
             {
-              "category": "Maps",
-              "spriteIndex": 15
+              "category": "Chemical Lab",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -755,7 +733,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 9
             },
             {
@@ -772,11 +750,11 @@
         {
           "items": [
             {
-              "category": "Maps",
-              "spriteIndex": 7
+              "category": "Chemical Lab",
+              "spriteIndex": 9
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 8
             }
           ]
@@ -854,11 +832,11 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 6
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 12
             }
           ]
@@ -866,8 +844,8 @@
         {
           "items": [
             {
-              "category": "Maps",
-              "spriteIndex": 11
+              "category": "Chemical Lab",
+              "spriteIndex": 13
             },
             {
               "category": "Instruments",
@@ -903,7 +881,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 11
             }
           ]
@@ -922,15 +900,15 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Kites",
+      "category": "Kite",
       "capacity": 7
     },
     {
-      "category": "Science",
+      "category": "Chemical Lab",
       "capacity": 7
     },
     {
-      "category": "Books",
+      "category": "School",
       "capacity": 8
     },
     {
@@ -942,11 +920,11 @@
       "capacity": 8
     },
     {
-      "category": "Robot",
+      "category": "Robots",
       "capacity": 9
     },
     {
-      "category": "Painting",
+      "category": "Art Supplies",
       "capacity": 7
     },
     {

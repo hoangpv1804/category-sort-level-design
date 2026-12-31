@@ -6,17 +6,12 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sky",
+      "displayName": "Air Transport",
       "parent": "",
       "itemSprites": []
     },
@@ -31,17 +26,12 @@
       "itemSprites": []
     },
     {
-      "displayName": "Hats & Shoes",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Science",
+      "displayName": "Style",
       "parent": "",
       "itemSprites": []
     },
@@ -68,8 +58,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -91,7 +81,7 @@
     },
     {
       "displayName": "Glasses",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -112,7 +102,7 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Handbags",
       "parent": "Bags",
       "itemSprites": [
         "Item_1",
@@ -135,7 +125,7 @@
     },
     {
       "displayName": "Hats",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -157,7 +147,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -178,8 +168,8 @@
       ]
     },
     {
-      "displayName": "Planes",
-      "parent": "Sky",
+      "displayName": "Airplanes",
+      "parent": "Air Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -285,7 +275,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 0
             },
             {
@@ -314,7 +304,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             },
             {
@@ -330,7 +320,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 4
             }
           ]
@@ -355,7 +345,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 1
             },
             {
@@ -383,7 +373,7 @@
               "spriteIndex": 11
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 8
             }
           ]
@@ -425,7 +415,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 11
             }
           ]
@@ -454,7 +444,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 10
             },
             {
@@ -478,7 +468,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 3
             },
             {
@@ -532,7 +522,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 9
             }
           ]
@@ -553,7 +543,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 3
             }
           ]
@@ -569,7 +559,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 7
             }
           ]
@@ -582,7 +572,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 5
             }
           ]
@@ -611,7 +601,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 7
             },
             {
@@ -635,7 +625,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 10
             },
             {
@@ -652,7 +642,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 13
             },
             {
@@ -668,7 +658,7 @@
               "spriteIndex": 3
             },
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 14
             }
           ]
@@ -750,7 +740,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 2
             }
           ]
@@ -802,11 +792,11 @@
       "capacity": 9
     },
     {
-      "category": "Planes",
+      "category": "Airplanes",
       "capacity": 9
     },
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 6
     },
     {

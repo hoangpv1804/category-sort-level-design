@@ -16,11 +16,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Tools",
       "parent": "",
       "itemSprites": []
@@ -69,7 +64,7 @@
     },
     {
       "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -114,50 +109,6 @@
     {
       "displayName": "Buckets",
       "parent": "Cleaning",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Candle",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Clock",
-      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -245,7 +196,7 @@
     },
     {
       "displayName": "Lamps",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -310,7 +261,7 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Radios",
       "parent": "Audio",
       "itemSprites": [
         "Item_1",
@@ -389,7 +340,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 6
             }
           ]
@@ -406,7 +357,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 15
             }
           ]
@@ -447,7 +398,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 9
             }
           ]
@@ -548,8 +499,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 0
+              "category": "Lamps",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -646,7 +597,7 @@
               "spriteIndex": 0
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 2
             }
           ]
@@ -716,7 +667,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 10
             }
           ]
@@ -765,7 +716,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Lamps",
               "spriteIndex": 11
             },
             {
@@ -777,8 +728,8 @@
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 5
+              "category": "Lamps",
+              "spriteIndex": 7
             },
             {
               "category": null,
@@ -798,7 +749,7 @@
               "spriteIndex": 1
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 7
             }
           ]
@@ -939,7 +890,7 @@
               "spriteIndex": 10
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 8
             }
           ]
@@ -980,7 +931,7 @@
               "spriteIndex": 10
             },
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 5
             }
           ]
@@ -1005,8 +956,8 @@
         {
           "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 3
+              "category": "Lamps",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -1073,7 +1024,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Home Decor",
+      "category": "Lamps",
       "capacity": 6
     },
     {
@@ -1113,7 +1064,7 @@
       "capacity": 6
     },
     {
-      "category": "Radio",
+      "category": "Radios",
       "capacity": 8
     },
     {

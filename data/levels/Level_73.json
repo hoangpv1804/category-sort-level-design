@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Sea Life",
       "parent": "",
       "itemSprites": []
@@ -54,7 +49,7 @@
     },
     {
       "displayName": "Birds",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",

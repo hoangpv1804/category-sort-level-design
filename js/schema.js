@@ -67,7 +67,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_parent_fruits_veggies",
     "guid": "",
-    "displayName": "Fruits & Veggies",
+    "displayName": "Veggies",
     "parentId": null,
     "color": "#22c55e",
     "folder": null,
@@ -119,15 +119,6 @@ const BUILTIN_CATEGORY_DEFS = [
     "files": []
   },
   {
-    "id": "cat_parent_wildlife",
-    "guid": "",
-    "displayName": "Wildlife",
-    "parentId": null,
-    "color": "#84cc16",
-    "folder": null,
-    "files": []
-  },
-  {
     "id": "cat_parent_sea_life",
     "guid": "",
     "displayName": "Sea Life",
@@ -151,15 +142,6 @@ const BUILTIN_CATEGORY_DEFS = [
     "displayName": "Kitchen",
     "parentId": null,
     "color": "#ea580c",
-    "folder": null,
-    "files": []
-  },
-  {
-    "id": "cat_parent_home_decor",
-    "guid": "",
-    "displayName": "Home Decor",
-    "parentId": null,
-    "color": "#eab308",
     "folder": null,
     "files": []
   },
@@ -202,7 +184,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_parent_books",
     "guid": "",
-    "displayName": "Books",
+    "displayName": "School",
     "parentId": null,
     "color": "#6366f1",
     "folder": null,
@@ -220,7 +202,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_parent_water",
     "guid": "",
-    "displayName": "Water",
+    "displayName": "Water Transport",
     "parentId": null,
     "color": "#0284c7",
     "folder": null,
@@ -229,7 +211,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_parent_sky",
     "guid": "",
-    "displayName": "Sky",
+    "displayName": "Air Transport",
     "parentId": null,
     "color": "#818cf8",
     "folder": null,
@@ -319,7 +301,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_parent_hats_shoes",
     "guid": "",
-    "displayName": "Hats & Shoes",
+    "displayName": "Accessories",
     "parentId": null,
     "color": "#f97316",
     "folder": null,
@@ -328,7 +310,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_parent_accessories",
     "guid": "",
-    "displayName": "Accessories",
+    "displayName": "Style",
     "parentId": null,
     "color": "#ec4899",
     "folder": null,
@@ -355,7 +337,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_parent_land",
     "guid": "",
-    "displayName": "Land",
+    "displayName": "Land Transport",
     "parentId": null,
     "color": "#eab308",
     "folder": null,
@@ -382,8 +364,8 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_animals",
     "guid": "cf45e910d94fc974f8600e2b5d0c8dc2",
-    "displayName": "Animals",
-    "parentId": "cat_parent_wildlife",
+    "displayName": "Wild Animals",
+    "parentId": null,
     "color": "#f97316",
     "folder": "01_animals",
     "files": [
@@ -487,7 +469,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_bathroom",
     "guid": "773f62cc884aafe4190ab84d2ff7c7a1",
     "displayName": "Bathroom",
-    "parentId": "cat_parent_personal_care",
+    "parentId": null,
     "color": "#38bdf8",
     "folder": "05_bathroom",
     "files": [
@@ -539,7 +521,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_bells",
     "guid": "02825bd2955ed9e4682743c37844d861",
     "displayName": "Bells",
-    "parentId": "cat_parent_home_decor",
+    "parentId": null,
     "color": "#ec4899",
     "folder": "07_bells",
     "files": [
@@ -617,7 +599,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_birds",
     "guid": "9ffd67a9de0a93c4187e51fdbdd022c0",
     "displayName": "Birds",
-    "parentId": "cat_parent_wildlife",
+    "parentId": null,
     "color": "#22c55e",
     "folder": "08_birds",
     "files": [
@@ -721,7 +703,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_calendar",
     "guid": "1a16ee367aa122745b915241b0c53cc7",
     "displayName": "Calendar",
-    "parentId": "cat_parent_books",
+    "parentId": null,
     "color": "#f97316",
     "folder": "65_calendar",
     "files": [
@@ -746,8 +728,8 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_candle",
     "guid": "998ccd98e4121e84abdaa5a77a92769c",
-    "displayName": "Candle",
-    "parentId": "cat_parent_home_decor",
+    "displayName": "Candles",
+    "parentId": null,
     "color": "#e11d48",
     "folder": "11_candle",
     "files": [
@@ -928,8 +910,8 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_clock",
     "guid": "f74db9c77c390e04d9005b119039cf7f",
-    "displayName": "Clock",
-    "parentId": "cat_parent_home_decor",
+    "displayName": "Clocks",
+    "parentId": null,
     "color": "#06b6d4",
     "folder": "16_clock",
     "files": [
@@ -1059,7 +1041,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_dinosaurs",
     "guid": "5f0699ec9f8464f4dab33769f0588de4",
     "displayName": "Dinosaurs",
-    "parentId": "cat_parent_wildlife",
+    "parentId": null,
     "color": "#6366f1",
     "folder": "69_dinosaurs",
     "files": [
@@ -1526,7 +1508,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_handbag",
     "guid": "be67afe46d899b9479928513e833225e",
-    "displayName": "Handbag",
+    "displayName": "Handbags",
     "parentId": "cat_parent_bags",
     "color": "#10b981",
     "folder": "33_handbag",
@@ -1708,7 +1690,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_kites",
     "guid": "75e3664697577db44ba19572d9e0aae4",
-    "displayName": "Kites",
+    "displayName": "Kite",
     "parentId": "cat_parent_playthings",
     "color": "#14b8a6",
     "folder": "76_kites",
@@ -1735,7 +1717,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_lamps",
     "guid": "ed454c2083c4cd24d8ac74e3cbbf7795",
     "displayName": "Lamps",
-    "parentId": "cat_parent_home_decor",
+    "parentId": null,
     "color": "#eab308",
     "folder": "38_lamps",
     "files": [
@@ -1813,7 +1795,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_maps",
     "guid": "7cfe02ed28c39d64dac1361b61c811c1",
     "displayName": "Maps",
-    "parentId": "cat_parent_science",
+    "parentId": null,
     "color": "#ec4899",
     "folder": "77_maps",
     "files": [
@@ -1865,7 +1847,7 @@ const BUILTIN_CATEGORY_DEFS = [
     "id": "cat_mirrors",
     "guid": "b5220d2dcac04f846a993fd4148dd644",
     "displayName": "Mirrors",
-    "parentId": "cat_parent_home_decor",
+    "parentId": null,
     "color": "#fb7185",
     "folder": "79_mirrors",
     "files": [
@@ -1916,7 +1898,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_mushroom",
     "guid": "9083d5bb677c94d418b44b2374d09833",
-    "displayName": "Mushroom",
+    "displayName": "Mushrooms",
     "parentId": "cat_parent_fruits_veggies",
     "color": "#8b5cf6",
     "folder": "41_mushroom",
@@ -1968,7 +1950,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_noodle",
     "guid": "8e4d0e51afc494f42bc40f2305dac59c",
-    "displayName": "Noodle",
+    "displayName": "Noodles",
     "parentId": "cat_parent_meals",
     "color": "#16a34a",
     "folder": "43_noodle",
@@ -2072,7 +2054,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_painting",
     "guid": "50a506edaa7d13c428bc02e42f3e57e2",
-    "displayName": "Painting",
+    "displayName": "Art Supplies",
     "parentId": "cat_parent_art",
     "color": "#06b6d4",
     "folder": "82_painting",
@@ -2176,7 +2158,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_planes",
     "guid": "df003d7d2bf6eb84d8d69f5965f75278",
-    "displayName": "Planes",
+    "displayName": "Airplanes",
     "parentId": "cat_parent_sky",
     "color": "#d97706",
     "folder": "84_planes",
@@ -2228,7 +2210,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_rabbit",
     "guid": "acb4ae9b9d955aa4d9af428ec77e3e95",
-    "displayName": "Rabbit",
+    "displayName": "Rabbits",
     "parentId": "cat_parent_pets",
     "color": "#14b8a6",
     "folder": "86_rabbit",
@@ -2254,7 +2236,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_radio",
     "guid": "db7f8a8e073f827498fff713acc70d25",
-    "displayName": "Radio",
+    "displayName": "Radios",
     "parentId": "cat_parent_audio",
     "color": "#d946ef",
     "folder": "48_radio",
@@ -2332,7 +2314,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_robot",
     "guid": "d1a758f0db61e7946b20185d8ed5300e",
-    "displayName": "Robot",
+    "displayName": "Robots",
     "parentId": "cat_parent_devices",
     "color": "#ec4899",
     "folder": "88_robot",
@@ -2904,7 +2886,7 @@ const BUILTIN_CATEGORY_DEFS = [
   {
     "id": "cat_yarns",
     "guid": "b969ed895a947c441b5ae8ac04c9952d",
-    "displayName": "Yarns",
+    "displayName": "Yarn",
     "parentId": "cat_parent_art",
     "color": "#fb7185",
     "folder": "98_yarns",
@@ -2928,6 +2910,115 @@ const BUILTIN_CATEGORY_DEFS = [
     ]
   }
 ];
+
+// Categories renamed or moved to match the "Categories" sheet of the GDD. Ids never change.
+// Raise the revision when adding entries, so browsers with stored categories pick them up once.
+export const CATEGORY_REVISION = 1;
+
+// 'Accessories' moves from one group to another, so its old owner must be renamed first
+const CATEGORY_RENAMES = [
+  { id: 'cat_parent_accessories', formerName: 'Accessories' },
+  { id: 'cat_parent_hats_shoes', formerName: 'Hats & Shoes' },
+  { id: 'cat_parent_fruits_veggies', formerName: 'Fruits & Veggies' },
+  { id: 'cat_parent_books', formerName: 'Books' },
+  { id: 'cat_parent_land', formerName: 'Land' },
+  { id: 'cat_parent_water', formerName: 'Water' },
+  { id: 'cat_parent_sky', formerName: 'Sky' },
+  { id: 'cat_animals', formerName: 'Animals' },
+  { id: 'cat_candle', formerName: 'Candle' },
+  { id: 'cat_clock', formerName: 'Clock' },
+  { id: 'cat_handbag', formerName: 'Handbag' },
+  { id: 'cat_kites', formerName: 'Kites' },
+  { id: 'cat_mushroom', formerName: 'Mushroom' },
+  { id: 'cat_noodle', formerName: 'Noodle' },
+  { id: 'cat_painting', formerName: 'Painting' },
+  { id: 'cat_planes', formerName: 'Planes' },
+  { id: 'cat_rabbit', formerName: 'Rabbit' },
+  { id: 'cat_radio', formerName: 'Radio' },
+  { id: 'cat_robot', formerName: 'Robot' },
+  { id: 'cat_yarns', formerName: 'Yarns' }
+];
+
+const CATEGORY_FORMER_PARENTS = [
+  { id: 'cat_calendar', formerParentId: 'cat_parent_books' },
+  { id: 'cat_dinosaurs', formerParentId: 'cat_parent_wildlife' },
+  { id: 'cat_animals', formerParentId: 'cat_parent_wildlife' },
+  { id: 'cat_birds', formerParentId: 'cat_parent_wildlife' },
+  { id: 'cat_bells', formerParentId: 'cat_parent_home_decor' },
+  { id: 'cat_candle', formerParentId: 'cat_parent_home_decor' },
+  { id: 'cat_clock', formerParentId: 'cat_parent_home_decor' },
+  { id: 'cat_lamps', formerParentId: 'cat_parent_home_decor' },
+  { id: 'cat_mirrors', formerParentId: 'cat_parent_home_decor' },
+  { id: 'cat_maps', formerParentId: 'cat_parent_science' },
+  { id: 'cat_bathroom', formerParentId: 'cat_parent_personal_care' }
+];
+
+// Groups that no longer exist: their categories now stand alone
+const REMOVED_GROUPS = [
+  { id: 'cat_parent_wildlife', displayName: 'Wildlife' },
+  { id: 'cat_parent_home_decor', displayName: 'Home Decor' }
+];
+
+/** Removed groups stay only while a stored level or category still needs them. */
+export function dropRemovedGroups(categories, levels) {
+  const removedIds = new Set(REMOVED_GROUPS.map((group) => group.id));
+  const neededIds = new Set(categories.map((c) => c.parentId));
+  for (const level of levels) {
+    for (const entry of [...level.boxQueue, ...level.cabinetLocks]) neededIds.add(entry.categoryId);
+  }
+  return categories.filter((c) => !removedIds.has(c.id) || neededIds.has(c.id));
+}
+
+function isFormerParent(categoryId, parentId) {
+  return CATEGORY_FORMER_PARENTS.some((move) => move.id === categoryId && move.formerParentId === parentId);
+}
+
+/** Bring categories stored by an older version up to date, keeping names and parents the user chose. */
+export function applyCategoryRevision(categories) {
+  const builtinById = new Map(createDefaultCategories().map((c) => [c.id, c]));
+  const byId = new Map(categories.map((c) => [c.id, c]));
+  for (const { id, formerName } of CATEGORY_RENAMES) {
+    const cat = byId.get(id);
+    const nextName = builtinById.get(id).displayName;
+    const isTaken = categories.some((c) => c !== cat && c.displayName.toLowerCase() === nextName.toLowerCase());
+    if (cat && cat.displayName === formerName && !isTaken) cat.displayName = nextName;
+  }
+  for (const { id, formerParentId } of CATEGORY_FORMER_PARENTS) {
+    const cat = byId.get(id);
+    if (cat && cat.parentId === formerParentId) cat.parentId = builtinById.get(id).parentId;
+  }
+  return categories;
+}
+
+/**
+ * JSON written before the renames uses the former names. A file is old when it has a name only used
+ * back then, or a category under its group's former name; it is then read with the former names
+ * throughout ('Accessories' means a different group in old files).
+ */
+function createNameReader(data, categories) {
+  const currentNames = new Set(categories.map((c) => c.displayName.toLowerCase()));
+  const nameById = new Map(categories.map((c) => [c.id, c.displayName]));
+  const renamed = new Map(
+    CATEGORY_RENAMES.filter(({ id }) => nameById.has(id)).map(({ id, formerName }) => [
+      formerName.toLowerCase(),
+      nameById.get(id)
+    ])
+  );
+  const parentNameOf = new Map(categories.map((c) => [c.displayName.toLowerCase(), nameById.get(c.parentId)]));
+  let isOldFile = false;
+  JSON.stringify(data, (key, value) => {
+    if ((key === 'displayName' || key === 'parent' || key === 'category') && typeof value === 'string') {
+      const name = value.trim().toLowerCase();
+      if (renamed.has(name) && !currentNames.has(name)) isOldFile = true;
+    }
+    if (typeof value?.displayName === 'string' && typeof value.parent === 'string') {
+      const currentParent = parentNameOf.get(value.displayName.trim().toLowerCase());
+      if (currentParent && renamed.get(value.parent.trim().toLowerCase()) === currentParent) isOldFile = true;
+    }
+    return value;
+  });
+  return (name) => (isOldFile && renamed.get(name.toLowerCase())) || name;
+}
 
 export function categoryIncludes(boxCatId, itemCatId, catMap) {
   if (boxCatId == null || itemCatId == null) return false;
@@ -3100,13 +3191,14 @@ export function importCategoriesCatalog(rawJson, existingCategories) {
     spritePreviews: { ...(c.spritePreviews || {}) }
   }));
   const byName = new Map(categories.map((c) => [c.displayName.toLowerCase(), c]));
+  const readName = createNameReader(data, categories);
   const listedNames = new Set();
   const pendingParents = new Map(); // lowerName -> parentDisplayName ('' if none)
   const createdNames = [];
   const errors = [];
 
   for (const src of data.categories) {
-    const name = String(src?.displayName || '').trim();
+    const name = readName(String(src?.displayName || '').trim());
     if (!name) {
       errors.push('A category has no displayName.');
       continue;
@@ -3117,7 +3209,7 @@ export function importCategoriesCatalog(rawJson, existingCategories) {
       continue;
     }
     listedNames.add(key);
-    const parentName = String(src.parent || '').trim();
+    const parentName = readName(String(src.parent || '').trim());
     pendingParents.set(key, parentName);
 
     const existing = byName.get(key);
@@ -3296,13 +3388,14 @@ export function importLevelFromJson(rawJson, existingCategories) {
 
   const categories = [...existingCategories];
   const byName = new Map(categories.map((c) => [c.displayName.toLowerCase(), c]));
+  const readName = createNameReader(data, categories);
 
   const ensureCategory = (catField, allowNull = false) => {
     if (allowNull && (catField === null || catField === undefined || catField === '')) {
       return null;
     }
     if (catField && typeof catField === 'object') {
-      const name = (catField.displayName || 'Category').trim();
+      const name = readName((catField.displayName || 'Category').trim());
       let found = byName.get(name.toLowerCase());
       if (!found) {
         found = {
@@ -3324,7 +3417,7 @@ export function importLevelFromJson(rawJson, existingCategories) {
       return found.id;
     }
 
-    const name = String(catField || 'Category').trim();
+    const name = readName(String(catField || 'Category').trim());
     let found = byName.get(name.toLowerCase());
     if (!found) {
       found = {
@@ -3344,15 +3437,16 @@ export function importLevelFromJson(rawJson, existingCategories) {
 
   // Pre-register normalized categories[] if present, then link parent displayNames
   if (Array.isArray(data.categories)) {
-    data.categories.forEach((c) => ensureCategory(c));
+    const removedNames = new Set(REMOVED_GROUPS.map((group) => group.displayName));
+    data.categories.filter((c) => !removedNames.has(c?.displayName)).forEach((c) => ensureCategory(c));
     data.categories.forEach((c) => {
       if (!c || typeof c !== 'object') return;
-      const cat = byName.get(String(c.displayName || '').trim().toLowerCase());
+      const cat = byName.get(readName(String(c.displayName || '').trim()).toLowerCase());
       if (!cat) return;
-      const parentName = String(c.parent || '').trim();
+      const parentName = readName(String(c.parent || '').trim());
       if (parentName) {
         const parentCat = byName.get(parentName.toLowerCase());
-        if (parentCat && parentCat.id !== cat.id && !parentCat.parentId) {
+        if (parentCat && parentCat.id !== cat.id && !parentCat.parentId && !isFormerParent(cat.id, parentCat.id)) {
           cat.parentId = parentCat.id;
         }
       }

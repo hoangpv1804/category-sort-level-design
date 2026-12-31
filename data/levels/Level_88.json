@@ -11,18 +11,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Sea Life",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Animals",
-      "parent": "Wildlife",
+      "displayName": "Wild Animals",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -44,7 +39,7 @@
     },
     {
       "displayName": "Birds",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -110,7 +105,7 @@
     },
     {
       "displayName": "Dinosaurs",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -197,7 +192,7 @@
       ]
     },
     {
-      "displayName": "Rabbit",
+      "displayName": "Rabbits",
       "parent": "Pets",
       "itemSprites": [
         "Item_1",
@@ -274,7 +269,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 0
             }
           ]
@@ -294,7 +289,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Wild Animals",
               "spriteIndex": 5
             },
             {
@@ -311,7 +306,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Wild Animals",
               "spriteIndex": 12
             },
             {
@@ -339,7 +334,7 @@
               "spriteIndex": 5
             },
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 6
             }
           ]
@@ -487,7 +482,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Wild Animals",
               "spriteIndex": 9
             },
             {
@@ -512,7 +507,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Wild Animals",
               "spriteIndex": 11
             }
           ]
@@ -520,7 +515,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Wild Animals",
               "spriteIndex": 13
             }
           ]
@@ -541,7 +536,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Wild Animals",
               "spriteIndex": 0
             }
           ]
@@ -714,7 +709,7 @@
         {
           "items": [
             {
-              "category": "Animals",
+              "category": "Wild Animals",
               "spriteIndex": 15
             },
             {
@@ -815,7 +810,7 @@
       "capacity": 9
     },
     {
-      "category": "Animals",
+      "category": "Wild Animals",
       "capacity": 7
     },
     {

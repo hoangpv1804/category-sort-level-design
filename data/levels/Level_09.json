@@ -6,17 +6,12 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Veggies",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Toppings",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Wildlife",
       "parent": "",
       "itemSprites": []
     },
@@ -27,7 +22,7 @@
     },
     {
       "displayName": "Birds",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -71,7 +66,7 @@
     },
     {
       "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "parent": "Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -136,8 +131,8 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
+      "displayName": "Mushrooms",
+      "parent": "Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -206,7 +201,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 10
             }
           ]
@@ -259,7 +254,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 6
             },
             {
@@ -305,7 +300,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 2
             }
           ]
@@ -313,7 +308,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 14
             }
           ]
@@ -358,7 +353,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 15
             },
             {
@@ -416,7 +411,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 7
             },
             {
@@ -469,7 +464,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 8
             },
             {
@@ -576,7 +571,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 1
             }
           ]
@@ -595,7 +590,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Mushroom",
+      "category": "Mushrooms",
       "capacity": 8
     },
     {

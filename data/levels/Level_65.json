@@ -6,12 +6,7 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Books",
+      "displayName": "School",
       "parent": "",
       "itemSprites": []
     },
@@ -32,7 +27,7 @@
     },
     {
       "displayName": "Calendar",
-      "parent": "Books",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -53,8 +48,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -98,7 +93,7 @@
     },
     {
       "displayName": "Lamps",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -120,7 +115,7 @@
     },
     {
       "displayName": "Notebooks",
-      "parent": "Books",
+      "parent": "School",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -347,7 +342,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 7
             }
           ]
@@ -405,7 +400,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 8
             },
             {
@@ -475,7 +470,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             },
             {
@@ -569,7 +564,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 4
             },
             {
@@ -685,7 +680,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 3
             },
             {
@@ -726,7 +721,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 1
             }
           ]
@@ -765,7 +760,7 @@
       "capacity": 8
     },
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 6
     },
     {

@@ -31,11 +31,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Tabletop Games",
       "parent": "",
       "itemSprites": []
@@ -44,28 +39,6 @@
       "displayName": "Festivals",
       "parent": "",
       "itemSprites": []
-    },
-    {
-      "displayName": "Bells",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
     },
     {
       "displayName": "Board Games",
@@ -90,8 +63,8 @@
       ]
     },
     {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Candles",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -310,29 +283,7 @@
       ]
     },
     {
-      "displayName": "Lamps",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Noodle",
+      "displayName": "Noodles",
       "parent": "Meals",
       "itemSprites": [
         "1",
@@ -417,7 +368,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 5
             },
             {
@@ -487,8 +438,8 @@
         {
           "items": [
             {
-              "category": "Bells",
-              "spriteIndex": 9
+              "category": "Candles",
+              "spriteIndex": 11
             }
           ]
         },
@@ -503,7 +454,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 4
             }
           ]
@@ -516,7 +467,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 4
             },
             {
@@ -639,7 +590,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 13
             },
             {
@@ -651,8 +602,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 11
+              "category": "Candles",
+              "spriteIndex": 14
             },
             {
               "category": "Snacks",
@@ -754,7 +705,7 @@
               "spriteIndex": 6
             },
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 9
             }
           ]
@@ -856,8 +807,8 @@
         {
           "items": [
             {
-              "category": "Bells",
-              "spriteIndex": 10
+              "category": "Candles",
+              "spriteIndex": 6
             },
             {
               "category": null,
@@ -1014,8 +965,8 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 5
+              "category": "Candles",
+              "spriteIndex": 3
             },
             {
               "category": "Cupcakes",
@@ -1119,7 +1070,7 @@
       "capacity": 7
     },
     {
-      "category": "Home Decor",
+      "category": "Candles",
       "capacity": 7
     },
     {

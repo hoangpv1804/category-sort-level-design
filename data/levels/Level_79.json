@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
@@ -54,7 +49,7 @@
     },
     {
       "displayName": "Dinosaurs",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -98,7 +93,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -163,7 +158,7 @@
       ]
     },
     {
-      "displayName": "Painting",
+      "displayName": "Art Supplies",
       "parent": "Art",
       "itemSprites": [
         "Item_1",
@@ -359,7 +354,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 5
             },
             {
@@ -400,7 +395,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 7
             },
             {
@@ -457,7 +452,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 13
             }
           ]
@@ -605,7 +600,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 8
             },
             {
@@ -638,7 +633,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 15
             }
           ]
@@ -713,7 +708,7 @@
               "spriteIndex": 8
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 12
             }
           ]
@@ -793,7 +788,7 @@
       "capacity": 6
     },
     {
-      "category": "Painting",
+      "category": "Art Supplies",
       "capacity": 6
     },
     {

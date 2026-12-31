@@ -6,17 +6,12 @@
   "visibleRowsWhenFalling": 3,
   "categories": [
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Books",
+      "displayName": "School",
       "parent": "",
       "itemSprites": []
     },
@@ -80,30 +75,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Maps",
-      "parent": "Science",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -125,7 +98,7 @@
     },
     {
       "displayName": "Notebooks",
-      "parent": "Books",
+      "parent": "School",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -146,7 +119,7 @@
       ]
     },
     {
-      "displayName": "Painting",
+      "displayName": "Art Supplies",
       "parent": "Art",
       "itemSprites": [
         "Item_1",
@@ -213,7 +186,7 @@
     },
     {
       "displayName": "Textbooks",
-      "parent": "Books",
+      "parent": "School",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -234,7 +207,7 @@
       ]
     },
     {
-      "displayName": "Yarns",
+      "displayName": "Yarn",
       "parent": "Art",
       "itemSprites": [
         "Item_1",
@@ -271,7 +244,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 10
             }
           ]
@@ -292,7 +265,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 4
             }
           ]
@@ -308,7 +281,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 3
             }
           ]
@@ -337,7 +310,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 0
             }
           ]
@@ -350,7 +323,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 5
             }
           ]
@@ -387,7 +360,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 8
             }
           ]
@@ -408,7 +381,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 15
             }
           ]
@@ -416,7 +389,7 @@
         {
           "items": [
             {
-              "category": "Maps",
+              "category": "Chemical Lab",
               "spriteIndex": 3
             }
           ]
@@ -424,7 +397,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             }
           ]
@@ -437,7 +410,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 1
             }
           ]
@@ -453,7 +426,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 5
             }
           ]
@@ -474,7 +447,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 0
             }
           ]
@@ -482,7 +455,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 4
             }
           ]
@@ -495,7 +468,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 13
             }
           ]
@@ -524,7 +497,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 7
             }
           ]
@@ -553,7 +526,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 2
             }
           ]
@@ -569,7 +542,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 4
             }
           ]
@@ -582,7 +555,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 2
             }
           ]
@@ -598,8 +571,8 @@
         {
           "items": [
             {
-              "category": "Maps",
-              "spriteIndex": 14
+              "category": "Chemical Lab",
+              "spriteIndex": 9
             }
           ]
         }
@@ -611,7 +584,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 12
             }
           ]
@@ -627,7 +600,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 7
             }
           ]
@@ -648,7 +621,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 7
             }
           ]
@@ -698,15 +671,15 @@
         {
           "items": [
             {
-              "category": "Maps",
-              "spriteIndex": 4
+              "category": "Chemical Lab",
+              "spriteIndex": 13
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 1
             }
           ]
@@ -735,7 +708,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 12
             }
           ]
@@ -814,7 +787,7 @@
         {
           "items": [
             {
-              "category": "Yarns",
+              "category": "Yarn",
               "spriteIndex": 3
             }
           ]
@@ -841,11 +814,11 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 9
     },
     {
-      "category": "Books",
+      "category": "School",
       "capacity": 9
     },
     {
@@ -853,15 +826,15 @@
       "capacity": 6
     },
     {
-      "category": "Science",
+      "category": "Chemical Lab",
       "capacity": 6
     },
     {
-      "category": "Painting",
+      "category": "Art Supplies",
       "capacity": 7
     },
     {
-      "category": "Yarns",
+      "category": "Yarn",
       "capacity": 7
     },
     {

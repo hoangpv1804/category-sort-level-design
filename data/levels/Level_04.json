@@ -11,7 +11,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Veggies",
       "parent": "",
       "itemSprites": []
     },
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "displayName": "Noodle",
+      "displayName": "Noodles",
       "parent": "Meals",
       "itemSprites": [
         "1",
@@ -115,7 +115,7 @@
     },
     {
       "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
+      "parent": "Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -143,7 +143,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 12
             },
             {
@@ -253,7 +253,7 @@
               "spriteIndex": 5
             },
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 13
             }
           ]
@@ -311,7 +311,7 @@
               "spriteIndex": 11
             },
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 14
             }
           ]
@@ -319,7 +319,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 15
             },
             {
@@ -335,7 +335,7 @@
               "spriteIndex": 1
             },
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 4
             }
           ]
@@ -352,7 +352,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 9
             }
           ]
@@ -401,7 +401,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 10
             },
             {
@@ -439,7 +439,7 @@
       "capacity": 8
     },
     {
-      "category": "Noodle",
+      "category": "Noodles",
       "capacity": 7
     },
     {

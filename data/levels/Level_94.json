@@ -16,17 +16,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Tools",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Personal Care",
       "parent": "",
       "itemSprites": []
     },
@@ -74,7 +64,7 @@
     },
     {
       "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -139,8 +129,8 @@
       ]
     },
     {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Candles",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -161,8 +151,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -228,7 +218,7 @@
     },
     {
       "displayName": "Lamps",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -250,7 +240,7 @@
     },
     {
       "displayName": "Mirrors",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -271,7 +261,7 @@
       ]
     },
     {
-      "displayName": "Painting",
+      "displayName": "Art Supplies",
       "parent": "Art",
       "itemSprites": [
         "Item_1",
@@ -366,11 +356,11 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 3
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 15
             }
           ]
@@ -394,7 +384,7 @@
               "spriteIndex": 3
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 5
             }
           ]
@@ -407,7 +397,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 5
             },
             {
@@ -452,7 +442,7 @@
               "spriteIndex": 6
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 7
             }
           ]
@@ -472,7 +462,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 10
             },
             {
@@ -489,7 +479,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 13
             },
             {
@@ -530,7 +520,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 0
             },
             {
@@ -571,11 +561,11 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 6
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 8
             }
           ]
@@ -595,7 +585,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 8
             },
             {
@@ -623,7 +613,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             },
             {
@@ -692,7 +682,7 @@
               "spriteIndex": 6
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 1
             }
           ]
@@ -729,7 +719,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 7
             },
             {
@@ -741,7 +731,7 @@
         {
           "items": [
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 13
             },
             {
@@ -757,7 +747,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 2
             }
           ]
@@ -897,7 +887,7 @@
               "spriteIndex": 7
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 12
             }
           ]
@@ -905,11 +895,11 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 4
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 3
             }
           ]
@@ -921,7 +911,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 4
             }
           ]
@@ -946,7 +936,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 3
             },
             {
@@ -999,11 +989,11 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 7
             },
             {
-              "category": "Painting",
+              "category": "Art Supplies",
               "spriteIndex": 9
             }
           ]
@@ -1051,7 +1041,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 10
             },
             {
@@ -1094,7 +1084,7 @@
       "capacity": 9
     },
     {
-      "category": "Candle",
+      "category": "Candles",
       "capacity": 6
     },
     {
@@ -1106,7 +1096,7 @@
       "capacity": 7
     },
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 9
     },
     {
@@ -1118,7 +1108,7 @@
       "capacity": 8
     },
     {
-      "category": "Painting",
+      "category": "Art Supplies",
       "capacity": 9
     },
     {

@@ -11,18 +11,13 @@
       "itemSprites": []
     },
     {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Sea Life",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Birds",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +148,7 @@
       ]
     },
     {
-      "displayName": "Rabbit",
+      "displayName": "Rabbits",
       "parent": "Pets",
       "itemSprites": [
         "Item_1",
@@ -212,7 +207,7 @@
         {
           "items": [
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 0
             }
           ]
@@ -237,7 +232,7 @@
               "spriteIndex": 13
             },
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 4
             }
           ]
@@ -344,7 +339,7 @@
         {
           "items": [
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 13
             }
           ]
@@ -426,7 +421,7 @@
         {
           "items": [
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 6
             },
             {
@@ -513,7 +508,7 @@
         {
           "items": [
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 9
             },
             {
@@ -595,7 +590,7 @@
         {
           "items": [
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 11
             },
             {
@@ -628,7 +623,7 @@
               "spriteIndex": 1
             },
             {
-              "category": "Rabbit",
+              "category": "Rabbits",
               "spriteIndex": 1
             }
           ]
@@ -729,7 +724,7 @@
       "capacity": 6
     },
     {
-      "category": "Rabbit",
+      "category": "Rabbits",
       "capacity": 7
     },
     {

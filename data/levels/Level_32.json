@@ -11,7 +11,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Veggies",
       "parent": "",
       "itemSprites": []
     },
@@ -124,8 +124,8 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
+      "displayName": "Mushrooms",
+      "parent": "Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -146,7 +146,7 @@
       ]
     },
     {
-      "displayName": "Noodle",
+      "displayName": "Noodles",
       "parent": "Meals",
       "itemSprites": [
         "1",
@@ -235,7 +235,7 @@
     },
     {
       "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
+      "parent": "Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -271,7 +271,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 15
             }
           ]
@@ -279,7 +279,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 6
             }
           ]
@@ -362,7 +362,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 2
             }
           ]
@@ -449,7 +449,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 4
             }
           ]
@@ -465,7 +465,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 5
             }
           ]
@@ -490,7 +490,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 10
             },
             {
@@ -543,7 +543,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 5
             },
             {
@@ -572,7 +572,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 11
             },
             {
@@ -601,7 +601,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 8
             }
           ]
@@ -609,7 +609,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 8
             }
           ]
@@ -659,7 +659,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 14
             }
           ]
@@ -733,7 +733,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 14
             }
           ]
@@ -752,7 +752,7 @@
       "capacity": 5
     },
     {
-      "category": "Noodle",
+      "category": "Noodles",
       "capacity": 6
     },
     {
@@ -768,7 +768,7 @@
       "capacity": 5
     },
     {
-      "category": "Mushroom",
+      "category": "Mushrooms",
       "capacity": 6
     },
     {

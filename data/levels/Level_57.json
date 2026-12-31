@@ -21,23 +21,18 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Festivals",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Hats & Shoes",
+      "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Bells",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -58,8 +53,8 @@
       ]
     },
     {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Candles",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -235,7 +230,7 @@
     },
     {
       "displayName": "Hats",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -279,7 +274,7 @@
     },
     {
       "displayName": "Lamps",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -301,7 +296,7 @@
     },
     {
       "displayName": "Socks",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -482,11 +477,11 @@
               "spriteIndex": 15
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 7
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 13
             },
             {
@@ -657,7 +652,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 6
             },
             {
@@ -702,7 +697,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 4
             }
           ]
@@ -1002,7 +997,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 10
             },
             {
@@ -1057,7 +1052,7 @@
       "capacity": 7
     },
     {
-      "category": "Candle",
+      "category": "Candles",
       "capacity": 5
     },
     {

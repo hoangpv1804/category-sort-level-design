@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Bags",
       "parent": "",
       "itemSprites": []
@@ -36,12 +31,12 @@
       "itemSprites": []
     },
     {
-      "displayName": "Hats & Shoes",
+      "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Accessories",
+      "displayName": "Style",
       "parent": "",
       "itemSprites": []
     },
@@ -69,7 +64,7 @@
     },
     {
       "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,8 +85,8 @@
       ]
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -135,7 +130,7 @@
     },
     {
       "displayName": "Glasses",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -178,7 +173,7 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Handbags",
       "parent": "Bags",
       "itemSprites": [
         "Item_1",
@@ -201,7 +196,7 @@
     },
     {
       "displayName": "Hats",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -245,7 +240,7 @@
     },
     {
       "displayName": "Mirrors",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -289,7 +284,7 @@
     },
     {
       "displayName": "Shoes",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -333,7 +328,7 @@
     },
     {
       "displayName": "Socks",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -369,7 +364,7 @@
               "spriteIndex": 15
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 0
             }
           ]
@@ -385,7 +380,7 @@
               "spriteIndex": 8
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 10
             }
           ]
@@ -459,7 +454,7 @@
               "spriteIndex": 5
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 2
             },
             {
@@ -475,7 +470,7 @@
               "spriteIndex": 5
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 8
             },
             {
@@ -553,7 +548,7 @@
               "spriteIndex": 9
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 0
             }
           ]
@@ -606,7 +601,7 @@
               "spriteIndex": 14
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 11
             }
           ]
@@ -643,7 +638,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 3
             },
             {
@@ -655,7 +650,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 8
             },
             {
@@ -688,7 +683,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 1
             }
           ]
@@ -696,7 +691,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 4
             },
             {
@@ -807,7 +802,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             },
             {
@@ -956,7 +951,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 5
             },
             {
@@ -996,7 +991,7 @@
               "spriteIndex": 0
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 14
             }
           ]
@@ -1069,7 +1064,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 7
             },
             {
@@ -1077,7 +1072,7 @@
               "spriteIndex": 5
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 1
             }
           ]
@@ -1085,7 +1080,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 2
             },
             {
@@ -1146,7 +1141,7 @@
               "spriteIndex": 13
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 7
             }
           ]
@@ -1169,7 +1164,7 @@
       "capacity": 9
     },
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 9
     },
     {
@@ -1205,7 +1200,7 @@
       "capacity": 7
     },
     {
-      "category": "Handbag",
+      "category": "Handbags",
       "capacity": 8
     },
     {
@@ -1217,7 +1212,7 @@
     {
       "cabinet": 15,
       "count": 0,
-      "category": "Clock"
+      "category": "Clocks"
     },
     {
       "cabinet": 3,

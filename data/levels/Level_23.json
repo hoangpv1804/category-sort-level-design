@@ -21,12 +21,12 @@
       "itemSprites": []
     },
     {
-      "displayName": "Hats & Shoes",
+      "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Accessories",
+      "displayName": "Style",
       "parent": "",
       "itemSprites": []
     },
@@ -54,7 +54,7 @@
     },
     {
       "displayName": "Glasses",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Handbags",
       "parent": "Bags",
       "itemSprites": [
         "Item_1",
@@ -120,7 +120,7 @@
     },
     {
       "displayName": "Hats",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -186,7 +186,7 @@
     },
     {
       "displayName": "Shoes",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -208,7 +208,7 @@
     },
     {
       "displayName": "Socks",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -352,7 +352,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 15
             },
             {
@@ -702,7 +702,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 9
             },
             {
@@ -780,7 +780,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 14
             }
           ]

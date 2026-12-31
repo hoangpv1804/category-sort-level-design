@@ -11,7 +11,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Fruits & Veggies",
+      "displayName": "Veggies",
       "parent": "",
       "itemSprites": []
     },
@@ -147,7 +147,7 @@
     },
     {
       "displayName": "Fruits",
-      "parent": "Fruits & Veggies",
+      "parent": "Veggies",
       "itemSprites": [
         "item_1",
         "item_2",
@@ -234,8 +234,8 @@
       ]
     },
     {
-      "displayName": "Mushroom",
-      "parent": "Fruits & Veggies",
+      "displayName": "Mushrooms",
+      "parent": "Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -256,7 +256,7 @@
       ]
     },
     {
-      "displayName": "Noodle",
+      "displayName": "Noodles",
       "parent": "Meals",
       "itemSprites": [
         "1",
@@ -345,7 +345,7 @@
     },
     {
       "displayName": "Vegetables",
-      "parent": "Fruits & Veggies",
+      "parent": "Veggies",
       "itemSprites": [
         "1",
         "2",
@@ -512,7 +512,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 6
             },
             {
@@ -637,11 +637,11 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 13
             },
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 3
             }
           ]
@@ -661,7 +661,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 14
             },
             {
@@ -678,7 +678,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 8
             },
             {
@@ -702,7 +702,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 11
             },
             {
@@ -719,7 +719,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 1
             },
             {
@@ -788,7 +788,7 @@
               "spriteIndex": 5
             },
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 12
             }
           ]
@@ -805,7 +805,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 7
             }
           ]
@@ -813,7 +813,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 4
             },
             {
@@ -825,7 +825,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 9
             },
             {
@@ -842,7 +842,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 5
             },
             {
@@ -1042,7 +1042,7 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 2
             },
             {
@@ -1059,11 +1059,11 @@
         {
           "items": [
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 9
             },
             {
-              "category": "Mushroom",
+              "category": "Mushrooms",
               "spriteIndex": 8
             }
           ]
@@ -1137,7 +1137,7 @@
       "capacity": 9
     },
     {
-      "category": "Noodle",
+      "category": "Noodles",
       "capacity": 7
     },
     {
@@ -1157,7 +1157,7 @@
       "capacity": 9
     },
     {
-      "category": "Mushroom",
+      "category": "Mushrooms",
       "capacity": 8
     },
     {

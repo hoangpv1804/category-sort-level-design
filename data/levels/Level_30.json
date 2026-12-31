@@ -31,23 +31,18 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Festivals",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Accessories",
+      "displayName": "Style",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Bells",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -68,8 +63,8 @@
       ]
     },
     {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Candles",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -311,7 +306,7 @@
     },
     {
       "displayName": "Masks",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -332,7 +327,7 @@
       ]
     },
     {
-      "displayName": "Noodle",
+      "displayName": "Noodles",
       "parent": "Meals",
       "itemSprites": [
         "1",
@@ -424,7 +419,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 4
             }
           ]
@@ -575,7 +570,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 10
             },
             {
@@ -661,7 +656,7 @@
               "spriteIndex": 14
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 5
             }
           ]
@@ -751,7 +746,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 13
             },
             {
@@ -768,7 +763,7 @@
         {
           "items": [
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 13
             },
             {
@@ -878,7 +873,7 @@
               "spriteIndex": 6
             },
             {
-              "category": "Noodle",
+              "category": "Noodles",
               "spriteIndex": 15
             }
           ]
@@ -906,11 +901,11 @@
               "spriteIndex": 0
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 4
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 12
             }
           ]
@@ -1036,7 +1031,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 2
             }
           ]
@@ -1161,7 +1156,7 @@
       "capacity": 9
     },
     {
-      "category": "Candle",
+      "category": "Candles",
       "capacity": 6
     },
     {

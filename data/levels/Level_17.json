@@ -109,7 +109,7 @@
       ]
     },
     {
-      "displayName": "Kites",
+      "displayName": "Kite",
       "parent": "Playthings",
       "itemSprites": [
         "Item_1",
@@ -131,7 +131,7 @@
       ]
     },
     {
-      "displayName": "Robot",
+      "displayName": "Robots",
       "parent": "Devices",
       "itemSprites": [
         "Item_1",
@@ -184,7 +184,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 3
             },
             {
@@ -225,7 +225,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 0
             },
             {
@@ -242,7 +242,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 2
             },
             {
@@ -262,7 +262,7 @@
               "spriteIndex": 1
             },
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 4
             },
             {
@@ -295,7 +295,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 5
             },
             {
@@ -307,7 +307,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 6
             },
             {
@@ -319,7 +319,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 10
             },
             {
@@ -339,11 +339,11 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 11
             },
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 8
             },
             {
@@ -351,7 +351,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 9
             },
             {
@@ -403,11 +403,11 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 14
             },
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 15
             },
             {
@@ -424,7 +424,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 11
             },
             {
@@ -522,7 +522,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 12
             },
             {
@@ -530,7 +530,7 @@
               "spriteIndex": 15
             },
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 12
             }
           ]
@@ -538,7 +538,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 7
             },
             {
@@ -557,7 +557,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Robot",
+      "category": "Robots",
       "capacity": 8
     },
     {
@@ -569,7 +569,7 @@
       "capacity": 8
     },
     {
-      "category": "Kites",
+      "category": "Kite",
       "capacity": 8
     },
     {

@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Wildlife",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Sea Life",
       "parent": "",
       "itemSprites": []
@@ -21,7 +16,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Water",
+      "displayName": "Water Transport",
       "parent": "",
       "itemSprites": []
     },
@@ -59,7 +54,7 @@
     },
     {
       "displayName": "Birds",
-      "parent": "Wildlife",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -103,7 +98,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -191,7 +186,7 @@
     },
     {
       "displayName": "Ships",
-      "parent": "Water",
+      "parent": "Water Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -213,7 +208,7 @@
     },
     {
       "displayName": "Submarines",
-      "parent": "Water",
+      "parent": "Water Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",

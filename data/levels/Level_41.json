@@ -16,23 +16,18 @@
       "itemSprites": []
     },
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Festivals",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Accessories",
+      "displayName": "Style",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Bells",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -53,8 +48,8 @@
       ]
     },
     {
-      "displayName": "Candle",
-      "parent": "Home Decor",
+      "displayName": "Candles",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -208,7 +203,7 @@
     },
     {
       "displayName": "Masks",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -351,7 +346,7 @@
               "spriteIndex": 5
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 1
             }
           ]
@@ -392,7 +387,7 @@
               "spriteIndex": 2
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 12
             }
           ]
@@ -441,7 +436,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 4
             },
             {
@@ -574,7 +569,7 @@
         {
           "items": [
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 7
             },
             {
@@ -730,7 +725,7 @@
               "spriteIndex": 11
             },
             {
-              "category": "Candle",
+              "category": "Candles",
               "spriteIndex": 0
             }
           ]
@@ -793,7 +788,7 @@
       "capacity": 5
     },
     {
-      "category": "Candle",
+      "category": "Candles",
       "capacity": 5
     }
   ],

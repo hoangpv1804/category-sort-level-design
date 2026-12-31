@@ -11,22 +11,17 @@
       "itemSprites": []
     },
     {
-      "displayName": "Water",
+      "displayName": "Water Transport",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sky",
+      "displayName": "Air Transport",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Sightseeing",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Science",
       "parent": "",
       "itemSprites": []
     },
@@ -76,7 +71,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -97,8 +92,8 @@
       ]
     },
     {
-      "displayName": "Planes",
-      "parent": "Sky",
+      "displayName": "Airplanes",
+      "parent": "Air Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -120,7 +115,7 @@
     },
     {
       "displayName": "Ships",
-      "parent": "Water",
+      "parent": "Water Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -296,7 +291,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 0
             },
             {
@@ -308,7 +303,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 1
             },
             {
@@ -337,7 +332,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 5
             },
             {
@@ -366,7 +361,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 11
             }
           ]
@@ -407,7 +402,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 12
             },
             {
@@ -448,7 +443,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 14
             },
             {
@@ -489,7 +484,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 7
             },
             {
@@ -559,7 +554,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 13
             },
             {
@@ -641,7 +636,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 9
             }
           ]
@@ -672,7 +667,7 @@
       "capacity": 7
     },
     {
-      "category": "Planes",
+      "category": "Airplanes",
       "capacity": 9
     },
     {

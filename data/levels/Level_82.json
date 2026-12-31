@@ -26,7 +26,7 @@
       "itemSprites": []
     },
     {
-      "displayName": "Hats & Shoes",
+      "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
@@ -81,7 +81,7 @@
     },
     {
       "displayName": "Hats",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "displayName": "Kites",
+      "displayName": "Kite",
       "parent": "Playthings",
       "itemSprites": [
         "Item_1",
@@ -125,7 +125,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -169,7 +169,7 @@
     },
     {
       "displayName": "Shoes",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -213,7 +213,7 @@
     },
     {
       "displayName": "Socks",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -257,7 +257,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 11
             }
           ]
@@ -403,7 +403,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 3
             }
           ]
@@ -563,7 +563,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 0
             },
             {
@@ -617,7 +617,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 6
             }
           ]
@@ -638,7 +638,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 7
             }
           ]
@@ -646,7 +646,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 2
             }
           ]
@@ -683,7 +683,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 12
             }
           ]
@@ -761,7 +761,7 @@
         {
           "items": [
             {
-              "category": "Kites",
+              "category": "Kite",
               "spriteIndex": 4
             },
             {
@@ -776,7 +776,7 @@
   "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Kites",
+      "category": "Kite",
       "capacity": 8
     },
     {

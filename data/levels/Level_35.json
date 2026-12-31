@@ -6,28 +6,23 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Water",
+      "displayName": "Water Transport",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Sky",
+      "displayName": "Air Transport",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Science",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
-      "displayName": "Land",
+      "displayName": "Land Transport",
       "parent": "",
       "itemSprites": []
     },
     {
       "displayName": "Bicycles",
-      "parent": "Land",
+      "parent": "Land Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,7 +44,7 @@
     },
     {
       "displayName": "Cars",
-      "parent": "Land",
+      "parent": "Land Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -71,7 +66,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -92,8 +87,8 @@
       ]
     },
     {
-      "displayName": "Planes",
-      "parent": "Sky",
+      "displayName": "Airplanes",
+      "parent": "Air Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -115,7 +110,7 @@
     },
     {
       "displayName": "Road Signs",
-      "parent": "Land",
+      "parent": "Land Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -137,7 +132,7 @@
     },
     {
       "displayName": "Rocket",
-      "parent": "Sky",
+      "parent": "Air Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -159,7 +154,7 @@
     },
     {
       "displayName": "Ships",
-      "parent": "Water",
+      "parent": "Water Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,7 +176,7 @@
     },
     {
       "displayName": "Submarines",
-      "parent": "Water",
+      "parent": "Water Transport",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -250,7 +245,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 0
             },
             {
@@ -344,7 +339,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 1
             },
             {
@@ -467,7 +462,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 5
             },
             {
@@ -595,7 +590,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 11
             }
           ]
@@ -698,7 +693,7 @@
               "spriteIndex": 10
             },
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 12
             }
           ]
@@ -706,7 +701,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 14
             },
             {
@@ -718,7 +713,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 7
             },
             {
@@ -747,7 +742,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 13
             },
             {
@@ -759,7 +754,7 @@
         {
           "items": [
             {
-              "category": "Planes",
+              "category": "Airplanes",
               "spriteIndex": 9
             },
             {
@@ -790,7 +785,7 @@
       "capacity": 8
     },
     {
-      "category": "Planes",
+      "category": "Airplanes",
       "capacity": 9
     },
     {

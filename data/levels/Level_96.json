@@ -11,11 +11,6 @@
       "itemSprites": []
     },
     {
-      "displayName": "Personal Care",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Phones",
       "parent": "",
       "itemSprites": []
@@ -26,17 +21,12 @@
       "itemSprites": []
     },
     {
-      "displayName": "Hats & Shoes",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Accessories",
       "parent": "",
       "itemSprites": []
     },
     {
-      "displayName": "Science",
+      "displayName": "Style",
       "parent": "",
       "itemSprites": []
     },
@@ -64,7 +54,7 @@
     },
     {
       "displayName": "Bathroom",
-      "parent": "Personal Care",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -86,7 +76,7 @@
     },
     {
       "displayName": "Glasses",
-      "parent": "Accessories",
+      "parent": "Style",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -107,7 +97,7 @@
       ]
     },
     {
-      "displayName": "Handbag",
+      "displayName": "Handbags",
       "parent": "Bags",
       "itemSprites": [
         "Item_1",
@@ -130,7 +120,7 @@
     },
     {
       "displayName": "Hats",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -152,7 +142,7 @@
     },
     {
       "displayName": "Maps",
-      "parent": "Science",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -174,7 +164,7 @@
     },
     {
       "displayName": "Shoes",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -218,7 +208,7 @@
     },
     {
       "displayName": "Socks",
-      "parent": "Hats & Shoes",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -692,7 +682,7 @@
               "spriteIndex": 4
             },
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 3
             }
           ]
@@ -782,7 +772,7 @@
         {
           "items": [
             {
-              "category": "Handbag",
+              "category": "Handbags",
               "spriteIndex": 2
             },
             {

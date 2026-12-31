@@ -6,11 +6,6 @@
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Home Decor",
-      "parent": "",
-      "itemSprites": []
-    },
-    {
       "displayName": "Personal Care",
       "parent": "",
       "itemSprites": []
@@ -36,8 +31,8 @@
       "itemSprites": []
     },
     {
-      "displayName": "Clock",
-      "parent": "Home Decor",
+      "displayName": "Clocks",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -147,7 +142,7 @@
     },
     {
       "displayName": "Lamps",
-      "parent": "Home Decor",
+      "parent": "",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -168,7 +163,7 @@
       ]
     },
     {
-      "displayName": "Radio",
+      "displayName": "Radios",
       "parent": "Audio",
       "itemSprites": [
         "Item_1",
@@ -190,7 +185,7 @@
       ]
     },
     {
-      "displayName": "Robot",
+      "displayName": "Robots",
       "parent": "Devices",
       "itemSprites": [
         "Item_1",
@@ -297,7 +292,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 6
             },
             {
@@ -330,7 +325,7 @@
               "spriteIndex": 13
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 15
             }
           ]
@@ -379,7 +374,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 6
             },
             {
@@ -412,7 +407,7 @@
               "spriteIndex": 0
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 2
             }
           ]
@@ -449,7 +444,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 5
             },
             {
@@ -465,7 +460,7 @@
               "spriteIndex": 3
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 7
             }
           ]
@@ -490,11 +485,11 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 2
             },
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 4
             }
           ]
@@ -534,7 +529,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 0
             },
             {
@@ -566,7 +561,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 11
             },
             {
@@ -578,7 +573,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 1
             },
             {
@@ -590,7 +585,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 14
             },
             {
@@ -607,7 +602,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 4
             },
             {
@@ -648,7 +643,7 @@
         {
           "items": [
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 10
             },
             {
@@ -672,7 +667,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 8
             },
             {
@@ -713,7 +708,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 0
             },
             {
@@ -734,7 +729,7 @@
               "spriteIndex": 3
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 4
             }
           ]
@@ -746,7 +741,7 @@
               "spriteIndex": 10
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 0
             }
           ]
@@ -795,7 +790,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 7
             },
             {
@@ -812,7 +807,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 3
             },
             {
@@ -865,7 +860,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 15
             },
             {
@@ -877,7 +872,7 @@
         {
           "items": [
             {
-              "category": "Robot",
+              "category": "Robots",
               "spriteIndex": 13
             },
             {
@@ -894,7 +889,7 @@
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Radios",
               "spriteIndex": 13
             },
             {
@@ -963,7 +958,7 @@
               "spriteIndex": 12
             },
             {
-              "category": "Clock",
+              "category": "Clocks",
               "spriteIndex": 13
             }
           ]
@@ -1017,7 +1012,7 @@
       "capacity": 9
     },
     {
-      "category": "Radio",
+      "category": "Radios",
       "capacity": 9
     },
     {
@@ -1025,7 +1020,7 @@
       "capacity": 9
     },
     {
-      "category": "Robot",
+      "category": "Robots",
       "capacity": 9
     },
     {
@@ -1033,7 +1028,7 @@
       "capacity": 9
     },
     {
-      "category": "Clock",
+      "category": "Clocks",
       "capacity": 6
     },
     {
