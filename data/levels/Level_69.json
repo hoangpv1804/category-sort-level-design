@@ -1,12 +1,38 @@
 {
   "levelName": "Level_69",
-  "moveLimit": 73,
+  "moveLimit": 77,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
+      "displayName": "Sweets",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Home Decor",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Festivals",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Hats & Shoes",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Accessories",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
       "displayName": "Bells",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -28,6 +54,7 @@
     },
     {
       "displayName": "Candle",
+      "parent": "Home Decor",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +76,7 @@
     },
     {
       "displayName": "Candy",
+      "parent": "Sweets",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -66,52 +94,33 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cats",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
-    },
-    {
-      "displayName": "Cupcakes",
-      "itemSprites": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6",
-        "item_7",
-        "item_8",
-        "item_9",
-        "item_10",
-        "item_11",
-        "item_12",
-        "item_13",
-        "item_14",
-        "item_15",
-        "item_16"
       ]
     },
     {
       "displayName": "Firework",
+      "parent": "Festivals",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Gifts",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +142,7 @@
     },
     {
       "displayName": "Halloween",
+      "parent": "Festivals",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +163,30 @@
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Hats",
+      "parent": "Hats & Shoes",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Masks",
+      "parent": "Accessories",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,35 +214,105 @@
         {
           "items": [
             {
-              "category": "Halloween",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 8
+              "category": "Candle",
+              "spriteIndex": 3
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
+              "category": "Halloween",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Halloween",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candle",
               "spriteIndex": 4
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 6
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Firework",
-              "spriteIndex": 6
+              "category": "Gifts",
+              "spriteIndex": 15
             },
             {
-              "category": "Bells",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Masks",
               "spriteIndex": 14
             }
           ]
@@ -222,79 +325,79 @@
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 2
+              "category": "Gifts",
+              "spriteIndex": 8
             },
             {
-              "category": "Candy",
-              "spriteIndex": 9
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 7
+              "category": "Hats",
+              "spriteIndex": 1
             },
+            {
+              "category": "Halloween",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candle",
+              "spriteIndex": 6
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
               "category": "Bells",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
               "spriteIndex": 0
             },
             {
-              "category": "Bells",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 8
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Halloween",
+              "category": "Bells",
               "spriteIndex": 14
             },
             {
-              "category": "Candy",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 8
-            },
-            {
-              "category": "Candle",
+              "category": "Gifts",
               "spriteIndex": 10
             }
           ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Bells",
+              "spriteIndex": 1
+            }
+          ]
         }
       ]
     },
@@ -304,48 +407,77 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 1
+              "category": "Candy",
+              "spriteIndex": 7
             },
             {
-              "category": "Bells",
-              "spriteIndex": 8
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
+              "category": "Masks",
+              "spriteIndex": 7
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
+              "category": "Candle",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Firework",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bells",
+              "spriteIndex": 15
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Masks",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
               "spriteIndex": 6
             },
             {
               "category": null,
               "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Cats",
-              "spriteIndex": 1
+              "category": "Hats",
+              "spriteIndex": 5
             },
             {
-              "category": "Candle",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 13
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         }
@@ -361,12 +493,49 @@
               "spriteIndex": 15
             },
             {
-              "category": "Candy",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Masks",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bells",
               "spriteIndex": 4
             },
             {
+              "category": "Firework",
+              "spriteIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
               "category": "Candy",
-              "spriteIndex": 5
+              "spriteIndex": 2
+            },
+            {
+              "category": "Halloween",
+              "spriteIndex": 14
             }
           ]
         },
@@ -374,14 +543,35 @@
           "items": [
             {
               "category": "Firework",
-              "spriteIndex": 9
+              "spriteIndex": 3
             },
             {
-              "category": "Cupcakes",
-              "spriteIndex": 7
-            },
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Candle",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bells",
               "spriteIndex": 2
             }
           ]
@@ -389,15 +579,15 @@
         {
           "items": [
             {
-              "category": "Halloween",
-              "spriteIndex": 11
-            },
+              "category": "Firework",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Candle",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Bells",
+              "category": "Masks",
               "spriteIndex": 3
             }
           ]
@@ -410,23 +600,11 @@
         {
           "items": [
             {
-              "category": "Firework",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
+              "category": "Hats",
               "spriteIndex": 11
             },
             {
-              "category": "Cupcakes",
+              "category": "Gifts",
               "spriteIndex": 5
             }
           ]
@@ -434,70 +612,12 @@
         {
           "items": [
             {
-              "category": "Lamps",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Halloween",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Candy",
-              "spriteIndex": 1
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Lamps",
+              "category": "Candle",
               "spriteIndex": 10
             },
             {
-              "category": "Candle",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Halloween",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Candle",
-              "spriteIndex": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 13
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -508,20 +628,8 @@
               "spriteIndex": 12
             },
             {
-              "category": "Candy",
-              "spriteIndex": 11
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Firework",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Cupcakes",
-              "spriteIndex": 9
+              "category": "Gifts",
+              "spriteIndex": 13
             }
           ]
         }
@@ -533,32 +641,12 @@
         {
           "items": [
             {
-              "category": "Halloween",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 5
-            },
-            {
-              "category": "Bells",
-              "spriteIndex": 13
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Cats",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 6
-            },
-            {
               "category": "Candle",
               "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
             }
           ]
         },
@@ -566,11 +654,19 @@
           "items": [
             {
               "category": "Halloween",
-              "spriteIndex": 6
+              "spriteIndex": 13
             },
             {
-              "category": "Candy",
-              "spriteIndex": 12
+              "category": "Gifts",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 15
             },
             {
               "category": null,
@@ -579,51 +675,163 @@
           ]
         }
       ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Hats",
+              "spriteIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 1
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Firework",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Gifts",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Candy",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Masks",
+              "spriteIndex": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Masks",
+              "spriteIndex": 4
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Masks",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Masks",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
+    {
+      "category": "Hats",
+      "capacity": 8
+    },
+    {
+      "category": "Candy",
+      "capacity": 9
+    },
+    {
+      "category": "Candle",
+      "capacity": 7
+    },
+    {
+      "category": "Halloween",
+      "capacity": 7
+    },
+    {
+      "category": "Bells",
+      "capacity": 7
+    },
     {
       "category": "Firework",
       "capacity": 7
     },
     {
-      "category": "Halloween",
+      "category": "Masks",
       "capacity": 9
     },
     {
-      "category": "Cats",
-      "capacity": 8
-    },
-    {
-      "category": "Lamps",
-      "capacity": 8
-    },
-    {
-      "category": "Candy",
+      "category": "Gifts",
       "capacity": 7
-    },
-    {
-      "category": "Cupcakes",
-      "capacity": 6
-    },
-    {
-      "category": "Candle",
-      "capacity": 8
-    },
-    {
-      "category": "Bells",
-      "capacity": 6
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 4,
-      "count": 10,
+      "cabinet": 9,
+      "count": 8,
       "category": null
     },
     {
-      "cabinet": 6,
-      "count": 8,
+      "cabinet": 2,
+      "count": 10,
       "category": null
     }
   ]
