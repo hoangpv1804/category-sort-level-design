@@ -1,33 +1,38 @@
 {
   "levelName": "Level_63",
-  "moveLimit": 73,
+  "moveLimit": 74,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Animals",
-      "itemSprites": [
-        "Item_1",
-        "Item_2",
-        "Item_3",
-        "Item_4",
-        "Item_5",
-        "Item_6",
-        "Item_7",
-        "Item_8",
-        "Item_9",
-        "Item_10",
-        "Item_11",
-        "Item_12",
-        "Item_13",
-        "Item_14",
-        "Item_15",
-        "Item_16"
-      ]
+      "displayName": "Playthings",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Tabletop Games",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Art",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Devices",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Hobbies",
+      "parent": "",
+      "itemSprites": []
     },
     {
       "displayName": "Board Games",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -49,6 +54,7 @@
     },
     {
       "displayName": "Chess",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -69,7 +75,8 @@
       ]
     },
     {
-      "displayName": "Firework",
+      "displayName": "Dice",
+      "parent": "Tabletop Games",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -90,7 +97,8 @@
       ]
     },
     {
-      "displayName": "Pens",
+      "displayName": "Game Devices",
+      "parent": "Devices",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +119,8 @@
       ]
     },
     {
-      "displayName": "Ships",
+      "displayName": "Instruments",
+      "parent": "Hobbies",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -132,7 +141,8 @@
       ]
     },
     {
-      "displayName": "Spaceships",
+      "displayName": "Kites",
+      "parent": "Playthings",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -153,7 +163,74 @@
       ]
     },
     {
-      "displayName": "Submarines",
+      "displayName": "Painting",
+      "parent": "Art",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Robot",
+      "parent": "Devices",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Sports",
+      "parent": "Hobbies",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Yarns",
+      "parent": "Art",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,36 +258,24 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 1
+              "category": "Kites",
+              "spriteIndex": 12
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 11
+              "category": "Robot",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Animals",
-              "spriteIndex": 15
+              "category": "Instruments",
+              "spriteIndex": 7
             }
           ]
         }
@@ -222,35 +287,23 @@
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 13
-            },
-            {
-              "category": "Spaceships",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
               "category": "Chess",
-              "spriteIndex": 5
-            },
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
             {
-              "category": "Ships",
+              "category": "Dice",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
               "spriteIndex": 4
             }
           ]
@@ -263,170 +316,23 @@
         {
           "items": [
             {
-              "category": "Chess",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Spaceships",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Submarines",
-              "spriteIndex": 2
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 10
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Submarines",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Submarines",
-              "spriteIndex": 0
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 12
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Spaceships",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Spaceships",
-              "spriteIndex": 7
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 5
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Pens",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 14
-            },
-            {
-              "category": "Animals",
+              "category": "Game Devices",
               "spriteIndex": 13
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
+        },
         {
           "items": [
             {
               "category": "Chess",
               "spriteIndex": 1
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 5
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 7
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Ships",
+              "category": "Robot",
               "spriteIndex": 15
             }
           ]
@@ -439,23 +345,198 @@
         {
           "items": [
             {
-              "category": "Submarines",
+              "category": "Kites",
               "spriteIndex": 6
             },
             {
-              "category": "Spaceships",
-              "spriteIndex": 1
+              "category": "Sports",
+              "spriteIndex": 8
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 11
+              "category": "Kites",
+              "spriteIndex": 3
             },
             {
-              "category": "Animals",
+              "category": "Sports",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 14
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 5
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 11
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 9
+            },
+            {
+              "category": "Sports",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 9
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Yarns",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Chess",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "slots": [
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 6
+            },
+            {
+              "category": "Robot",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Robot",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Sports",
+              "spriteIndex": 4
+            },
+            {
+              "category": "Yarns",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": []
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Sports",
               "spriteIndex": 12
             }
           ]
@@ -463,7 +544,7 @@
         {
           "items": [
             {
-              "category": "Chess",
+              "category": "Painting",
               "spriteIndex": 7
             },
             {
@@ -471,77 +552,36 @@
               "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Submarines",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Firework",
-              "spriteIndex": 2
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Pens",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 9
-            },
-            {
-              "category": null,
-              "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Chess",
-              "spriteIndex": 9
-            },
-            {
-              "category": "Board Games",
-              "spriteIndex": 3
-            },
-            {
-              "category": "Ships",
-              "spriteIndex": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Chess",
+              "category": "Instruments",
               "spriteIndex": 8
             },
             {
-              "category": "Ships",
-              "spriteIndex": 5
-            },
+              "category": "Robot",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
             {
-              "category": "Board Games",
+              "category": "Painting",
+              "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
               "spriteIndex": 2
             }
           ]
@@ -549,15 +589,102 @@
         {
           "items": [
             {
-              "category": "Spaceships",
-              "spriteIndex": 3
+              "category": "Game Devices",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Board Games",
+              "spriteIndex": 10
             },
             {
-              "category": "Ships",
-              "spriteIndex": 7
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 13
             },
             {
-              "category": "Animals",
+              "category": "Yarns",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Painting",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Game Devices",
+              "spriteIndex": 2
+            },
+            {
+              "category": "Sports",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Robot",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Game Devices",
+              "spriteIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Game Devices",
               "spriteIndex": 3
             }
           ]
@@ -565,59 +692,130 @@
         {
           "items": [
             {
-              "category": "Submarines",
-              "spriteIndex": 15
+              "category": "Game Devices",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Yarns",
+              "spriteIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Dice",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Painting",
+              "spriteIndex": 12
             },
             {
-              "category": "Firework",
-              "spriteIndex": 9
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Instruments",
+              "spriteIndex": 11
             },
             {
-              "category": "Animals",
-              "spriteIndex": 10
+              "category": "Yarns",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Kites",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Yarns",
+              "spriteIndex": 8
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
     {
-      "category": "Chess",
+      "category": "Tabletop Games",
       "capacity": 9
     },
     {
-      "category": "Pens",
-      "capacity": 7
-    },
-    {
-      "category": "Submarines",
-      "capacity": 8
-    },
-    {
-      "category": "Spaceships",
-      "capacity": 7
-    },
-    {
-      "category": "Ships",
-      "capacity": 9
-    },
-    {
-      "category": "Animals",
+      "category": "Instruments",
       "capacity": 6
     },
     {
-      "category": "Firework",
+      "category": "Kites",
+      "capacity": 8
+    },
+    {
+      "category": "Game Devices",
+      "capacity": 9
+    },
+    {
+      "category": "Painting",
       "capacity": 7
     },
     {
-      "category": "Board Games",
+      "category": "Robot",
+      "capacity": 8
+    },
+    {
+      "category": "Yarns",
+      "capacity": 7
+    },
+    {
+      "category": "Sports",
       "capacity": 6
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 5,
+      "cabinet": 11,
       "count": 12,
       "category": null
     }
