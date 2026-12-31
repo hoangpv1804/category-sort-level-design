@@ -1,12 +1,38 @@
 {
   "levelName": "Level_76",
-  "moveLimit": 72,
+  "moveLimit": 76,
   "columns": 3,
   "visibleBoxCount": 2,
   "visibleRowsWhenFalling": 0,
   "categories": [
     {
-      "displayName": "Bathroom",
+      "displayName": "Tools",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Audio",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Cleaning",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Science",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Land",
+      "parent": "",
+      "itemSprites": []
+    },
+    {
+      "displayName": "Bicycles",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -27,7 +53,8 @@
       ]
     },
     {
-      "displayName": "Clock",
+      "displayName": "Buckets",
+      "parent": "Cleaning",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -48,7 +75,8 @@
       ]
     },
     {
-      "displayName": "First Aid",
+      "displayName": "Cars",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -66,31 +94,11 @@
         "Item_14",
         "Item_15",
         "Item_16"
-      ]
-    },
-    {
-      "displayName": "Garden Tools",
-      "itemSprites": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "11",
-        "12",
-        "13",
-        "14",
-        "15",
-        "16"
       ]
     },
     {
       "displayName": "Keys",
+      "parent": "Tools",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -111,7 +119,8 @@
       ]
     },
     {
-      "displayName": "Lamps",
+      "displayName": "Maps",
+      "parent": "Science",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -133,6 +142,7 @@
     },
     {
       "displayName": "Radio",
+      "parent": "Audio",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -154,6 +164,29 @@
     },
     {
       "displayName": "Repair",
+      "parent": "Tools",
+      "itemSprites": [
+        "Item_1",
+        "Item_2",
+        "Item_3",
+        "Item_4",
+        "Item_5",
+        "Item_6",
+        "Item_7",
+        "Item_8",
+        "Item_9",
+        "Item_10",
+        "Item_11",
+        "Item_12",
+        "Item_13",
+        "Item_14",
+        "Item_15",
+        "Item_16"
+      ]
+    },
+    {
+      "displayName": "Road Signs",
+      "parent": "Land",
       "itemSprites": [
         "Item_1",
         "Item_2",
@@ -181,8 +214,107 @@
         {
           "items": [
             {
+              "category": "Bicycles",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Keys",
               "spriteIndex": 8
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Road Signs",
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bicycles",
+              "spriteIndex": 15
+            },
+            {
+              "category": "Keys",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -193,24 +325,12 @@
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 15
-            },
-            {
               "category": "Repair",
-              "spriteIndex": 12
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 7
+              "spriteIndex": 9
             },
             {
-              "category": "Garden Tools",
-              "spriteIndex": 15
+              "category": "Cars",
+              "spriteIndex": 9
             }
           ]
         }
@@ -223,11 +343,118 @@
           "items": [
             {
               "category": "Radio",
+              "spriteIndex": 4
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Radio",
+              "spriteIndex": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bicycles",
               "spriteIndex": 9
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "category": "Repair",
-              "spriteIndex": 1
+              "spriteIndex": 12
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 13
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 7
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 9
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 11
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 13
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 13
             },
             {
               "category": null,
@@ -242,8 +469,21 @@
               "spriteIndex": 6
             },
             {
-              "category": "Repair",
-              "spriteIndex": 7
+              "category": "Radio",
+              "spriteIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 5
             },
             {
               "category": null,
@@ -254,146 +494,163 @@
         {
           "items": [
             {
+              "category": "Radio",
+              "spriteIndex": 7
+            },
+            {
+              "category": "Buckets",
+              "spriteIndex": 10
+            }
+          ]
+        },
+        {
+          "items": [
+            {
               "category": "Keys",
+              "spriteIndex": 3
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cars",
               "spriteIndex": 5
             },
             {
-              "category": "Garden Tools",
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 0
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Cars",
+              "spriteIndex": 1
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 14
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Maps",
+              "spriteIndex": 12
+            },
+            {
+              "category": null,
+              "spriteIndex": 0
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 8
+            },
+            {
+              "category": "Road Signs",
+              "spriteIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Repair",
+              "spriteIndex": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Bicycles",
+              "spriteIndex": 5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Keys",
+              "spriteIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
+        {
+          "items": [
+            {
+              "category": "Bicycles",
               "spriteIndex": 2
             },
             {
-              "category": "Clock",
+              "category": null,
               "spriteIndex": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 5
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 3
-            }
-          ]
         },
         {
           "items": [
             {
-              "category": "Radio",
+              "category": "Buckets",
               "spriteIndex": 4
             },
             {
-              "category": "Repair",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 6
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 10
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Repair",
-              "spriteIndex": 10
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 12
-            },
-            {
-              "category": "Repair",
-              "spriteIndex": 4
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 15
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Lamps",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 1
-            },
-            {
-              "category": "Lamps",
+              "category": "Buckets",
               "spriteIndex": 5
             }
           ]
@@ -401,41 +658,25 @@
         {
           "items": [
             {
-              "category": "Bathroom",
+              "category": "Bicycles",
               "spriteIndex": 0
             },
             {
-              "category": "First Aid",
-              "spriteIndex": 6
-            },
-            {
-              "category": "Clock",
-              "spriteIndex": 4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 4
-            },
-            {
-              "category": "Clock",
+              "category": "Cars",
               "spriteIndex": 2
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "kind": 0,
+      "slots": [
         {
           "items": [
             {
-              "category": "Bathroom",
-              "spriteIndex": 4
+              "category": "Bicycles",
+              "spriteIndex": 3
             },
             {
               "category": null,
@@ -446,12 +687,24 @@
         {
           "items": [
             {
-              "category": "Radio",
-              "spriteIndex": 14
+              "category": "Bicycles",
+              "spriteIndex": 4
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 9
+              "category": "Buckets",
+              "spriteIndex": 15
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "category": "Buckets",
+              "spriteIndex": 0
+            },
+            {
+              "category": "Radio",
+              "spriteIndex": 8
             }
           ]
         }
@@ -463,163 +716,82 @@
         {
           "items": [
             {
-              "category": "Garden Tools",
-              "spriteIndex": 5
+              "category": "Bicycles",
+              "spriteIndex": 6
             },
             {
-              "category": "Clock",
-              "spriteIndex": 8
+              "category": "Radio",
+              "spriteIndex": 15
             }
           ]
         },
         {
           "items": [
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 3
-            },
             {
               "category": "Repair",
-              "spriteIndex": 9
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
               "spriteIndex": 10
             },
             {
-              "category": "Lamps",
-              "spriteIndex": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Radio",
-              "spriteIndex": 0
-            },
-            {
-              "category": "Garden Tools",
-              "spriteIndex": 11
+              "category": "Road Signs",
+              "spriteIndex": 4
             }
           ]
         },
         {
           "items": [
             {
-              "category": "Clock",
-              "spriteIndex": 12
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 14
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 12
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "kind": 0,
-      "slots": [
-        {
-          "items": [
-            {
-              "category": "Bathroom",
+              "category": "Repair",
               "spriteIndex": 7
             },
             {
               "category": null,
               "spriteIndex": 0
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Bathroom",
-              "spriteIndex": 11
-            },
-            {
-              "category": "Repair",
-              "spriteIndex": 15
-            }
-          ]
-        },
-        {
-          "items": [
-            {
-              "category": "Keys",
-              "spriteIndex": 14
-            },
-            {
-              "category": "First Aid",
-              "spriteIndex": 3
             }
           ]
         }
       ]
     }
   ],
+  "emptyCells": [],
   "boxQueue": [
-    {
-      "category": "Keys",
-      "capacity": 7
-    },
-    {
-      "category": "Radio",
-      "capacity": 6
-    },
-    {
-      "category": "Bathroom",
-      "capacity": 8
-    },
-    {
-      "category": "Garden Tools",
-      "capacity": 8
-    },
     {
       "category": "Repair",
       "capacity": 8
     },
     {
-      "category": "First Aid",
-      "capacity": 6
+      "category": "Maps",
+      "capacity": 7
     },
     {
-      "category": "Clock",
+      "category": "Keys",
       "capacity": 9
     },
     {
-      "category": "Lamps",
+      "category": "Bicycles",
+      "capacity": 9
+    },
+    {
+      "category": "Radio",
+      "capacity": 8
+    },
+    {
+      "category": "Cars",
       "capacity": 6
+    },
+    {
+      "category": "Road Signs",
+      "capacity": 8
+    },
+    {
+      "category": "Buckets",
+      "capacity": 7
     }
   ],
   "cabinetLocks": [
     {
-      "cabinet": 3,
+      "cabinet": 12,
       "count": 0,
-      "category": "Bathroom"
+      "category": "Maps"
     }
   ]
 }
